@@ -13,8 +13,6 @@ tags:
 
 *soul*
 
-Preso dall'aggregatore omonimo del sito di filosofia, dove il tema è lo stesso.
-
 ## Opere (7)
 
 - [[works/giovanni_paolo_ii/animarum-saluti|uijongbuensis, constitutio apostolica, in corea nova conditur dioecesis uijongbuensis appellanda, d. 24 m. iunii a. 2004, ioannes paulus pp. ii]] (Giovanni Paolo II)

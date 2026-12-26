@@ -13,8 +13,6 @@ tags:
 
 *predestination*
 
-Preso dall'aggregatore omonimo del sito di filosofia, dove il tema è lo stesso.
-
 ## Opere (1)
 
 - [[works/augustinus_sanctus/de-praedestinatione-ad-prosperum-et-hilarium|de praedestinatione ad prosperum et hilarium]] (Augustinus Sanctus)

@@ -13,8 +13,6 @@ tags:
 
 *wisdom*
 
-Preso dall'aggregatore omonimo del sito di filosofia, dove il tema è lo stesso.
-
 ## Opere (6)
 
 - [[works/giovanni_paolo_ii/sapientia-christiana|sapientia christiana (15 aprilis 1979)]] (Giovanni Paolo II)

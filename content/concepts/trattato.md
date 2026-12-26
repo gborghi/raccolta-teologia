@@ -13,8 +13,6 @@ tags:
 
 *treatise*
 
-Preso dall'aggregatore omonimo del sito di filosofia, dove il tema è lo stesso.
-
 ## Opere (83)
 
 - [[works/giovanni_paolo_ii/principis-apostolorum|dominae nostrae liberationis novarcensis syrorum, die sexto mensis novembris, anno domini millesimo nongentesimo nonagesimo quinto - constitutio apostolica, ioannes paulus pp. ii]] (Giovanni Paolo II)

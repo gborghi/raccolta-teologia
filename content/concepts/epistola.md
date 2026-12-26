@@ -13,8 +13,6 @@ tags:
 
 *epistle*
 
-Preso dall'aggregatore omonimo del sito di filosofia, dove il tema è lo stesso.
-
 ## Opere (59)
 
 - [[works/barnaba_sanctus/epistola-catholica-mpg-002-0727-0782|epistola catholica (mpg 002 0727 0782)]] (Barnaba Sanctus)

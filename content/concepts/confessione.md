@@ -13,8 +13,6 @@ tags:
 
 *confession*
 
-Preso dall'aggregatore omonimo del sito di filosofia, dove il tema è lo stesso.
-
 ## Opere (2)
 
 - [[works/augustinus_sanctus/confessionum-libri-tredecim|confessionum libri tredecim]] (Augustinus Sanctus)

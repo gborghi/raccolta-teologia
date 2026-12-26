@@ -13,8 +13,6 @@ tags:
 
 *sermon*
 
-Preso dall'aggregatore omonimo del sito di filosofia, dove il tema è lo stesso.
-
 ## Opere (34)
 
 - [[works/basilius_magnus/homiliae-ix-in-hexaemeron-altera-lectio|homiliae ix in hexaemeron (altera lectio)]] (Basilius Magnus)

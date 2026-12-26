@@ -13,8 +13,6 @@ tags:
 
 *the two cities*
 
-Preso dall'aggregatore omonimo del sito di filosofia, dove il tema è lo stesso.
-
 ## Opere (1)
 
 - [[works/augustinus_sanctus/de-civitate-dei-contra-paganos|de civitate dei contra paganos]] (Augustinus Sanctus)

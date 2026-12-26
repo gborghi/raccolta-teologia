@@ -13,8 +13,6 @@ tags:
 
 *charity*
 
-Preso dall'aggregatore omonimo del sito di filosofia, dove il tema è lo stesso.
-
 ## Opere (12)
 
 - [[works/francesco/20250125-caritate-christi|caritate christi. il santo padre ha eretto la nuova diocesi di mindat (myanmar) (25 gennaio 2025)]] (Francesco)

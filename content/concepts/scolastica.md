@@ -13,8 +13,6 @@ tags:
 
 *scholasticism*
 
-Preso dall'aggregatore omonimo del sito di filosofia, dove il tema è lo stesso.
-
 ## Opere (7)
 
 - [[works/giovanni_paolo_ii/veritatis-splendor|veritatis splendor, litterae encyclicae cunctis catholicae ecclesiae episcopis de quibusdam quaestionibus fundamentalibus doctrinae moralis ecclesiae, vi augusti mcmxciii, ioannes paulus pp. ii]] (Giovanni Paolo II)

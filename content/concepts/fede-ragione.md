@@ -13,8 +13,6 @@ tags:
 
 *faith and reason*
 
-Preso dall'aggregatore omonimo del sito di filosofia, dove il tema è lo stesso.
-
 ## Opere (1)
 
 - [[works/augustinus_sanctus/de-utilitate-credendi-ad-honoratum-liber-unus|de utilitate credendi ad honoratum liber unus]] (Augustinus Sanctus)

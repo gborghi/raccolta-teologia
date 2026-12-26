@@ -13,8 +13,6 @@ tags:
 
 *essence and existence*
 
-Preso dall'aggregatore omonimo del sito di filosofia, dove il tema è lo stesso.
-
 ## Opere (0)
 
 ## Dal testo
