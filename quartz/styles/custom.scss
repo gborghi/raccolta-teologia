@@ -3021,3 +3021,14 @@ body[data-slug^="testi/"] .article-title {
   background: var(--secondary);
   color: var(--light);
 }
+.tipo-block {
+  margin: 1.6rem 0 2rem;
+}
+.tipo-block > h2 {
+  font-family: var(--titleFont), Georgia, serif;
+  font-size: 1.7rem;
+  margin: 0 0 0.6rem;
+  color: var(--dark);
+  border-bottom: 1px solid var(--rule-mid);
+  padding-bottom: 0.25rem;
+}

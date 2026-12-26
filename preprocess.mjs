@@ -2213,27 +2213,69 @@ async function main() {
         return `<li><a href="persone/${slug}">${name}</a> <span class="cat-n">${worksOf.length}</span></li>`
       })
       .join("")
-    shelfHtml.push(
-      `<section class="cat-shelf"><h3>${label}</h3><span class="cat-n">${folders.length}</span><ul>${items}</ul></section>`,
-    )
+    shelfHtml.push({
+      id,
+      html: `<section class="cat-shelf"><h3>${label}</h3><span class="cat-n">${folders.length}</span><ul>${items}</ul></section>`,
+    })
   }
-  const peopleBoards = `<div class="cat-board">${shelfHtml.join("")}</div>`
-  const dogmaLinks = [
-    ["trinita", "Trinità"],
-    ["incarnazione", "Incarnazione"],
-    ["grazia", "Grazia"],
-    ["eucaristia", "Eucaristia"],
-    ["chiesa", "Chiesa"],
-    ["maria", "Maria"],
-    ["sacramenti", "Sacramenti"],
-    ["carita", "Carità"],
-    ["virtu", "Virtù"],
-    ["anima", "Anima"],
-    ["rivelazione", "Rivelazione"],
-    ["predestinazione", "Predestinazione"],
+  const peopleBoards = ""
+  const shelfById = Object.fromEntries(shelfHtml.map((row) => [row.id, row.html]))
+  const shelfTypes = [
+    ["persone", "Persone", ["papi"]],
+    ["padri", "Padri della Chiesa", ["apostolici", "deserto", "greci", "latini", "esicasti"]],
+    ["concili", "Concili", ["concili", "sinodi"]],
   ]
-    .map(([slug, label]) => `<a href="concepts/${slug}">${label}</a>`)
+  const shelfBlocks = shelfTypes
+    .map(([id, label, ids]) => {
+      const inner = ids.map((k) => shelfById[k]).filter(Boolean).join("")
+      if (!inner) return ""
+      return `<section class="tipo-block" id="tipo-${id}"><h2>${label}</h2><div class="cat-board">${inner}</div></section>`
+    })
     .join("")
+  const conceptTypes = [
+    ["dogmatica", "Teologia sistematica o dogmatica", [
+      ["trinita", "Trinità"], ["incarnazione", "Incarnazione"], ["cristo", "Cristo"],
+      ["grazia", "Grazia"], ["eucaristia", "Eucaristia"], ["chiesa", "Chiesa"],
+      ["maria", "Maria"], ["sacramenti", "Sacramenti"], ["battesimo", "Battesimo"],
+      ["sacerdozio", "Sacerdozio"], ["rivelazione", "Rivelazione"], ["predestinazione", "Predestinazione"],
+      ["creazione", "Creazione"], ["escatologia", "Escatologia"], ["fede", "Fede"],
+      ["fede-ragione", "Fede e ragione"], ["analogia-essere", "Analogia dell'essere"],
+      ["atto-potenza", "Atto e potenza"], ["quattro-cause", "Le quattro cause"],
+      ["essenza-esistenza", "Essenza ed esistenza"], ["magistero", "Magistero"],
+    ]],
+    ["morale", "Teologia morale", [
+      ["morale", "Morale"], ["carita", "Carità"], ["virtu", "Virtù"],
+      ["concupiscenza", "Concupiscenza"], ["peccato-originale", "Peccato originale"],
+      ["libero-arbitrio", "Libero arbitrio"], ["matrimonio", "Matrimonio"],
+      ["famiglia", "Famiglia"], ["sinderesi", "Sinderesi"],
+      ["legge-divina", "Legge divina"], ["legge-eterna", "Legge eterna"],
+    ]],
+    ["scrittura", "Sacra Scrittura", [["scrittura", "Scrittura"]]],
+    ["spiritualita", "Spiritualità", [
+      ["vita-monastica", "Vita monastica"], ["liturgia", "Liturgia"],
+      ["anima", "Anima"], ["sapienza", "Sapienza"], ["miracolo", "Miracolo"],
+    ]],
+  ]
+  const conceptBlocks = conceptTypes
+    .map(([id, label, links]) => {
+      const row = links.map(([slug, name]) => `<a href="concepts/${slug}">${name}</a>`).join("")
+      return `<section class="tipo-block" id="tipo-${id}"><h2>${label}</h2><div class="dogma-row">${row}</div></section>`
+    })
+    .join("")
+  const tipiDir = path.join(CONTENT, "tipi")
+  await fs.mkdir(tipiDir, { recursive: true })
+  const typePages = [
+    ["persone", "Persone", "I papi, dal regno di Pietro a quello di Leone XIII, e i successori già in catalogo."],
+    ["padri", "Padri della Chiesa", "Apostolici, del deserto, greci, latini, esicasti."],
+    ["dogmatica", "Teologia sistematica o dogmatica", "I dogmi e i temi della fede."],
+    ["morale", "Teologia morale", "Virtù, legge, matrimonio, peccato."],
+    ["scrittura", "Sacra Scrittura", "I testi in cui la Scrittura è il tema."],
+    ["spiritualita", "Spiritualità", "Vita monastica, liturgia, anima, sapienza."],
+    ["concili", "Concili", "Concili ecumenici e sinodi regionali."],
+  ]
+  for (const [id, title, lead] of typePages) {
+    writeFileSync(path.join(tipiDir, id + ".md"), `---\ntitle: "${title}"\ntipo: ${id}\n---\n\n${lead}\n`)
+  }
 
   const home = `---
 title: Teologia cattolica
@@ -2272,11 +2314,9 @@ socialDescription: Scritture, Padri, magistero. Il testo originale, legato per i
   </aside>
 </div>
 
-<div class="hp-sec"><h2>Dogmi e temi</h2><a class="hp-sec-link" href="concepts">Tutti gli aggregatori</a></div>
-<div class="dogma-row">${dogmaLinks}</div>
-
-<div class="hp-sec"><h2>Le persone</h2><span class="hp-sec-note">papi, Padri apostolici, greci, latini, del deserto</span></div>
-${peopleBoards}
+<div class="hp-sec"><h2>Aggregatori, per tipo</h2></div>
+${shelfBlocks}
+${conceptBlocks}
 `
   await fs.writeFile(path.join(CONTENT, "index.md"), home)
 
@@ -2307,9 +2347,10 @@ Filter the ${works.length.toLocaleString("en")} works by author, cluster and any
 title: Aggregatori
 ---
 
-I temi stanno in riga, non in una ruota. Ogni voce apre le opere in cui compare.
+I temi stanno per tipo. I papi stanno sotto Persone. I Padri della Chiesa hanno un tipo proprio.
 
-<div class="dogma-row">${dogmaLinks}</div>
+${conceptBlocks}
+${shelfBlocks}
 
 Oppure [tutte le opere](opere) e la [ricerca](cerca).
 `
