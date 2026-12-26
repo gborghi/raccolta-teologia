@@ -34,14 +34,20 @@ function main() {
     process.exit(0)
   }
   const atomsFile = path.join("data", "atom_search.json.gz")
-  if (!fs.existsSync(atomsFile)) {
-    console.error("inject-atom-search: atom_search.json.gz not found — skipping")
+  const magFile = path.join("data", "magistero_search.json.gz")
+  if (!fs.existsSync(atomsFile) && !fs.existsSync(magFile)) {
+    console.error("inject-atom-search: no search payload — skipping")
     process.exit(0)
   }
   const raw = JSON.parse(fs.readFileSync(file, "utf8"))
   const wrapped = raw && raw.content && typeof raw.content === "object" && !raw.content.slug
   const index = wrapped ? raw.content : raw
-  const atoms = JSON.parse(zlib.gunzipSync(fs.readFileSync(atomsFile)))
+  const atoms = fs.existsSync(atomsFile)
+    ? JSON.parse(zlib.gunzipSync(fs.readFileSync(atomsFile)))
+    : {}
+  if (fs.existsSync(magFile)) {
+    Object.assign(atoms, JSON.parse(zlib.gunzipSync(fs.readFileSync(magFile))))
+  }
   const before = Object.keys(index).length
   mergeAtoms(index, atoms)
   fs.writeFileSync(file, JSON.stringify(raw))

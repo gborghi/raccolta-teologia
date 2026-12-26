@@ -61,3 +61,4 @@ scripts/translate/run_logs/rejected_bodies/
 
 # Semantic tier build inputs (regenerable, large)
 data/semantic/
+data/magistero_search.json.gz
