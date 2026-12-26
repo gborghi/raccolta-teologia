@@ -11,5 +11,5 @@ tags:
 
 ## Testo / Text
 
-- [001](/testi/iohannes_chrysostomus_sanctus/atomized/canones#001)
+- [001](/testi/synodum_neocaesariense/atomized/canones#001)
 

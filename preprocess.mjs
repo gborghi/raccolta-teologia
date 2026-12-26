@@ -2123,6 +2123,8 @@ async function main() {
     "Antonius._Abbas": "Antonio abate",
   }
   const SHELVES = [
+    ["sinodi", "Sinodi"],
+    ["concili", "Concili"],
     ["papi", "Papi"],
     ["apostolici", "Padri apostolici"],
     ["greci", "Padri greci"],
@@ -2136,6 +2138,13 @@ async function main() {
     for (const row of cat) if (row.folder && row.shelf && !shelfOf[row.folder]) shelfOf[row.folder] = row.shelf
   } catch {}
   for (const [folder] of POPES) shelfOf[folder] = "papi"
+  try {
+    const extra = JSON.parse(await fs.readFile(path.join(VAULT_ROOT, "Papi", "catalog.json"), "utf8"))
+    for (const row of extra) {
+      if (row.folder && row.shelf) shelfOf[row.folder] = row.shelf
+      if (row.folder && row.author && !NAMES[row.folder]) NAMES[row.folder] = String(row.author).replace(/\s+/g, " ").trim()
+    }
+  } catch {}
   const byFolder = new Map()
   for (const p of parsed) {
     if (p.data.type !== "work") continue
@@ -2148,6 +2157,34 @@ async function main() {
       title: String(p.data.title || m[2]).replace(/^"|"$/g, ""),
       href: slugFromRel(p.rel),
     })
+  }
+  const authorDirs = await fs.readdir(AUTHORS_DIR, { withFileTypes: true })
+  for (const adir of authorDirs) {
+    if (!adir.isDirectory() || EXCLUDE_AUTHORS.has(adir.name) || byFolder.has(adir.name)) continue
+    const shelf = shelfOf[adir.name]
+    if (shelf !== "papi" && shelf !== "concili" && shelf !== "sinodi") continue
+    let subs = []
+    try {
+      subs = await fs.readdir(path.join(AUTHORS_DIR, adir.name, "Atomized"))
+    } catch {
+      continue
+    }
+    const items = []
+    for (const work of subs) {
+      const file = path.join(AUTHORS_DIR, adir.name, "Atomized", work, "001.md")
+      let raw = ""
+      try {
+        raw = await fs.readFile(file, "utf8")
+      } catch {
+        continue
+      }
+      const title = (raw.match(/^title:\s*"?([^"\n]+)/m) || [])[1] || work
+      items.push({
+        title,
+        href: `testi/${adir.name.toLowerCase()}/atomized/${work}`,
+      })
+    }
+    if (items.length) byFolder.set(adir.name, items)
   }
   const peopleDir = path.join(CONTENT, "persone")
   await fs.mkdir(peopleDir, { recursive: true })

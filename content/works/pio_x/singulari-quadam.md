@@ -17,5 +17,5 @@ Pio X. Singulari quadam (24 Septembris 1912).
 
 ## Testo / Text
 
-- [001](/testi/pio_x/atomized/singulari-quadam#001)
+- [001](/testi/pius_ix_sanctus/atomized/singulari-quadam#001)
 

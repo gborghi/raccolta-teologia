@@ -22,5 +22,5 @@ Leone XIII. Epistola Encyclica Aeterni Patris (die 4 Augusti ann. 1879).
 
 ## Testo / Text
 
-- [001](/testi/leone_xiii/atomized/aeterni-patris#001)
+- [001](/testi/pius_ix_sanctus/atomized/aeterni-patris#001)
 

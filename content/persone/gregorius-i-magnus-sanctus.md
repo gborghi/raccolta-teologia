@@ -1,0 +1,36 @@
+---
+title: "Gregorius I Magnus Sanctus"
+---
+
+Papi. 30 opere.
+
+- [Dialogorum Libri IV-De Vita et Miraculis ...](testi/gregorius_i_magnus_sanctus/atomized/dialogorum-libri-iv-de-vita-et-miraculis)
+- [Epistola 'Qui Sincera' ad Pascasium Neapolis Episcopum](testi/gregorius_i_magnus_sanctus/atomized/epistola-qui-sincera-ad-pascasium-neapolis-episcopum)
+- [Epistolae ad Constantinam Avgvstam](testi/gregorius_i_magnus_sanctus/atomized/epistolae-ad-constantinam-avgvstam)
+- [Epistolarum Libri VIII](testi/gregorius_i_magnus_sanctus/atomized/epistolarum-libri-viii)
+- [Epistolarum Libri XIV](testi/gregorius_i_magnus_sanctus/atomized/epistolarum-libri-xiv)
+- [Expositio in Canticum Canticorum](testi/gregorius_i_magnus_sanctus/atomized/expositio-in-canticum-canticorum)
+- [Homiliarum in Ezechielem Prophetam Liber Primus](testi/gregorius_i_magnus_sanctus/atomized/homiliarum-in-ezechielem-prophetam-liber-primus)
+- [Homiliarum in Ezechielem Prophetam Liber Secundus](testi/gregorius_i_magnus_sanctus/atomized/homiliarum-in-ezechielem-prophetam-liber-secundus)
+- [Iucunda Sane](testi/gregorius_i_magnus_sanctus/atomized/iucunda-sane)
+- [Moralia in Job](testi/gregorius_i_magnus_sanctus/atomized/moralia-in-job)
+- [Moralia Pars 01](testi/gregorius_i_magnus_sanctus/atomized/moralia-pars-01)
+- [Moralia Pars 02](testi/gregorius_i_magnus_sanctus/atomized/moralia-pars-02)
+- [Moralia Pars 03](testi/gregorius_i_magnus_sanctus/atomized/moralia-pars-03)
+- [Moralia Pars 04](testi/gregorius_i_magnus_sanctus/atomized/moralia-pars-04)
+- [Moralia Pars 05](testi/gregorius_i_magnus_sanctus/atomized/moralia-pars-05)
+- [Moralia Pars 06](testi/gregorius_i_magnus_sanctus/atomized/moralia-pars-06)
+- [Moralia Pars 07](testi/gregorius_i_magnus_sanctus/atomized/moralia-pars-07)
+- [Moralia Pars 08](testi/gregorius_i_magnus_sanctus/atomized/moralia-pars-08)
+- [Moralia Pars 09](testi/gregorius_i_magnus_sanctus/atomized/moralia-pars-09)
+- [Moralia Pars 10](testi/gregorius_i_magnus_sanctus/atomized/moralia-pars-10)
+- [Moralia Pars 11](testi/gregorius_i_magnus_sanctus/atomized/moralia-pars-11)
+- [Pastoral Rule To John. Bishop Of Ravenna](testi/gregorius_i_magnus_sanctus/atomized/pastoral-rule-to-john-bishop-of-ravenna)
+- [Registri Epistolarum Schaff](testi/gregorius_i_magnus_sanctus/atomized/registri-epistolarum)
+- [Regulae Pastoralis Liber](testi/gregorius_i_magnus_sanctus/atomized/regulae-pastoralis-liber)
+- [Segundo Livro Dos Dialogos-Vida de Sao Bento](testi/gregorius_i_magnus_sanctus/atomized/segundo-livro-dos-dialogos-vida-de-sao-bento)
+- [Si e Compiuto](testi/gregorius_i_magnus_sanctus/atomized/si-e-compiuto)
+- [The Life Of S Benedict](testi/gregorius_i_magnus_sanctus/atomized/the-life-of-s-benedict)
+- [Vita](testi/gregorius_i_magnus_sanctus/atomized/vita)
+- [XL Homiliarum in Evangelia Liber Primus](testi/gregorius_i_magnus_sanctus/atomized/xl-homiliarum-in-evangelia-liber-primus)
+- [XL Homiliarum in Evangelia Liber Secundus](testi/gregorius_i_magnus_sanctus/atomized/xl-homiliarum-in-evangelia-liber-secundus)

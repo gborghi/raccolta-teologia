@@ -1,0 +1,18 @@
+---
+title: "001"
+author: "Paulus III"
+unitType: work
+tags:
+  - graph/excerpt
+  - author/Paulus_III
+---
+
+<div class="atom-reader" data-work="testi/paulus_iii/atomized/bullarium-cherubini-vol-1-ff-694-778" data-author="Paulus III"></div>
+
+
+<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+
+
+Paulus III, Bullarium (Cherubini vol 1 ff 694-778). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.
+
+La scheda, da linkare, è questa: https://www.documentacatholicaomnia.eu/04z/z_1534-1549__SS_Paulus_III__Bullarium_(Cherubini_vol_1_ff_694-778)__LT.pdf.html

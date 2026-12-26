@@ -18,5 +18,5 @@ Leone XIII. Ubi primum (2 Octobris 1898).
 
 ## Testo / Text
 
-- [001](/testi/leone_xiii/atomized/ubi-primum#001)
+- [001](/testi/pius_ix_sanctus/atomized/ubi-primum#001)
 

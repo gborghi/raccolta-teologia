@@ -20,17 +20,17 @@ configuration:
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
-    # header is the UI sans (Quartz fetches only the families named here).
-    # Headings use --titleFont. This palette is not the English site's Caslon and cream.
+    # header is the UI sans. Headings use --titleFont.
+    # Palette from DidaskalIA (parchment, ink, wine, olive), not a copy of their library list.
     typography:
       title:
-        name: Cormorant Garamond
-        weights: [500, 600]
+        name: Cardo
+        weights: [400, 700]
       header:
-        name: Source Sans 3
+        name: Inter
         weights: [400, 600, 700]
       body:
-        name: Literata
+        name: Cardo
         weights: [400, 700]
         includeItalic: true
       code:
@@ -38,25 +38,25 @@ configuration:
         weights: [400, 500, 600]
     colors:
       lightMode:
-        light: "#f3f0e8"
-        lightgray: "#d4cfc4"
-        gray: "#6d675e"
-        darkgray: "#24302c"
-        dark: "#14211c"
-        secondary: "#7c2f3b"
-        tertiary: "#2f5d4a"
-        highlight: rgba(124, 47, 59, 0.1)
-        textHighlight: "#e6d7a888"
+        light: "#FAF5EA"
+        lightgray: "#DDD2B8"
+        gray: "#756850"
+        darkgray: "#2B2117"
+        dark: "#2B2117"
+        secondary: "#7b2329"
+        tertiary: "#5A6B3B"
+        highlight: rgba(123, 35, 41, 0.1)
+        textHighlight: "#E9DDBE"
       darkMode:
-        light: "#121816"
-        lightgray: "#2a3330"
-        gray: "#8d968f"
-        darkgray: "#e6e1d6"
-        dark: "#f7f4ee"
+        light: "#1c1814"
+        lightgray: "#3a3228"
+        gray: "#a89880"
+        darkgray: "#f3ead8"
+        dark: "#faf5ea"
         secondary: "#e3a3ab"
-        tertiary: "#8fbfa4"
+        tertiary: "#b7c99a"
         highlight: rgba(227, 163, 171, 0.12)
-        textHighlight: "#c4a15a66"
+        textHighlight: "#E9DDBE88"
 plugins:
   # ---- transformers ----
   - source: github:quartz-community/created-modified-date

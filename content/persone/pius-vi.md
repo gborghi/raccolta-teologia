@@ -1,0 +1,36 @@
+---
+title: "Pius VI"
+---
+
+Papi. 30 opere.
+
+- [Ad Nostras Manus](testi/pius_vi/atomized/ad-nostras-manus)
+- [Adeo Nota](testi/pius_vi/atomized/adeo-nota)
+- [Ancorche Antichissimo](testi/pius_vi/atomized/ancorche-antichissimo)
+- [Auctorem Fidei](testi/pius_vi/atomized/auctorem-fidei)
+- [Bulla 'Suprema Dispositione'](testi/pius_vi/atomized/bulla-suprema-dispositione)
+- [Charitas](testi/pius_vi/atomized/charitas)
+- [Charitas Quae](testi/pius_vi/atomized/charitas-quae)
+- [Christi Ecclesiae](testi/pius_vi/atomized/christi-ecclesiae)
+- [Constantiam Vestram](testi/pius_vi/atomized/constantiam-vestram)
+- [Cum Nos Superiori](testi/pius_vi/atomized/cum-nos-superiori)
+- [Cum Populi](testi/pius_vi/atomized/cum-populi)
+- [Dum Nos](testi/pius_vi/atomized/dum-nos)
+- [Encyclica. Charitas quae](testi/pius_vi/atomized/encyclica-charitas-quae)
+- [Ignotae Nemini](testi/pius_vi/atomized/ignotae-nemini)
+- [In Gravissimis](testi/pius_vi/atomized/in-gravissimis)
+- [Inscrutabile](testi/pius_vi/atomized/inscrutabile)
+- [Inscrutabile Divinae](testi/pius_vi/atomized/inscrutabile-divinae)
+- [Novae Hae Litterae](testi/pius_vi/atomized/novae-hae-litterae)
+- [Nuper Pro](testi/pius_vi/atomized/nuper-pro)
+- [Perpensis Circumstantiis](testi/pius_vi/atomized/perpensis-circumstantiis)
+- [Quae Causa](testi/pius_vi/atomized/quae-causa)
+- [Quare Lacrymae](testi/pius_vi/atomized/quare-lacrymae)
+- [Quo Fluctu](testi/pius_vi/atomized/quo-fluctu)
+- [Quo Luctu](testi/pius_vi/atomized/quo-luctu)
+- [Quod Aliquantum](testi/pius_vi/atomized/quod-aliquantum)
+- [Quoties Animo](testi/pius_vi/atomized/quoties-animo)
+- [Summa Dei](testi/pius_vi/atomized/summa-dei)
+- [Super Soliditate](testi/pius_vi/atomized/super-soliditate)
+- [Ubi Communis](testi/pius_vi/atomized/ubi-communis)
+- [Ubi Lutetiam](testi/pius_vi/atomized/ubi-lutetiam)

@@ -19,5 +19,5 @@ Leone XIII. Inter graves (1 Maii 1894).
 
 ## Testo / Text
 
-- [001](/testi/leone_xiii/atomized/inter-graves#001)
+- [001](/testi/pius_ix_sanctus/atomized/inter-graves#001)
 

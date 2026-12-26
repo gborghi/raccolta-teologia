@@ -19,5 +19,5 @@ Cyprianus Carthaginensis, Sanctus. Epistolae.
 
 ## Testo / Text
 
-- [001](/testi/cyprianus_carthaginensis_sanctus/atomized/epistolae#001)
+- [001](/testi/silvester_ii/atomized/epistolae#001)
 

@@ -1,0 +1,18 @@
+---
+title: "001"
+author: "Concilium Romanum"
+unitType: work
+tags:
+  - graph/excerpt
+  - author/Concilium_Romanum
+---
+
+<div class="atom-reader" data-work="testi/concilium_romanum/atomized/decretum" data-author="Concilium Romanum"></div>
+
+
+<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+
+
+Concilium Romanum, Decretum. Sul sito questa opera è segnata in FR.
+
+Scheda: https://www.documentacatholicaomnia.eu/01_20_0382-0382-_Concilium_Romanum.html
