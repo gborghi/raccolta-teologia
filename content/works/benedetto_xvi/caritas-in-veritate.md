@@ -11,6 +11,7 @@ tags:
   - concept/chiesa
   - concept/matrimonio
   - concept/magistero
+  - concept/carita
 ---
 
 Benedetto XVI. Caritas in veritate, Litterae Encyclicae, De humana integra progressione in caritate veritateque, die 29 m. Iunii, a. 2009, Benedictus PP. XVI.

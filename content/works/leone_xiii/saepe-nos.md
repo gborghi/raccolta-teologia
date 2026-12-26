@@ -4,6 +4,8 @@ title: Saepe Nos (die 24 Iunii 1888)
 author: Leone XIII
 source: saepe-nos
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/eucaristia
   - concept/chiesa

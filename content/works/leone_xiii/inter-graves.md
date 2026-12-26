@@ -4,6 +4,9 @@ title: Inter graves (1 Maii 1894)
 author: Leone XIII
 source: inter-graves
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/maria

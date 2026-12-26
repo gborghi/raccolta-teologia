@@ -8,6 +8,7 @@ source: ad-sinarum-gentem
 tags:
   - concept/chiesa
   - concept/magistero
+  - form/epistola
 ---
 
 Pio XII. Ad Sinarum gentem, die VII m. Octobris, A.D. MCMLIV - Pius PP. XII, Epistula Encyclica.

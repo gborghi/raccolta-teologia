@@ -4,6 +4,10 @@ title: De Unico Baptismo Contra Petilianum
 author: 'Augustinus, Sanctus'
 source: de-unico-baptismo-contra-petilianum
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
+  - concept/rivelazione
   - concept/trinita
   - concept/grazia
   - concept/chiesa

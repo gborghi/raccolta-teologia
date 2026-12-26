@@ -4,6 +4,9 @@ title: Divino afflato (1 Novembris 1911)
 author: Pio X
 source: divino-afflatu
 tags:
+  - concept/anima
+  - concept/virtu
+  - concept/atto-potenza
   - concept/incarnazione
   - concept/grazia
   - concept/peccato-originale

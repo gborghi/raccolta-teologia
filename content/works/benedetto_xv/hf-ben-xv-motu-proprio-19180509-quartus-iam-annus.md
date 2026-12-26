@@ -7,6 +7,8 @@ title: >-
 author: Benedetto XV
 source: hf-ben-xv-motu-proprio-19180509-quartus-iam-annus
 tags:
+  - concept/carita
+  - concept/atto-potenza
   - concept/eucaristia
   - concept/chiesa
   - concept/sacerdozio

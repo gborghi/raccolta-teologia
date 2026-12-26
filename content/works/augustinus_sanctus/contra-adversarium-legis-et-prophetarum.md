@@ -4,6 +4,10 @@ title: Contra Adversarium Legis et Prophetarum
 author: 'Augustinus, Sanctus'
 source: contra-adversarium-legis-et-prophetarum
 tags:
+  - concept/anima
+  - concept/male-privazione
+  - concept/virtu
+  - concept/atto-potenza
   - concept/peccato-originale
   - concept/scrittura
   - concept/escatologia

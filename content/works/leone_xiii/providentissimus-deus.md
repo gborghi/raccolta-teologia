@@ -4,6 +4,12 @@ title: Providentissimus Deus (18 Novembris 1893)
 author: Leone XIII
 source: providentissimus-deus
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/miracolo
+  - concept/virtu
+  - concept/rivelazione
+  - concept/atto-potenza
   - concept/grazia
   - concept/eucaristia
   - concept/chiesa

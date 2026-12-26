@@ -8,6 +8,7 @@ author: Paolo VI
 source: liberae-urbis
 tags:
   - concept/chiesa
+  - form/trattato
 ---
 
 Paolo VI. Liberae Urbis et Boënsis, Constitutio Apostolica, In territorio vulgo « Sierra Leone » appellato nova provincia ecclesiastica conditur, d. 11 m. Novembris a. 1970, Paulus PP. VI.

@@ -6,6 +6,8 @@ title: >-
 author: Pio XI
 source: rerum-ecclesiae
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/maria

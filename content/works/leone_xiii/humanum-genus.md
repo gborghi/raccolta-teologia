@@ -4,6 +4,9 @@ title: Humanum genus (die 20 Aprilis 1884)
 author: Leone XIII
 source: humanum-genus
 tags:
+  - concept/carita
+  - concept/virtu
+  - concept/legge-eterna
   - concept/eucaristia
   - concept/chiesa
   - concept/sacramenti

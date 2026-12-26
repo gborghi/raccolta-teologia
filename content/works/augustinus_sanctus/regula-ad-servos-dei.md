@@ -4,6 +4,8 @@ title: Regula ad Servos Dei
 author: 'Augustinus, Sanctus'
 source: regula-ad-servos-dei
 tags:
+  - concept/anima
+  - concept/carita
   - concept/peccato-originale
   - concept/chiesa
   - concept/sacerdozio

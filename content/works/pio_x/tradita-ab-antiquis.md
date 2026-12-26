@@ -4,6 +4,8 @@ title: Tradita ab antiquis (14 Septembris 1912)
 author: Pio X
 source: tradita-ab-antiquis
 tags:
+  - concept/anima
+  - concept/carita
   - concept/grazia
   - concept/eucaristia
   - concept/chiesa

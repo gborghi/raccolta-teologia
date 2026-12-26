@@ -5,6 +5,7 @@ author: '0030-0100- Ignatius Antiochensis, Sanctus'
 source: epistolae-genuinae-mpg-005-0625-0728
 tags:
   - concept/scrittura
+  - form/epistola
 ---
 
 0030-0100- Ignatius Antiochensis, Sanctus. Epistolae Genuinae (MPG 005 0625 0728).

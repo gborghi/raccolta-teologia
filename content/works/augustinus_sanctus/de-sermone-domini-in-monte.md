@@ -4,9 +4,12 @@ title: De Sermone Domini in Monte
 author: 'Augustinus, Sanctus'
 source: de-sermone-domini-in-monte
 tags:
+  - concept/anima
+  - concept/carita
   - concept/peccato-originale
   - concept/scrittura
   - concept/libero-arbitrio
+  - form/sermo
 ---
 
 Augustinus, Sanctus. De Sermone Domini in Monte.

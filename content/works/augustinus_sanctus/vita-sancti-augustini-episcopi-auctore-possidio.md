@@ -4,6 +4,9 @@ title: Vita Sancti Augustini Episcopi Auctore Possidio
 author: 'Augustinus, Sanctus'
 source: vita-sancti-augustini-episcopi-auctore-possidio
 tags:
+  - concept/anima
+  - concept/predestinazione
+  - concept/carita
   - concept/trinita
   - concept/grazia
   - concept/chiesa

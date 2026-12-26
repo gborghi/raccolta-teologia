@@ -5,6 +5,7 @@ author: Giovanni Paolo II
 source: sapientia-christiana
 tags:
   - concept/chiesa
+  - concept/sapienza
 ---
 
 Giovanni Paolo II. Sapientia christiana (15 Aprilis 1979).

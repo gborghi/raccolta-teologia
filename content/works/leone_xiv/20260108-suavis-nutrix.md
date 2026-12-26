@@ -8,6 +8,7 @@ author: Leone XIV
 source: 20260108-suavis-nutrix
 tags:
   - concept/chiesa
+  - concept/anima
 ---
 
 Leone XIV. Suavis Nutrix animarum: In Tanzania, dismembratis quibusdam territoriis ecclesiasticae circumscriptionis Shinyangaënsis, dioecesis Bariadensis conditur (die octavo mensis Ianuarii, anno bismillesimo vicesimo sexto).

@@ -4,6 +4,8 @@ title: Affari vos (8 Decembris 1897)
 author: Leone XIII
 source: affari-vos
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/eucaristia
   - concept/chiesa

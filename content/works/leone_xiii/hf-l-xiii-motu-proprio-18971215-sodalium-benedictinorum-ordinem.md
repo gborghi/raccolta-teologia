@@ -4,6 +4,7 @@ title: Sodalium Benedictinorum Ordinem (15 Decembris 1897)
 author: Leone XIII
 source: hf-l-xiii-motu-proprio-18971215-sodalium-benedictinorum-ordinem
 tags:
+  - concept/virtu
   - concept/chiesa
   - concept/sacerdozio
   - concept/libero-arbitrio

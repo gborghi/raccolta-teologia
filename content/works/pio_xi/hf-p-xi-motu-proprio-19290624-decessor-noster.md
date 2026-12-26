@@ -6,6 +6,7 @@ title: >-
 author: Pio XI
 source: hf-p-xi-motu-proprio-19290624-decessor-noster
 tags:
+  - concept/carita
   - concept/chiesa
   - concept/battesimo
   - concept/magistero

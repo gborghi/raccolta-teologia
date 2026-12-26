@@ -5,6 +5,8 @@ author: '0339-0397- Ambrosius Mediolanensis, Sanctus'
 source: de-isaac-et-anima-liber-unus
 tags:
   - concept/scrittura
+  - concept/anima
+  - form/trattato
 ---
 
 0339-0397- Ambrosius Mediolanensis, Sanctus. De Isaac et Anima Liber Unus.

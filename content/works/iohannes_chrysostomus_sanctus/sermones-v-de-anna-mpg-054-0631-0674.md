@@ -5,6 +5,7 @@ author: '0345-0407- Iohannes Chrysostomus, Sanctus'
 source: sermones-v-de-anna-mpg-054-0631-0674
 tags:
   - concept/scrittura
+  - form/sermo
 ---
 
 0345-0407- Iohannes Chrysostomus, Sanctus. Sermones V de Anna (MPG 054 0631 0674).

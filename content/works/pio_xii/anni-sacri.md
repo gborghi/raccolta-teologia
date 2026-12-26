@@ -5,6 +5,7 @@ author: Pio XII
 source: anni-sacri
 tags:
   - concept/magistero
+  - form/epistola
 ---
 
 Pio XII. Anni sacri, die XII m. Martii, A.D. MCML - Pius PP. XII, Epistula Encyclica.

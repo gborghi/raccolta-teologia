@@ -4,6 +4,7 @@ title: Contra Faustum Manichaeum
 author: 'Augustinus, Sanctus'
 source: contra-faustum-manichaeum
 tags:
+  - concept/carita
   - concept/sacramenti
   - concept/scrittura
   - concept/creazione

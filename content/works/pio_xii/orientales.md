@@ -6,6 +6,7 @@ source: orientales
 tags:
   - concept/chiesa
   - concept/magistero
+  - form/epistola
 ---
 
 Pio XII. Orientales Ecclesias, Epistula Encyclica Pii XII, d. 15 m. Decembris a. 1952.

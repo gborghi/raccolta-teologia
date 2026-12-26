@@ -4,6 +4,10 @@ title: Contra Secundam Iuliani Responsionem
 author: 'Augustinus, Sanctus'
 source: contra-secundam-iuliani-responsionem
 tags:
+  - concept/anima
+  - concept/virtu
+  - concept/atto-potenza
+  - concept/legge-divina
   - concept/grazia
   - concept/peccato-originale
   - concept/eucaristia

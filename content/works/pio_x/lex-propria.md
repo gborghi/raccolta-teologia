@@ -6,6 +6,8 @@ title: >-
 author: Pio X
 source: lex-propria
 tags:
+  - concept/male-privazione
+  - concept/rivelazione
   - concept/eucaristia
   - concept/sacerdozio
   - concept/matrimonio

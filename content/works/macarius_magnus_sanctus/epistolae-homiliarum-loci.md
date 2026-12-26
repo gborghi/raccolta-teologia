@@ -5,6 +5,8 @@ author: '0300-0390- Macarius Magnus, Sanctus'
 source: epistolae-homiliarum-loci
 tags:
   - concept/scrittura
+  - form/epistola
+  - form/sermo
 ---
 
 0300-0390- Macarius Magnus, Sanctus. Epistolae. Homiliarum Loci [Vat. Vindob. Berol. Aliorum Codicum].

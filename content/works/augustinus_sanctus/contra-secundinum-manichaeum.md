@@ -4,6 +4,9 @@ title: Contra Secundinum Manichaeum
 author: 'Augustinus, Sanctus'
 source: contra-secundinum-manichaeum
 tags:
+  - concept/anima
+  - concept/virtu
+  - concept/atto-potenza
   - concept/grazia
   - concept/peccato-originale
   - concept/maria

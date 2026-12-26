@@ -4,6 +4,10 @@ title: Octobri mense (die 22 Septembris 1891)
 author: Leone XIII
 source: octobri-mense
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
+  - concept/atto-potenza
   - concept/grazia
   - concept/eucaristia
   - concept/chiesa

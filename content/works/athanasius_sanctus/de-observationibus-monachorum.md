@@ -4,6 +4,8 @@ title: De Observationibus Monachorum
 author: 'Athanasius, Sanctus'
 source: de-observationibus-monachorum
 tags:
+  - concept/anima
+  - concept/virtu
   - concept/grazia
   - concept/peccato-originale
   - concept/eucaristia

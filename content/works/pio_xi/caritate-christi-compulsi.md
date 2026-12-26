@@ -10,6 +10,7 @@ tags:
   - concept/chiesa
   - concept/liturgia
   - concept/magistero
+  - concept/carita
 ---
 
 Pio XI. Caritate Christi compulsi, Litterae Encyclicae de precationibus piaculisque Ss.Mo Cordi Iesu exhibendis in praesentibus humani generis aerumnis, d. 3 m. Maii a. 1932, Pius PP. XI.

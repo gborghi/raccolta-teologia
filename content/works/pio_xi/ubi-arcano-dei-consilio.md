@@ -6,6 +6,8 @@ title: >-
 author: Pio XI
 source: ubi-arcano-dei-consilio
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/eucaristia
   - concept/chiesa
   - concept/maria

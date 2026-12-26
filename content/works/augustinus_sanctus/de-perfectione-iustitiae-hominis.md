@@ -4,6 +4,9 @@ title: De Perfectione Iustitiae Hominis
 author: 'Augustinus, Sanctus'
 source: de-perfectione-iustitiae-hominis
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/peccato-originale
   - concept/scrittura

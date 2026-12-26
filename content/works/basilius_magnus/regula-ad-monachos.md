@@ -4,6 +4,7 @@ title: Regula ad Monachos
 author: Basilius Magnus
 source: regula-ad-monachos
 tags:
+  - concept/virtu
   - concept/chiesa
   - concept/maria
   - concept/scrittura

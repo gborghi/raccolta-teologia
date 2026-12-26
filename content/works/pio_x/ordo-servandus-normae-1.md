@@ -6,6 +6,8 @@ title: >-
 author: Pio X
 source: ordo-servandus-normae-1
 tags:
+  - concept/virtu
+  - concept/rivelazione
   - concept/incarnazione
   - concept/grazia
   - concept/eucaristia

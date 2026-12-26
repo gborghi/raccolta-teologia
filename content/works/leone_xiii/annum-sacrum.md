@@ -4,6 +4,8 @@ title: Annum sacrum (25 Maii 1899)
 author: Leone XIII
 source: annum-sacrum
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/maria

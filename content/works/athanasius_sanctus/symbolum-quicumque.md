@@ -4,6 +4,7 @@ title: Symbolum Quicumque
 author: 'Athanasius, Sanctus'
 source: symbolum-quicumque
 tags:
+  - concept/anima
   - concept/trinita
   - concept/incarnazione
   - concept/creazione

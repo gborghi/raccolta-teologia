@@ -4,6 +4,7 @@ title: In hac Beatissimi Petri (3 Maii 1910)
 author: Pio X
 source: hf-p-x-motu-proprio-19100503-in-hac
 tags:
+  - concept/virtu
   - concept/chiesa
   - concept/sacramenti
   - concept/sacerdozio

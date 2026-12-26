@@ -7,6 +7,11 @@ title: >-
 author: Pio XI
 source: studiorum-ducem
 tags:
+  - concept/anima
+  - concept/predestinazione
+  - concept/carita
+  - concept/virtu
+  - concept/rivelazione
   - concept/incarnazione
   - concept/grazia
   - concept/chiesa

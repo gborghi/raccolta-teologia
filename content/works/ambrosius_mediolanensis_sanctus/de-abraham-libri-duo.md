@@ -5,6 +5,7 @@ author: '0339-0397- Ambrosius Mediolanensis, Sanctus'
 source: de-abraham-libri-duo
 tags:
   - concept/scrittura
+  - form/trattato
 ---
 
 0339-0397- Ambrosius Mediolanensis, Sanctus. De Abraham Libri Duo.

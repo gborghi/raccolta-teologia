@@ -7,6 +7,8 @@ title: >-
 author: Pio XI
 source: rite-expiatis
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/scrittura

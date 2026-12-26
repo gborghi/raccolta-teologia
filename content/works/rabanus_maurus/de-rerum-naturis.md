@@ -4,6 +4,9 @@ title: De Rerum Naturis
 author: Rabanus Maurus
 source: de-rerum-naturis
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/atto-potenza
   - concept/grazia
   - concept/scrittura
   - concept/creazione

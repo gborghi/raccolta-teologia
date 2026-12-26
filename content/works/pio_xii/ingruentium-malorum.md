@@ -9,6 +9,7 @@ tags:
   - concept/chiesa
   - concept/maria
   - concept/magistero
+  - form/epistola
 ---
 
 Pio XII. Ingruentium malorum, die XV m. Septembris, A.D. MDCCCCLI - Pius PP. XII, Epistula Encyclica.

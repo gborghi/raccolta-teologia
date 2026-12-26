@@ -6,6 +6,9 @@ title: >-
 author: Pio XI
 source: auspicantibus-nobis
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
   - concept/peccato-originale
   - concept/eucaristia
   - concept/chiesa

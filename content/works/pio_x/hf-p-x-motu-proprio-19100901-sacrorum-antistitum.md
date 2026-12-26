@@ -4,6 +4,7 @@ title: Sacrorum antistitum (1 Septembris 1910)
 author: Pio X
 source: hf-p-x-motu-proprio-19100901-sacrorum-antistitum
 tags:
+  - concept/rivelazione
   - concept/eucaristia
   - concept/chiesa
   - concept/sacerdozio

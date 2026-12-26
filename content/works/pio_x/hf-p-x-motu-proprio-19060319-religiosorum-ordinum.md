@@ -4,6 +4,7 @@ title: Religiosorum Ordinum (19 Martii 1906)
 author: Pio X
 source: hf-p-x-motu-proprio-19060319-religiosorum-ordinum
 tags:
+  - concept/virtu
   - concept/chiesa
   - concept/sacerdozio
   - concept/vita-monastica

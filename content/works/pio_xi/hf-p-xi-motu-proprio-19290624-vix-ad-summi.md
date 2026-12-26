@@ -7,6 +7,7 @@ title: >-
 author: Pio XI
 source: hf-p-xi-motu-proprio-19290624-vix-ad-summi
 tags:
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/maria

@@ -4,6 +4,11 @@ title: Magnae Dei Matris (8 Septembris 1892)
 author: Leone XIII
 source: magnae-dei-matris
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
+  - concept/atto-potenza
+  - concept/legge-divina
   - concept/trinita
   - concept/incarnazione
   - concept/grazia

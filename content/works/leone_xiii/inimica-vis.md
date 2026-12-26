@@ -4,6 +4,8 @@ title: Inimica vis (8 Decembris 1892)
 author: Leone XIII
 source: inimica-vis
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/chiesa
   - concept/sacerdozio
   - concept/escatologia

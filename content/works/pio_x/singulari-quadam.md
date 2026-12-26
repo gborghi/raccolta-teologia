@@ -4,6 +4,7 @@ title: Singulari quadam (24 Septembris 1912)
 author: Pio X
 source: singulari-quadam
 tags:
+  - concept/carita
   - concept/grazia
   - concept/chiesa
   - concept/maria

@@ -4,6 +4,10 @@ title: Officiorum ac munerum (25 Ianuarii 1897)
 author: Leone XIII
 source: officiorum-ac-munerum
 tags:
+  - concept/carita
+  - concept/miracolo
+  - concept/rivelazione
+  - concept/legge-eterna
   - concept/chiesa
   - concept/maria
   - concept/sacramenti

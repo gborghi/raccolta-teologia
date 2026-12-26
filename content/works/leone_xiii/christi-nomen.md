@@ -4,6 +4,8 @@ title: Christi nomen (24 decembris 1894)
 author: Leone XIII
 source: christi-nomen
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/chiesa
   - concept/liturgia
   - concept/magistero

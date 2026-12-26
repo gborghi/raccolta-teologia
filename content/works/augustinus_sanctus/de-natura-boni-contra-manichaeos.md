@@ -4,6 +4,9 @@ title: De Natura Boni Contra Manichaeos
 author: 'Augustinus, Sanctus'
 source: de-natura-boni-contra-manichaeos
 tags:
+  - concept/male-privazione
+  - concept/virtu
+  - concept/atto-potenza
   - concept/peccato-originale
   - concept/creazione
   - concept/escatologia

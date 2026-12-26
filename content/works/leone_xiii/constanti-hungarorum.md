@@ -4,6 +4,8 @@ title: Constanti Hungarorum (2 Septembris 1893)
 author: Leone XIII
 source: constanti-hungarorum
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/sacerdozio

@@ -4,6 +4,9 @@ title: Quarto abeunte saeculo (die 16 Iulii 1892)
 author: Leone XIII
 source: quarto-abeunte-saeculo
 tags:
+  - concept/carita
+  - concept/miracolo
+  - concept/virtu
   - concept/trinita
   - concept/grazia
   - concept/eucaristia

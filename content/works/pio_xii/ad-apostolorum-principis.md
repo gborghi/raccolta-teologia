@@ -8,6 +8,7 @@ source: ad-apostolorum-principis
 tags:
   - concept/chiesa
   - concept/magistero
+  - form/epistola
 ---
 
 Pio XII. Ad Apostolorum Principis, die XXIX m. Iunii, A.D. MDCCCCLVIII - Pius PP. XII, Epistula Encyclica.

@@ -4,8 +4,13 @@ title: De Diversis Quaestionibus ad Simplicianum Libri Duo
 author: 'Augustinus, Sanctus'
 source: de-diversis-quaestionibus-ad-simplicianum-libri-duo
 tags:
+  - concept/anima
+  - concept/carita
   - concept/grazia
   - concept/peccato-originale
+  - concept/scolastica
+  - form/trattato
+  - form/quaestio
 ---
 
 Augustinus, Sanctus. De Diversis Quaestionibus ad Simplicianum Libri Duo.

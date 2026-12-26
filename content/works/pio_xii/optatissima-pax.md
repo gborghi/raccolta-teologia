@@ -7,6 +7,7 @@ author: Pio XII
 source: optatissima-pax
 tags:
   - concept/magistero
+  - form/epistola
 ---
 
 Pio XII. Optatissima Pax, die XVIIIm. Decembris, a. MDCCCCXXXXVII - Pius PP. XII, Epistula Encyclica.

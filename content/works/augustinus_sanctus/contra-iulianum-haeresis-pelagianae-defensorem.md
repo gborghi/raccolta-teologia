@@ -4,6 +4,8 @@ title: Contra Iulianum Haeresis Pelagianae Defensorem
 author: 'Augustinus, Sanctus'
 source: contra-iulianum-haeresis-pelagianae-defensorem
 tags:
+  - concept/anima
+  - concept/virtu
   - concept/incarnazione
   - concept/grazia
   - concept/peccato-originale

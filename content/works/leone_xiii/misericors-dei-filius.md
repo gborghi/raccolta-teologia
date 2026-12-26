@@ -4,6 +4,8 @@ title: Misericords Dei Filius (30 Maii 1883)
 author: Leone XIII
 source: misericors-dei-filius
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/eucaristia
   - concept/chiesa
   - concept/maria

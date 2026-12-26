@@ -4,6 +4,8 @@ title: Pastoralis vigilantiae (die 25 Iunii 1891)
 author: Leone XIII
 source: pastoralis
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/chiesa
   - concept/sacerdozio
   - concept/scrittura

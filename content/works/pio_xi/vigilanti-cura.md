@@ -7,6 +7,7 @@ author: Pio XI
 source: vigilanti-cura
 tags:
   - concept/magistero
+  - form/epistola
 ---
 
 Pio XI. Vigilanti cura, Epistula Encyclica de cinematographicis spectaculis, d. 29 m. Iunii a. 1936, Pius PP. XI.

@@ -4,6 +4,7 @@ title: Litteras ante annos (25 Novembris 1902)
 author: Leone XIII
 source: hf-l-xiii-motu-proprio-19021125-litteras-ante-annos
 tags:
+  - concept/carita
   - concept/sacerdozio
   - concept/scrittura
   - concept/liturgia

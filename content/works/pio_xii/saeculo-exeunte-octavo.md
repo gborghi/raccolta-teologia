@@ -12,6 +12,7 @@ tags:
   - concept/maria
   - concept/sacramenti
   - concept/magistero
+  - form/trattato
 ---
 
 Pio XII. Saeculo exeunte octavo, Saeculo Exeunte VIII a Lusitania proprii iuris facta, III vero ab eadem in libertatem restituta, apostolica missionalium opera enixe lusitanis commendantur, d. 13 m. Iunii a. 1940, Pius PP. XII.

@@ -4,12 +4,17 @@ title: De Spiritu et Littera Liber Unus
 author: 'Augustinus, Sanctus'
 source: de-spiritu-et-littera-liber-unus
 tags:
+  - concept/anima
+  - concept/predestinazione
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/peccato-originale
   - concept/battesimo
   - concept/scrittura
   - concept/creazione
   - concept/escatologia
+  - form/trattato
 ---
 
 Augustinus, Sanctus. De Spiritu et Littera Liber Unus.

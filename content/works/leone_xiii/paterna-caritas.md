@@ -4,6 +4,7 @@ title: Paterna caritas (die 25 Iulii 1888)
 author: Leone XIII
 source: paterna-caritas
 tags:
+  - concept/carita
   - concept/grazia
   - concept/eucaristia
   - concept/chiesa

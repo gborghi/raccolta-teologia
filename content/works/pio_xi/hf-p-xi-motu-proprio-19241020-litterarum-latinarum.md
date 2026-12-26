@@ -6,6 +6,7 @@ title: >-
 author: Pio XI
 source: hf-p-xi-motu-proprio-19241020-litterarum-latinarum
 tags:
+  - concept/virtu
   - concept/chiesa
   - concept/sacerdozio
   - concept/escatologia

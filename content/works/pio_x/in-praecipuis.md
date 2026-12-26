@@ -4,6 +4,8 @@ title: In praecipuis (29 Iunii 1913)
 author: Pio X
 source: in-praecipuis
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/trinita
   - concept/incarnazione
   - concept/chiesa

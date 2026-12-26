@@ -4,6 +4,8 @@ title: Romanos Pontifices (13 Maii 1881)
 author: Leone XIII
 source: romanos-pontifices
 tags:
+  - concept/carita
+  - concept/atto-potenza
   - concept/incarnazione
   - concept/eucaristia
   - concept/chiesa

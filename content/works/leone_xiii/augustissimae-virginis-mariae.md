@@ -4,6 +4,10 @@ title: Augustissimae Virginis Mariae (12 Septembris 1897)
 author: Leone XIII
 source: augustissimae-virginis-mariae
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
+  - concept/atto-potenza
   - concept/trinita
   - concept/incarnazione
   - concept/grazia

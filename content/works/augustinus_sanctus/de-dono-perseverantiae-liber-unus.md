@@ -10,6 +10,7 @@ tags:
   - concept/chiesa
   - concept/battesimo
   - concept/scrittura
+  - form/trattato
 ---
 
 Augustinus, Sanctus. De Dono Perseverantiae Liber Unus.

@@ -4,6 +4,7 @@ title: Contra Felicem Manichaeum
 author: 'Augustinus, Sanctus'
 source: contra-felicem-manichaeum
 tags:
+  - concept/virtu
   - concept/peccato-originale
   - concept/chiesa
   - concept/maria

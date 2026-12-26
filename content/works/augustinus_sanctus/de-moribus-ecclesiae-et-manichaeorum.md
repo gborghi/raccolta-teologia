@@ -4,6 +4,9 @@ title: De Moribus Ecclesiae et Manichaeorum
 author: 'Augustinus, Sanctus'
 source: de-moribus-ecclesiae-et-manichaeorum
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
   - concept/peccato-originale
   - concept/eucaristia
   - concept/chiesa

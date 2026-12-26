@@ -6,6 +6,7 @@ title: >-
 author: Pio XI
 source: hf-p-xi-motu-proprio-19220503-romanorum-pontificum
 tags:
+  - concept/carita
   - concept/eucaristia
   - concept/chiesa
   - concept/maria

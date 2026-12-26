@@ -4,6 +4,9 @@ title: Exeunte iam anno (die 25 Decembris 1888)
 author: Leone XIII
 source: exeunte-iam-anno
 tags:
+  - concept/anima
+  - concept/virtu
+  - concept/atto-potenza
   - concept/grazia
   - concept/peccato-originale
   - concept/chiesa

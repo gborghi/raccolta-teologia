@@ -4,7 +4,9 @@ title: De Musica Libri Sex
 author: 'Augustinus, Sanctus'
 source: de-musica-libri-sex
 tags:
+  - concept/atto-potenza
   - concept/grazia
+  - form/trattato
 ---
 
 Augustinus, Sanctus. De Musica Libri Sex.

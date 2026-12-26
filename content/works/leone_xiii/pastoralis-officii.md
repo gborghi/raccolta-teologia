@@ -4,6 +4,10 @@ title: Pastoralis officii (die 22 Septembris 1891)
 author: Leone XIII
 source: pastoralis-officii
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
+  - concept/legge-divina
   - concept/eucaristia
   - concept/chiesa
   - concept/escatologia

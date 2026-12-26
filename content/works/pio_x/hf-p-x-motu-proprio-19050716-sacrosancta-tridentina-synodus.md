@@ -4,6 +4,7 @@ title: Sacrosancta Tridentina Synodus (16 Iulii 1905)
 author: Pio X
 source: hf-p-x-motu-proprio-19050716-sacrosancta-tridentina-synodus
 tags:
+  - concept/legge-divina
   - concept/eucaristia
   - concept/chiesa
   - concept/sacramenti

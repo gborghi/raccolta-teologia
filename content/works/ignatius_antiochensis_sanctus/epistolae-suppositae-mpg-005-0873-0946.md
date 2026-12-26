@@ -5,6 +5,7 @@ author: '0030-0100- Ignatius Antiochensis, Sanctus'
 source: epistolae-suppositae-mpg-005-0873-0946
 tags:
   - concept/scrittura
+  - form/epistola
 ---
 
 0030-0100- Ignatius Antiochensis, Sanctus. Epistolae Suppositae (MPG 005 0873 0946).

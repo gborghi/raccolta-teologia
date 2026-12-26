@@ -6,6 +6,9 @@ title: >-
 author: Pio XI
 source: miserentissimus-redemptor
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/peccato-originale
   - concept/eucaristia

@@ -4,6 +4,11 @@ title: Certum consilium (11 Iunii 1905)
 author: Pio X
 source: il-fermo-proposito
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
+  - concept/rivelazione
+  - concept/legge-divina
   - concept/grazia
   - concept/chiesa
   - concept/scrittura

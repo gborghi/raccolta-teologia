@@ -10,6 +10,7 @@ tags:
   - concept/libero-arbitrio
   - concept/liturgia
   - concept/magistero
+  - concept/sapienza
 ---
 
 Pio X. Provida sapientique cura (18 Ianuarii 1906).

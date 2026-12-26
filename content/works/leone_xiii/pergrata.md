@@ -4,6 +4,8 @@ title: Pergrata nobis (4 Septembris 1886)
 author: Leone XIII
 source: pergrata
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/chiesa
   - concept/sacramenti
   - concept/sacerdozio

@@ -9,6 +9,7 @@ tags:
   - concept/grazia
   - concept/chiesa
   - concept/magistero
+  - form/epistola
 ---
 
 Pio XII. Fulgens Radiatur, die XXI m. Martii, a. MDCCCCXXXXVII - Pius PP. XII, Epistula Encyclica.

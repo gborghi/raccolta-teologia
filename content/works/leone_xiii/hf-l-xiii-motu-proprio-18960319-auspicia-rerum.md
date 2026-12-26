@@ -4,6 +4,8 @@ title: Auspicia rerum (19 Martii 1896)
 author: Leone XIII
 source: hf-l-xiii-motu-proprio-18960319-auspicia-rerum
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/sacerdozio

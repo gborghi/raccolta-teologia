@@ -4,6 +4,8 @@ title: Quod auctoritate (22 Decembris 1855)
 author: Leone XIII
 source: quod-auctoritate
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/peccato-originale
   - concept/eucaristia

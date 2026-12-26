@@ -7,6 +7,8 @@ title: >-
 author: Giovanni Paolo II
 source: dominum-et-vivificantem
 tags:
+  - concept/virtu
+  - concept/rivelazione
   - concept/trinita
   - concept/grazia
   - concept/eucaristia

@@ -6,6 +6,7 @@ title: >-
 author: Benedetto XV
 source: paterno-iam-diu
 tags:
+  - concept/carita
   - concept/creazione
   - concept/magistero
 ---

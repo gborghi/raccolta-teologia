@@ -4,6 +4,8 @@ title: Grande Munus (die 30 Septembris 1880)
 author: Leone XIII
 source: grande-munus
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/sacramenti

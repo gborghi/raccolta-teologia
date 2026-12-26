@@ -4,6 +4,9 @@ title: Diuturnum illud (29 Iunii 1881)
 author: Leone XIII
 source: diuturnum
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/peccato-originale
   - concept/chiesa

@@ -8,6 +8,7 @@ source: auspicia-quaedam
 tags:
   - concept/maria
   - concept/magistero
+  - form/epistola
 ---
 
 Pio XII. Auspicia quaedam, die I m. Maii, A.D. MCMXLVIII - Pius PP. XII, Epistula Encyclica.

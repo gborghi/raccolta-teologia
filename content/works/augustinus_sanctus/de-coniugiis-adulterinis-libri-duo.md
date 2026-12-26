@@ -10,6 +10,7 @@ tags:
   - concept/scrittura
   - concept/libero-arbitrio
   - concept/liturgia
+  - form/trattato
 ---
 
 Augustinus, Sanctus. De Coniugiis Adulterinis Libri Duo.

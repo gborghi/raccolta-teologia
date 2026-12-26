@@ -4,6 +4,10 @@ title: Iucunda semper expectatione (8 Septembris 1894)
 author: Leone XIII
 source: iucunda-semper-expectatione
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
+  - concept/atto-potenza
   - concept/grazia
   - concept/peccato-originale
   - concept/chiesa

@@ -4,6 +4,7 @@ title: Illibatae custodiendae (29 Iunii 1910)
 author: Pio X
 source: hf-p-x-motu-proprio-19100629-illibatae-custodiendae
 tags:
+  - concept/virtu
   - concept/eucaristia
   - concept/chiesa
   - concept/scrittura

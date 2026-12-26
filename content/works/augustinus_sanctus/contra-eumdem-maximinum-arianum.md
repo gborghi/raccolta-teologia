@@ -4,6 +4,9 @@ title: Contra Eumdem Maximinum Arianum
 author: 'Augustinus, Sanctus'
 source: contra-eumdem-maximinum-arianum
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
   - concept/peccato-originale
   - concept/scrittura
   - concept/creazione

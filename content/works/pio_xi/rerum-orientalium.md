@@ -6,6 +6,7 @@ title: >-
 author: Pio XI
 source: rerum-orientalium
 tags:
+  - concept/carita
   - concept/eucaristia
   - concept/chiesa
   - concept/maria

@@ -12,6 +12,7 @@ tags:
   - concept/maria
   - concept/arianesimo
   - concept/magistero
+  - form/epistola
 ---
 
 Pio XII. Fulgens Corona, Epistula Encyclicae annus marianus ubique gentium celebrandus indicitur, primo exeunte saeculo a definito dogmate Immaculatae Conceptionis B. Mariae V., d. 8 m. Septembris a. 1953, Pius PP. XII.

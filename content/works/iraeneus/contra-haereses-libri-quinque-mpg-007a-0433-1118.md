@@ -5,6 +5,7 @@ author: 0130-0202- Iraeneus
 source: contra-haereses-libri-quinque-mpg-007a-0433-1118
 tags:
   - concept/scrittura
+  - form/trattato
 ---
 
 0130-0202- Iraeneus. Contra Haereses Libri Quinque (MPG 007a 0433 1118).

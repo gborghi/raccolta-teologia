@@ -6,6 +6,10 @@ title: >-
 author: Pio XI
 source: rerum-omnium-perturbationem
 tags:
+  - concept/anima
+  - concept/predestinazione
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/sacerdozio

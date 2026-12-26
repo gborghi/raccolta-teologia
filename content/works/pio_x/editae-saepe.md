@@ -4,6 +4,10 @@ title: Editae saepe (26 Maii 1910)
 author: Pio X
 source: editae-saepe
 tags:
+  - concept/carita
+  - concept/virtu
+  - concept/rivelazione
+  - concept/atto-potenza
   - concept/eucaristia
   - concept/chiesa
   - concept/sacramenti

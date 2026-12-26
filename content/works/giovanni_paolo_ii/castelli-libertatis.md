@@ -8,6 +8,7 @@ author: Giovanni Paolo II
 source: castelli-libertatis
 tags:
   - concept/chiesa
+  - form/trattato
 ---
 
 Giovanni Paolo II. Castelli Libertatis, die uno et tricesimo mensis Ianuarii, anno Domini millesimo nongentesimo nonagesimo primo - Constitutio Apostolica, Ioannes Paulus PP. II.

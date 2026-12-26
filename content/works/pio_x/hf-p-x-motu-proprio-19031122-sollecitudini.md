@@ -4,6 +4,7 @@ title: Inter plurimas pastoralis officii sollicitudines (22 Novembris 1903)
 author: Pio X
 source: hf-p-x-motu-proprio-19031122-sollecitudini
 tags:
+  - concept/virtu
   - concept/grazia
   - concept/peccato-originale
   - concept/eucaristia

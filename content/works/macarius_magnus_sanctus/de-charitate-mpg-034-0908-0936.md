@@ -5,6 +5,7 @@ author: '0300-0390- Macarius Magnus, Sanctus'
 source: de-charitate-mpg-034-0908-0936
 tags:
   - concept/scrittura
+  - concept/carita
 ---
 
 0300-0390- Macarius Magnus, Sanctus. De Charitate (MPG 034 0908 0936).

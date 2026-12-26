@@ -4,6 +4,7 @@ title: Diuturni Temporis (die 5 Septembris 1898)
 author: Leone XIII
 source: diuturni-temporis
 tags:
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/maria

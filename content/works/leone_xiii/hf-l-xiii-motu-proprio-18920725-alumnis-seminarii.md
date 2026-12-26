@@ -4,6 +4,7 @@ title: Alumnis Seminarii Vaticani (25 Iulii 1892)
 author: Leone XIII
 source: hf-l-xiii-motu-proprio-18920725-alumnis-seminarii
 tags:
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/escatologia

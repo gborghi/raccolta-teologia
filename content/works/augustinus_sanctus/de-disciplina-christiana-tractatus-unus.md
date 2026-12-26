@@ -4,10 +4,13 @@ title: De Disciplina Christiana Tractatus Unus
 author: 'Augustinus, Sanctus'
 source: de-disciplina-christiana-tractatus-unus
 tags:
+  - concept/anima
+  - concept/carita
   - concept/chiesa
   - concept/scrittura
   - concept/escatologia
   - concept/vita-monastica
+  - form/trattato
 ---
 
 Augustinus, Sanctus. De Disciplina Christiana Tractatus Unus.

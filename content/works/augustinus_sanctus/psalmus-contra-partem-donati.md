@@ -4,6 +4,7 @@ title: Psalmus Contra Partem Donati
 author: 'Augustinus, Sanctus'
 source: psalmus-contra-partem-donati
 tags:
+  - concept/carita
   - concept/peccato-originale
   - concept/chiesa
   - concept/sacerdozio

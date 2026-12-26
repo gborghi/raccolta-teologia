@@ -4,6 +4,8 @@ title: Rerum Novarum (15 Maii 1891)
 author: Leone XIII
 source: rerum-novarum
 tags:
+  - concept/virtu
+  - concept/legge-eterna
   - concept/grazia
   - concept/eucaristia
   - concept/chiesa

@@ -4,6 +4,8 @@ title: Ad extremas Orientis (24 Iunii 1983)
 author: Leone XIII
 source: ad-extremas
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/chiesa
   - concept/sacerdozio
   - concept/scrittura

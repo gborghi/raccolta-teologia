@@ -4,6 +4,8 @@ title: Aeterni Pastoris (24 Octobris 1899)
 author: Leone XIII
 source: aeterni-pastoris
 tags:
+  - concept/anima
+  - concept/carita
   - concept/incarnazione
   - concept/grazia
   - concept/peccato-originale

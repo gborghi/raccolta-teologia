@@ -14,5 +14,5 @@ Augustinus, Sanctus. Enarrationes in Psalmos.
 
 ## Testo / Text
 
-- [#](/testi/augustinus_sanctus/atomized/enarrationes-in-psalmos#001)
+- [Enarrationes in Psalmos](/testi/augustinus_sanctus/atomized/enarrationes-in-psalmos#001)
 

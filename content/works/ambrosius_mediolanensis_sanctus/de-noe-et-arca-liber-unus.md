@@ -5,6 +5,7 @@ author: '0339-0397- Ambrosius Mediolanensis, Sanctus'
 source: de-noe-et-arca-liber-unus
 tags:
   - concept/scrittura
+  - form/trattato
 ---
 
 0339-0397- Ambrosius Mediolanensis, Sanctus. De Noe Et Arca Liber Unus.

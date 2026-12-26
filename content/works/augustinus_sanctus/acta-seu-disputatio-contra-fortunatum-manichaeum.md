@@ -4,6 +4,8 @@ title: Acta Seu Disputatio Contra Fortunatum Manichaeum
 author: 'Augustinus, Sanctus'
 source: acta-seu-disputatio-contra-fortunatum-manichaeum
 tags:
+  - concept/anima
+  - concept/virtu
   - concept/trinita
   - concept/peccato-originale
   - concept/eucaristia

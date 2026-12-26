@@ -6,6 +6,7 @@ title: >-
 author: Pio XI
 source: hf-p-xi-motu-proprio-19220312-romani-pontificis
 tags:
+  - concept/carita
   - concept/trinita
   - concept/grazia
   - concept/chiesa

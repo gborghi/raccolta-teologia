@@ -6,6 +6,9 @@ title: >-
 author: Benedetto XV
 source: pacem-dei-munus-pulcherrimum
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
   - concept/trinita
   - concept/grazia
   - concept/peccato-originale

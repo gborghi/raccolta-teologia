@@ -4,6 +4,7 @@ title: Apostolicae (15 Aprilis 1910)
 author: Pio X
 source: apostolicae
 tags:
+  - concept/virtu
   - concept/incarnazione
   - concept/eucaristia
   - concept/chiesa

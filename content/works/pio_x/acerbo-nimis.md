@@ -4,6 +4,10 @@ title: Acerbo nimis (15 Aprilis 1905)
 author: Pio X
 source: acerbo-nimis
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
+  - concept/legge-divina
   - concept/incarnazione
   - concept/grazia
   - concept/peccato-originale

@@ -5,6 +5,7 @@ author: 0330-0379- Basilius Magnus
 source: homiliae-ix-in-hexaemeron
 tags:
   - concept/scrittura
+  - form/sermo
 ---
 
 0330-0379- Basilius Magnus. Homiliae IX in Hexaemeron [Schaff].

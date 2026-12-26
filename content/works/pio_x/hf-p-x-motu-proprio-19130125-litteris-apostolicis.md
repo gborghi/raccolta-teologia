@@ -4,6 +4,7 @@ title: Litteris Apostolicis (25 ianuarii 1913)
 author: Pio X
 source: hf-p-x-motu-proprio-19130125-litteris-apostolicis
 tags:
+  - concept/carita
   - concept/vita-monastica
   - concept/magistero
 ---

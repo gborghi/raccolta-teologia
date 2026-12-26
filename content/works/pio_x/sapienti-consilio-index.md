@@ -10,6 +10,7 @@ tags:
   - concept/sacramenti
   - concept/matrimonio
   - concept/escatologia
+  - concept/sapienza
 ---
 
 Pio X. Sapienti Consilio, Index (die 29 Iunii anno 1908).

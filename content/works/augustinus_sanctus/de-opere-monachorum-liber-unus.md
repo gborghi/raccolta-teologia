@@ -4,12 +4,15 @@ title: De Opere Monachorum Liber Unus
 author: 'Augustinus, Sanctus'
 source: de-opere-monachorum-liber-unus
 tags:
+  - concept/anima
+  - concept/carita
   - concept/grazia
   - concept/chiesa
   - concept/scrittura
   - concept/escatologia
   - concept/libero-arbitrio
   - concept/liturgia
+  - form/trattato
 ---
 
 Augustinus, Sanctus. De Opere Monachorum Liber Unus.

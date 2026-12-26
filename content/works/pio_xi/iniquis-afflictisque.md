@@ -7,6 +7,9 @@ title: >-
 author: Pio XI
 source: iniquis-afflictisque
 tags:
+  - concept/carita
+  - concept/virtu
+  - concept/atto-potenza
   - concept/grazia
   - concept/chiesa
   - concept/maria

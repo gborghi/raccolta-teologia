@@ -8,6 +8,7 @@ source: firmissimam-constantiam
 tags:
   - concept/chiesa
   - concept/magistero
+  - form/epistola
 ---
 
 Pio XI. Firmissimam constantiam, Epistula Encyclica de rei catholicae in Mexico condicione, d. 28 m. Martii a. 1937.

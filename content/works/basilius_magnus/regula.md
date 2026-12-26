@@ -4,6 +4,8 @@ title: Regula
 author: Basilius Magnus
 source: regula
 tags:
+  - concept/anima
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/sacerdozio

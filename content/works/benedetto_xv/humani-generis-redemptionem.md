@@ -6,6 +6,9 @@ title: >-
 author: Benedetto XV
 source: humani-generis-redemptionem
 tags:
+  - concept/miracolo
+  - concept/virtu
+  - concept/rivelazione
   - concept/grazia
   - concept/peccato-originale
   - concept/chiesa

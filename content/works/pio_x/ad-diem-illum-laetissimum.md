@@ -4,6 +4,11 @@ title: Ad diem illum laetissimum (2 Februarii 1904)
 author: Pio X
 source: ad-diem-illum-laetissimum
 tags:
+  - concept/predestinazione
+  - concept/carita
+  - concept/virtu
+  - concept/rivelazione
+  - concept/legge-divina
   - concept/incarnazione
   - concept/grazia
   - concept/chiesa

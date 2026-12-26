@@ -4,6 +4,10 @@ title: Regula
 author: 'Benedictus Nursinus, Sanctus'
 source: regula
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
+  - concept/rivelazione
   - concept/peccato-originale
   - concept/eucaristia
   - concept/sacerdozio

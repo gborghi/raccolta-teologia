@@ -7,6 +7,7 @@ author: Pio XII
 source: redemptoris-nostri-cruciatus
 tags:
   - concept/magistero
+  - form/epistola
 ---
 
 Pio XII. Redemptoris nostri cruciatus, die XV m. Aprilis, anno MCMXXXXIX - Pius PP. XII, Epistula Encyclica.

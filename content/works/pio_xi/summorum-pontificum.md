@@ -7,6 +7,8 @@ title: >-
 author: Pio XI
 source: summorum-pontificum
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/peccato-originale
   - concept/chiesa
   - concept/sacerdozio

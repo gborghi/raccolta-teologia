@@ -6,6 +6,10 @@ title: >-
 author: Benedetto XV
 source: principi-apostolorum-petro
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
+  - concept/rivelazione
   - concept/grazia
   - concept/chiesa
   - concept/maria

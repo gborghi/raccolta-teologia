@@ -10,6 +10,7 @@ tags:
   - concept/maria
   - concept/sacerdozio
   - concept/magistero
+  - form/trattato
 ---
 
 Benedetto XV. Nobilissimam sacrarum, Motu proprio, De clericorum Collegio Patriarchali Basilicae Liberianae addicendo, d. 8 m. Aprilis a. 1917, Benedictus PP. XV.

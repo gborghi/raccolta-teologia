@@ -6,6 +6,9 @@ title: >-
 author: Benedetto XV
 source: hf-ben-xv-bulls-19150810-incruentum-altaris
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
   - concept/peccato-originale
   - concept/eucaristia
   - concept/chiesa

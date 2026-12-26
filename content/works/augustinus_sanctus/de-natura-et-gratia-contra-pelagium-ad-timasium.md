@@ -4,6 +4,8 @@ title: De Natura et Gratia Contra Pelagium. ad Timasium
 author: 'Augustinus, Sanctus'
 source: de-natura-et-gratia-contra-pelagium-ad-timasium
 tags:
+  - concept/predestinazione
+  - concept/rivelazione
   - concept/grazia
   - concept/peccato-originale
   - concept/sacramenti

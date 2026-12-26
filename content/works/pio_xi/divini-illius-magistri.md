@@ -6,6 +6,9 @@ title: >-
 author: Pio XI
 source: divini-illius-magistri
 tags:
+  - concept/virtu
+  - concept/rivelazione
+  - concept/legge-divina
   - concept/grazia
   - concept/eucaristia
   - concept/chiesa

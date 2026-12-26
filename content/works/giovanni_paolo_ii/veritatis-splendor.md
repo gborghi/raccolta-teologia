@@ -13,6 +13,8 @@ tags:
   - concept/sacramenti
   - concept/matrimonio
   - concept/magistero
+  - concept/scolastica
+  - form/quaestio
 ---
 
 Giovanni Paolo II. Veritatis Splendor, Litterae Encyclicae Cunctis catholicae Ecclesiae Episcopis de quibusdam quaestionibus fundamentalibus doctrinae moralis Ecclesiae, VI Augusti MCMXCIII, Ioannes Paulus PP. II.

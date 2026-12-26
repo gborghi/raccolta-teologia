@@ -11,6 +11,7 @@ tags:
   - concept/maria
   - concept/sacramenti
   - concept/magistero
+  - concept/sapienza
 ---
 
 Giovanni XXIII. Aeterna Dei Sapientia, Litterae Encyclicae de S. Leone I Magno ab eius obitu anno MD exeunte, d. 11 novembris 1961, Ioannes PP. XXIII.

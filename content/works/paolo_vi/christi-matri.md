@@ -9,6 +9,7 @@ tags:
   - concept/chiesa
   - concept/maria
   - concept/magistero
+  - form/epistola
 ---
 
 Paolo VI. Christi Matri Rosarii, Epistula encyclica, die XV mensis Septembris, anno MCMLXVI - Paulus VI.

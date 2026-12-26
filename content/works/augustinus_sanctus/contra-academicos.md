@@ -4,6 +4,8 @@ title: Contra Academicos
 author: 'Augustinus, Sanctus'
 source: contra-academicos
 tags:
+  - concept/anima
+  - concept/virtu
   - concept/grazia
   - concept/escatologia
 ---

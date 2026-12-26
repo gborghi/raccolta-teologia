@@ -4,6 +4,10 @@ title: E Supremi (die 4 Octobris anno 1903)
 author: Pio X
 source: e-supremi
 tags:
+  - concept/carita
+  - concept/virtu
+  - concept/rivelazione
+  - concept/atto-potenza
   - concept/grazia
   - concept/peccato-originale
   - concept/chiesa

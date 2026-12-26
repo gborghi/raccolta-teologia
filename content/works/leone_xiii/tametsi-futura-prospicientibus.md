@@ -4,6 +4,9 @@ title: Tametsi Futura Prospicientibus (die 1 Novembris 1900)
 author: Leone XIII
 source: tametsi-futura-prospicientibus
 tags:
+  - concept/carita
+  - concept/virtu
+  - concept/atto-potenza
   - concept/grazia
   - concept/peccato-originale
   - concept/chiesa

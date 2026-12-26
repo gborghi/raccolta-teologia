@@ -6,6 +6,8 @@ title: >-
 author: Benedetto XV
 source: spiritus-paraclitus
 tags:
+  - concept/virtu
+  - concept/rivelazione
   - concept/grazia
   - concept/chiesa
   - concept/maria

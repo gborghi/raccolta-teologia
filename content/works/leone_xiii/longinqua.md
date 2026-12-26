@@ -4,6 +4,9 @@ title: Longinqua oceani (6 Ianuarii 1895)
 author: Leone XIII
 source: longinqua
 tags:
+  - concept/carita
+  - concept/virtu
+  - concept/atto-potenza
   - concept/grazia
   - concept/eucaristia
   - concept/chiesa

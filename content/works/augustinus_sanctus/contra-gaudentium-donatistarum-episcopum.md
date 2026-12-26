@@ -4,6 +4,8 @@ title: Contra Gaudentium Donatistarum Episcopum
 author: 'Augustinus, Sanctus'
 source: contra-gaudentium-donatistarum-episcopum
 tags:
+  - concept/anima
+  - concept/carita
   - concept/peccato-originale
   - concept/chiesa
   - concept/sacramenti

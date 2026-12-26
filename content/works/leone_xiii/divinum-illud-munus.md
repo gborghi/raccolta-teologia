@@ -4,6 +4,10 @@ title: Divinum illud munus (9 Maii 1897)
 author: Leone XIII
 source: divinum-illud-munus
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
+  - concept/atto-potenza
   - concept/trinita
   - concept/incarnazione
   - concept/grazia

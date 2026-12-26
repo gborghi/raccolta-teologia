@@ -6,6 +6,7 @@ title: >-
 author: Pio XI
 source: maximam-gravissimamque
 tags:
+  - concept/carita
   - concept/chiesa
   - concept/sacerdozio
   - concept/escatologia

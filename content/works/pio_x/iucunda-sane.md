@@ -4,6 +4,11 @@ title: Iucunda Sane (12 Martii 1904)
 author: Pio X
 source: iucunda-sane
 tags:
+  - concept/anima
+  - concept/miracolo
+  - concept/virtu
+  - concept/rivelazione
+  - concept/atto-potenza
   - concept/grazia
   - concept/eucaristia
   - concept/chiesa

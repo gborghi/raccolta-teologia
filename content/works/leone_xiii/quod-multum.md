@@ -4,6 +4,8 @@ title: Quod multum (22 Augusti 1886)
 author: Leone XIII
 source: quod-multum
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/matrimonio

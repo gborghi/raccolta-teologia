@@ -9,6 +9,7 @@ tags:
   - concept/chiesa
   - concept/sacramenti
   - concept/magistero
+  - form/epistola
 ---
 
 Pio XI. Acerba animi, Epistola Encyclica de iniqua rei catholicae condicione in Mexicana Republica, d. 29 m. Septembris a. 1932, Pius PP. XI.

@@ -4,9 +4,12 @@ title: De Beata Vita Liber Unus
 author: 'Augustinus, Sanctus'
 source: de-beata-vita-liber-unus
 tags:
+  - concept/anima
+  - concept/virtu
   - concept/eucaristia
   - concept/sacerdozio
   - concept/libero-arbitrio
+  - form/trattato
 ---
 
 Augustinus, Sanctus. De Beata Vita Liber Unus.

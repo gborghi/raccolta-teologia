@@ -13,6 +13,7 @@ tags:
   - concept/sacramenti
   - concept/matrimonio
   - concept/magistero
+  - form/epistola
 ---
 
 Giovanni XXIII. Ad Petri cathedram, Lettera Enciclica sulla conoscenza della verità, restaurazione dell’unità e della pace nella carità, 29 giugno 1959, Giovanni XXIII.

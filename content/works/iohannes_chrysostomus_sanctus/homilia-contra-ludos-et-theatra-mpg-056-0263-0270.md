@@ -5,6 +5,7 @@ author: '0345-0407- Iohannes Chrysostomus, Sanctus'
 source: homilia-contra-ludos-et-theatra-mpg-056-0263-0270
 tags:
   - concept/scrittura
+  - form/sermo
 ---
 
 0345-0407- Iohannes Chrysostomus, Sanctus. Homilia contra Ludos et Theatra (MPG 056 0263 0270).

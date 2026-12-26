@@ -4,6 +4,8 @@ title: Contra Litteras Petiliani
 author: 'Augustinus, Sanctus'
 source: contra-litteras-petiliani
 tags:
+  - concept/anima
+  - concept/carita
   - concept/grazia
   - concept/chiesa
   - concept/sacramenti

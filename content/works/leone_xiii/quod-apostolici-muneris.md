@@ -4,6 +4,9 @@ title: Quod Apostolici muneris (die 28 Decembris 1878)
 author: Leone XIII
 source: quod-apostolici-muneris
 tags:
+  - concept/anima
+  - concept/virtu
+  - concept/rivelazione
   - concept/grazia
   - concept/eucaristia
   - concept/chiesa

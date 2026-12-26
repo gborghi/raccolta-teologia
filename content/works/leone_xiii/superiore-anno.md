@@ -4,6 +4,8 @@ title: Superiore anno (die 30 Augusti 1884)
 author: Leone XIII
 source: superiore-anno
 tags:
+  - concept/anima
+  - concept/atto-potenza
   - concept/grazia
   - concept/chiesa
   - concept/maria

@@ -7,6 +7,8 @@ title: >-
 author: Pio XI
 source: quinquagesimo-ante-anno
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/sacerdozio

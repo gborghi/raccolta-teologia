@@ -4,6 +4,8 @@ title: Litteras a vobis (die 2 Iulii 1894)
 author: Leone XIII
 source: litteras-a-vobis
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/sacerdozio

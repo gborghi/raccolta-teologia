@@ -6,6 +6,10 @@ title: >-
 author: Pio XI
 source: mens-nostra
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
+  - concept/rivelazione
   - concept/grazia
   - concept/sacerdozio
   - concept/scrittura

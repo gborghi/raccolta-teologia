@@ -4,6 +4,9 @@ title: Quamquam pluries (15 Augusti 1889)
 author: Leone XIII
 source: quamquam-pluries
 tags:
+  - concept/carita
+  - concept/virtu
+  - concept/atto-potenza
   - concept/grazia
   - concept/chiesa
   - concept/maria

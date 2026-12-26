@@ -4,6 +4,8 @@ title: Pascendi dominici gregis (die 8 Septembris anno 1907)
 author: Pio X
 source: pascendi-dominici-gregis
 tags:
+  - concept/essenza-esistenza
+  - concept/rivelazione
   - concept/chiesa
   - concept/sacerdozio
   - concept/creazione

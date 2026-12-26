@@ -5,6 +5,7 @@ author: '0069-0155- Policarpus, Sanctus'
 source: epistola-ad-philippenses-mpg-005-0995-1016
 tags:
   - concept/scrittura
+  - form/epistola
 ---
 
 0069-0155- Policarpus, Sanctus. Epistola ad Philippenses (MPG 005 0995 1016).

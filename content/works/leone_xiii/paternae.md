@@ -4,6 +4,7 @@ title: Paternae providequae (18 Septembris 1899)
 author: Leone XIII
 source: paternae
 tags:
+  - concept/anima
   - concept/grazia
   - concept/chiesa
   - concept/sacerdozio

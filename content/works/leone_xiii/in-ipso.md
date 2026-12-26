@@ -4,6 +4,8 @@ title: In Ipso (die 3 Martii 1891)
 author: Leone XIII
 source: in-ipso
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/eucaristia
   - concept/chiesa

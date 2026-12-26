@@ -4,6 +4,8 @@ title: Iamdudum (24 Maii 1911)
 author: Pio X
 source: iamdudum
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/sacerdozio

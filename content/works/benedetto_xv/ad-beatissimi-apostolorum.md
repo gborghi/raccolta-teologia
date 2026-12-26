@@ -6,6 +6,8 @@ title: >-
 author: Benedetto XV
 source: ad-beatissimi-apostolorum
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/peccato-originale
   - concept/chiesa

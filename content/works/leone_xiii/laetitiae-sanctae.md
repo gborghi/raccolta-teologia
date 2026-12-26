@@ -4,6 +4,9 @@ title: Laetitiae sanctae (8 Septembris 1893)
 author: Leone XIII
 source: laetitiae-sanctae
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/maria

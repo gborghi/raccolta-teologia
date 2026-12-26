@@ -5,6 +5,7 @@ author: '0050-0053- Barnaba, Sanctus'
 source: epistola-catholica-mpg-002-0727-0782
 tags:
   - concept/scrittura
+  - form/epistola
 ---
 
 0050-0053- Barnaba, Sanctus. Epistola Catholica (MPG 002 0727 0782).

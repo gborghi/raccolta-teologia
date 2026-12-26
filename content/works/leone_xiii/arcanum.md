@@ -4,6 +4,8 @@ title: Arcanum divinae (die 10 Februarii 1880)
 author: Leone XIII
 source: arcanum
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/grazia
   - concept/eucaristia
   - concept/chiesa

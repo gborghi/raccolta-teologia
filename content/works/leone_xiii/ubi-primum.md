@@ -4,6 +4,8 @@ title: Ubi primum (2 Octobris 1898)
 author: Leone XIII
 source: ubi-primum
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/eucaristia
   - concept/chiesa
   - concept/maria

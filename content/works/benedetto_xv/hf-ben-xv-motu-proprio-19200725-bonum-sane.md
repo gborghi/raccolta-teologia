@@ -7,6 +7,8 @@ title: >-
 author: Benedetto XV
 source: hf-ben-xv-motu-proprio-19200725-bonum-sane
 tags:
+  - concept/carita
+  - concept/virtu
   - concept/incarnazione
   - concept/grazia
   - concept/peccato-originale

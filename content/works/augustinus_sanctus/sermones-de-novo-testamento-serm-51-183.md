@@ -10,6 +10,7 @@ tags:
   - concept/sacramenti
   - concept/scrittura
   - concept/creazione
+  - form/sermo
 ---
 
 Augustinus, Sanctus. Sermones [2] de Novo Testamento (Serm. 51-183).

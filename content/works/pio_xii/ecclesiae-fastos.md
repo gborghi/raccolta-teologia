@@ -9,6 +9,7 @@ tags:
   - concept/grazia
   - concept/chiesa
   - concept/magistero
+  - form/epistola
 ---
 
 Pio XII. Ecclesiae fastos, die V m. Iunii, A.D. MCMLIV - Pius PP. XII, Epistula Encyclica.

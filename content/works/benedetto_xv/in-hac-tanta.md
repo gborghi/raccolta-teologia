@@ -4,6 +4,9 @@ title: 'In hac tanta, Litterae Encyclicae, d. 14 m. Maii a. 1919, Benedicti PP. 
 author: Benedetto XV
 source: in-hac-tanta
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
   - concept/trinita
   - concept/grazia
   - concept/eucaristia

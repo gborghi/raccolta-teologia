@@ -4,6 +4,9 @@ title: In Evangelium Ioannis
 author: 'Augustinus, Sanctus'
 source: in-evangelium-ioannis
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
   - concept/chiesa
   - concept/scrittura
   - concept/creazione

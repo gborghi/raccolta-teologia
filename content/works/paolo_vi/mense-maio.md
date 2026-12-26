@@ -9,6 +9,7 @@ tags:
   - concept/chiesa
   - concept/maria
   - concept/magistero
+  - form/epistola
 ---
 
 Paolo VI. Epistula Encyclica, Mense maio, die XXIX mensis Aprilis, anno MCMLXV - Paulus VI.

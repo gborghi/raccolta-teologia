@@ -4,6 +4,8 @@ title: Immortale Dei (1 Novembris 1885)
 author: Leone XIII
 source: immortale-dei
 tags:
+  - concept/anima
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/scrittura

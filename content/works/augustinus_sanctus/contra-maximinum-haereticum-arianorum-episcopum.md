@@ -4,6 +4,9 @@ title: Contra Maximinum Haereticum Arianorum Episcopum
 author: 'Augustinus, Sanctus'
 source: contra-maximinum-haereticum-arianorum-episcopum
 tags:
+  - concept/anima
+  - concept/carita
+  - concept/virtu
   - concept/peccato-originale
   - concept/scrittura
   - concept/creazione

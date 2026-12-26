@@ -4,6 +4,9 @@ title: Felicitate quadam (4 Octobris 1897)
 author: Leone XIII
 source: felicitate-quadam
 tags:
+  - concept/carita
+  - concept/miracolo
+  - concept/virtu
   - concept/grazia
   - concept/chiesa
   - concept/escatologia

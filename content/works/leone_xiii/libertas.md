@@ -7,6 +7,7 @@ tags:
   - concept/grazia
   - concept/chiesa
   - concept/magistero
+  - form/trattato
 ---
 
 Leone XIII. Libertas, praestantissimum (20 Iunii 1888).

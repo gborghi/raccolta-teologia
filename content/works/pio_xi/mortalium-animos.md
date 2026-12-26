@@ -6,6 +6,9 @@ title: >-
 author: Pio XI
 source: mortalium-animos
 tags:
+  - concept/carita
+  - concept/virtu
+  - concept/rivelazione
   - concept/grazia
   - concept/chiesa
   - concept/sacramenti

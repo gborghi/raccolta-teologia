@@ -6,6 +6,7 @@ title: >-
 author: Benedetto XV
 source: hf-ben-xv-motu-proprio-19170501-dei-providentis
 tags:
+  - concept/carita
   - concept/eucaristia
   - concept/chiesa
   - concept/escatologia

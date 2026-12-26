@@ -5,6 +5,7 @@ author: '0265-0339- Eusebius Caesariensis, Sanctus'
 source: commentariorum-in-amos-prophetam-libri-tres
 tags:
   - concept/scrittura
+  - form/trattato
 ---
 
 0265-0339- Eusebius Caesariensis, Sanctus. Commentariorum in Amos Prophetam Libri Tres.

@@ -7,6 +7,7 @@ author: Pio XII
 source: mirabile-illud
 tags:
   - concept/magistero
+  - form/epistola
 ---
 
 Pio XII. Mirabile illud, die VI m. Decembris, A.D. MCML - Pius PP. XII, Epistula Encyclica.
