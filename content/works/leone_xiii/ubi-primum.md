@@ -1,0 +1,20 @@
+---
+type: work
+title: Ubi primum (2 Octobris 1898)
+author: Leone XIII
+source: ubi-primum
+tags:
+  - concept/eucaristia
+  - concept/chiesa
+  - concept/maria
+  - concept/sacerdozio
+  - concept/arianesimo
+  - concept/liturgia
+---
+
+Leone XIII. Ubi primum (2 Octobris 1898).
+
+## Testo / Text
+
+- [001](/testi/leone_xiii/atomized/ubi-primum#001)
+

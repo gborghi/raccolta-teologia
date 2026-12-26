@@ -2,8 +2,8 @@
 """Padri da Documenta Catholica Omnia.
 
 L'elenco è il loro: apostolici, del deserto, greci, esicasti, latini.
-Il testo entra solo se il file ha uno strato di testo (di solito il .doc latino).
-La scansione Migne resta un link alla pagina html del sito, come chiedono loro.
+Se c'è la lingua originale in un file leggibile, entra quella.
+Se manca, entra la traduzione italiana, e se manca l'italiana entra l'inglese.
 """
 
 from __future__ import annotations
@@ -31,8 +31,9 @@ INDEXES = [
     ("esicasti", "20_35_Esicasti_Patres.html"),
     ("latini", "20_40_Ecclesiae_Patres_Latini.html"),
 ]
-# Lingua originale prima. IT/EN sono traduzioni, non il testo da pubblicare.
+# Lingua originale se il file si legge. Altrimenti italiano, poi inglese.
 ORIG = ("GM", "GR", "LT", "LA", "SY", "HE", "CP")
+TRANS = ("IT", "EN")
 
 
 class LinkParser(HTMLParser):
@@ -167,18 +168,18 @@ def main() -> None:
         for work, variants in by_work.items():
             orig = [v for v in variants if v["lang"] in ORIG]
             chosen = None
-            for code in ORIG:
+            for code in ORIG + TRANS:
                 for kind in ("doc", "docx"):
-                    hit = next((v for v in orig if v["lang"] == code and v["kind"] == kind), None)
+                    pool = orig if code in ORIG else variants
+                    hit = next((v for v in pool if v["lang"] == code and v["kind"] == kind), None)
                     if hit:
                         chosen = hit
                         break
                 if chosen:
                     break
-            if chosen is None:
+            scan = None
+            if chosen is None or chosen["lang"] not in ORIG:
                 scan = next((v for v in orig if v["kind"] == "pdf"), None)
-            else:
-                scan = None
             works.append({
                 "author": author["name"],
                 "folder": author["folder"],
@@ -196,6 +197,15 @@ def main() -> None:
     done = 0
     for w in works:
         chosen = w["chosen"]
+        existing = AUTHORS / w["folder"] / "Atomized" / w["work"] / "001.md"
+        if existing.is_file() and chosen and chosen["lang"] in ORIG:
+            old = existing.read_text(encoding="utf-8", errors="replace")
+            if "mode: testo" in old and len(old) > 800:
+                w["mode"] = "testo"
+                w["lang"] = chosen["lang"]
+                w["chars"] = len(old)
+                w["page"] = chosen["page"]
+                continue
         scan = w.get("scan")
         if not chosen and scan:
             w["mode"] = "scansione"

@@ -209,7 +209,7 @@ const VAULT = path.join(VAULT_ROOT, "Knowledge Graph")
 const AUTHORS_DIR = path.join(VAULT_ROOT, "Authors")
 // Authors fully excluded from the PUBLIC site (e.g. still under copyright).
 // Their work pages, full text, atomized units and index rows are all dropped.
-const EXCLUDE_AUTHORS = new Set(["Hemingway"])
+const EXCLUDE_AUTHORS = new Set(["Hemingway", "Augustine", "Aquinas", "Chesterton"])
 const CONTENT = path.join(ROOT, "content")
 const DATA = path.join(ROOT, "data")
 
