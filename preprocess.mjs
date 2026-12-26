@@ -7,7 +7,7 @@
 import { promises as fs } from "node:fs"
 import { fixMarkdown } from "./scripts/fix-markdown.mjs"
 import { fixTitlesTree } from "./scripts/fix-titles.mjs"
-import { readFileSync, existsSync } from "node:fs"
+import { readFileSync, existsSync, writeFileSync } from "node:fs"
 import path from "node:path"
 import matter from "gray-matter"
 import { fileURLToPath } from "node:url"
@@ -2078,6 +2078,126 @@ async function main() {
   const conceptNotes = axesWheel.reduce((s, a) => s + (parseInt(a.sub, 10) || 0), 0)
   const num = (n) => n.toLocaleString("en")
 
+  const POPES = [
+    ["Leone_XIII", "Leone XIII"],
+    ["Pio_X", "Pio X"],
+    ["Benedetto_XV", "Benedetto XV"],
+    ["Pio_XI", "Pio XI"],
+    ["Pio_XII", "Pio XII"],
+    ["Giovanni_XXIII", "Giovanni XXIII"],
+    ["Paolo_VI", "Paolo VI"],
+    ["Giovanni_Paolo_II", "Giovanni Paolo II"],
+    ["Benedetto_XVI", "Benedetto XVI"],
+    ["Francesco", "Francesco"],
+    ["Leone_XIV", "Leone XIV"],
+  ]
+  const NAMES = {
+    Ignatius_Antiochensis_Sanctus: "Ignazio di Antiochia",
+    Barnaba_Sanctus: "Barnaba",
+    Policarpus_Sanctus: "Policarpo",
+    Haermae_Pastor: "Pastore di Erma",
+    Iustinus_Sanctus: "Giustino",
+    Iraeneus: "Ireneo",
+    Clemens_Alexandrinus_Sanctus: "Clemente Alessandrino",
+    Eusebius_Caesariensis_Sanctus: "Eusebio di Cesarea",
+    Athanasius_Sanctus: "Atanasio",
+    Macarius_Magnus_Sanctus: "Macario",
+    Efremus_Sanctus: "Efrem",
+    Hilarius_Pictaviensis_Sanctus: "Ilario di Poitiers",
+    Basilius_Magnus: "Basilio",
+    Gregorius_Nazianzenus_Sanctus: "Gregorio Nazianzeno",
+    Gregorius_Nyssenus_Sanctus: "Gregorio di Nissa",
+    Ambrosius_Mediolanensis_Sanctus: "Ambrogio",
+    Iohannes_Chrysostomus_Sanctus: "Giovanni Crisostomo",
+    Rufinus_Aquileiensis: "Rufino",
+    Hieronymus_Sanctus: "Girolamo",
+    Cirillus_Alexandrinus_Sanctus: "Cirillo di Alessandria",
+    Iohannes_Damascenus_Sanctus: "Giovanni Damasceno",
+    Augustinus_Sanctus: "Agostino",
+    Cyprianus_Carthaginensis_Sanctus: "Cipriano",
+    Benedictus_Nursinus_Sanctus: "Benedetto da Norcia",
+    Rabanus_Maurus: "Rabano Mauro",
+    Cassianus_Ioannes: "Giovanni Cassiano",
+    Climacus_Ioannes_Sanctus: "Giovanni Climaco",
+    Antonius_Abbas_Sanctus: "Antonio abate",
+    "Antonius._Abbas": "Antonio abate",
+  }
+  const SHELVES = [
+    ["papi", "Papi"],
+    ["apostolici", "Padri apostolici"],
+    ["greci", "Padri greci"],
+    ["latini", "Padri latini"],
+    ["deserto", "Padri del deserto"],
+    ["esicasti", "Esicasti"],
+  ]
+  let shelfOf = {}
+  try {
+    const cat = JSON.parse(await fs.readFile(path.join(VAULT_ROOT, "Padri", "catalog.json"), "utf8"))
+    for (const row of cat) if (row.folder && row.shelf && !shelfOf[row.folder]) shelfOf[row.folder] = row.shelf
+  } catch {}
+  for (const [folder] of POPES) shelfOf[folder] = "papi"
+  const byFolder = new Map()
+  for (const p of parsed) {
+    if (p.data.type !== "work") continue
+    const m = p.relU.match(/Works\/([^/]+)\/([^/]+)\.md$/)
+    if (!m) continue
+    const folder = m[1]
+    if (EXCLUDE_AUTHORS.has(folder)) continue
+    if (!byFolder.has(folder)) byFolder.set(folder, [])
+    byFolder.get(folder).push({
+      title: String(p.data.title || m[2]).replace(/^"|"$/g, ""),
+      href: slugFromRel(p.rel),
+    })
+  }
+  const peopleDir = path.join(CONTENT, "persone")
+  await fs.mkdir(peopleDir, { recursive: true })
+  const shelfHtml = []
+  for (const [id, label] of SHELVES) {
+    const folders = [...byFolder.keys()].filter((f) => (shelfOf[f] || "latini") === id && f !== "Antonius._Abbas")
+    folders.sort((a, b) => {
+      const ia = POPES.findIndex((p) => p[0] === a)
+      const ib = POPES.findIndex((p) => p[0] === b)
+      if (ia >= 0 || ib >= 0) return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib)
+      return (NAMES[a] || a).localeCompare(NAMES[b] || b, "it")
+    })
+    if (!folders.length) continue
+    const items = folders
+      .map((folder) => {
+        const name = NAMES[folder] || folder.replace(/_Sanctus$/, "").replace(/_/g, " ")
+        const worksOf = byFolder.get(folder) || []
+        const slug = folder.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")
+        const lines = worksOf
+          .sort((a, b) => a.title.localeCompare(b.title, "it"))
+          .slice(0, 40)
+          .map((w) => `- [${w.title.replace(/[[\]]/g, "")}](${w.href})`)
+          .join("\n")
+        const page = `---\ntitle: "${name}"\n---\n\n${label}. ${worksOf.length} opere.\n\n${lines}\n`
+        writeFileSync(path.join(peopleDir, slug + ".md"), page)
+        return `<li><a href="persone/${slug}">${name}</a> <span class="cat-n">${worksOf.length}</span></li>`
+      })
+      .join("")
+    shelfHtml.push(
+      `<section class="cat-shelf"><h3>${label}</h3><span class="cat-n">${folders.length}</span><ul>${items}</ul></section>`,
+    )
+  }
+  const peopleBoards = `<div class="cat-board">${shelfHtml.join("")}</div>`
+  const dogmaLinks = [
+    ["trinita", "Trinità"],
+    ["incarnazione", "Incarnazione"],
+    ["grazia", "Grazia"],
+    ["eucaristia", "Eucaristia"],
+    ["chiesa", "Chiesa"],
+    ["maria", "Maria"],
+    ["sacramenti", "Sacramenti"],
+    ["carita", "Carità"],
+    ["virtu", "Virtù"],
+    ["anima", "Anima"],
+    ["rivelazione", "Rivelazione"],
+    ["predestinazione", "Predestinazione"],
+  ]
+    .map(([slug, label]) => `<a href="concepts/${slug}">${label}</a>`)
+    .join("")
+
   const home = `---
 title: Teologia cattolica
 description: Scritture, Padri, magistero. Il testo originale, legato per idee.
@@ -2093,60 +2213,33 @@ socialDescription: Scritture, Padri, magistero. Il testo originale, legato per i
   </div>
   <div class="hp-rule-double"><span></span><span></span></div>
   <nav class="hp-nav" aria-label="Sections">
-    <a href="opere">Works</a><a href="brani">Excerpts</a><a href="cerca">Search</a><a href="naviga">Navigate</a>
+    <a href="opere">Opere</a><a href="cerca">Cerca</a><a href="naviga">Aggregatori</a>
   </nav>
   <div class="hp-rule-thin"></div>
 </div>
 
 <div class="hp-hero">
   <div class="hp-hero-text">
-    <p class="hp-kicker">A connected reading of the English canon</p>
-    <h1 class="hp-headline">Not an archive.<br><em>A network of ideas.</em></h1>
-    <p class="hp-lead">Every work is divided into reading units and tied to all the others through what they share: themes, archetypes, motifs, forms, settings, historical references, characters.</p>
-    <p class="hp-lead-alt">Open a work to follow its links; open a concept to see every work that carries it.</p>
-    <p class="hp-actions"><a class="btn btn-primary" href="cerca">Enter through a theme</a><a class="btn" href="opere">All works</a></p>
+    <p class="hp-kicker">Testo originale, legato per idee</p>
+    <h1 class="hp-headline">Papi da una parte.<br><em>Padri dall'altra.</em></h1>
+    <p class="hp-lead">Ogni nome apre le sue opere. I dogmi stanno a parte, come aggregatori, non come una ruota di ritratti.</p>
+    <p class="hp-actions"><a class="btn btn-primary" href="cerca">Cerca</a><a class="btn" href="opere">Tutte le opere</a></p>
   </div>
   <aside class="hp-plate">
-    <div class="hp-plate-art" aria-hidden="true">
-      <svg viewBox="0 0 200 200" width="150" height="150" role="img" aria-label="open book">
-        <g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M100 50 C70 35 40 35 20 45 L20 150 C40 140 70 140 100 155"/>
-          <path d="M100 50 C130 35 160 35 180 45 L180 150 C160 140 130 140 100 155"/>
-          <path d="M100 55 L100 150"/>
-          <path d="M35 65 H80 M35 85 H80 M35 105 H80 M120 65 H165 M120 85 H165 M120 105 H165"/>
-        </g>
-      </svg>
-    </div>
     <div class="hp-stats">
-      <div class="hp-stat"><span class="hp-stat-k">Works</span><span class="hp-stat-v">${num(works.length)}</span></div>
-      <div class="hp-stat"><span class="hp-stat-k">Authors</span><span class="hp-stat-v">${authors.length}</span></div>
-      <div class="hp-stat"><span class="hp-stat-k">Reading units</span><span class="hp-stat-v">${num(excerpts.length)}</span></div>
-      <div class="hp-stat"><span class="hp-stat-k">Concept notes</span><span class="hp-stat-v">${num(conceptNotes)}</span></div>
-      <div class="hp-stat"><span class="hp-stat-k">Bilingual pages</span><span class="hp-stat-v">${num(translations.size)}</span></div>
+      <div class="hp-stat"><span class="hp-stat-k">Opere</span><span class="hp-stat-v">${num(works.length)}</span></div>
+      <div class="hp-stat"><span class="hp-stat-k">Persone</span><span class="hp-stat-v">${byFolder.size}</span></div>
+      <div class="hp-stat"><span class="hp-stat-k">Aggregatori</span><span class="hp-stat-v">${num(conceptNotes)}</span></div>
     </div>
-    <p class="hp-plate-note">Italian translations go up chapter by chapter, alongside the English — never in place of it.</p>
+    <p class="hp-plate-note">In pagina sta la lingua originale. Le traduzioni arrivano dopo.</p>
   </aside>
 </div>
 
-<div class="hp-sec"><h2>The eight ways of meaning</h2><a class="hp-sec-link" href="naviga">Navigate the concept spaces →</a></div>
+<div class="hp-sec"><h2>Dogmi e temi</h2><a class="hp-sec-link" href="concepts">Tutti gli aggregatori</a></div>
+<div class="dogma-row">${dogmaLinks}</div>
 
-<div class="hp-axes">${axisTiles}</div>
-
-<div class="hp-sec"><h2>Thematic families</h2><span class="hp-sec-note">${clustersWheel.length} of ${clusters.length} · the constellations that cross authors</span></div>
-
-<div class="radial-wheel" data-wheel="clusters" data-center="Clusters" data-center-sub="${clusters.length} in all"></div>
-
-<div class="hp-sec"><h2>Fifteen voices</h2><span class="hp-sec-note">click an emblem to enter an author's work</span></div>
-
-<div class="radial-wheel" data-wheel="authors" data-center="Authors" data-center-sub="${authorsWheel.length} voices"></div>
-
-<div class="hp-sec"><h2>Three and a half centuries</h2><span class="hp-sec-note">each author placed at the year of their central work</span></div>
-
-<div class="hp-timeline">
-  <div class="hp-tl-axis"><span class="hp-tl-name"></span><span class="hp-tl-track">${tlAxis}</span><span class="hp-tl-n"></span></div>
-  <div class="hp-tl-body">${tlRows}</div>
-  <div class="hp-tl-foot"><span class="hp-tl-name">Author</span><span class="hp-tl-track"><em>year of the central work</em></span><span class="hp-tl-n">Works</span></div>
-</div>
+<div class="hp-sec"><h2>Le persone</h2><span class="hp-sec-note">papi, Padri apostolici, greci, latini, del deserto</span></div>
+${peopleBoards}
 `
   await fs.writeFile(path.join(CONTENT, "index.md"), home)
 
@@ -2174,14 +2267,14 @@ Filter the ${works.length.toLocaleString("en")} works by author, cluster and any
 
   // ---------- Naviga (concept-spaces wheel) ----------
   const naviga = `---
-title: Navigate the concept spaces
+title: Aggregatori
 ---
 
-Works connect through eight kinds of shared meaning. Each spoke opens the index of that concept space, where every note lists the works that use it as a searchable table.
+I temi stanno in riga, non in una ruota. Ogni voce apre le opere in cui compare.
 
-<div class="radial-wheel" data-wheel="axes" data-center="Concept spaces" data-center-sub="8 axes"></div>
+<div class="dogma-row">${dogmaLinks}</div>
 
-You can also [browse all works](opere) or [search by theme](cerca).
+Oppure [tutte le opere](opere) e la [ricerca](cerca).
 `
   await fs.writeFile(path.join(CONTENT, "naviga.md"), naviga)
 

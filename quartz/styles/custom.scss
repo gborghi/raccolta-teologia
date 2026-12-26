@@ -1775,10 +1775,10 @@ body.reading-page {
 // =====================================================================
 
 :root {
-  --paper-2: #f3ebde; // ruled panels, chips, table heads
-  --rule-mid: #c2b39c; // section rule — a step stronger than --lightgray
-  --gold: #a98a4f; // ornament only
-  --ui-font: var(--headerFont); // Cabin; see the typography note in the config
+  --paper-2: #e7efe9;
+  --rule-mid: #b7c3bb;
+  --gold: #8a6232;
+  --ui-font: var(--headerFont);
   --measure: 66ch;
 }
 
@@ -2960,4 +2960,64 @@ body[data-slug^="testi/"] .article-title {
   .sem-btn {
     display: none !important;
   }
+}
+
+// Theology: people are shelves, not the English radial wheel.
+.cat-board {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 0.5rem 0 2rem;
+}
+.cat-shelf {
+  border: 1px solid var(--rule-mid);
+  background: var(--paper-2);
+  padding: 0.8rem 0.9rem 1rem;
+}
+.cat-shelf h3 {
+  font-family: var(--titleFont), Georgia, serif;
+  font-size: 1.45rem;
+  margin: 0 0 0.15rem;
+  color: var(--dark);
+}
+.cat-shelf .cat-n {
+  display: block;
+  font-family: var(--ui-font), system-ui, sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--tertiary);
+  margin-bottom: 0.6rem;
+}
+.cat-shelf ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.cat-shelf li {
+  margin: 0.28rem 0;
+  font-family: var(--ui-font), system-ui, sans-serif;
+}
+.cat-shelf a {
+  color: var(--dark);
+  text-decoration-color: var(--secondary);
+}
+.dogma-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0.4rem 0 1.6rem;
+}
+.dogma-row a {
+  font-family: var(--ui-font), system-ui, sans-serif;
+  font-size: 0.92rem;
+  padding: 0.35rem 0.7rem;
+  border: 1px solid var(--secondary);
+  color: var(--secondary);
+  text-decoration: none;
+  background: transparent;
+}
+.dogma-row a:hover {
+  background: var(--secondary);
+  color: var(--light);
 }

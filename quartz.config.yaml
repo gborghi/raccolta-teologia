@@ -20,20 +20,17 @@ configuration:
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
-    # Four families, four slots. NOTE the deliberate twist: the redesign needs a humanist
-    # sans for navigation, labels, chips and table heads, and a Caslon display cut for every
-    # heading — but Quartz only fetches the fonts named here. So `header` carries the UI sans
-    # (aliased to --ui-font in custom.scss) while headings are switched to --titleFont.
-    # Renaming these slots to match intuition would drop a family from the Google Fonts fetch.
+    # header is the UI sans (Quartz fetches only the families named here).
+    # Headings use --titleFont. This palette is not the English site's Caslon and cream.
     typography:
       title:
-        name: Libre Caslon Display
-        weights: [400]
+        name: Cormorant Garamond
+        weights: [500, 600]
       header:
-        name: Cabin
-        weights: [500, 600, 700]
+        name: Source Sans 3
+        weights: [400, 600, 700]
       body:
-        name: Libre Caslon Text
+        name: Literata
         weights: [400, 700]
         includeItalic: true
       code:
@@ -41,27 +38,25 @@ configuration:
         weights: [400, 500, 600]
     colors:
       lightMode:
-        light: "#faf5ec"
-        lightgray: "#dcd0bc"
-        gray: "#8a8070"
-        darkgray: "#4b4339"
-        dark: "#241f1a"
-        # was #c9785b: 2.9:1 on cream, below the 4.5:1 minimum for body text. This reads as
-        # the same terracotta and measures 5.4:1.
-        secondary: "#a4482f"
-        tertiary: "#4c6150"
-        highlight: rgba(164, 72, 47, 0.1)
-        textHighlight: "#e8b88c88"
+        light: "#f3f0e8"
+        lightgray: "#d4cfc4"
+        gray: "#6d675e"
+        darkgray: "#24302c"
+        dark: "#14211c"
+        secondary: "#7c2f3b"
+        tertiary: "#2f5d4a"
+        highlight: rgba(124, 47, 59, 0.1)
+        textHighlight: "#e6d7a888"
       darkMode:
-        light: "#1b1815"
-        lightgray: "#3a352d"
-        gray: "#8f8474"
-        darkgray: "#ded4c4"
-        dark: "#f4ece0"
-        secondary: "#dc8f70"
-        tertiary: "#8fa88d"
-        highlight: rgba(220, 143, 112, 0.12)
-        textHighlight: "#c9785b88"
+        light: "#121816"
+        lightgray: "#2a3330"
+        gray: "#8d968f"
+        darkgray: "#e6e1d6"
+        dark: "#f7f4ee"
+        secondary: "#e3a3ab"
+        tertiary: "#8fbfa4"
+        highlight: rgba(227, 163, 171, 0.12)
+        textHighlight: "#c4a15a66"
 plugins:
   # ---- transformers ----
   - source: github:quartz-community/created-modified-date

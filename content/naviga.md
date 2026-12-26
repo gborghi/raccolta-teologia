@@ -1,9 +1,9 @@
 ---
-title: Navigate the concept spaces
+title: Aggregatori
 ---
 
-Works connect through eight kinds of shared meaning. Each spoke opens the index of that concept space, where every note lists the works that use it as a searchable table.
+I temi stanno in riga, non in una ruota. Ogni voce apre le opere in cui compare.
 
-<div class="radial-wheel" data-wheel="axes" data-center="Concept spaces" data-center-sub="8 axes"></div>
+<div class="dogma-row"><a href="concepts/trinita">Trinità</a><a href="concepts/incarnazione">Incarnazione</a><a href="concepts/grazia">Grazia</a><a href="concepts/eucaristia">Eucaristia</a><a href="concepts/chiesa">Chiesa</a><a href="concepts/maria">Maria</a><a href="concepts/sacramenti">Sacramenti</a><a href="concepts/carita">Carità</a><a href="concepts/virtu">Virtù</a><a href="concepts/anima">Anima</a><a href="concepts/rivelazione">Rivelazione</a><a href="concepts/predestinazione">Predestinazione</a></div>
 
-You can also [browse all works](opere) or [search by theme](cerca).
+Oppure [tutte le opere](opere) e la [ricerca](cerca).
