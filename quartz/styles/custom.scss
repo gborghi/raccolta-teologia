@@ -1,0 +1,2963 @@
+@use "./base.scss";
+
+// ---- "saralynncreativ" warm editorial aesthetic ----
+
+:root {
+  --warm-shadow: 0 6px 24px rgba(120, 90, 60, 0.1);
+  --warm-shadow-sm: 0 2px 10px rgba(120, 90, 60, 0.08);
+}
+
+body {
+  line-height: 1.65;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.page-title,
+article h1 {
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+// ----- Hero / editorial landing -----
+.hero {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 1.5rem 0 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--lightgray);
+}
+.hero-art {
+  flex: 0 0 auto;
+  color: var(--secondary);
+  opacity: 0.9;
+}
+.hero-text {
+  flex: 1 1 320px;
+}
+.hero-kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.72rem;
+  color: var(--tertiary);
+  margin: 0 0 0.3rem;
+  font-weight: 600;
+}
+.hero-title {
+  font-family: var(--headerFont);
+  font-size: clamp(2.4rem, 6vw, 3.6rem);
+  line-height: 1.04;
+  margin: 0 0 0.6rem;
+  color: var(--dark);
+}
+.hero-lead {
+  font-size: 1.05rem;
+  color: var(--darkgray);
+  max-width: 46ch;
+  margin: 0 0 1.1rem;
+}
+.hero-actions {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+}
+.btn {
+  display: inline-block;
+  padding: 0.55rem 1.1rem;
+  border-radius: 999px;
+  border: 1px solid var(--secondary);
+  color: var(--secondary);
+  background: transparent;
+  font-size: 0.92rem;
+  font-weight: 500;
+  transition: all 0.15s ease;
+  text-decoration: none !important;
+}
+.btn:hover {
+  background: var(--highlight);
+}
+// Internal links carry Quartz's `a.internal` rule (base.scss) painting a pale
+// `--highlight` background at specificity 0,1,1, which beats a bare `.btn-primary`
+// (0,1,0) and left the primary button pale-on-pale (cream `--light` text over the
+// pale highlight). Two classes (0,2,0) out-specify `a.internal` so the terracotta
+// fill sticks.
+.btn.btn-primary {
+  background: var(--secondary);
+  color: var(--light);
+}
+.btn.btn-primary:hover {
+  opacity: 0.92;
+  background: var(--secondary);
+}
+
+// ----- Author cards grid -----
+.author-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 2rem;
+}
+.author-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1rem 1.1rem;
+  border-radius: 16px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  box-shadow: var(--warm-shadow-sm);
+  text-decoration: none !important;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    border-color 0.15s ease;
+  color: var(--dark);
+}
+.author-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--warm-shadow);
+  border-color: var(--secondary);
+}
+.author-card-name {
+  font-family: var(--headerFont);
+  font-size: 1.25rem;
+  color: var(--dark);
+}
+.author-card-count {
+  font-size: 0.78rem;
+  color: var(--secondary);
+  font-weight: 600;
+}
+.author-card-blurb {
+  font-size: 0.82rem;
+  color: var(--gray);
+  line-height: 1.4;
+  margin-top: 0.15rem;
+}
+
+// ----- Cluster cloud -----
+.cluster-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+.cluster-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  color: var(--darkgray);
+  font-size: 0.85rem;
+  text-decoration: none !important;
+  transition: all 0.15s ease;
+}
+.cluster-chip:hover {
+  border-color: var(--tertiary);
+  background: var(--highlight);
+}
+.cluster-chip span {
+  font-size: 0.72rem;
+  color: var(--tertiary);
+  font-weight: 700;
+}
+
+.popover .popover-inner {
+  border-radius: 12px;
+}
+article > blockquote {
+  border-radius: 8px;
+}
+
+// =====================================================================
+// Injected component styles — ported from the v4 null-render components
+// (OpereTable / CercaPage / ConceptWorks / RadialWheel / BraniTable /
+// RelatedWorks). In v5 these run as global inline scripts wired through
+// componentResources.ts, so their CSS must live here (v5 only collects a
+// component's .css when the layout actually places it).
+// =====================================================================
+
+// ----- RelatedWorks -----
+.related-works {
+  margin: 2.2rem 0 0.5rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--lightgray);
+}
+.related-works h2 {
+  margin: 0 0 0.7rem;
+  font-size: 1.15rem;
+}
+.related-works ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 0.35rem 1rem;
+}
+.related-works li {
+  padding: 0.15rem 0;
+  line-height: 1.3;
+}
+.related-works a {
+  font-weight: 600;
+}
+.related-works .rw-author {
+  color: var(--gray);
+  font-size: 0.85rem;
+}
+.related-works li.rw-chapter {
+  padding: 0.35rem 0;
+}
+.related-works .rw-plot {
+  color: var(--gray);
+  font-size: 0.8rem;
+  font-weight: 400;
+  line-height: 1.35;
+  margin-top: 0.15rem;
+}
+
+// ----- OpereTable (.lt-* table; shared by BraniTable) -----
+#opere-table {
+  margin-top: 1rem;
+}
+.qtable-searchrow {
+  display: flex;
+  gap: 0.5rem;
+  align-items: stretch;
+  margin: 0.4rem 0;
+  flex-wrap: wrap;
+}
+.qtable-searchrow .lt-search {
+  flex: 1 1 16rem;
+  margin: 0;
+}
+.lt-search {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.55rem 0.8rem;
+  margin-bottom: 0.5rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 10px;
+  background: var(--light);
+  color: var(--dark);
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+.qtable-modebtn {
+  flex: 0 0 auto;
+  cursor: pointer;
+  white-space: nowrap;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.8rem;
+  padding: 0.3rem 0.7rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--lightgray);
+  background: var(--light);
+  color: var(--darkgray);
+}
+.qtable-modebtn:hover {
+  border-color: var(--secondary);
+  color: var(--dark);
+}
+.qtable-modebtn[aria-pressed="true"] {
+  background: var(--secondary);
+  color: var(--light);
+  border-color: var(--secondary);
+}
+.qtable-modebtn:disabled {
+  opacity: 0.6;
+  cursor: progress;
+}
+.lt-meta {
+  font-size: 0.82rem;
+  color: var(--gray);
+  margin-bottom: 0.5rem;
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.lt-meta select {
+  font-family: inherit;
+  padding: 0.2rem 0.4rem;
+  border-radius: 6px;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+}
+table.lt-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+table.lt-table th,
+table.lt-table td {
+  text-align: left;
+  padding: 0.45rem 0.6rem;
+  border-bottom: 1px solid var(--lightgray);
+  vertical-align: top;
+}
+table.lt-table th.lt-th {
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  color: var(--gray);
+  font-weight: 600;
+}
+table.lt-table th.lt-th:hover {
+  color: var(--secondary);
+}
+table.lt-table th.sorted-asc::after {
+  content: " \2191";
+  color: var(--secondary);
+}
+table.lt-table th.sorted-desc::after {
+  content: " \2193";
+  color: var(--secondary);
+}
+table.lt-table td.lt-num,
+table.lt-table th.lt-num {
+  text-align: center;
+}
+table.lt-table tr:hover td {
+  background: var(--highlight);
+}
+
+// ---- plates 1e/1f/1g: table chrome ----------------------------------------
+// The three table pages (works, concept, faceted search) share one treatment in the design:
+// a head that stays put while the rows scroll, small-caps column labels, and figures that
+// line up in a column.
+table.lt-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--light);
+  font-family: var(--headerFont), system-ui, sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--rule-mid, var(--lightgray));
+}
+
+// Figures must be comparable down the column, which proportional digits prevent: `11` is
+// narrower than `88` in the body face, so the numbers stop lining up exactly where the reader
+// is scanning them.
+table.lt-table td.lt-num,
+table.lt-table th.lt-num {
+  font-variant-numeric: tabular-nums;
+}
+
+// The CEFR band is a label, not a measurement: set it apart from the raw indices beside it.
+table.lt-table td.lt-num:last-child {
+  font-family: var(--headerFont), system-ui, sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  color: var(--gray);
+}
+.lt-cluster {
+  color: var(--gray);
+  font-size: 0.82rem;
+}
+// Mobile: the works table's numeric columns (Links, Flesch, Grade, Fog) overflow
+// a phone viewport — and are empty for verse/letters anyway. Hide them; keep
+// Title / Author / Cluster. Belt-and-suspenders horizontal scroll on the wrapper.
+#opere-table,
+#brani-table {
+  overflow-x: auto;
+  max-width: 100%;
+}
+@media (max-width: 640px) {
+  #opere-table table.lt-table th:nth-child(n + 4),
+  #opere-table table.lt-table td:nth-child(n + 4) {
+    display: none;
+  }
+  // Brani: Excerpt / Work / Author / Type is four columns on a 390px phone and pushed
+  // the page sideways. The excerpt title already names its work ("1 Henry IV — Act I,
+  // Scene 1"), so keep Excerpt + Author and drop Work and Type there.
+  #brani-table table.lt-table th:nth-child(2),
+  #brani-table table.lt-table td:nth-child(2),
+  #brani-table table.lt-table th:nth-child(n + 4),
+  #brani-table table.lt-table td:nth-child(n + 4) {
+    display: none;
+  }
+  #brani-table table.lt-table td:nth-child(3) {
+    white-space: nowrap;
+  }
+}
+.lt-pager {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  margin-top: 0.7rem;
+  flex-wrap: wrap;
+}
+.lt-pager button {
+  padding: 0.3rem 0.7rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
+  background: var(--light);
+  color: var(--dark);
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.lt-pager button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.lt-pager .lt-page-info {
+  color: var(--gray);
+  font-size: 0.85rem;
+}
+
+// ----- BraniTable (excerpt nav; reuses .lt-* table) -----
+.excerpt-nav {
+  margin: 0.2rem 0 1.4rem;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid var(--lightgray);
+}
+.excerpt-crumb {
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+.excerpt-pn {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+}
+.excerpt-pn a {
+  text-decoration: none;
+  color: var(--secondary);
+  font-weight: 600;
+}
+.excerpt-pn a:hover {
+  text-decoration: underline;
+}
+.excerpt-pn .ex-next {
+  margin-left: auto;
+  text-align: right;
+}
+.excerpt-children {
+  margin: 0.2rem 0 1.4rem;
+}
+.excerpt-children-label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--gray);
+  margin-bottom: 0.3rem;
+}
+.excerpt-children ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.excerpt-children li a {
+  display: inline-block;
+  padding: 0.15rem 0.6rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 0.4rem;
+  font-size: 0.85rem;
+  text-decoration: none;
+  color: var(--secondary);
+}
+.excerpt-children li a:hover {
+  background: var(--lightgray);
+}
+.lt-type {
+  color: var(--gray);
+  font-size: 0.8rem;
+  text-transform: capitalize;
+}
+
+// ----- ConceptWorks (.cw-* table) -----
+.concept-works {
+  margin: 1rem 0;
+}
+// The server-rendered works list behind the table: present so the works are linked
+// in the HTML (and in the link graph), hidden because the table shows the same
+// thing. conceptWorks unhides it when it cannot render.
+.concept-works-fallback {
+  display: none;
+}
+.concept-works-fallback[data-shown="1"] {
+  display: block;
+}
+.qtable-searchrow .cw-search {
+  flex: 1 1 16rem;
+  margin: 0;
+}
+.cw-search {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.55rem 0.8rem;
+  margin-bottom: 0.5rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 10px;
+  background: var(--light);
+  color: var(--dark);
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+.cw-meta {
+  font-size: 0.82rem;
+  color: var(--gray);
+  margin-bottom: 0.5rem;
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.cw-meta select {
+  font-family: inherit;
+  padding: 0.2rem 0.4rem;
+  border-radius: 6px;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+}
+table.cw-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+table.cw-table th,
+table.cw-table td {
+  text-align: left;
+  padding: 0.45rem 0.6rem;
+  border-bottom: 1px solid var(--lightgray);
+  vertical-align: top;
+}
+table.cw-table th.cw-th {
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  color: var(--gray);
+  font-weight: 600;
+}
+table.cw-table th.cw-th:hover {
+  color: var(--secondary);
+}
+table.cw-table th.sorted-asc::after {
+  content: " \2191";
+  color: var(--secondary);
+}
+table.cw-table th.sorted-desc::after {
+  content: " \2193";
+  color: var(--secondary);
+}
+table.cw-table td.cw-summary {
+  color: var(--darkgray);
+  font-size: 0.84rem;
+}
+table.cw-table tr:hover td {
+  background: var(--highlight);
+}
+.cw-pager {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  margin-top: 0.7rem;
+  flex-wrap: wrap;
+}
+.cw-pager button {
+  padding: 0.3rem 0.7rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
+  background: var(--light);
+  color: var(--dark);
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-family: inherit;
+}
+.cw-pager button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.cw-pager .cw-page-info {
+  color: var(--gray);
+  font-size: 0.85rem;
+}
+mark.cw-hl {
+  background: var(--textHighlight);
+  color: inherit;
+  padding: 0 1px;
+  border-radius: 2px;
+}
+
+// ----- CercaPage (faceted search; .cerca-* + .qtable-* pager) -----
+#cerca {
+  margin-top: 1rem;
+}
+.cerca-controls {
+  margin-bottom: 0.8rem;
+}
+.cerca-toggle {
+  padding: 0.45rem 0.9rem;
+  border: 1px solid var(--secondary);
+  border-radius: 10px;
+  background: var(--secondary);
+  color: var(--light);
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-family: inherit;
+}
+.cerca-toggle:hover {
+  opacity: 0.92;
+}
+.cerca-facets {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  margin-bottom: 0.8rem;
+}
+details.cerca-facet {
+  border: 1px solid var(--lightgray);
+  border-radius: 10px;
+  padding: 0.35rem 0.7rem;
+  background: var(--light);
+}
+details.cerca-facet > summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.25rem 0;
+}
+.cerca-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding: 0.45rem 0;
+  max-height: 16rem;
+  overflow-y: auto;
+}
+.cerca-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.22rem 0.6rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 999px;
+  background: var(--light);
+  color: var(--dark);
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-family: inherit;
+}
+.cerca-chip:hover {
+  border-color: var(--secondary);
+}
+.cerca-chip.active {
+  background: var(--secondary);
+  color: var(--light);
+  border-color: var(--secondary);
+}
+.cerca-chip .cerca-n {
+  font-size: 0.72rem;
+  opacity: 0.7;
+}
+.cerca-chip.active .cerca-n {
+  opacity: 0.85;
+}
+.cerca-selected {
+  margin: 0.6rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+}
+.cerca-sel-label {
+  font-size: 0.85rem;
+  color: var(--gray);
+  margin-right: 0.2rem;
+}
+.cerca-clear {
+  padding: 0.22rem 0.7rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--gray);
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-family: inherit;
+}
+.cerca-count {
+  font-size: 0.9rem;
+  margin: 0.6rem 0;
+}
+.cerca-hint {
+  color: var(--gray);
+}
+.qtable-searchrow .qtable-search {
+  flex: 1 1 16rem;
+  margin: 0;
+}
+.qtable-search {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
+  background: var(--light);
+  color: var(--dark);
+  font-size: 0.95rem;
+  font-family: inherit;
+}
+.qtable-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.4rem;
+}
+.paged-perpage-label {
+  font-size: 0.85rem;
+  color: var(--darkgray);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.paged-perpage {
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.2rem 0.45rem;
+  border-radius: 8px;
+  border: 1.5px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  cursor: pointer;
+}
+.qtable-pager {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  justify-content: center;
+  margin-top: 0.8rem;
+}
+.paged-btn {
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.85rem;
+  min-width: 2rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 8px;
+  border: 1.5px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  cursor: pointer;
+}
+.paged-btn:hover:not(:disabled) {
+  border-color: var(--secondary);
+}
+.paged-btn.current {
+  background: var(--secondary);
+  color: var(--light);
+  border-color: var(--secondary);
+}
+.paged-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.paged-ellip {
+  padding: 0.25rem 0.2rem;
+  color: var(--gray);
+}
+// cerca's results table carries class "lt-table", so the global table.lt-table
+// rules above already style it — no .cerca-results-scoped duplicate needed.
+
+// ----- RadialWheel -----
+.radial-wheel {
+  margin: 1.5rem auto;
+}
+.rw-stage {
+  position: relative;
+  width: 100%;
+  max-width: 620px;
+  margin: 0 auto;
+}
+.rw-stage::before {
+  content: "";
+  display: block;
+  padding-bottom: 100%;
+}
+.rw-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px dashed var(--lightgray);
+  background: radial-gradient(circle at center, var(--highlight) 0%, transparent 62%);
+}
+.rw-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 30%;
+  height: 30%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-radius: 50%;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  box-shadow: 0 4px 18px rgba(120, 90, 60, 0.12);
+}
+.rw-center-title {
+  font-family: var(--headerFont);
+  font-size: clamp(0.95rem, 2.4vw, 1.35rem);
+  color: var(--dark);
+  line-height: 1.05;
+}
+.rw-center-sub {
+  font-size: 0.72rem;
+  color: var(--secondary);
+  margin-top: 0.15rem;
+  font-weight: 600;
+}
+.rw-spoke {
+  position: absolute;
+  // set per wheel by radialWheel.inline.ts from the spoke count (see tileSize); the 27%
+  // here is only the fallback for a wheel rendered before the script runs.
+  width: var(--rw-tile, 27%);
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  text-decoration: none !important;
+  color: var(--dark);
+  transition: transform 0.18s ease;
+  /* base shingle order, set per-tile by radialWheel.inline.ts via --rw-z.
+     Kept as a variable (not an inline z-index) so the :hover rule below wins. */
+  z-index: var(--rw-z, 0);
+}
+.rw-tile {
+  display: block;
+  border-radius: 50%;
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  background: var(--light);
+  border: 2px solid var(--lightgray);
+  box-shadow: 0 3px 12px rgba(120, 90, 60, 0.1);
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    transform 0.18s ease;
+}
+.rw-tile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.rw-label {
+  display: inline-block;
+  padding: 0.16rem 0.5rem;
+  font-size: 0.92rem;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  color: #6e3b2a;
+  background: rgba(253, 248, 240, 0.95);
+  border: 1px solid rgba(110, 59, 42, 0.18);
+  border-radius: 8px;
+  box-shadow: 0 1px 5px rgba(120, 90, 60, 0.18);
+}
+.rw-sub {
+  display: block;
+  margin-top: 0.1rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #8a5a3c;
+}
+:root[saved-theme="dark"] .rw-label {
+  color: #f3c9a7;
+  background: rgba(40, 30, 24, 0.95);
+  border-color: rgba(243, 201, 167, 0.25);
+}
+:root[saved-theme="dark"] .rw-sub {
+  color: #d8a274;
+}
+.rw-label-anchor {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 30;
+  text-align: center;
+  text-decoration: none !important;
+  max-width: 30%;
+  pointer-events: auto;
+}
+.rw-label-anchor .rw-label {
+  white-space: normal;
+}
+// Labels now live in the band OUTSIDE the emblem ring, whose circumference grows with the
+// radius — so it is roomier than the old inner band and a crowded label can be a touch
+// wider and larger than before while still not colliding with its neighbours.
+.rw-stage[data-crowded] .rw-label-anchor {
+  max-width: 18%;
+}
+.rw-stage[data-crowded] .rw-label {
+  font-size: 0.72rem;
+  padding: 0.09rem 0.3rem;
+  line-height: 1.15;
+}
+.rw-tilespoke:hover,
+.rw-tilespoke:focus-visible {
+  z-index: 25; /* above the per-tile shingle (0..n-1), below labels (30) */
+  outline: none;
+}
+.rw-tilespoke:hover .rw-tile,
+.rw-tilespoke:focus-visible .rw-tile {
+  border-color: var(--secondary);
+  box-shadow: 0 8px 22px rgba(120, 90, 60, 0.22);
+  transform: scale(1.08);
+}
+.rw-tilespoke:focus-visible .rw-tile {
+  outline: 3px solid var(--secondary);
+  outline-offset: 2px;
+}
+.rw-label-anchor:hover .rw-label,
+.rw-label-anchor:focus-visible .rw-label {
+  border-color: var(--secondary);
+  box-shadow: 0 3px 10px rgba(120, 90, 60, 0.26);
+}
+.radial-wheel.rw-grid .rw-stage {
+  display: none;
+}
+.rw-fallback {
+  display: none;
+}
+.radial-wheel.rw-grid .rw-fallback {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(118px, 1fr));
+  gap: 1rem;
+}
+.rw-fallback .rw-spoke {
+  position: static;
+  transform: none;
+  width: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.rw-fallback .rw-tile {
+  width: 88px;
+  height: 88px;
+}
+.rw-fallback .rw-label {
+  margin-top: 0.35rem;
+}
+.rw-fallback .rw-spoke:hover .rw-tile {
+  transform: scale(1.05);
+}
+
+// ----- Lazy local-graph button (gborghi/graph fork: "Mostra grafo") -----
+.graph .graph-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+.graph .graph-load-btn {
+  cursor: pointer;
+  background: var(--lightgray);
+  color: var(--dark);
+  border: 1px solid var(--gray);
+  border-radius: 6px;
+  padding: 0.45rem 0.9rem;
+  font-family: inherit;
+  font-size: 0.85rem;
+  transition: background 0.15s;
+}
+.graph .graph-load-btn:hover {
+  background: var(--secondary);
+  color: var(--light);
+}
+.graph .graph-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--gray);
+  font-size: 0.85rem;
+  font-family: var(--bodyFont);
+}
+
+// ---- tag-list: horizontal wrapped chips ----
+// v5's base.scss styles the individual a.tag-link chip but drops the v4
+// `ul.tags` flex layout, so the <li>s default to block → tags stack vertically.
+// Restore the inline wrapped-chip row.
+ul.tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  padding-left: 0;
+  margin: 0.75rem 0 1.25rem;
+
+  li {
+    display: inline-block;
+    margin: 0;
+  }
+
+  a.tag-link {
+    display: inline-block;
+    white-space: nowrap;
+    overflow-wrap: anywhere;
+  }
+}
+
+// ---- note-properties (Obsidian-style Properties table): tag cell ----
+// The value column lives in a `table-layout:fixed` table (key 35% / value 65%)
+// whose cell sets `word-break:break-word`; the v5 tag renderer uses
+// `display:inline-flex` with NO wrap, so when the chips don't fit the fixed
+// cell the chip TEXT breaks character-by-character and renders vertically.
+// Force the container to wrap chip-by-chip and keep each chip on one line.
+.note-properties .note-properties-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+
+  .tag-link {
+    white-space: nowrap;
+    overflow-wrap: normal;
+    word-break: keep-all;
+  }
+}
+
+// ---- qlang bilingual switch (OlimpiadiMatematica pattern) ----
+.qlang-switch {
+  display: flex;
+  gap: 0.4rem;
+  margin: 0 0 0.8rem;
+}
+.qlang-btn {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.15rem 0.35rem;
+  cursor: pointer;
+  border: 1px solid var(--lightgray);
+  border-radius: 6px;
+  background: var(--light);
+  filter: grayscale(0.7);
+  opacity: 0.6;
+  transition:
+    opacity 0.15s,
+    filter 0.15s,
+    border-color 0.15s;
+}
+.qlang-btn:hover {
+  opacity: 0.9;
+}
+.qlang-btn.active {
+  filter: none;
+  opacity: 1;
+  border-color: var(--secondary);
+}
+.qlang-flag {
+  display: block;
+  width: 1.5rem;
+  height: auto;
+  border-radius: 2px;
+}
+.qlang-split {
+  display: none;
+}
+
+/* ---- copyright guard (copyrightGuard.inline.ts) ---- */
+.cr-guard {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+  border: 1px solid var(--secondary);
+  background: var(--highlight);
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  margin: 1.2rem 0;
+}
+.cr-guard-badge {
+  flex: 0 0 auto;
+  font-size: 1.7rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--secondary);
+}
+.cr-guard-body p {
+  margin: 0.35rem 0;
+  font-size: 0.95rem;
+}
+.cr-guard-en strong,
+.cr-guard-it strong {
+  color: var(--secondary);
+}
+.cr-guard-it {
+  color: var(--gray);
+  font-style: italic;
+}
+
+/* ---- Tiered depth search (searchDepth.inline.ts) --------------------------- */
+.sd-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  border-radius: 7px;
+  padding: 0.35rem 0.7rem;
+}
+.sd-button:hover {
+  border-color: var(--secondary);
+  color: var(--secondary);
+}
+.sd-button-icon {
+  font-size: 0.95rem;
+  line-height: 1;
+}
+.sd-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  padding: 8vh 1rem 1rem;
+  background: color-mix(in srgb, var(--dark) 32%, transparent);
+  backdrop-filter: blur(2px);
+}
+.sd-modal.active {
+  display: block;
+}
+.sd-inner {
+  box-sizing: border-box;
+  max-width: 640px;
+  margin: 0 auto;
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 12px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.28);
+  padding: 1rem;
+}
+// border-box, or the input runs past the panel: `width: 100%` resolves to the panel's
+// CONTENT width and then its own .7rem side padding and 1px border are added outside that,
+// so the field ends ~7px beyond the rounded edge on the right. The page's box-sizing is
+// content-box, so this cannot be left to inherit.
+.sd-input {
+  box-sizing: border-box;
+  width: 100%;
+  font: inherit;
+  font-size: 1.05rem;
+  padding: 0.6rem 0.7rem;
+  color: var(--dark);
+  background: var(--light);
+  border: 1px solid var(--lightgray);
+  border-radius: 8px;
+}
+.sd-input:focus {
+  outline: none;
+  border-color: var(--secondary);
+}
+.sd-slider-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0.7rem 0.1rem 0.3rem;
+}
+.sd-slider {
+  flex: 0 0 9rem;
+  accent-color: var(--secondary);
+  cursor: pointer;
+}
+.sd-slider-label {
+  flex: 1;
+  font-size: 0.78rem;
+  color: var(--darkgray);
+}
+.sd-bool {
+  display: flex;
+  gap: 0.35rem;
+  margin: 0.15rem 0.1rem 0.35rem;
+}
+.sd-bool-btn {
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 0.2rem 0.65rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--darkgray);
+  cursor: pointer;
+}
+.sd-bool-btn.active {
+  border-color: var(--secondary);
+  color: var(--secondary);
+  background: color-mix(in srgb, var(--secondary) 12%, transparent);
+}
+.sd-spin {
+  display: inline-block;
+  width: 0.85em;
+  height: 0.85em;
+  border: 2px solid var(--lightgray);
+  border-top-color: var(--secondary);
+  border-radius: 50%;
+  animation: sd-spin 0.7s linear infinite;
+}
+.sd-spin[hidden] {
+  display: none;
+}
+@keyframes sd-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sd-spin {
+    animation-duration: 2s;
+  }
+}
+.sd-results {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  max-height: 55vh;
+  overflow-y: auto;
+}
+.sd-results:empty {
+  display: none;
+}
+.sd-hit {
+  display: block;
+  text-decoration: none;
+  color: var(--dark);
+  padding: 0.5rem 0.6rem;
+  border-radius: 7px;
+  border: 1px solid transparent;
+}
+.sd-hit:hover {
+  background: color-mix(in srgb, var(--secondary) 12%, transparent);
+  border-color: var(--lightgray);
+}
+.sd-hit-title {
+  font-weight: 600;
+}
+.sd-hit-author {
+  color: var(--darkgray);
+  font-size: 0.85em;
+  margin-left: 0.4em;
+}
+.sd-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.6rem;
+  border-top: 1px solid var(--lightgray);
+  font-size: 0.9em;
+  color: var(--darkgray);
+}
+.sd-pagination button {
+  padding: 0.3rem 0.6rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 7px;
+  background: var(--light);
+  color: var(--dark);
+  cursor: pointer;
+}
+.sd-pagination button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.sd-pagination .sd-pag-prev {
+  margin-right: 0.4rem;
+}
+
+/* ---- Reading-page SPA (atomRouter.inline.ts) ------------------------------- */
+.atom-reader {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin: 0 0 2rem;
+}
+.ar-bar {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.5rem 0.2rem;
+  margin-bottom: 0.4rem;
+  background: color-mix(in srgb, var(--light) 90%, transparent);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--lightgray);
+}
+.ar-bar .ar-spacer {
+  flex: 1;
+}
+.ar-crumb {
+  font-size: 0.82rem;
+  color: var(--darkgray);
+}
+.ar-crumb b {
+  color: var(--secondary);
+}
+.ar-crumb .ar-count {
+  color: var(--gray);
+  font-variant-numeric: tabular-nums;
+  margin-left: 0.5rem;
+  font-size: 0.78rem;
+}
+.ar-lang {
+  display: inline-flex;
+  border: 1px solid var(--lightgray);
+  border-radius: 999px;
+  overflow: hidden;
+}
+.ar-lang button {
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.78rem;
+  border: 0;
+  background: transparent;
+  color: var(--darkgray);
+  padding: 0.25rem 0.7rem;
+  cursor: pointer;
+}
+.ar-lang button.active {
+  background: var(--secondary);
+  color: var(--light);
+}
+.ar-pager {
+  display: inline-flex;
+  gap: 0.3rem;
+}
+.ar-pager button,
+.ar-tocbtn {
+  font: inherit;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 7px;
+  cursor: pointer;
+  line-height: 1;
+  font-size: 1rem;
+}
+.ar-pager button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.ar-pager button:hover:not(:disabled),
+.ar-tocbtn:hover {
+  border-color: var(--secondary);
+  color: var(--secondary);
+}
+.ar-tocbtn {
+  display: none;
+}
+// ---- global left-sidebar toggle (sidebarToggle.inline.ts) ----
+// Fixed ☰/✕ that collapses/expands the left sidebar site-wide. Desktop/tablet only:
+// below the mobile breakpoint the sidebar is a top bar and the Explorer nav is toggled
+// by the existing core hamburger instead (see the <800px block near the file end).
+.site-nav-toggle {
+  position: fixed;
+  top: 0.7rem;
+  left: 0.7rem;
+  z-index: 40;
+  width: 1.9rem;
+  height: 1.9rem;
+  border-radius: 7px;
+  cursor: pointer;
+  border: 1px solid var(--lightgray);
+  background: var(--light);
+  color: var(--dark);
+  font-size: 1rem;
+  line-height: 1;
+  transition: left 0.18s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.site-nav-toggle:hover {
+  border-color: var(--secondary);
+  color: var(--secondary);
+}
+// The ✕ stays at the screen's top-LEFT corner whether open or closed — i.e. above-left
+// of the sidebar, never over the center page <h1>. The sidebar's own masthead
+// (H2.page-title) also lives at that top-left corner, so while the sidebar is open drop
+// the masthead below the button so the ✕ never covers the site title.
+@media (min-width: 800px) {
+  body.nav-open #quartz-body > .sidebar.left > .page-title {
+    padding-top: 2.9rem;
+  }
+}
+@media (max-width: 799.98px) {
+  .site-nav-toggle {
+    display: none;
+  }
+}
+.ar-shell {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 1.4rem;
+  // Poem collections (atomRouter tags the shell with .no-toc when
+  // data-collection="poems"): hide the reader TOC sidebar. The atoms are
+  // standalone poems — browsing by prev/next is enough; a flat chapter list
+  // adds noise.
+  &.no-toc {
+    grid-template-columns: 1fr;
+    .ar-toc {
+      display: none;
+    }
+  }
+}
+.ar-toc {
+  align-self: start;
+  position: sticky;
+  top: 3.2rem;
+  max-height: calc(100vh - 4rem);
+  overflow: auto;
+  padding-right: 0.6rem;
+  border-right: 1px solid var(--lightgray);
+  font-size: 0.84rem;
+}
+.ar-toc-list,
+.ar-toc-list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.ar-toc-chap {
+  margin: 0.5rem 0;
+}
+.ar-toc-chaplabel {
+  display: block;
+  font-weight: 600;
+  color: var(--secondary);
+  padding: 0.2rem 0.3rem;
+}
+.ar-toc-chap > ul {
+  border-left: 1px solid var(--lightgray);
+  margin-left: 0.3rem;
+}
+.ar-toc-link {
+  display: block;
+  text-decoration: none;
+  color: var(--darkgray);
+  padding: 0.22rem 0.5rem;
+  border-left: 2px solid transparent;
+  margin-left: -1px;
+  border-radius: 0 5px 5px 0;
+}
+.ar-toc-top .ar-toc-link {
+  font-weight: 600;
+  color: var(--dark);
+}
+.ar-toc-link:hover {
+  background: var(--lightgray);
+  color: var(--dark);
+}
+.ar-toc-link.active {
+  color: var(--secondary);
+  border-left-color: var(--secondary);
+  background: color-mix(in srgb, var(--secondary) 8%, transparent);
+  font-weight: 600;
+}
+.ar-pane {
+  min-width: 0;
+}
+.ar-pane > :first-child {
+  margin-top: 0;
+}
+.ar-notr {
+  color: var(--gray);
+  font-style: italic;
+  text-align: center;
+  margin: 2rem 0;
+}
+// per-leaf tag chips (data-tags on the atom-split marker), rebuilt on every atom nav
+.ar-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin: 0 0 0.8rem;
+}
+.ar-tags:empty {
+  display: none;
+  margin: 0;
+}
+.ar-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.18rem 0.6rem;
+  border: 1px solid var(--lightgray);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--secondary) 8%, var(--light));
+  color: var(--darkgray);
+  font-size: 0.74rem;
+  line-height: 1.3;
+  text-decoration: none;
+}
+// clickable chips (axis has a matching /cerca facet) deep-link to faceted search
+a.ar-tag {
+  cursor: pointer;
+}
+a.ar-tag:hover,
+a.ar-tag:focus-visible {
+  background: color-mix(in srgb, var(--secondary) 18%, var(--light));
+  border-color: var(--secondary);
+  color: var(--secondary);
+}
+@media (max-width: 800px) {
+  .ar-tocbtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .ar-shell {
+    grid-template-columns: 1fr;
+  }
+  .ar-toc {
+    position: fixed;
+    inset: 3.5rem auto 0 0;
+    width: 78%;
+    max-width: 300px;
+    z-index: 8;
+    background: var(--light);
+    border-right: 1px solid var(--lightgray);
+    padding: 1rem;
+    transform: translateX(-102%);
+    transition: transform 0.22s ease;
+    box-shadow: 0 0 24px rgba(0, 0, 0, 0.15);
+  }
+  .ar-shell.toc-open .ar-toc {
+    transform: none;
+  }
+}
+
+// ---- .center grid pin (always-on) ----
+// base.scss only pins `.center > article` to grid-area:grid-center, not .center
+// itself. When the left sidebar column collapses to 0-width (reading-page hidden,
+// or left-collapsed), unpinned .center auto-places into that freed column and
+// shrinks, leaving dead space. Pin it unconditionally so this can't regress in any
+// state; the two conditional pins below (inside body.reading-page and
+// body.left-collapsed) become redundant but are left in place, harmless.
+//
+// min-width:0 (needed so long content can't force horizontal overflow) removes
+// the min-width:100% floor base.scss relies on to keep the center box filling
+// its track. Without that floor the box shrinks to content width and base's
+// leftover `margin-inline:auto` CENTERS it, marooning narrow content (e.g. the
+// reading-page reader shell) mid-track with a dead left gutter. Neutralise the
+// auto-margin and force the box to fill its track so it stays flush-left.
+// NOTE: justify-self:stretch does NOT fill here (the box keeps shrink-to-fit
+// sizing, verified live) — an explicit width:100% is what actually stretches it
+// to the grid-area. min-width:0 keeps the overflow-safety; width:100% + margin:0
+// give flush-left fill; max-width:100% (from base) still caps it to the track.
+#quartz-body > .center {
+  grid-area: grid-center;
+  min-width: 0;
+  width: 100%;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+// ---- reading page: collapse the global Explorer/search left sidebar ----
+// The reader already carries its own work-nav (ar-toc), so on a reading page the
+// site's left sidebar is redundant. Collapse its grid column and hide it by
+// default; the reader's ☰ button re-opens it as a slide-in drawer.
+body.reading-page {
+  // #quartz-body sits under .page, not directly under body — use a descendant
+  // combinator, not a child one.
+  @media all and (min-width: 1200px) {
+    & #quartz-body {
+      grid-template-columns: 0 auto 320px;
+    }
+  }
+  @media all and (min-width: 800px) and (max-width: 1199.98px) {
+    & #quartz-body {
+      grid-template-columns: 0 auto;
+    }
+  }
+  @media (min-width: 800px) {
+    & #quartz-body > .sidebar.left {
+      display: none;
+    }
+    // display:none frees the grid-sidebar-left cell; the auto-placed .center would
+    // otherwise greedily flow into that (now 0-width) column and collapse. Pin it
+    // to the center track explicitly.
+    & #quartz-body > .center {
+      grid-area: grid-center;
+      min-width: 0;
+    }
+  }
+  // Open on desktop/tablet: SQUEEZE the page right (no overlay, no scrim) so the
+  // reader's own chapter TOC (ar-toc) stays fully visible beside the restored sidebar.
+  // The left grid column gets its width back and the sidebar returns to normal flow.
+  @media all and (min-width: 1200px) {
+    &.left-open #quartz-body {
+      grid-template-columns: 320px auto 320px;
+    }
+  }
+  @media all and (min-width: 800px) and (max-width: 1199.98px) {
+    &.left-open #quartz-body {
+      grid-template-columns: 320px auto;
+    }
+  }
+  @media (min-width: 800px) {
+    // Restore the sidebar into its (now 320px) grid column. Keep base's sticky,
+    // viewport-height, internally-scrolling column — do NOT use height:auto /
+    // overflow:visible / position:static here: with those, expanding an Explorer
+    // aggregator grows the sidebar unbounded, which (since grid-sidebar-left spans
+    // all rows) inflates the grid rows and shoves the reading content down the page.
+    &.left-open #quartz-body > .sidebar.left {
+      display: flex;
+      position: sticky;
+      top: 0;
+      inset: auto;
+      align-self: start;
+      width: auto;
+      max-width: none;
+      height: 100vh;
+      overflow-y: auto;
+      background: transparent;
+      box-shadow: none;
+      z-index: auto;
+      padding: 0;
+    }
+  }
+  // Open on mobile: overlay drawer + dimming scrim (no horizontal room to squeeze).
+  @media (max-width: 799.98px) {
+    &.left-open #quartz-body > .sidebar.left {
+      display: flex;
+      position: fixed;
+      inset: 0 auto 0 0;
+      width: 320px;
+      max-width: 85vw;
+      height: 100vh;
+      overflow: auto;
+      background: var(--light);
+      z-index: 30;
+      padding: 5rem 1.5rem 2rem;
+      box-shadow: 0 0 28px rgba(0, 0, 0, 0.22);
+    }
+    &.left-open::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.28);
+      z-index: 29;
+    }
+  }
+}
+
+// ---- normal (non-reading) page: collapse the whole left sidebar to widen the text ----
+// Shown by default; the fixed ☰/✕ (sidebarToggle.inline.ts) adds body.left-collapsed.
+@media (min-width: 800px) {
+  body.left-collapsed:not(.reading-page) #quartz-body {
+    grid-template-columns: 0 auto 320px;
+  }
+  body.left-collapsed:not(.reading-page) #quartz-body > .sidebar.left {
+    display: none;
+  }
+  body.left-collapsed:not(.reading-page) #quartz-body > .center {
+    grid-area: grid-center;
+    min-width: 0;
+  }
+}
+
+// ---- mobile (<800): the sidebar is a top bar; only the Explorer nav collapses ----
+// Quartz's core Explorer drawer exists (position:absolute, opaque, full-height,
+// z-index:100) but its slide-in JS is inert in this build, so it sits off-screen by
+// default (translate(-100vw) + visibility:hidden). sidebarToggle.inline.ts toggles
+// body.explorer-open; reveal the core drawer — overriding BOTH the transform and the
+// visibility it animates — and constrain it to a left panel so the scrim shows on the
+// right for tap-to-close (Escape also closes).
+@media (max-width: 799.98px) {
+  body.explorer-open .explorer-content {
+    transform: none !important;
+    visibility: visible !important;
+    width: 82% !important;
+    max-width: 320px !important;
+  }
+  body.explorer-open::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.28);
+    z-index: 29;
+  }
+
+  // That top bar is a nowrap flex row of title + theme/search buttons + Explorer
+  // toggle. The buttons and toggle are fixed-size, so on a 320px screen the row's
+  // min-content (307px) exceeds the 288px content box and the whole PAGE scrolls
+  // sideways — the grid track widens to fit it, dragging every section out with it.
+  // The title is the only elastic part, so let it shrink and ellipsize.
+  // The title is the only elastic part. It used to be nowrap+ellipsis, but the global
+  // `a { text-wrap: pretty }` reset the link's wrap mode, so on a 390px phone the title
+  // broke onto four lines at full display size and the sticky bar (227px) covered a
+  // third of the screen. Now: a smaller size, at most two lines, clipped with an
+  // ellipsis, and the empty mobile spacer no longer competes with it for width.
+  // overflow-x: clip — the off-screen Explorer drawer inside this bar widened the
+  // mobile layout viewport to 406px on some pages (tag pages, /intelligenza-
+  // artificiale), so the whole page scrolled sideways. The drawer itself still opens.
+  .page > #quartz-body .sidebar.left {
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+  .page > #quartz-body .sidebar.left > .mobile-only {
+    flex: 0 0 auto;
+  }
+  .page > #quartz-body .sidebar.left > .mobile-only .spacer {
+    flex: 0 0 0;
+    width: 0;
+  }
+  .page > #quartz-body .sidebar.left > .page-title {
+    flex: 1 1 auto;
+    min-width: 0;
+    margin: 0;
+    padding-bottom: 0.35rem;
+    font-size: 1.15rem;
+    line-height: 1.15;
+    white-space: normal;
+  }
+  .page > #quartz-body .sidebar.left > .page-title a {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+    white-space: normal;
+    text-wrap: wrap;
+  }
+}
+
+// =====================================================================
+// House style — the "Oxford scholarly press" redesign (Redesign.dc.html,
+// option 1a: type, colour, rules, widgets).
+//
+// Families and palette are declared in quartz.config.yaml; this layer
+// applies them to the site's own components, which Quartz core knows
+// nothing about. Three rules of the design, in the order they bite:
+// headings are Caslon Display (never the UI sans), outlines are inset
+// hairlines (never rounded borders), figures are tabular mono.
+//
+// The mockup is lettered in Italian because it was drawn in Italian.
+// The interface language of this site is ENGLISH (locale: en-US) — only
+// the legacy slugs (/opere, /cerca, /naviga, /brani) are Italian words.
+// =====================================================================
+
+:root {
+  --paper-2: #f3ebde; // ruled panels, chips, table heads
+  --rule-mid: #c2b39c; // section rule — a step stronger than --lightgray
+  --gold: #a98a4f; // ornament only
+  --ui-font: var(--headerFont); // Cabin; see the typography note in the config
+  --measure: 66ch;
+}
+
+:root[saved-theme="dark"] {
+  --paper-2: #241f1b;
+  --rule-mid: #4a4339;
+  --gold: #b99a5f;
+}
+
+// ---- headings: Caslon Display at its single weight ----
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.page-title,
+article h1 {
+  font-family: var(--titleFont), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+// ---- reading measure ----
+article p,
+article li,
+.ar-pane p {
+  max-width: var(--measure);
+  text-wrap: pretty;
+}
+
+// tables, figures and the wide client-rendered widgets keep the full column
+article table,
+.lt-table,
+.cw-table,
+.radial-wheel,
+.cerca-facets {
+  max-width: none;
+}
+
+// ---- wikilinks inside running prose: quiet, dotted, ink-coloured ----
+// The container is `.ar-pane`, NOT `.atom-split`: the split markers are only in the
+// emitted markdown — atomRouter.inline.ts consumes them at hydration and rebuilds the
+// text as one `article.ar-pane` per atom. Styling `.atom-split` therefore matches
+// nothing in the browser, which is why these links stayed bold and highlighted.
+// `.ar-pane` needs no `.reading-page` qualifier: it exists only on reading pages.
+.ar-pane p a.internal,
+.ar-pane li a.internal {
+  color: var(--dark);
+  font-weight: inherit; // base sets 600 — too loud for prose read at length
+  background-color: transparent; // and a terracotta highlight box behind every link
+  text-decoration: none;
+  border-bottom: 1px dotted var(--secondary);
+
+  &:hover {
+    color: var(--secondary);
+    background-color: transparent;
+    border-bottom-style: solid;
+  }
+}
+
+// ---- drop cap: first paragraph of a prose reading unit only ----
+// `> p:first-of-type` keeps it off the play atoms, whose body is a table.
+body.reading-page .ar-pane > p:first-of-type::first-letter {
+  float: left;
+  font-family: var(--titleFont), Georgia, serif;
+  font-size: 3.9em;
+  line-height: 0.78;
+  margin: 0.06em 0.6rem 0 0;
+  color: var(--secondary);
+}
+
+// ---- buttons: letterpress blocks, not pills ----
+.btn,
+.sd-button,
+.graph .graph-load-btn {
+  border-radius: 0;
+  border: 0;
+  box-shadow: inset 0 0 0 1px var(--rule-mid);
+  font-family: var(--ui-font), system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 0.75rem;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.btn {
+  padding: 0.7rem 1.25rem;
+}
+
+.btn.btn-primary {
+  background: var(--secondary);
+  color: var(--light);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--light) 35%, transparent);
+}
+
+.btn:hover,
+.sd-button:hover {
+  box-shadow: inset 0 0 0 1px var(--secondary);
+  color: var(--secondary);
+}
+
+.btn.btn-primary:hover {
+  background: color-mix(in srgb, var(--secondary) 88%, var(--dark));
+  color: var(--light);
+}
+
+// ---- chips: tags, clusters, facets ----
+.cluster-chip,
+.cerca-chip,
+.note-properties .note-properties-tags a,
+ul.tags li > a.tag-link {
+  border-radius: 0;
+  border: 0;
+  box-shadow: inset 0 0 0 1px var(--lightgray);
+  background: var(--paper-2);
+  font-family: var(--ui-font), system-ui, sans-serif;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--darkgray);
+}
+
+.cluster-chip:hover,
+.cerca-chip:hover,
+ul.tags li > a.tag-link:hover {
+  box-shadow: inset 0 0 0 1px var(--secondary);
+  color: var(--secondary);
+}
+
+.cerca-chip.active {
+  background: var(--dark);
+  color: var(--light);
+  box-shadow: inset 0 0 0 1px var(--dark);
+}
+
+.cerca-chip.active .cerca-n {
+  color: color-mix(in srgb, var(--light) 70%, transparent);
+}
+
+// ---- tables: ink rules over and under the head, hairlines between rows ----
+.lt-table,
+.cw-table,
+article table {
+  border-collapse: collapse;
+}
+
+.lt-table thead th,
+.cw-table thead th,
+article table thead th {
+  background: var(--paper-2);
+  border-top: 1px solid var(--dark);
+  border-bottom: 1px solid var(--dark);
+  font-family: var(--ui-font), system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gray);
+  padding: 0.7rem 0.75rem;
+}
+
+.lt-table thead th.sorted,
+.cw-table thead th.sorted,
+.lt-table thead th[aria-sort],
+.cw-table thead th[aria-sort] {
+  color: var(--secondary);
+}
+
+.lt-table tbody td,
+.cw-table tbody td,
+article table tbody td {
+  border-bottom: 1px solid var(--lightgray);
+  padding: 0.55rem 0.75rem;
+}
+
+.lt-table tbody tr:hover td,
+.cw-table tbody tr:hover td {
+  background: color-mix(in srgb, var(--paper-2) 60%, transparent);
+}
+
+// work titles read as text, not as UI
+.lt-table tbody td:first-child a,
+.cw-table tbody td:first-child a {
+  font-family: var(--bodyFont), Georgia, serif;
+  font-size: 1.02rem;
+}
+
+// counts, years, indices: mono and tabular so the columns line up
+.lt-meta,
+.cw-meta,
+.lt-num,
+.cw-num,
+.rw-sub,
+.author-card-count,
+.cerca-count,
+.ar-crumb .ar-count {
+  font-family: var(--codeFont), ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+// ---- pagers: letterpress squares, current page in terracotta ----
+.lt-pager button,
+.cw-pager button,
+.paged-btn {
+  border-radius: 0;
+  border: 0;
+  box-shadow: inset 0 0 0 1px var(--lightgray);
+  font-family: var(--ui-font), system-ui, sans-serif;
+  font-weight: 600;
+}
+
+.paged-btn.current {
+  background: var(--secondary);
+  color: var(--light);
+  box-shadow: inset 0 0 0 1px var(--secondary);
+}
+
+.lt-pager button:hover:not(:disabled),
+.cw-pager button:hover:not(:disabled),
+.paged-btn:hover:not(:disabled) {
+  box-shadow: inset 0 0 0 1px var(--secondary);
+  color: var(--secondary);
+}
+
+// ---- the small-caps rubric over a hairline ----
+.excerpt-children-label,
+.cerca-sel-label,
+.related-works h2,
+.paged-perpage-label {
+  font-family: var(--ui-font), system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 0.66rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gray);
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--dark);
+}
+
+// ---- related works / chapter cards: ruled rows, not boxes ----
+.related-works li {
+  border-bottom: 1px solid var(--lightgray);
+  border-radius: 0;
+  background: none;
+  padding: 0.55rem 0;
+}
+
+.related-works .rw-author,
+.related-works .rw-plot {
+  font-family: var(--codeFont), ui-monospace, monospace;
+  font-size: 0.72rem;
+  color: var(--gray);
+}
+
+// ---- emblem plates: concentric rings, terracotta on hover ----
+.rw-tile {
+  box-shadow:
+    0 0 0 1px var(--rule-mid),
+    0 0 0 5px var(--light),
+    0 0 0 6px var(--lightgray);
+}
+
+.rw-tilespoke:hover .rw-tile,
+.rw-tilespoke:focus-visible .rw-tile {
+  box-shadow:
+    0 0 0 2px var(--secondary),
+    0 0 0 6px var(--light),
+    0 0 0 7px var(--secondary);
+}
+
+.rw-label,
+.author-card-name {
+  font-family: var(--ui-font), system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.rw-center-title {
+  font-family: var(--titleFont), Georgia, serif;
+  font-weight: 400;
+}
+
+// ---- author cards: ruled plates, no drop shadows ----
+.author-card {
+  border-radius: 0;
+  border: 0;
+  box-shadow: inset 0 0 0 1px var(--lightgray);
+  background: var(--light);
+}
+
+.author-card:hover {
+  box-shadow: inset 0 0 0 1px var(--secondary);
+  transform: none;
+}
+
+// ---- the EN/IT switches: one segmented letterpress control, two places ----
+.qlang-switch,
+.ar-lang {
+  border-radius: 0;
+  border: 0;
+  box-shadow: inset 0 0 0 1px var(--rule-mid);
+  overflow: hidden;
+}
+
+.qlang-btn,
+.ar-lang button {
+  border-radius: 0;
+  font-family: var(--ui-font), system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 0.64rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gray);
+}
+
+.qlang-btn.active,
+.ar-lang button.active {
+  background: var(--dark);
+  color: var(--light);
+}
+
+// ---- reader bar: a ruled strip, not a floating card ----
+.ar-bar {
+  background: var(--paper-2);
+  border-bottom: 1px solid var(--rule-mid);
+  backdrop-filter: none;
+  padding: 0.55rem 0.7rem;
+}
+
+.ar-crumb b {
+  font-family: var(--bodyFont), Georgia, serif;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.ar-pager button,
+.ar-tocbtn {
+  border-radius: 0;
+  border: 0;
+  box-shadow: inset 0 0 0 1px var(--rule-mid);
+}
+
+// ---- the facing translation: quoted, not boxed in a card ----
+.cr-guard-it {
+  background: var(--paper-2);
+  box-shadow: inset 0 0 0 1px var(--lightgray);
+  font-style: italic;
+}
+
+// ---- ornament: a §-centred rule between major blocks ----
+hr {
+  border: 0;
+  height: 1px;
+  background: var(--lightgray);
+  overflow: visible;
+  text-align: center;
+}
+
+hr::after {
+  content: "§";
+  position: relative;
+  top: -0.72em;
+  padding: 0 0.6em;
+  background: var(--light);
+  font-family: var(--ui-font), system-ui, sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.24em;
+  color: var(--gold);
+}
+
+// ---- masthead: wordmark in Caslon Display over the engraved double rule ----
+// The layout skeleton is left alone on purpose: the wordmark lives in the left
+// sidebar, and moving it into a top masthead would re-plumb the grid that
+// sidebarToggle.inline.ts and the reading-page column rules depend on. The
+// design's voice comes from the type and the rule, not from the move.
+.page-title {
+  position: relative;
+  font-family: var(--titleFont), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  padding-bottom: 0.55rem;
+  border-bottom: 2px solid var(--dark);
+}
+
+.page-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px; // 2px gap under the 2px rule, then its 1px companion
+  height: 1px;
+  background: var(--dark);
+}
+
+// ---- colophon ----
+footer {
+  font-family: var(--codeFont), ui-monospace, monospace;
+  font-size: 0.68rem;
+  line-height: 1.6;
+  color: var(--gray);
+}
+
+footer a {
+  color: var(--gray);
+}
+
+footer a:hover {
+  color: var(--secondary);
+}
+
+// The plugin lays the links out as a single non-wrapping row; the AI disclosure is
+// a sentence, not a menu entry, so let the row wrap and give that one its own line.
+footer ul {
+  flex-wrap: wrap;
+  row-gap: 0.35rem;
+}
+
+// The plugin dims the whole colophon with footer{opacity:.7}, and an opacity on the
+// parent is a ceiling no child can climb back out of — so carry the dimming on the
+// items instead, and leave the disclosure at full strength.
+footer {
+  opacity: 1;
+}
+
+footer > p,
+footer li {
+  opacity: 0.7;
+}
+
+// Measured on a 390px viewport, the disclosure rendered at 10.9px, grey, at .7: present
+// but unreadable on a phone. It states that the translations are machine-made, so it
+// leads the list, on its own line, at a size a reader can actually take in.
+footer li:has(> a[href="/intelligenza-artificiale"]) {
+  flex-basis: 100%;
+  order: -1;
+  opacity: 1;
+  font-size: 0.82rem;
+}
+
+footer li:has(> a[href="/intelligenza-artificiale"]) > a {
+  color: var(--darkgray);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+// ---- tag / folder listings: no per-item tag column ----
+// Each listed page carries up to forty tags; in the narrow listing column they stacked
+// into a tall chip tower, so a tag page announcing "3 items" showed only the first one
+// above the fold. The listing is for finding pages; their tags are on the page itself.
+.page-listing .section > .tags,
+.page-listing .section > .axis-tags {
+  display: none;
+}
+
+// ---- axis-grouped tag chips (axisTags.inline.ts) ----
+// A leaf carries up to forty tags. Undifferentiated they are noise; grouped by
+// their own prefix (concept/, motif/, character/, …) they become an index.
+.axis-tags {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin: 0.3rem 0 0.9rem;
+}
+
+.axis-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+
+.axis-name {
+  flex: 0 0 5.6rem;
+  text-align: right;
+  font-family: var(--ui-font), system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 0.6rem;
+  line-height: 1.7;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gray);
+}
+
+.axis-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  min-width: 0;
+}
+
+.axis-chips a {
+  font-family: var(--ui-font), system-ui, sans-serif;
+  font-weight: 500;
+  font-size: 0.78rem;
+  line-height: 1;
+  color: var(--darkgray);
+  text-decoration: none;
+  padding: 0.32rem 0.55rem;
+  background: var(--paper-2);
+  box-shadow: inset 0 0 0 1px var(--lightgray);
+}
+
+.axis-chips a:hover {
+  color: var(--secondary);
+  box-shadow: inset 0 0 0 1px var(--secondary);
+}
+
+@media all and (max-width: 600px) {
+  .axis-row {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .axis-name {
+    flex: none;
+    text-align: left;
+  }
+}
+
+// =====================================================================
+// HOME PLATE — design plate 1b
+// ---------------------------------------------------------------------
+// The system layer above restyled the existing furniture; this section is
+// the part of the redesign that changes the *layout* of the home page:
+// nameplate, hero, eight-axis grid, century timeline. The markup is emitted
+// by preprocess.mjs (search for "design plate 1b"), so the classes here and
+// the HTML there move together.
+//
+// Everything is scoped to `body[data-slug="index"]` or to the `hp-` prefix,
+// so nothing in this section can reach another page.
+// =====================================================================
+
+:root {
+  --rule-faint: #e4d9c7; // timeline hairlines — a step below --lightgray
+}
+
+:root[saved-theme="dark"] {
+  --rule-faint: #332e27;
+}
+
+// The sidebar already carries the site title, and the nameplate below repeats
+// it in the display cut. On the home page the sidebar copy is the redundant
+// one — and it links to the page we are already on.
+body[data-slug="index"] .page-title {
+  display: none;
+}
+
+// The wordmark already carries the full site title, so the Quartz
+// article-title H1 right above it says the same thing a second time.
+body[data-slug="index"] .article-title {
+  display: none;
+}
+
+// hp-mast-stats ("3,661 works · 15 authors · 15,770 excerpts")
+// repeats the five-stat hp-stats block rendered just below it.
+body[data-slug="index"] .hp-mast-stats {
+  display: none;
+}
+
+// Reading pages: the atom-reader component renders the work title from
+// data-title attributes, so the Quartz article-title H1 above it is a
+// duplicate. Only reading pages (testi/*) carry an atom-reader.
+body[data-slug^="testi/"] .article-title {
+  display: none;
+}
+
+// hero, grid and timeline are full-column: the 66ch measure is for prose
+.hp-hero,
+.hp-hero p,
+.hp-mast,
+.hp-mast p,
+.hp-axes,
+.hp-timeline,
+.hp-plate p,
+.hp-sec {
+  max-width: none;
+}
+
+// ---- rules: the two weights of the design ----
+.hp-rule-thin {
+  height: 1px;
+  background: var(--lightgray);
+}
+
+// masthead rule — 2px over 1px, the one place the double rule is used
+.hp-rule-double {
+  display: block;
+
+  span {
+    display: block;
+    background: var(--dark);
+
+    &:first-child {
+      height: 2px;
+    }
+
+    &:last-child {
+      height: 1px;
+      margin-top: 2px;
+    }
+  }
+}
+
+// ---- nameplate ----
+.hp-mast {
+  margin: 0 0 2.6rem;
+}
+
+.hp-eyebrow {
+  margin: 0 0 0.85rem;
+  font-family: var(--ui-font), system-ui, sans-serif;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gray);
+}
+
+.hp-nameplate {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 1.15rem 0 1.1rem;
+  flex-wrap: wrap;
+}
+
+// wrap, or the wordmark scrolls the page sideways on a narrow phone: its own
+// min-content is title + rule + subtitle on ONE line (312px, the title being
+// nowrap), and a flex item's default min-width:auto refuses to shrink below it.
+// Each part fits alone, so letting the subtitle drop to a second line is enough.
+.hp-wordmark {
+  display: flex;
+  align-items: baseline;
+  gap: 1.1rem;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.hp-wm-title {
+  font-family: var(--titleFont), Georgia, serif;
+  font-size: clamp(1.9rem, 4.4vw, 2.4rem);
+  line-height: 1;
+  letter-spacing: -0.01em;
+  color: var(--dark);
+  white-space: nowrap;
+}
+
+.hp-wm-bar {
+  width: 1px;
+  height: 1.6rem;
+  background: var(--rule-mid);
+}
+
+.hp-wm-sub {
+  font-family: var(--bodyFont), Georgia, serif;
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--gray);
+}
+
+.hp-mast-stats {
+  font-family: var(--codeFont), ui-monospace, monospace;
+  font-size: 0.75rem;
+  color: var(--gray);
+  font-variant-numeric: tabular-nums;
+}
+
+.hp-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.6rem;
+  padding: 0.75rem 0;
+
+  a {
+    font-family: var(--ui-font), system-ui, sans-serif;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.17em;
+    text-transform: uppercase;
+    color: var(--darkgray);
+    text-decoration: none;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+
+    &:hover {
+      color: var(--secondary);
+      border-bottom-color: var(--secondary);
+    }
+  }
+}
+
+// ---- hero ----
+.hp-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 20rem;
+  gap: 3.4rem;
+  align-items: start;
+  margin: 0 0 3.2rem;
+}
+
+.hp-kicker {
+  margin: 0 0 1rem;
+  font-family: var(--ui-font), system-ui, sans-serif;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--secondary);
+}
+
+// the one piece of type on the site allowed to be loud
+.hp-headline {
+  margin: 0 0 1.1rem;
+  font-family: var(--titleFont), Georgia, serif;
+  font-size: clamp(2.6rem, 6.4vw, 4.6rem);
+  line-height: 0.98;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  color: var(--dark);
+
+  // the second line answers the first, so it changes voice: text cut, italic
+  em {
+    font-family: var(--bodyFont), Georgia, serif;
+    font-style: italic;
+    font-size: 0.9em;
+  }
+}
+
+.hp-lead {
+  margin: 0 0 0.9rem;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: var(--darkgray);
+  max-width: 56ch;
+}
+
+.hp-lead-alt {
+  margin: 0 0 1.6rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  font-style: italic;
+  color: var(--gray);
+  max-width: 56ch;
+}
+
+.hp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0;
+}
+
+// ---- ruled stat plate ----
+.hp-plate {
+  background: var(--paper-2);
+  box-shadow: inset 0 0 0 1px var(--lightgray);
+  padding: 1.6rem 1.6rem 1.25rem;
+}
+
+.hp-plate-art {
+  display: flex;
+  justify-content: center;
+  color: var(--secondary);
+  opacity: 0.85;
+  margin-bottom: 0.9rem;
+
+  svg {
+    width: 100%;
+    max-width: 150px;
+    height: auto;
+  }
+}
+
+.hp-stats {
+  border-top: 1px solid var(--dark);
+}
+
+.hp-stat {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--lightgray);
+}
+
+.hp-stat-k {
+  font-family: var(--ui-font), system-ui, sans-serif;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--darkgray);
+}
+
+.hp-stat-v {
+  font-family: var(--codeFont), ui-monospace, monospace;
+  font-size: 1rem;
+  color: var(--dark);
+  font-variant-numeric: tabular-nums;
+}
+
+.hp-plate-note {
+  margin: 0.9rem 0 0;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  font-style: italic;
+  color: var(--gray);
+}
+
+// ---- section head: title left, pointer right, ink rule under both ----
+.hp-sec {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  border-bottom: 1px solid var(--dark);
+  padding-bottom: 0.55rem;
+  margin: 3.2rem 0 1.4rem;
+
+  h2 {
+    margin: 0;
+    font-size: 1.6rem;
+    line-height: 1.1;
+    border-bottom: 0; // the flex container owns the rule
+  }
+
+  // the double rule the system layer gives .page-title would collide here
+  &::after {
+    content: none;
+  }
+}
+
+.hp-sec-link {
+  font-family: var(--ui-font), system-ui, sans-serif;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--secondary);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.hp-sec-note {
+  font-family: var(--codeFont), ui-monospace, monospace;
+  font-size: 0.72rem;
+  color: var(--gray);
+}
+
+// ---- the eight concept axes ----
+// 1px gaps over a hairline background: the grid lines are the container
+// showing through, so there are no doubled borders between cells.
+.hp-axes {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--lightgray);
+  box-shadow: 0 0 0 1px var(--lightgray);
+  margin: 0 0 1rem;
+}
+
+.hp-axis {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+  padding: 0.9rem 1rem;
+  background: var(--light);
+  text-decoration: none;
+
+  &:hover {
+    background: var(--paper-2);
+
+    .hp-axis-name {
+      color: var(--secondary);
+    }
+  }
+}
+
+.hp-axis-em {
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: var(--paper-2);
+  box-shadow: 0 0 0 1px var(--rule-mid);
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    margin: 0;
+    border-radius: 0;
+  }
+}
+
+.hp-axis-body {
+  min-width: 0;
+}
+
+.hp-axis-head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.45rem;
+}
+
+.hp-axis-name {
+  font-family: var(--ui-font), system-ui, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--dark);
+}
+
+.hp-axis-n {
+  font-family: var(--codeFont), ui-monospace, monospace;
+  font-size: 0.72rem;
+  color: var(--secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.hp-axis-gloss {
+  display: block;
+  margin-top: 0.25rem;
+  font-family: var(--bodyFont), Georgia, serif;
+  font-style: italic;
+  font-size: 0.9rem;
+  line-height: 1.35;
+  color: var(--gray);
+}
+
+// ---- century timeline ----
+// A chart drawn in CSS: one row per author, the dot placed by percentage from
+// the year. preprocess.mjs computes the percentages (tlX) — nothing here knows
+// about dates, so the columns are pure layout.
+.hp-timeline {
+  background: var(--paper-2);
+  border-bottom: 1px solid var(--lightgray);
+  padding: 1rem 2rem 1.25rem;
+  margin: 0 0 1rem;
+}
+
+.hp-tl-axis,
+.hp-tl-foot,
+.hp-tl-row {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.hp-tl-name {
+  flex: 0 0 8.5rem;
+  text-align: right;
+  padding-right: 1rem;
+  font-family: var(--ui-font), system-ui, sans-serif;
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--dark);
+}
+
+.hp-tl-track {
+  flex: 1;
+  position: relative;
+  height: 1.65rem;
+  min-width: 0;
+}
+
+.hp-tl-n {
+  flex: 0 0 3.4rem;
+  text-align: right;
+  font-family: var(--codeFont), ui-monospace, monospace;
+  font-size: 0.72rem;
+  color: var(--gray);
+  font-variant-numeric: tabular-nums;
+}
+
+.hp-tl-axis {
+  height: 1.2rem;
+
+  .hp-tl-track {
+    height: 1.2rem;
+  }
+}
+
+.hp-tl-tick {
+  position: absolute;
+  bottom: 0;
+  transform: translateX(-50%);
+  font-family: var(--codeFont), ui-monospace, monospace;
+  font-size: 0.72rem;
+  color: var(--gray);
+  font-variant-numeric: tabular-nums;
+}
+
+.hp-tl-body {
+  border-top: 1px solid var(--dark);
+  border-bottom: 1px solid var(--dark);
+}
+
+.hp-tl-row {
+  border-bottom: 1px solid var(--rule-faint);
+  text-decoration: none;
+
+  &:last-child {
+    border-bottom: 0;
+  }
+
+  &:hover {
+    background: color-mix(in srgb, var(--secondary) 7%, transparent);
+
+    .hp-tl-name {
+      color: var(--secondary);
+    }
+  }
+}
+
+// the row's own baseline, so a dot with no neighbours still reads as a position
+.hp-tl-track::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: var(--rule-faint);
+}
+
+.hp-tl-grid {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--rule-faint);
+}
+
+.hp-tl-dot {
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--secondary);
+  box-shadow: 0 0 0 2.5px var(--paper-2);
+}
+
+.hp-tl-year {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  margin-left: 11px;
+  font-family: var(--codeFont), ui-monospace, monospace;
+  font-size: 0.72rem;
+  color: var(--darkgray);
+  font-variant-numeric: tabular-nums;
+}
+
+.hp-tl-foot {
+  padding-top: 0.45rem;
+
+  .hp-tl-name,
+  .hp-tl-n {
+    font-size: 0.6rem;
+    letter-spacing: 0.16em;
+    color: var(--gray);
+  }
+
+  .hp-tl-track {
+    height: auto;
+    font-family: var(--bodyFont), Georgia, serif;
+    font-size: 0.85rem;
+    color: var(--gray);
+
+    &::before {
+      content: none;
+    }
+  }
+}
+
+// ---- narrow viewports ----
+// The plate drops under the hero, the axis grid halves then singles, and the
+// timeline's name column shrinks before the track does — the track is the part
+// carrying the information.
+@media all and (max-width: 1000px) {
+  .hp-hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2.2rem;
+  }
+
+  .hp-axes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media all and (max-width: 600px) {
+  .hp-axes {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hp-nameplate {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  // stack the wordmark rather than let it wrap raggedly; the upright rule reads
+  // as a separator only between two things on one line, so drop it here
+  .hp-wordmark {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+  }
+
+  .hp-wm-bar {
+    display: none;
+  }
+
+  .hp-nav {
+    gap: 1rem;
+  }
+
+  .hp-timeline {
+    padding: 1rem 0.5rem 1.25rem;
+  }
+
+  .hp-tl-name {
+    flex: 0 0 5.6rem;
+    font-size: 0.58rem;
+    letter-spacing: 0.08em;
+    padding-right: 0.5rem;
+  }
+
+  .hp-tl-n {
+    flex: 0 0 2.2rem;
+  }
+
+  .hp-tl-year {
+    display: none; // the dot and the axis ticks carry it
+  }
+}
+
+// ---- callouts: the two the corpus actually uses, in the house palette ----
+// callouts.scss ships Obsidian's default hues; `abstract` is #00b0ff and `note` is
+// #448aff — two saturated blues on warm cream, the one clash left in the palette after
+// the restyle. The work pages open with an `abstract` callout, so this is the callout
+// the reader meets first. Overriding `--color` is enough: the stripe, the icon tint and
+// the title colour all derive from it.
+.callout[data-callout="abstract"],
+.callout[data-callout="summary"],
+.callout[data-callout="tldr"] {
+  --color: #4c6150; // tertiary — the sage the site uses for "secondary voice"
+}
+
+.callout[data-callout="note"] {
+  --color: #a98a4f; // gold, kept for ornament-level asides
+}
+
+// Semantic search tier (EmbeddingGemma 2) — desktop only for now.
+.sd-hit-line {
+  display: block;
+  font-size: 0.85em;
+  opacity: 0.8;
+  font-style: italic;
+  margin-top: 0.15rem;
+}
+.sd-sem-err {
+  opacity: 0.8;
+  font-size: 0.9em;
+}
+@media (max-width: 800px), (pointer: coarse) {
+  .sem-btn {
+    display: none !important;
+  }
+}
