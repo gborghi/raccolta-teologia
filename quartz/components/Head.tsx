@@ -34,7 +34,7 @@ export default (() => {
     const usesCustomOgImage = ctx.cfg.plugins.emitters.some(
       (e) => e.name === CustomOgImagesEmitterName,
     )
-    const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png?v=2`
+    const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png?v=3`
 
     return (
       <head>
@@ -68,6 +68,8 @@ export default (() => {
             <meta property="og:image" content={ogImageDefaultPath} />
             <meta property="og:image:url" content={ogImageDefaultPath} />
             <meta name="twitter:image" content={ogImageDefaultPath} />
+            <meta property="og:image:width" content="1200" />
+            <meta property="og:image:height" content="630" />
             <meta
               property="og:image:type"
               content={`image/${getFileExtension(ogImageDefaultPath) ?? "png"}`}
@@ -83,7 +85,8 @@ export default (() => {
           </>
         )}
 
-        <link rel="icon" href={iconPath} />
+        <link rel="icon" type="image/png" href={`${iconPath}?v=3`} />
+        <link rel="apple-touch-icon" sizes="180x180" href={`${joinSegments(baseDir, "static/apple-touch-icon.png")}?v=3`} />
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
 
