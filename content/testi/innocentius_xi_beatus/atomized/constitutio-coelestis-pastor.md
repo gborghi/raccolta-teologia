@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Constitutio 'Coelestis Pastor'"
 author: "Innocentius XI Beatus"
 unitType: work
 tags:
@@ -10,10 +10,10 @@ tags:
 <div class="atom-reader" data-work="testi/innocentius_xi_beatus/atomized/constitutio-coelestis-pastor" data-author="Innocentius XI Beatus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Constitutio 'Coelestis Pastor'" data-chapter="" data-kind="intro"></span>
 
 
-1687-11-20- SS Innocentius XI – Constitutio ‘ HYPERLINK "http://www.papalencyclicals.net/Innoc11/i11coel.htm" Coelestis Pastor’
+1687-11-20- SS Innocentius XI – Constitutio ‘ Coelestis Pastor’
 
 
 CONDEMNING THE ERRORS OF MIGUEL DE MOLINOS 
@@ -78,4 +78,3 @@ The Propositions:
 
 
 
-PAGE  1

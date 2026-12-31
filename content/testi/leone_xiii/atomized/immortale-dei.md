@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Immortale Dei (1 Novembris 1885)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/immortale-dei"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/immortale-dei" data-author="Leone XIII" data-workhref="works/leone_xiii/immortale-dei"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Immortale Dei (1 Novembris 1885)" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA ENCYCLICA

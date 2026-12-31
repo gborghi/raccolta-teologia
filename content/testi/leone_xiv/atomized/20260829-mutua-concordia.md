@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "LA"
 author: "Leone XIV"
 unitType: work
 parentWork: "works/leone_xiv/20260829-mutua-concordia"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiv/atomized/20260829-mutua-concordia" data-author="Leone XIV" data-workhref="works/leone_xiv/20260829-mutua-concordia"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="LA" data-chapter="" data-kind="intro"></span>
 
 
 Leone XIV, motu proprio, data non letta nell'url.

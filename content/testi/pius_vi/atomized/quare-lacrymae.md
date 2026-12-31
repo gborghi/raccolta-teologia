@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quare Lacrymae"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/quare-lacrymae" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quare Lacrymae" data-chapter="" data-kind="intro"></span>
 
 
 + Pio VI Quare lacrymae
@@ -53,4 +53,3 @@ Pertanto, nel giorno che Vi verrà notificato, insieme con Voi, Venerabili Frate
 
 
 
-PAGE  5

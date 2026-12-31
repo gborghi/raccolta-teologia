@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Appropinquante concilio, Litterae Apostolicae Motu Proprio Datae normae statuuntur Concilii Oecumenici Vaticani Secundi celebrandi, d. 6 m. Augusti a. 1962, Ioannes PP. XXIII"
 author: "Giovanni XXIII"
 unitType: work
 parentWork: "works/giovanni_xxiii/hf-j-xxiii-motu-proprio-19620806-appropinquante-concilio"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_xxiii/atomized/hf-j-xxiii-motu-proprio-19620806-appropinquante-concilio" data-author="Giovanni XXIII" data-workhref="works/giovanni_xxiii/hf-j-xxiii-motu-proprio-19620806-appropinquante-concilio"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Appropinquante concilio, Litterae Apostolicae Motu Proprio Datae normae statuuntur Concilii Oecumenici Vaticani Secundi celebrandi, d. 6 m. Augusti a. 1962, Ioannes PP. XXIII" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni XXIII, motu proprio, 1962-08-06.

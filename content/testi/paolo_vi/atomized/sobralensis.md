@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sobralensis - Iguatuvinae (Crateopolitanae), Constitutio Apostolica, Quibusdam distractis territoriis a vicariatu apostolico Aitapensi, in Nova Guinaea, praefectura apostolica conditur nomine «Vanimoënsis», d. 13 m. Septembris a. 1963, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/sobralensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/sobralensis" data-author="Paolo VI" data-workhref="works/paolo_vi/sobralensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sobralensis - Iguatuvinae (Crateopolitanae), Constitutio Apostolica, Quibusdam distractis territoriis a vicariatu apostolico Aitapensi, in Nova Guinaea, praefectura apostolica conditur nomine «Vanimoënsis», d. 13 m. Septembris a. 1963, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1963-09-28.

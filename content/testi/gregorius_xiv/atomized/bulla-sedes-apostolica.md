@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bulla 'Sedes Apostolica'"
 author: "Gregorius XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xiv/atomized/bulla-sedes-apostolica" data-author="Gregorius XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bulla 'Sedes Apostolica'" data-chapter="" data-kind="intro"></span>
 
 
 1591-06-01 SS Gregorius XIV - Bulla ‘Sedes Apostolica’
@@ -37,4 +37,3 @@ Datum Romae in Monte Quirinali anno Incartionis Domin. 1591. Prid. Kal. Junii Po
 
 
 
-PAGE  1

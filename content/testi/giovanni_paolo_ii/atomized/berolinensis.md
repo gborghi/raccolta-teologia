@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Berolinensis, die septimo et vicesimo mensis Iunii anno Domini millesimo nongentesimo nonagesimo quarto - Ioannes Paulus PP. II, Constitutio Apostolica"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/berolinensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/berolinensis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/berolinensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Berolinensis, die septimo et vicesimo mensis Iunii anno Domini millesimo nongentesimo nonagesimo quarto - Ioannes Paulus PP. II, Constitutio Apostolica" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1994-06-27.

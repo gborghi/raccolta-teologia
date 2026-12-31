@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Apostolici Ministerii"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/apostolici-ministerii" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Apostolici Ministerii" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Apostolici ministerii
@@ -29,4 +29,3 @@ Dato a Roma, presso San Pietro, sotto l’anello del Pescatore, il 5 aprile 1870
 
 
 
-PAGE  1

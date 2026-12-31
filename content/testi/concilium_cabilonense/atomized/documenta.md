@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Cabilonense — Documenta"
 author: "Concilium Cabilonense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_cabilonense/atomized/documenta" data-author="Concilium Cabilonense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Cabilonense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0647-0653- Concilium Cabilonense - Documenta
@@ -198,4 +198,3 @@ Propterea salutantis beatitudine uestre honorifice indecamus, ut usque ad alio s
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Omelia 2 Sul Santo Natale"
 author: "Leo I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_i_magnus_sanctus/atomized/omelia-2-sul-santo-natale" data-author="Leo I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Omelia 2 Sul Santo Natale" data-chapter="" data-kind="intro"></span>
 
 
 San Leone Magno
@@ -42,4 +42,3 @@ Accogliete Cristo che nasce nella nostra carne, affinché meritiate di contempla
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Constitutionnes. Decclarationes et Decreta"
 author: "Concilium Vaticanum II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_vaticanum_ii/atomized/constitutionnes-decclarationes-et-decreta" data-author="Concilium Vaticanum II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Constitutionnes. Decclarationes et Decreta" data-chapter="" data-kind="intro"></span>
 
 
 Concilium Vaticanum II, Constitutionnes. Decclarationes et Decreta. Sul sito questa opera è segnata in EN.

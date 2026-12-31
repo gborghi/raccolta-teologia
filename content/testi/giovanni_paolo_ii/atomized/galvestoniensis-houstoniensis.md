@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Galvestoniensis-Houstoniensis, die undetricesimo mensis Decembris, anno Domini bismillesimo quarto - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/galvestoniensis-houstoniensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/galvestoniensis-houstoniensis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/galvestoniensis-houstoniensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Galvestoniensis-Houstoniensis, die undetricesimo mensis Decembris, anno Domini bismillesimo quarto - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2004-12-29.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sacra Virginitas, Litterae Encyclicae de Sacra Virginitate, d. 25 m. Martii a. 1954, Pius PP. XII"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/sacra-virginitas"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/sacra-virginitas" data-author="Pio XII" data-workhref="works/pio_xii/sacra-virginitas"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sacra Virginitas, Litterae Encyclicae de Sacra Virginitate, d. 25 m. Martii a. 1954, Pius PP. XII" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 1954-03-25.

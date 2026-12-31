@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decreta ad Salomonem Episcopum"
 author: "Marcellinus Sanctus"
 unitType: work
 tags:
@@ -10,193 +10,193 @@ tags:
 <div class="atom-reader" data-work="testi/marcellinus_sanctus/atomized/decreta-ad-salomonem-episcopum" data-author="Marcellinus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decreta ad Salomonem Episcopum" data-chapter="" data-kind="intro"></span>
 
 
 0296-0304- SS Marcellinus - Decreta ad Salomonem Episcopum
 
 O93, f. 28vb; N442, f. 62rb; V630, f. 64va; I83, f. 135ra; VD38, f. 128rb; SG670, p. 269b; P9629, f. 38v
 
-INCIPIUNT HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote1sym#sdfootnote1sym" 1 DECRETA MARCELLINI PAPAE.
+INCIPIUNT 1 DECRETA MARCELLINI PAPAE.
 
-Marcellinus HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote2sym#sdfootnote2sym" 2 episcopus sanctae ecclesiae catholicae urbis Romae Salomoni coepiscopo salutem.
-Quam HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote3sym#sdfootnote3sym" 3 laudabiliter HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote4sym#sdfootnote4sym" 4 pro catholicae fidei veritate HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote5sym#sdfootnote5sym" 5 moveris HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote6sym#sdfootnote6sym" 6 et quam HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote7sym#sdfootnote7sym" 7 sollicite dominico HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote8sym#sdfootnote8sym" 8 gregi devotionem officii pastoralis impendas HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote9sym#sdfootnote9sym" 9, tradita nobis per diaconum tuum fraternitatis <I83, f. 135rb> tuae scripta demonstrant, quibus notitiae nostrae insinuare curasti, qui HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote10sym#sdfootnote10sym" 10 errorum <VD38, f. 128va> morbi HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote11sym#sdfootnote11sym" 11 in regionibus HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote12sym#sdfootnote12sym" 12 vestris HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote13sym#sdfootnote13sym" 13 modo exorti sint HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote14sym#sdfootnote14sym" 14. Nam epistolae HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote15sym#sdfootnote15sym" 15 sermo et commonitorii HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote16sym#sdfootnote16sym" 16 series HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote17sym#sdfootnote17sym" 17 et libelli tui textus eloquitur, quod HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote18sym#sdfootnote18sym" 18 quidam errore decepti HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote19sym#sdfootnote19sym" 19 dicunt ideo patrem HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote20sym#sdfootnote20sym" 20 maiorem filio esse, <V630, f. 64vb> quia illi soli HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote21sym#sdfootnote21sym" 21 sacrificium immolatur HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote22sym#sdfootnote22sym" 22, et quod filius nullam HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote23sym#sdfootnote23sym" 23 cum patre communis HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote24sym#sdfootnote24sym" 24 operam habeat, et quod illud HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote25sym#sdfootnote25sym" 25 propheticum de solo patre dictum sit: Sciant gentes, quoniam nomen tibi deus, tu solus altissimus super omnem terram, sive quod ideo minor est filius, quia ipse in cruce <SG670, p. 270 (770)a> pendens dixit: Deus, deus meus, quare me dereliquisti.
-Quibus competens et congruum reddatur responsum, quia sicut patri ita etiam HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote26sym#sdfootnote26sym" 26 filio non solum christianis HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote27sym#sdfootnote27sym" 27 temporibus, verum etiam a HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote28sym#sdfootnote28sym" 28 priscis HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote29sym#sdfootnote29sym" 29 temporibus HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote30sym#sdfootnote30sym" 30 sacerdotibus HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote31sym#sdfootnote31sym" 31 variis multisque modis probamus sacrificium fuisse oblatum Daniele HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote32sym#sdfootnote32sym" 32 propheta dicente: Non est locus, inquiunt tres pueri, ad sacrificandum nomini tuo et invenire misericordiam, sed in anima contrita HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote33sym#sdfootnote33sym" 33 et spiritu humilitatis suscipiamur HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote34sym#sdfootnote34sym" 34. Et sicut holocaustomata arietum et taurorum agnorumque pingui<VD38, f. 128vb>um, ita fiat sacrificium nostrum in <I83, f. 135va> conspectu tuo hodie, ut placeat tibi. Et ut filium fuisse agnoscas, cui hi tres pueri sacrificium se HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote35sym#sdfootnote35sym" 35 confessi HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote36sym#sdfootnote36sym" 36 sunt obtulisse, ex ipsius regis ac tyranni, qui eos in fornacem HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote37sym#sdfootnote37sym" 37 ignis mitti praeceperat, confessione HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote38sym#sdfootnote38sym" 38 addisce, qui se HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote39sym#sdfootnote39sym" 39 cum tribus quartum in ipso aestu<N442, f. 62va>antis HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote40sym#sdfootnote40sym" 40 camini HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote41sym#sdfootnote41sym" 41 incendio sociatum prodidit conspexisse. <SG670, p. 270 (770)b> Nonne, inquit, tres viros misimus in fornacem vinctos? Et dixerunt ei: Vere, rex. Et dixit: Ecce ego video quattuor HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote42sym#sdfootnote42sym" 42 viros solutos et deambulantes in medio ignis, et aspectus quarti similis HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote43sym#sdfootnote43sym" 43 est filio dei.
-Idem dei HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote44sym#sdfootnote44sym" 44 filius per prophetam loquitur dicens: Tibi offerent reges munera. Et ut haec de filio dei se dixisse HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote45sym#sdfootnote45sym" 45 doceret, dicit HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote46sym#sdfootnote46sym" 46: Reges Tharsis et insulae munera offerunt HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote47sym#sdfootnote47sym" 47, usque omnes gentes servient ei. Et ut HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote48sym#sdfootnote48sym" 48 omnia haec superius designata HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote49sym#sdfootnote49sym" 49 Christo filio dei doceamus fuisse oblata HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote50sym#sdfootnote50sym" 50, in nativitate HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote51sym#sdfootnote51sym" 51 eiusdem filii dei, quae HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote52sym#sdfootnote52sym" 52 secundum carnem facta est, probamus fuisse completa HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote53sym#sdfootnote53sym" 53 evangelio comprobante HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote54sym#sdfootnote54sym" 54: Cum natus esset HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote55sym#sdfootnote55sym" 55 Iesus in Bethleem Iudae HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote56sym#sdfootnote56sym" 56 in diebus Herodis regis, <VD38, f. 129ra> ecce magi ab Oriente HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote57sym#sdfootnote57sym" 57 venerunt Hierosolimam dicentes: Ubi est, qui natus est rex Iudaeorum? Et infra: Et in<SG670, p. 270a>trantes domum invenerunt HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote58sym#sdfootnote58sym" 58 puerum cum <I83, f. 135vb> Maria matre eius et procidentes adoraverunt eum et apertis suis HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote59sym#sdfootnote59sym" 59 thesauris obtulerunt ei munera. Sacrificium itaque, quod a HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote60sym#sdfootnote60sym" 60 christianis sacris altaribus admovetur HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote61sym#sdfootnote61sym" 61, non solo HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote62sym#sdfootnote62sym" 62 deo patri, sed etiam filio communi devotione offertur, quoniam nec patri sine filio potest offerri neque a HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote63sym#sdfootnote63sym" 63 filio sine patre HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote64sym#sdfootnote64sym" 64 sanciri HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote65sym#sdfootnote65sym" 65.
-Quod autem communem HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote66sym#sdfootnote66sym" 66  HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote67sym#sdfootnote67sym" 67 operam habeant pater et filius, hoc modo docetur: dum primi hominis plasma deus ad imaginem dei communi operationis HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote68sym#sdfootnote68sym" 68  HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote69sym#sdfootnote69sym" 69 virtute fecis<V630, f. 65ra>se HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote70sym#sdfootnote70sym" 70 fertur HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote71sym#sdfootnote71sym" 71, scriptura HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote72sym#sdfootnote72sym" 72 dicente: Faciamus hominem ad imaginem et similitudinem nostram. Item ibi: Descendamus et confundamus ibi linguam HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote73sym#sdfootnote73sym" 73 eorum. Et: Pluit HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote74sym#sdfootnote74sym" 74 dominus HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote75sym#sdfootnote75sym" 75 a domino ignem et sulphur super Sodomam HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote76sym#sdfootnote76sym" 76. Et in evangelio: <P9629, f. 39r> Pater meus usque modo operatur et ego operor. Similiter et opera, quae ego facio, non sunt mea, sed eius, <SG670, p. 270b> qui misit me, patris. Quae omnia non discretam patris et filii potentiam monstrant, sed unam deitatis operationem annuntiant HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote77sym#sdfootnote77sym" 77.
-Et is HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote78sym#sdfootnote78sym" 78, qui HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote79sym#sdfootnote79sym" 79 paternum HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote80sym#sdfootnote80sym" 80 opus exsequitur, a HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote81sym#sdfootnote81sym" 81 paternis operibus alienus esse HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote82sym#sdfootnote82sym" 82 non creditur HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote83sym#sdfootnote83sym" 83. Si autem ex HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote84sym#sdfootnote84sym" 84 evangelio <VD38, f. 129rb> filium HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote85sym#sdfootnote85sym" 85 dei cognosceres HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote86sym#sdfootnote86sym" 86 altissimum HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote87sym#sdfootnote87sym" 87 nuncupatum HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote88sym#sdfootnote88sym" 88, numquam filio HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote89sym#sdfootnote89sym" 89  HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote90sym#sdfootnote90sym" 90 derogans haec HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote91sym#sdfootnote91sym" 91 de HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote92sym#sdfootnote92sym" 92 solo deo patre dictum poneres HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote93sym#sdfootnote93sym" 93  HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote94sym#sdfootnote94sym" 94 testimonium, cum <I83, f. 136ra> scriptum sit: Tu, puer, propheta altissimi vocaberis HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote95sym#sdfootnote95sym" 95. Et ut filius cum patre indiscrete HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote96sym#sdfootnote96sym" 96 in altissimis habitasse HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote97sym#sdfootnote97sym" 97 credatur HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote98sym#sdfootnote98sym" 98, Salomonis tes<N442, f. 62vb>timonio comprobatur: Ego, sapientia inquit, habitavi HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote99sym#sdfootnote99sym" 99  HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote100sym#sdfootnote100sym" 100 in HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote101sym#sdfootnote101sym" 101 altissimis et thronus meus in columna nubis HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote102sym#sdfootnote102sym" 102. Et in psalmo HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote103sym#sdfootnote103sym" 103 XCII HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote104sym#sdfootnote104sym" 104: Tu autem altissimus es in aeternum, domine, quoniam ecce inimici tui peribunt. <O93, f. 29ra> Nam cum diabolus thronum suum HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote105sym#sdfootnote105sym" 105 contra creatoris sui thronum in altissimis collocare HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote106sym#sdfootnote106sym" 106 elatus HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote107sym#sdfootnote107sym" 107 superbia haec visus HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote108sym#sdfootnote108sym" 108 est <SG670, p. 271a> nefando ore depromere HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote109sym#sdfootnote109sym" 109: Ponam sedem meam ad HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote110sym#sdfootnote110sym" 110 aquilonem, inquit, ascendam super sidera caeli, sedebo super montes excelsos et ero similis altissimo HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote111sym#sdfootnote111sym" 111. Item in Salomone: Ne dixeris, peccavi, et quid accidit mihi triste, altissimus enim patiens est redditor. Si auditu HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote112sym#sdfootnote112sym" 112 cordis tui scripturis novis HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote113sym#sdfootnote113sym" 113 accommodare divinis, quae filium doceant HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote114sym#sdfootnote114sym" 114 altissimum nuncupatum, vel diabolo crede HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote115sym#sdfootnote115sym" 115, qui contra <VD38, f. 129va> opificis sui thronum sedem sibi voluit HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote116sym#sdfootnote116sym" 116 collocare. Ut cum HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote117sym#sdfootnote117sym" 117 agnoscatis filium a patre, ut vos suspicamini, non fuisse penitus HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote118sym#sdfootnote118sym" 118 derelictum, hoc de se in evangelio posuit testimonium: Pater, qui me misit, me<I83, f. 136rb>cum est et non relinquet HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote119sym#sdfootnote119sym" 119 me solum, quia, quae placita sunt ei, facio semper. Unde per subreptionem mandamus, ut omnis cura et sollicitudo invigilet, ne fides temeretur HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote120sym#sdfootnote120sym" 120  HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote121sym#sdfootnote121sym" 121 aut violetur. Iam <SG670, p. 271b> nullus est ignorantiae locus, nullus utatur simplicitatis excusatione praeterita HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote122sym#sdfootnote122sym" 122. Scienti peccare HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote123sym#sdfootnote123sym" 123 necessaria confusio est, et HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote124sym#sdfootnote124sym" 124 quod errore contraxit, scientia reformetur HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote125sym#sdfootnote125sym" 125.
-Ista HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote126sym#sdfootnote126sym" 126, frater, tene HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote127sym#sdfootnote127sym" 127 et haec doce. Utinam ad plenioris HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote128sym#sdfootnote128sym" 128 affatus HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote129sym#sdfootnote129sym" 129 sacietatem HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote130sym#sdfootnote130sym" 130  HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote131sym#sdfootnote131sym" 131 praesentiae tuae HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote132sym#sdfootnote132sym" 132 nobis HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote133sym#sdfootnote133sym" 133 gaudia contigissent, ut gratularemur HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote134sym#sdfootnote134sym" 134 nos et colloquio HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote135sym#sdfootnote135sym" 135 et presentia frui HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote136sym#sdfootnote136sym" 136, quam HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote137sym#sdfootnote137sym" 137 sumus ante HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote138sym#sdfootnote138sym" 138 <V630, f. 65rb> scripta complexi. Verumtamen probasti, dilectissime frater, quo christianam fidem veneraris HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote139sym#sdfootnote139sym" 139 affectu HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote140sym#sdfootnote140sym" 140, dum ea, quae ad regulas patrum pertinent et ad mandata catholica sine aliqua cupis HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote141sym#sdfootnote141sym" 141 transgressione servare HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote142sym#sdfootnote142sym" 142 et spreta HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote143sym#sdfootnote143sym" 143  HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote144sym#sdfootnote144sym" 144 erratica et nociva catholica <VD38, f. 129vb> et apostolica cupis tenere praecepta et rectae fidei regulas docere atque servare. Haec, frater carissime, et alia, quae patrum regulis continentur HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote145sym#sdfootnote145sym" 145, in labiis et <I83, f. 136va> in cordibus nostris indivisa HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote146sym#sdfootnote146sym" 146 retrac<SG670, p. 273a>tatione HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote147sym#sdfootnote147sym" 147 meditemur, et sicut scriptum est: Narremus ea filiis nostris, ut ea meditentur in cordibus suis, sedentes in domo, ambulantes in itinere, dormientes atque surgentes, quia beatus in domino, qui in lege eius meditabitur die ac nocte. Hoc et HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote148sym#sdfootnote148sym" 148 magister HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote149sym#sdfootnote149sym" 149 gentium secutus discipulum suum instruens admonet HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote150sym#sdfootnote150sym" 150: Haec meditare, in his esto, subiciens HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote151sym#sdfootnote151sym" 151 plenitudinem <N442, f. 63ra> attende tibi HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote152sym#sdfootnote152sym" 152 doctrinae, quoniam, si fidelibus sine intermissione incumbimus HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote153sym#sdfootnote153sym" 153 institutis, separamur HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote154sym#sdfootnote154sym" 154 a vitiis, dum HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote155sym#sdfootnote155sym" 155 impensa cura HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote156sym#sdfootnote156sym" 156 divino operi, humano locum non relinquit errori.
-Quod, si ea, quae praedicta HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote157sym#sdfootnote157sym" 157 sunt, validis teneantur fixa radicibus nec a paterna traditione HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote158sym#sdfootnote158sym" 158 receditur et constanter quaesti<VD38, f. 130ra>onibus obviatur HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote159sym#sdfootnote159sym" 159 ac pravorum intentio HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote160sym#sdfootnote160sym" 160 cassatur HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote161sym#sdfootnote161sym" 161, bonorumque fides et constantia roboratur. 
+Marcellinus 2 episcopus sanctae ecclesiae catholicae urbis Romae Salomoni coepiscopo salutem.
+Quam 3 laudabiliter 4 pro catholicae fidei veritate 5 moveris 6 et quam 7 sollicite dominico 8 gregi devotionem officii pastoralis impendas 9, tradita nobis per diaconum tuum fraternitatis <I83, f. 135rb> tuae scripta demonstrant, quibus notitiae nostrae insinuare curasti, qui 10 errorum <VD38, f. 128va> morbi 11 in regionibus 12 vestris 13 modo exorti sint 14. Nam epistolae 15 sermo et commonitorii 16 series 17 et libelli tui textus eloquitur, quod 18 quidam errore decepti 19 dicunt ideo patrem 20 maiorem filio esse, <V630, f. 64vb> quia illi soli 21 sacrificium immolatur 22, et quod filius nullam 23 cum patre communis 24 operam habeat, et quod illud 25 propheticum de solo patre dictum sit: Sciant gentes, quoniam nomen tibi deus, tu solus altissimus super omnem terram, sive quod ideo minor est filius, quia ipse in cruce <SG670, p. 270 (770)a> pendens dixit: Deus, deus meus, quare me dereliquisti.
+Quibus competens et congruum reddatur responsum, quia sicut patri ita etiam 26 filio non solum christianis 27 temporibus, verum etiam a 28 priscis 29 temporibus 30 sacerdotibus 31 variis multisque modis probamus sacrificium fuisse oblatum Daniele 32 propheta dicente: Non est locus, inquiunt tres pueri, ad sacrificandum nomini tuo et invenire misericordiam, sed in anima contrita 33 et spiritu humilitatis suscipiamur 34. Et sicut holocaustomata arietum et taurorum agnorumque pingui<VD38, f. 128vb>um, ita fiat sacrificium nostrum in <I83, f. 135va> conspectu tuo hodie, ut placeat tibi. Et ut filium fuisse agnoscas, cui hi tres pueri sacrificium se 35 confessi 36 sunt obtulisse, ex ipsius regis ac tyranni, qui eos in fornacem 37 ignis mitti praeceperat, confessione 38 addisce, qui se 39 cum tribus quartum in ipso aestu<N442, f. 62va>antis 40 camini 41 incendio sociatum prodidit conspexisse. <SG670, p. 270 (770)b> Nonne, inquit, tres viros misimus in fornacem vinctos? Et dixerunt ei: Vere, rex. Et dixit: Ecce ego video quattuor 42 viros solutos et deambulantes in medio ignis, et aspectus quarti similis 43 est filio dei.
+Idem dei 44 filius per prophetam loquitur dicens: Tibi offerent reges munera. Et ut haec de filio dei se dixisse 45 doceret, dicit 46: Reges Tharsis et insulae munera offerunt 47, usque omnes gentes servient ei. Et ut 48 omnia haec superius designata 49 Christo filio dei doceamus fuisse oblata 50, in nativitate 51 eiusdem filii dei, quae 52 secundum carnem facta est, probamus fuisse completa 53 evangelio comprobante 54: Cum natus esset 55 Iesus in Bethleem Iudae 56 in diebus Herodis regis, <VD38, f. 129ra> ecce magi ab Oriente 57 venerunt Hierosolimam dicentes: Ubi est, qui natus est rex Iudaeorum? Et infra: Et in<SG670, p. 270a>trantes domum invenerunt 58 puerum cum <I83, f. 135vb> Maria matre eius et procidentes adoraverunt eum et apertis suis 59 thesauris obtulerunt ei munera. Sacrificium itaque, quod a 60 christianis sacris altaribus admovetur 61, non solo 62 deo patri, sed etiam filio communi devotione offertur, quoniam nec patri sine filio potest offerri neque a 63 filio sine patre 64 sanciri 65.
+Quod autem communem 66  67 operam habeant pater et filius, hoc modo docetur: dum primi hominis plasma deus ad imaginem dei communi operationis 68  69 virtute fecis<V630, f. 65ra>se 70 fertur 71, scriptura 72 dicente: Faciamus hominem ad imaginem et similitudinem nostram. Item ibi: Descendamus et confundamus ibi linguam 73 eorum. Et: Pluit 74 dominus 75 a domino ignem et sulphur super Sodomam 76. Et in evangelio: <P9629, f. 39r> Pater meus usque modo operatur et ego operor. Similiter et opera, quae ego facio, non sunt mea, sed eius, <SG670, p. 270b> qui misit me, patris. Quae omnia non discretam patris et filii potentiam monstrant, sed unam deitatis operationem annuntiant 77.
+Et is 78, qui 79 paternum 80 opus exsequitur, a 81 paternis operibus alienus esse 82 non creditur 83. Si autem ex 84 evangelio <VD38, f. 129rb> filium 85 dei cognosceres 86 altissimum 87 nuncupatum 88, numquam filio 89  90 derogans haec 91 de 92 solo deo patre dictum poneres 93  94 testimonium, cum <I83, f. 136ra> scriptum sit: Tu, puer, propheta altissimi vocaberis 95. Et ut filius cum patre indiscrete 96 in altissimis habitasse 97 credatur 98, Salomonis tes<N442, f. 62vb>timonio comprobatur: Ego, sapientia inquit, habitavi 99  100 in 101 altissimis et thronus meus in columna nubis 102. Et in psalmo 103 XCII 104: Tu autem altissimus es in aeternum, domine, quoniam ecce inimici tui peribunt. <O93, f. 29ra> Nam cum diabolus thronum suum 105 contra creatoris sui thronum in altissimis collocare 106 elatus 107 superbia haec visus 108 est <SG670, p. 271a> nefando ore depromere 109: Ponam sedem meam ad 110 aquilonem, inquit, ascendam super sidera caeli, sedebo super montes excelsos et ero similis altissimo 111. Item in Salomone: Ne dixeris, peccavi, et quid accidit mihi triste, altissimus enim patiens est redditor. Si auditu 112 cordis tui scripturis novis 113 accommodare divinis, quae filium doceant 114 altissimum nuncupatum, vel diabolo crede 115, qui contra <VD38, f. 129va> opificis sui thronum sedem sibi voluit 116 collocare. Ut cum 117 agnoscatis filium a patre, ut vos suspicamini, non fuisse penitus 118 derelictum, hoc de se in evangelio posuit testimonium: Pater, qui me misit, me<I83, f. 136rb>cum est et non relinquet 119 me solum, quia, quae placita sunt ei, facio semper. Unde per subreptionem mandamus, ut omnis cura et sollicitudo invigilet, ne fides temeretur 120  121 aut violetur. Iam <SG670, p. 271b> nullus est ignorantiae locus, nullus utatur simplicitatis excusatione praeterita 122. Scienti peccare 123 necessaria confusio est, et 124 quod errore contraxit, scientia reformetur 125.
+Ista 126, frater, tene 127 et haec doce. Utinam ad plenioris 128 affatus 129 sacietatem 130  131 praesentiae tuae 132 nobis 133 gaudia contigissent, ut gratularemur 134 nos et colloquio 135 et presentia frui 136, quam 137 sumus ante 138 <V630, f. 65rb> scripta complexi. Verumtamen probasti, dilectissime frater, quo christianam fidem veneraris 139 affectu 140, dum ea, quae ad regulas patrum pertinent et ad mandata catholica sine aliqua cupis 141 transgressione servare 142 et spreta 143  144 erratica et nociva catholica <VD38, f. 129vb> et apostolica cupis tenere praecepta et rectae fidei regulas docere atque servare. Haec, frater carissime, et alia, quae patrum regulis continentur 145, in labiis et <I83, f. 136va> in cordibus nostris indivisa 146 retrac<SG670, p. 273a>tatione 147 meditemur, et sicut scriptum est: Narremus ea filiis nostris, ut ea meditentur in cordibus suis, sedentes in domo, ambulantes in itinere, dormientes atque surgentes, quia beatus in domino, qui in lege eius meditabitur die ac nocte. Hoc et 148 magister 149 gentium secutus discipulum suum instruens admonet 150: Haec meditare, in his esto, subiciens 151 plenitudinem <N442, f. 63ra> attende tibi 152 doctrinae, quoniam, si fidelibus sine intermissione incumbimus 153 institutis, separamur 154 a vitiis, dum 155 impensa cura 156 divino operi, humano locum non relinquit errori.
+Quod, si ea, quae praedicta 157 sunt, validis teneantur fixa radicibus nec a paterna traditione 158 receditur et constanter quaesti<VD38, f. 130ra>onibus obviatur 159 ac pravorum intentio 160 cassatur 161, bonorumque fides et constantia roboratur. 
 
-Data VIII Idus Sept. Diocletiano VII HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote162sym#sdfootnote162sym" 162 et Constantino HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote163sym#sdfootnote163sym" 163 II vv. HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote164sym#sdfootnote164sym" 164 cc. conss HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote165sym#sdfootnote165sym" 165.
+Data VIII Idus Sept. Diocletiano VII 162 et Constantino 163 II vv. 164 cc. conss 165.
 
 O93, f. 29ra; N442. f. 63ra; V630, f. 65rb; I83, f. 136va; VD38, f. 130ra; SG670, p. 271; P9629, f. 39r
 
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote1anc#sdfootnote1anc" 1 Überschrift] EPISTOLA MARCELLI PAPAE QUOD FILIUS ĘQUE SIT ADORANDUS UT PATER SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote2anc#sdfootnote2anc" 2 MARCELLUS SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote3anc#sdfootnote3anc" 3 am Rande Quantum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote4anc#sdfootnote4anc" 4 am Rande Solliter VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote5anc#sdfootnote5anc" 5 veritatem P9629
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote6anc#sdfootnote6anc" 6 movearis korr. aus moveris V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote7anc#sdfootnote7anc" 7 quam fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote8anc#sdfootnote8anc" 8 dominico korr. aus dominicon SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote9anc#sdfootnote9anc" 9 am Rande Tribuas VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote10anc#sdfootnote10anc" 10 qui korr. aus que P9629
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote11anc#sdfootnote11anc" 11 am Rande infirmitates VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote12anc#sdfootnote12anc" 12 regione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote13anc#sdfootnote13anc" 13 nostris VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote14anc#sdfootnote14anc" 14 sunt VD38; sint korr. aus sunt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote15anc#sdfootnote15anc" 15 epistolae] epistolę vestrę korr. aus epistolę P9629; epistolae vestrae I83; SG670; epistole nostrę VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote16anc#sdfootnote16anc" 16 am Rande Doctrine VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote17anc#sdfootnote17anc" 17 am Rande Ordo dispositio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote18anc#sdfootnote18anc" 18 am Rande De his qui dicunt patrem maiorem filio esse quia illi soli sacrificium immolatur V630
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote19anc#sdfootnote19anc" 19 decepti] decepti sunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote20anc#sdfootnote20anc" 20 patri P9629
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote21anc#sdfootnote21anc" 21 soli korr. aus soli soli SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote22anc#sdfootnote22anc" 22 immoletur korr. aus immolatur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote23anc#sdfootnote23anc" 23 nullam cum patre communis operam] nulla cum patre communia opera I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote24anc#sdfootnote24anc" 24 communia korr. aus communis P9629; communionis V630; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote25anc#sdfootnote25anc" 25 illud] illud nullum I83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote26anc#sdfootnote26anc" 26 etiam] etia O93; etiam et I83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote27anc#sdfootnote27anc" 27 christianis temporibus] christianis korr. aus christianis temporibus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote28anc#sdfootnote28anc" 28 a fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote29anc#sdfootnote29anc" 29 priscis korr. aus prisci V630; priscis korr. aus xpriscis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote30anc#sdfootnote30anc" 30 temporibus] temporibus a korr. aus temporibus P9629; temporibus a SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote31anc#sdfootnote31anc" 31 sacerdotibus korr. aus secerdotibus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote32anc#sdfootnote32anc" 32 danihelo O93; N442; V630; Danihel I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote33anc#sdfootnote33anc" 33 contrita korr. aus constrita P9629
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote34anc#sdfootnote34anc" 34 suspitiamur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote35anc#sdfootnote35anc" 35 se fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote36anc#sdfootnote36anc" 36 confessi korr. aus fessi O93
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote37anc#sdfootnote37anc" 37 fornacae i83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote38anc#sdfootnote38anc" 38 am Rande Confiormatione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote39anc#sdfootnote39anc" 39 se cum] se korr. aus se cum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote40anc#sdfootnote40anc" 40 aestuantes V630; ęstuentis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote41anc#sdfootnote41anc" 41 camini korr. aus camino P9629
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote42anc#sdfootnote42anc" 42 quattuos P9629
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote43anc#sdfootnote43anc" 43 similis korr. aus similitudo V630
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote44anc#sdfootnote44anc" 44 deus I83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote45anc#sdfootnote45anc" 45 dixisse doceret] doceret dixisse korr. aus docere dixisse SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote46anc#sdfootnote46anc" 46 dixit V630; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote47anc#sdfootnote47anc" 47 offerent N442; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote48anc#sdfootnote48anc" 48 ut fehlt I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote49anc#sdfootnote49anc" 49 designata korr. aus designato V630; designata] designata ut SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote50anc#sdfootnote50anc" 50 oblata korr. aus oblatam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote51anc#sdfootnote51anc" 51 nativitate korr. aus nativitatem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote52anc#sdfootnote52anc" 52 qui V630; quę korr. aus qui SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote53anc#sdfootnote53anc" 53 completa korr. aus pleta P9629
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote54anc#sdfootnote54anc" 54 am Rande Applicante offerente VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote55anc#sdfootnote55anc" 55 esset fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote56anc#sdfootnote56anc" 56 iudae korr. aus iudeae SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote57anc#sdfootnote57anc" 57 Oriente] oriente vene N442
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote58anc#sdfootnote58anc" 58 inverunt I83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote59anc#sdfootnote59anc" 59 suis thesauris] thesauris suis V630; P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote60anc#sdfootnote60anc" 60 a christianis sacris altaribus admovetur] christiani sacris altaribus admovent VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote61anc#sdfootnote61anc" 61 admoventur I83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote62anc#sdfootnote62anc" 62 soli korr. aus solo P9629; soli I83; SG670; solum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote63anc#sdfootnote63anc" 63 a fehlt VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote64anc#sdfootnote64anc" 64 patri V630
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote65anc#sdfootnote65anc" 65 sacrari korr. aus sanciri P9629; sacrari I83; SG670; sacrificari VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote66anc#sdfootnote66anc" 66 communem operam habeant pater et filius, hoc modo docetur: dum primi hominis plasma deus ad imaginem dei fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote67anc#sdfootnote67anc" 67 communem operam habeant pater et filius, hoc modo docetur: dum primi hominis plasma deus ad imaginem dei communi] communis I83; fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote68anc#sdfootnote68anc" 68 operationes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote69anc#sdfootnote69anc" 69 operationis virtute] operatione virtutes SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote70anc#sdfootnote70anc" 70 fecisset VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote71anc#sdfootnote71anc" 71 am Rande dicitur nunciatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote72anc#sdfootnote72anc" 72 scriptura] scriptura liquet korr. aus scriptura SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote73anc#sdfootnote73anc" 73 linguas I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote74anc#sdfootnote74anc" 74 pluit dominus korr. aus pluit V630
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote75anc#sdfootnote75anc" 75 am Rande filius a patre VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote76anc#sdfootnote76anc" 76 sodomam korr. aus sodomom SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote77anc#sdfootnote77anc" 77 annuntiant] denuntiant I83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote78anc#sdfootnote78anc" 78 hi I83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote79anc#sdfootnote79anc" 79 qui korr. aus quia V630
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote80anc#sdfootnote80anc" 80 paternum] pariter unum korr. aus pater unum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote81anc#sdfootnote81anc" 81 et I83; a fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote82anc#sdfootnote82anc" 82 esse non korr. aus exxe O93
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote83anc#sdfootnote83anc" 83 creditur korr. aus credatur O93
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote84anc#sdfootnote84anc" 84 ex evangelio] per evangelium I83; SG670; in evangelio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote85anc#sdfootnote85anc" 85 filium dei] dei filium I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote86anc#sdfootnote86anc" 86 cognosceris V630; cognosceres korr. aus cognosceris P9629
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote87anc#sdfootnote87anc" 87 altissimi I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote88anc#sdfootnote88anc" 88 am Rande Nominatum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote89anc#sdfootnote89anc" 89 filio korr. aus filio se VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote90anc#sdfootnote90anc" 90 filio derogans korr. aus derogans filio SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote91anc#sdfootnote91anc" 91 hoc I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote92anc#sdfootnote92anc" 92 de fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote93anc#sdfootnote93anc" 93 am Rande detraheris VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote94anc#sdfootnote94anc" 94 poneres korr. aus ponere O93; P9629; ponere V630
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote95anc#sdfootnote95anc" 95 vocaberis et ut korr. aus vocaberis I83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote96anc#sdfootnote96anc" 96 am Rande Inseparabiliter VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote97anc#sdfootnote97anc" 97 habitasse korr. aus inhabitasse V630
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote98anc#sdfootnote98anc" 98 credatur] credatur in SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote99anc#sdfootnote99anc" 99 habitave korr. aus habitavet P9629
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote100anc#sdfootnote100anc" 100 habitavi in altissimis korr. aus in altissimis habitavi I83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote101anc#sdfootnote101anc" 101 am Rande Perfido VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote102anc#sdfootnote102anc" 102 nubis. Et in psalmo XCII korr. aus nubis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote103anc#sdfootnote103anc" 103 psalmo korr. aus salmo P9629
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote104anc#sdfootnote104anc" 104 nonagesimo primo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote105anc#sdfootnote105anc" 105 suum] suum vellet korr. aus suum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote106anc#sdfootnote106anc" 106 conlocaret V630; collocare] conlocare vellet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote107anc#sdfootnote107anc" 107 elatus korr. aus electos P9629
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote108anc#sdfootnote108anc" 108 ausus V630; ausus korr. aus iussus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote109anc#sdfootnote109anc" 109 am Rande Exprimere dicere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote110anc#sdfootnote110anc" 110 ad aquilonem] ab aquilone I83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote111anc#sdfootnote111anc" 111 altissimi I83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote112anc#sdfootnote112anc" 112 auditum V630; I83; VD38; SG670; auditum korr. aus auditu P9629
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote113anc#sdfootnote113anc" 113 novis] non vis V630; I83; VD38 (korr. aus novis); SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote114anc#sdfootnote114anc" 114 docent VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote115anc#sdfootnote115anc" 115 credere V630
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote116anc#sdfootnote116anc" 116 voluit korr. aus volunt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote117anc#sdfootnote117anc" 117 enim korr. aus cum P9629; enim I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote118anc#sdfootnote118anc" 118 am Rande omnimodo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote119anc#sdfootnote119anc" 119 relinquit V630; relinquet korr. aus relinquit P9629; reliquid I83; reliquit N442; VD38; relinquit korr. aus reliquit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote120anc#sdfootnote120anc" 120 am Rande Corrumpatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote121anc#sdfootnote121anc" 121 timeretur I83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote122anc#sdfootnote122anc" 122 praeterite VD38; preterea korr. aus preterita SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote123anc#sdfootnote123anc" 123 peccata korr. aus peccare SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote124anc#sdfootnote124anc" 124 ut korr. aus et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote125anc#sdfootnote125anc" 125 am Rande Restauretur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote126anc#sdfootnote126anc" 126 Ita VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote127anc#sdfootnote127anc" 127 mone VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote128anc#sdfootnote128anc" 128 am Rande maioris VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote129anc#sdfootnote129anc" 129 affatus korr. aus afflatus O93; afflatus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote130anc#sdfootnote130anc" 130 am Rande Dilectionem devotionem VD38; interlinear vel so SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote131anc#sdfootnote131anc" 131 societatem P9629
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote132anc#sdfootnote132anc" 132 tue korr. aus ut vę SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote133anc#sdfootnote133anc" 133 vobis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote134anc#sdfootnote134anc" 134 gratularemur nos] gratularemur korr. aus gratularemur nos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote135anc#sdfootnote135anc" 135 colloquio] colloquio tui N442; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote136anc#sdfootnote136anc" 136 tui korr. aus intuitu V630; fruitos I83; fructuosa SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote137anc#sdfootnote137anc" 137 qua korr. aus quam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote138anc#sdfootnote138anc" 138 ante] ante per korr. aus ante SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote139anc#sdfootnote139anc" 139 veneraris korr. aus venerans P9629; venereris VD38; venereris korr. aus veneraris SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote140anc#sdfootnote140anc" 140 affectum P9629
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote141anc#sdfootnote141anc" 141 cupis transgressione servare et spreta erratica et nociva catholica et apostolica fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote142anc#sdfootnote142anc" 142 servari SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote143anc#sdfootnote143anc" 143 spernis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote144anc#sdfootnote144anc" 144 spreta erratica et nociva] spretis erraticis et nocivis I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote145anc#sdfootnote145anc" 145 continetur I83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote146anc#sdfootnote146anc" 146 am Rande Frequenti consideratione et disputatione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote147anc#sdfootnote147anc" 147 retractione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote148anc#sdfootnote148anc" 148 etenim korr. aus et P9629; etenim I83; VD38; enim SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote149anc#sdfootnote149anc" 149 magist O93
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote150anc#sdfootnote150anc" 150 admonet korr. aus admonens P9629
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote151anc#sdfootnote151anc" 151 subiciensque korr. aus subiciens SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote152anc#sdfootnote152anc" 152 tibi] tibi inquit korr. aus tibi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote153anc#sdfootnote153anc" 153 incunctanter V630
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote154anc#sdfootnote154anc" 154 separamus I83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote155anc#sdfootnote155anc" 155 Nam korr. aus Dum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote156anc#sdfootnote156anc" 156 sollicitudo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote157anc#sdfootnote157anc" 157 praedicata VD38; predicta korr. aus predicata SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote158anc#sdfootnote158anc" 158 traditione korr. aus tradictione SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote159anc#sdfootnote159anc" 159 obviatur korr. aus obviator I83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote160anc#sdfootnote160anc" 160 intentio korr. aus intentione SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote161anc#sdfootnote161anc" 161 cessatur V630
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote162anc#sdfootnote162anc" 162 VII fehlt N442; V630; VI P9629; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote163anc#sdfootnote163anc" 163 constantio I83
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote164anc#sdfootnote164anc" 164 vv. cc.] v. c. SG670
-HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \l "sdfootnote165anc#sdfootnote165anc" 165 conss.] conss. EXPLICIT N442
+1 Überschrift] EPISTOLA MARCELLI PAPAE QUOD FILIUS ĘQUE SIT ADORANDUS UT PATER SG670
+2 MARCELLUS SG670
+3 am Rande Quantum VD38
+4 am Rande Solliter VD38
+5 veritatem P9629
+6 movearis korr. aus moveris V630; SG670
+7 quam fehlt I83
+8 dominico korr. aus dominicon SG670
+9 am Rande Tribuas VD38
+10 qui korr. aus que P9629
+11 am Rande infirmitates VD38
+12 regione VD38
+13 nostris VD38
+14 sunt VD38; sint korr. aus sunt SG670
+15 epistolae] epistolę vestrę korr. aus epistolę P9629; epistolae vestrae I83; SG670; epistole nostrę VD38
+16 am Rande Doctrine VD38
+17 am Rande Ordo dispositio VD38
+18 am Rande De his qui dicunt patrem maiorem filio esse quia illi soli sacrificium immolatur V630
+19 decepti] decepti sunt VD38
+20 patri P9629
+21 soli korr. aus soli soli SG670
+22 immoletur korr. aus immolatur SG670
+23 nullam cum patre communis operam] nulla cum patre communia opera I83; SG670
+24 communia korr. aus communis P9629; communionis V630; VD38
+25 illud] illud nullum I83
+26 etiam] etia O93; etiam et I83
+27 christianis temporibus] christianis korr. aus christianis temporibus SG670
+28 a fehlt SG670
+29 priscis korr. aus prisci V630; priscis korr. aus xpriscis SG670
+30 temporibus] temporibus a korr. aus temporibus P9629; temporibus a SG670
+31 sacerdotibus korr. aus secerdotibus SG670
+32 danihelo O93; N442; V630; Danihel I83; VD38; SG670
+33 contrita korr. aus constrita P9629
+34 suspitiamur P9629
+35 se fehlt VD38
+36 confessi korr. aus fessi O93
+37 fornacae i83
+38 am Rande Confiormatione VD38
+39 se cum] se korr. aus se cum SG670
+40 aestuantes V630; ęstuentis VD38
+41 camini korr. aus camino P9629
+42 quattuos P9629
+43 similis korr. aus similitudo V630
+44 deus I83
+45 dixisse doceret] doceret dixisse korr. aus docere dixisse SG670
+46 dixit V630; I83; VD38; SG670
+47 offerent N442; VD38; SG670
+48 ut fehlt I83; VD38; SG670
+49 designata korr. aus designato V630; designata] designata ut SG670
+50 oblata korr. aus oblatam SG670
+51 nativitate korr. aus nativitatem SG670
+52 qui V630; quę korr. aus qui SG670
+53 completa korr. aus pleta P9629
+54 am Rande Applicante offerente VD38
+55 esset fehlt I83
+56 iudae korr. aus iudeae SG670
+57 Oriente] oriente vene N442
+58 inverunt I83
+59 suis thesauris] thesauris suis V630; P9629; SG670
+60 a christianis sacris altaribus admovetur] christiani sacris altaribus admovent VD38
+61 admoventur I83
+62 soli korr. aus solo P9629; soli I83; SG670; solum VD38
+63 a fehlt VD38; SG670
+64 patri V630
+65 sacrari korr. aus sanciri P9629; sacrari I83; SG670; sacrificari VD38
+66 communem operam habeant pater et filius, hoc modo docetur: dum primi hominis plasma deus ad imaginem dei fehlt SG670
+67 communem operam habeant pater et filius, hoc modo docetur: dum primi hominis plasma deus ad imaginem dei communi] communis I83; fehlt VD38
+68 operationes VD38
+69 operationis virtute] operatione virtutes SG670
+70 fecisset VD38
+71 am Rande dicitur nunciatur VD38
+72 scriptura] scriptura liquet korr. aus scriptura SG670
+73 linguas I83; VD38; SG670
+74 pluit dominus korr. aus pluit V630
+75 am Rande filius a patre VD38
+76 sodomam korr. aus sodomom SG670
+77 annuntiant] denuntiant I83
+78 hi I83
+79 qui korr. aus quia V630
+80 paternum] pariter unum korr. aus pater unum SG670
+81 et I83; a fehlt SG670
+82 esse non korr. aus exxe O93
+83 creditur korr. aus credatur O93
+84 ex evangelio] per evangelium I83; SG670; in evangelio VD38
+85 filium dei] dei filium I83; SG670
+86 cognosceris V630; cognosceres korr. aus cognosceris P9629
+87 altissimi I83; SG670
+88 am Rande Nominatum VD38
+89 filio korr. aus filio se VD38
+90 filio derogans korr. aus derogans filio SG670
+91 hoc I83; SG670
+92 de fehlt VD38
+93 am Rande detraheris VD38
+94 poneres korr. aus ponere O93; P9629; ponere V630
+95 vocaberis et ut korr. aus vocaberis I83
+96 am Rande Inseparabiliter VD38
+97 habitasse korr. aus inhabitasse V630
+98 credatur] credatur in SG670
+99 habitave korr. aus habitavet P9629
+100 habitavi in altissimis korr. aus in altissimis habitavi I83
+101 am Rande Perfido VD38
+102 nubis. Et in psalmo XCII korr. aus nubis SG670
+103 psalmo korr. aus salmo P9629
+104 nonagesimo primo VD38
+105 suum] suum vellet korr. aus suum SG670
+106 conlocaret V630; collocare] conlocare vellet VD38
+107 elatus korr. aus electos P9629
+108 ausus V630; ausus korr. aus iussus VD38
+109 am Rande Exprimere dicere VD38
+110 ad aquilonem] ab aquilone I83
+111 altissimi I83
+112 auditum V630; I83; VD38; SG670; auditum korr. aus auditu P9629
+113 novis] non vis V630; I83; VD38 (korr. aus novis); SG670
+114 docent VD38
+115 credere V630
+116 voluit korr. aus volunt SG670
+117 enim korr. aus cum P9629; enim I83; SG670
+118 am Rande omnimodo VD38
+119 relinquit V630; relinquet korr. aus relinquit P9629; reliquid I83; reliquit N442; VD38; relinquit korr. aus reliquit SG670
+120 am Rande Corrumpatur VD38
+121 timeretur I83
+122 praeterite VD38; preterea korr. aus preterita SG670
+123 peccata korr. aus peccare SG670
+124 ut korr. aus et SG670
+125 am Rande Restauretur VD38
+126 Ita VD38
+127 mone VD38
+128 am Rande maioris VD38
+129 affatus korr. aus afflatus O93; afflatus VD38
+130 am Rande Dilectionem devotionem VD38; interlinear vel so SG670
+131 societatem P9629
+132 tue korr. aus ut vę SG670
+133 vobis SG670
+134 gratularemur nos] gratularemur korr. aus gratularemur nos SG670
+135 colloquio] colloquio tui N442; VD38
+136 tui korr. aus intuitu V630; fruitos I83; fructuosa SG670
+137 qua korr. aus quam SG670
+138 ante] ante per korr. aus ante SG670
+139 veneraris korr. aus venerans P9629; venereris VD38; venereris korr. aus veneraris SG670
+140 affectum P9629
+141 cupis transgressione servare et spreta erratica et nociva catholica et apostolica fehlt V630
+142 servari SG670
+143 spernis VD38
+144 spreta erratica et nociva] spretis erraticis et nocivis I83; SG670
+145 continetur I83
+146 am Rande Frequenti consideratione et disputatione VD38
+147 retractione VD38
+148 etenim korr. aus et P9629; etenim I83; VD38; enim SG670
+149 magist O93
+150 admonet korr. aus admonens P9629
+151 subiciensque korr. aus subiciens SG670
+152 tibi] tibi inquit korr. aus tibi SG670
+153 incunctanter V630
+154 separamus I83
+155 Nam korr. aus Dum SG670
+156 sollicitudo VD38
+157 praedicata VD38; predicta korr. aus predicata SG670
+158 traditione korr. aus tradictione SG670
+159 obviatur korr. aus obviator I83
+160 intentio korr. aus intentione SG670
+161 cessatur V630
+162 VII fehlt N442; V630; VI P9629; I83; VD38; SG670
+163 constantio I83
+164 vv. cc.] v. c. SG670
+165 conss.] conss. EXPLICIT N442
 
 
 
@@ -205,4 +205,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/059_marcellinus_quam_laudabili.htm" \
 
 
 
-PAGE  1

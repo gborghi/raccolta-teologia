@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "E Supremi (die 4 Octobris anno 1903)"
 author: "Pio X"
 unitType: work
 parentWork: "works/pio_x/e-supremi"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_x/atomized/e-supremi" data-author="Pio X" data-workhref="works/pio_x/e-supremi"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="E Supremi (die 4 Octobris anno 1903)" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA ENCYCLICA

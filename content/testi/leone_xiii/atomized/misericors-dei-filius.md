@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Misericords Dei Filius (30 Maii 1883)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/misericors-dei-filius"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/misericors-dei-filius" data-author="Leone XIII" data-workhref="works/leone_xiii/misericors-dei-filius"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Misericords Dei Filius (30 Maii 1883)" data-chapter="" data-kind="intro"></span>
 
 
 Sanctissimi Domini Nostri Leonis Divina Providentia Papae XIII

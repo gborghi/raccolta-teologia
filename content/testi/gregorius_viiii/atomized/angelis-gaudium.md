@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Angelis Gaudium"
 author: "Gregorius VIIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_viiii/atomized/angelis-gaudium" data-author="Gregorius VIIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Angelis Gaudium" data-chapter="" data-kind="intro"></span>
 
 
 Gregorius VIIII, Angelis Gaudium. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quod Regulares Feminae Viris Cohabitare Non Debeant (MPG 047 0513 0531)"
 author: "Iohannes Chrysostomus Sanctus"
 unitType: work
 parentWork: "works/iohannes_chrysostomus_sanctus/quod-regulares-feminae-viris-cohabitare-non-debeant-mpg-047-0513-0531"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_chrysostomus_sanctus/atomized/quod-regulares-feminae-viris-cohabitare-non-debeant-mpg-047-0513-0531" data-author="Iohannes Chrysostomus Sanctus" data-workhref="works/iohannes_chrysostomus_sanctus/quod-regulares-feminae-viris-cohabitare-non-debeant-mpg-047-0513-0531"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quod Regulares Feminae Viris Cohabitare Non Debeant (MPG 047 0513 0531)" data-chapter="" data-kind="intro"></span>
 
 
 0345-0407- Iohannes Chrysostomus, Sanctus, Quod Regulares Feminae Viris Cohabitare Non Debeant (MPG 047 0513 0531). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

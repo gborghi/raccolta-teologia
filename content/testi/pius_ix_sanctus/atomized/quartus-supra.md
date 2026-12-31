@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quartus Supra"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/quartus-supra" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quartus Supra" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Quartus supra
@@ -79,4 +79,3 @@ Dato a Roma, presso San Pietro, il 6 gennaio 1873, nell’anno ventisettesimo de
 
 
 
-PAGE  11

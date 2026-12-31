@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Andegauense — Documenta"
 author: "Concilium Andegauense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_andegauense/atomized/documenta" data-author="Concilium Andegauense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Andegauense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0453-0453- Concilium Andegauense - Documenta
@@ -60,4 +60,3 @@ Quod inter praedictos uiros pari consilio et ordinatione decretum est, ut si qui
 
 
 
-PAGE  1

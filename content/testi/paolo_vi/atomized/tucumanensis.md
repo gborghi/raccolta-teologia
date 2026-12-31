@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Tucumanensis, Constitutio Apostolica, Ab archidioecesi Tucumanensi quaedam territoria detrahuntur, quibus nova dioecesis conditur, «Sanctissimae Conceptionis in Argentina» cognominanda, d. 12 m. Augusti a. 1963, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/tucumanensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/tucumanensis" data-author="Paolo VI" data-workhref="works/paolo_vi/tucumanensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Tucumanensis, Constitutio Apostolica, Ab archidioecesi Tucumanensi quaedam territoria detrahuntur, quibus nova dioecesis conditur, «Sanctissimae Conceptionis in Argentina» cognominanda, d. 12 m. Augusti a. 1963, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1963-08-12.

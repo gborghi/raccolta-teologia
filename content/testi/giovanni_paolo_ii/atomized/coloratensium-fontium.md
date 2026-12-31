@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Coloratensium Fontium, die decimo mensis Novembris, anno Domini millesimo nongentesimo octogesimo tertio - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/coloratensium-fontium"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/coloratensium-fontium" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/coloratensium-fontium"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Coloratensium Fontium, die decimo mensis Novembris, anno Domini millesimo nongentesimo octogesimo tertio - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1983-11-10.

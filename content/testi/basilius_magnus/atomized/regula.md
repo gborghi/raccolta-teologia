@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Regula"
 author: "Basilius Magnus"
 unitType: work
 parentWork: "works/basilius_magnus/regula"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/basilius_magnus/atomized/regula" data-author="Basilius Magnus" data-workhref="works/basilius_magnus/regula"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Regula" data-chapter="" data-kind="intro"></span>
 
 
 0329-0379- Basilius Caesareae - Regula
@@ -1686,4 +1686,3 @@ Explicit Regula sancti Basilii episcopi.
 
 
 
-PAGE  53

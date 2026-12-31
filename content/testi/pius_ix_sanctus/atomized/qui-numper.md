@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Qui Numper"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/qui-numper" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Qui Numper" data-chapter="" data-kind="intro"></span>
 
 
 1859-06-18- SS Pius IX – Qui Numper
@@ -43,4 +43,3 @@ Given in Rome at St. Peter's, 18 June 1859, in the 14th year of Our Pontificate.
 
 
 
-PAGE  1

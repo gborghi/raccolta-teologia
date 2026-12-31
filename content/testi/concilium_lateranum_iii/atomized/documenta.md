@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Lateranum III — Documenta"
 author: "Concilium Lateranum III"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_lateranum_iii/atomized/documenta" data-author="Concilium Lateranum III"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Lateranum III — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 1179-1179- Concilium Lateranum III - Documenta
@@ -329,4 +329,3 @@ Episcopi vero sive presbyteri qui talibus fortiter non restiterint officii sui p
 
 
 
-PAGE  1

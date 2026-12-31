@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decretalia ad Episcopos Per Siciliam Constitutos"
 author: "Zephyrinus Sanctus Martyr"
 unitType: work
 tags:
@@ -10,168 +10,168 @@ tags:
 <div class="atom-reader" data-work="testi/zephyrinus_sanctus_martyr/atomized/decretalia-ad-episcopos-per-siciliam-constitutos" data-author="Zephyrinus Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decretalia ad Episcopos Per Siciliam Constitutos" data-chapter="" data-kind="intro"></span>
 
 
 0199-0217- SS Zephyrinus [Zepherinus] - Decretalia ad Episcopos per Siciliam Constitutos
 
 O93, f. 14vb; N442, f. 36va; V630, f. 37vb; I83, f. 78rb; VD38, f. 70va; SG670, p. 140; P9629, f. 12r
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote1sym#sdfootnote1sym" 1INCIPIT HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote2sym#sdfootnote2sym" 2  HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote3sym#sdfootnote3sym" 3 EPISTOLA DECRETALIS ZEPHE<N442, f. 36vb>RINI HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote4sym#sdfootnote4sym" 4 PAPAE DE CAUSIS INFRA INSERTIS HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote5sym#sdfootnote5sym" 5. <VD38, f. 71ra> 
+1 INCIPIT 2  3 EPISTOLA DECRETALIS ZEPHE<N442, f. 36vb>RINI 4 PAPAE DE CAUSIS INFRA INSERTIS 5. <VD38, f. 71ra> 
 
-Zepherinus HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote6sym#sdfootnote6sym" 6 Romanae urbis archiepiscopus omnibus per Siciliam constitutis episcopis HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote7sym#sdfootnote7sym" 7 in domino salutem.
+Zepherinus 6 Romanae urbis archiepiscopus omnibus per Siciliam constitutis episcopis 7 in domino salutem.
 
-Divinae circa nos gratiae memores esse <V630, f. 38ra> debemus, <I83, f. 78va> qui HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote8sym#sdfootnote8sym" 8 nos per dignationis suae misericordiam <SG670, p. 140b> ob hoc ad fastigium HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote9sym#sdfootnote9sym" 9  HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote10sym#sdfootnote10sym" 10 sacerdotale provexit HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote11sym#sdfootnote11sym" 11  HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote12sym#sdfootnote12sym" 12, ut mandatis ipsius inhaerentes HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote13sym#sdfootnote13sym" 13 et in quadam sacerdotum eius speculatione HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote14sym#sdfootnote14sym" 14 constituti prohibeamus illicita HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote15sym#sdfootnote15sym" 15 et sequenda doceamus. Sicut stellas caeli non exstinguit HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote16sym#sdfootnote16sym" 16 nox, sic mentes fidelium inhaerentes firmamento HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote17sym#sdfootnote17sym" 17 sanctae scripturae non obscurat mundana iniquitas. Idcirco meditari vos HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote18sym#sdfootnote18sym" 18 oportet HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote19sym#sdfootnote19sym" 19 scripturas HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote20sym#sdfootnote20sym" 20 et praecepta divina, quae in scripturis continentur, diligenter attendere, ne transgressores legis HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote21sym#sdfootnote21sym" 21 dei, sed impletores appareatis.
-Patriarchae HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote22sym#sdfootnote22sym" 22 vero vel primates accusatum discutientes episcopum, non ante sententiam proferant finitivam HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote23sym#sdfootnote23sym" 23  HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote24sym#sdfootnote24sym" 24, quam apostolica fulti auctoritate aut reum seipse confiteatur aut per innocentes et HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote25sym#sdfootnote25sym" 25 regulariter examinatos HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote26sym#sdfootnote26sym" 26 convincatur testes, qui minori HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote27sym#sdfootnote27sym" 27 non sint numero, quam illi HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote28sym#sdfootnote28sym" 28 discipuli fuerunt, quos dominus ad HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote29sym#sdfootnote29sym" 29 adiumentum apostolorum eligere <VD38, f. 71rb> <SG670, p. 141a> praecepit, id est LXXII HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote30sym#sdfootnote30sym" 30.
-Detractores HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote31sym#sdfootnote31sym" 31 quoque, qui HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote32sym#sdfootnote32sym" 32 divina auctoritate eradicandi HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote33sym#sdfootnote33sym" 33  HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote34sym#sdfootnote34sym" 34 sunt, et auctores HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote35sym#sdfootnote35sym" 35 inimicorum ab episcopali submovemus HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote36sym#sdfootnote36sym" 36 accusatione vel testimonio, nec HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote37sym#sdfootnote37sym" 37 summorum quispiam HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote38sym#sdfootnote38sym" 38 <I83, f. 78vb> minorum accusationibus impetatur HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote39sym#sdfootnote39sym" 39 aut dispereat HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote40sym#sdfootnote40sym" 40. Neque in re dubia certa iudicetur HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote41sym#sdfootnote41sym" 41 sententia, nec ullum iudicium nisi ordinabiliter HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote42sym#sdfootnote42sym" 42 habitum HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote43sym#sdfootnote43sym" 43 teneatur. Absens vero nemo iudicetur, quia et divinae et humanae hoc prohibent leges. Accusatores HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote44sym#sdfootnote44sym" 44  HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote45sym#sdfootnote45sym" 45 autem eorum omni careant HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote46sym#sdfootnote46sym" 46 suspicione, quia columnas suas dominus firmiter stare voluit HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote47sym#sdfootnote47sym" 47, non HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote48sym#sdfootnote48sym" 48  HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote49sym#sdfootnote49sym" 49  HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote50sym#sdfootnote50sym" 50 a HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote51sym#sdfootnote51sym" 51 quibuslibet HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote52sym#sdfootnote52sym" 52 agitari. Nullum HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote53sym#sdfootnote53sym" 53 namque eorum sententia non HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote54sym#sdfootnote54sym" 54  HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote55sym#sdfootnote55sym" 55 a HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote56sym#sdfootnote56sym" 56 suo iudice dicta constringat, quia et leges saeculi id ipsum fieri praecipiunt.
-Duodecim HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote57sym#sdfootnote57sym" 57  HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote58sym#sdfootnote58sym" 58 enim iudices quilibet episcopus accusatus, si necesse fuerit, eligat, a quibus eius causa iuste iudicetur, nec prius <SG670, p. 141b> audiatur aut excommunicetur vel HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote59sym#sdfootnote59sym" 59 iudicetur, quam ipsi per HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote60sym#sdfootnote60sym" 60 se HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote61sym#sdfootnote61sym" 61 eligantur et regulariter vocatus HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote62sym#sdfootnote62sym" 62 ad suorum primo conventum HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote63sym#sdfootnote63sym" 63 episcoporum per eos eius causa iuste audiatur et rationabiliter discernatur HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote64sym#sdfootnote64sym" 64.
-Finis HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote65sym#sdfootnote65sym" 65 vero eius causae ad sedem apostolicam deferatur, ut ibidem terminetur. Nec antea finiatur HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote66sym#sdfootnote66sym" 66, sicut ab apostolis vel successoribus eorum <VD38, f. 71va> olim statutum est, quam eius auctoritate fulciatur HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote67sym#sdfootnote67sym" 67. Ad eam HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote68sym#sdfootnote68sym" 68 quoque ab omnibus, maxime tamen ab oppressis, <N442, f. 37ra> appellandum est et concurrendum quasi ad matrem, ut eius uberibus nutriantur, auc<I83, f. 79ra>toritate defendantur HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote69sym#sdfootnote69sym" 69 <P9629, f. 12v> et a suis op<V630, f. 38rb>pressioni[bus releventur, quia non potest nec debet mater oblivisci filium suum.
-Iudicia enim] episcoporum maioresque eccl[esiae causae a HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote70sym#sdfootnote70sym" 70  HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote71sym#sdfootnote71sym" 71 sede apostolica et non ab alia, sicut apostoli et HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote72sym#sdfootnote72sym" 72 sancti successores eorum cum alii]s HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote73sym#sdfootnote73sym" 73 episcopis statuerunt, sunt terminan[dae HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote74sym#sdfootnote74sym" 74, quia, licet in alios HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote75sym#sdfootnote75sym" 75 <SG670, p. 142a> transferatur HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote76sym#sdfootnote76sym" 76 episcopos, beato tamen apostolo Petro dictum est:] Quaecumque HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote77sym#sdfootnote77sym" 77 ligaveris super terram HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote78sym#sdfootnote78sym" 78, erunt HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote79sym#sdfootnote79sym" 79 ligata et HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote80sym#sdfootnote80sym" 80 [in caelis, et quaecumque solveris super terram, eru]nt soluta et in caelis, et reliqua.
-Privilegia, quae soli HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote81sym#sdfootnote81sym" 81 huic sanctae sedi concessa sunt et [in constitutis apostolorum eoru]mque HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote82sym#sdfootnote82sym" 82 successorum aliis quamplurimis cum eis concinnantibus HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote83sym#sdfootnote83sym" 83 habentur inserta HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote84sym#sdfootnote84sym" 84. Sexaginta HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote85sym#sdfootnote85sym" 85  HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote86sym#sdfootnote86sym" 86 enim apostoli sententias praefixerunt HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote87sym#sdfootnote87sym" 87  HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote88sym#sdfootnote88sym" 88 cum aliis quamplurimis episcopis et servandas HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote89sym#sdfootnote89sym" 89 censuerunt HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote90sym#sdfootnote90sym" 90.
-De occultis enim cordis alieni temere HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote91sym#sdfootnote91sym" 91 iudicare peccatum est, et HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote92sym#sdfootnote92sym" 92 eum, cuius non videntur HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote93sym#sdfootnote93sym" 93 opera nisi HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote94sym#sdfootnote94sym" 94 bona HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote95sym#sdfootnote95sym" 95, iniquum est ex suspicione repraehendere, cum eorum, quae hominibus sunt incognita, solus deus iudex sit. Ipse HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote96sym#sdfootnote96sym" 96 vero HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote97sym#sdfootnote97sym" 97 novit HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote98sym#sdfootnote98sym" 98 abscondita cordis et non alius.
-Iniusta enim iudicia ab omnibus caven<VD38, f. 71vb>da sunt, maxime tamen <I83, f. 79rb> a servis dei HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote99sym#sdfootnote99sym" 99. Servum HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote100sym#sdfootnote100sym" 100 autem dei non oportet litigare HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote101sym#sdfootnote101sym" 101 nec quemquam damnare.
-Episcopi namque a HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote102sym#sdfootnote102sym" 102 plebibus HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote103sym#sdfootnote103sym" 103 <SG670, p. 142b> et clero HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote104sym#sdfootnote104sym" 104 et HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote105sym#sdfootnote105sym" 105 domini a servis ferendi sunt, ut sub exercitatione tolerantiae HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote106sym#sdfootnote106sym" 106 sustineantur HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote107sym#sdfootnote107sym" 107 temporalia, sperentur aeterna. Auget enim merita virtutis, quod propositum non violat religionis.
-Satagendum HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote108sym#sdfootnote108sym" 108 vobis HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote109sym#sdfootnote109sym" 109 est, ne aliquis fratrum vestrorum HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote110sym#sdfootnote110sym" 110 graviter laceretur vel pereat. Succurrere ergo vos oportet oppressis et liberare eos de manu persequentium, ut cum beato Iob dicatis: Benedictio perituri super me veniebat, et cor viduae consolatus sum. Iustitia HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote111sym#sdfootnote111sym" 111 indutus sum, et vestivi HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote112sym#sdfootnote112sym" 112 me sicut vestimento HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote113sym#sdfootnote113sym" 113 et diademate HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote114sym#sdfootnote114sym" 114 iudicio meo. Oculus HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote115sym#sdfootnote115sym" 115 fui caeco, et pes claudo. Pater eram HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote116sym#sdfootnote116sym" 116 pauperum et causam, quam nesciebam, diligentissime investigabam. Conterebam HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote117sym#sdfootnote117sym" 117 molas iniqui et HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote118sym#sdfootnote118sym" 118 de HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote119sym#sdfootnote119sym" 119 dentibus eorum auferebam praedam, et reliqua.
-Vos ergo, qui in speculo HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote120sym#sdfootnote120sym" 120 a HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote121sym#sdfootnote121sym" 121 domino estis positi, comprimere et repellere eos summopere HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote122sym#sdfootnote122sym" 122 debetis HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote123sym#sdfootnote123sym" 123, qui fratribus insidias praeparant aut in eos seditiones <O93, f. 15ra> et scandala excitant. Facile est HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote124sym#sdfootnote124sym" 124 <SG670, p. 143a> enim verbo falle<I83, f. 79va>re hominem, non tamen deum. Ideo HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote125sym#sdfootnote125sym" 125 hos HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote126sym#sdfootnote126sym" 126 repellere HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote127sym#sdfootnote127sym" 127 et ab his vos cavere oportet, quatenus extincto HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote128sym#sdfootnote128sym" 128 funditus HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote129sym#sdfootnote129sym" 129 huiusmodi caligine HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote130sym#sdfootnote130sym" 130 lucifer HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote131sym#sdfootnote131sym" 131 eis HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote132sym#sdfootnote132sym" 132 resplendeat et laetitia orietur HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote133sym#sdfootnote133sym" 133, sanctissimi fratres. 
+Divinae circa nos gratiae memores esse <V630, f. 38ra> debemus, <I83, f. 78va> qui 8 nos per dignationis suae misericordiam <SG670, p. 140b> ob hoc ad fastigium 9  10 sacerdotale provexit 11  12, ut mandatis ipsius inhaerentes 13 et in quadam sacerdotum eius speculatione 14 constituti prohibeamus illicita 15 et sequenda doceamus. Sicut stellas caeli non exstinguit 16 nox, sic mentes fidelium inhaerentes firmamento 17 sanctae scripturae non obscurat mundana iniquitas. Idcirco meditari vos 18 oportet 19 scripturas 20 et praecepta divina, quae in scripturis continentur, diligenter attendere, ne transgressores legis 21 dei, sed impletores appareatis.
+Patriarchae 22 vero vel primates accusatum discutientes episcopum, non ante sententiam proferant finitivam 23  24, quam apostolica fulti auctoritate aut reum seipse confiteatur aut per innocentes et 25 regulariter examinatos 26 convincatur testes, qui minori 27 non sint numero, quam illi 28 discipuli fuerunt, quos dominus ad 29 adiumentum apostolorum eligere <VD38, f. 71rb> <SG670, p. 141a> praecepit, id est LXXII 30.
+Detractores 31 quoque, qui 32 divina auctoritate eradicandi 33  34 sunt, et auctores 35 inimicorum ab episcopali submovemus 36 accusatione vel testimonio, nec 37 summorum quispiam 38 <I83, f. 78vb> minorum accusationibus impetatur 39 aut dispereat 40. Neque in re dubia certa iudicetur 41 sententia, nec ullum iudicium nisi ordinabiliter 42 habitum 43 teneatur. Absens vero nemo iudicetur, quia et divinae et humanae hoc prohibent leges. Accusatores 44  45 autem eorum omni careant 46 suspicione, quia columnas suas dominus firmiter stare voluit 47, non 48  49  50 a 51 quibuslibet 52 agitari. Nullum 53 namque eorum sententia non 54  55 a 56 suo iudice dicta constringat, quia et leges saeculi id ipsum fieri praecipiunt.
+Duodecim 57  58 enim iudices quilibet episcopus accusatus, si necesse fuerit, eligat, a quibus eius causa iuste iudicetur, nec prius <SG670, p. 141b> audiatur aut excommunicetur vel 59 iudicetur, quam ipsi per 60 se 61 eligantur et regulariter vocatus 62 ad suorum primo conventum 63 episcoporum per eos eius causa iuste audiatur et rationabiliter discernatur 64.
+Finis 65 vero eius causae ad sedem apostolicam deferatur, ut ibidem terminetur. Nec antea finiatur 66, sicut ab apostolis vel successoribus eorum <VD38, f. 71va> olim statutum est, quam eius auctoritate fulciatur 67. Ad eam 68 quoque ab omnibus, maxime tamen ab oppressis, <N442, f. 37ra> appellandum est et concurrendum quasi ad matrem, ut eius uberibus nutriantur, auc<I83, f. 79ra>toritate defendantur 69 <P9629, f. 12v> et a suis op<V630, f. 38rb>pressioni[bus releventur, quia non potest nec debet mater oblivisci filium suum.
+Iudicia enim] episcoporum maioresque eccl[esiae causae a 70  71 sede apostolica et non ab alia, sicut apostoli et 72 sancti successores eorum cum alii]s 73 episcopis statuerunt, sunt terminan[dae 74, quia, licet in alios 75 <SG670, p. 142a> transferatur 76 episcopos, beato tamen apostolo Petro dictum est:] Quaecumque 77 ligaveris super terram 78, erunt 79 ligata et 80 [in caelis, et quaecumque solveris super terram, eru]nt soluta et in caelis, et reliqua.
+Privilegia, quae soli 81 huic sanctae sedi concessa sunt et [in constitutis apostolorum eoru]mque 82 successorum aliis quamplurimis cum eis concinnantibus 83 habentur inserta 84. Sexaginta 85  86 enim apostoli sententias praefixerunt 87  88 cum aliis quamplurimis episcopis et servandas 89 censuerunt 90.
+De occultis enim cordis alieni temere 91 iudicare peccatum est, et 92 eum, cuius non videntur 93 opera nisi 94 bona 95, iniquum est ex suspicione repraehendere, cum eorum, quae hominibus sunt incognita, solus deus iudex sit. Ipse 96 vero 97 novit 98 abscondita cordis et non alius.
+Iniusta enim iudicia ab omnibus caven<VD38, f. 71vb>da sunt, maxime tamen <I83, f. 79rb> a servis dei 99. Servum 100 autem dei non oportet litigare 101 nec quemquam damnare.
+Episcopi namque a 102 plebibus 103 <SG670, p. 142b> et clero 104 et 105 domini a servis ferendi sunt, ut sub exercitatione tolerantiae 106 sustineantur 107 temporalia, sperentur aeterna. Auget enim merita virtutis, quod propositum non violat religionis.
+Satagendum 108 vobis 109 est, ne aliquis fratrum vestrorum 110 graviter laceretur vel pereat. Succurrere ergo vos oportet oppressis et liberare eos de manu persequentium, ut cum beato Iob dicatis: Benedictio perituri super me veniebat, et cor viduae consolatus sum. Iustitia 111 indutus sum, et vestivi 112 me sicut vestimento 113 et diademate 114 iudicio meo. Oculus 115 fui caeco, et pes claudo. Pater eram 116 pauperum et causam, quam nesciebam, diligentissime investigabam. Conterebam 117 molas iniqui et 118 de 119 dentibus eorum auferebam praedam, et reliqua.
+Vos ergo, qui in speculo 120 a 121 domino estis positi, comprimere et repellere eos summopere 122 debetis 123, qui fratribus insidias praeparant aut in eos seditiones <O93, f. 15ra> et scandala excitant. Facile est 124 <SG670, p. 143a> enim verbo falle<I83, f. 79va>re hominem, non tamen deum. Ideo 125 hos 126 repellere 127 et ab his vos cavere oportet, quatenus extincto 128 funditus 129 huiusmodi caligine 130 lucifer 131 eis 132 resplendeat et laetitia orietur 133, sanctissimi fratres. 
 
-Data XII HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote134sym#sdfootnote134sym" 134 Kal. Octobris Saturnino et Gallicano HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote135sym#sdfootnote135sym" 135 vv. cc. conss.
+Data XII 134 Kal. Octobris Saturnino et Gallicano 135 vv. cc. conss.
 
 O93, f. 15ra; N442, f. 37ra, V630, f. 38rb; I83, f. 79va; VD38, f. 72ra; SG670, p. 143; P9629, f. 12v
 
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote1anc#sdfootnote1anc" 1 In P9629 sind einige Passagen des Briefes wegen Beschädigung der Handschrift nicht lesbar; diese sind im Text durch [ ... ] gekennzeichnet
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote2anc#sdfootnote2anc" 2 am Rande DECRETA ZEPHERINI korr. aus DECRETA ZEPHIRINI P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote3anc#sdfootnote3anc" 3 Überschrift] EPISTOLA ZEPHYRINI PAPAE UT OPPRESSI AD SEDEM APOSTOLICAM APPELLENT SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote4anc#sdfootnote4anc" 4 ZEPHERINI korr. aus ZEPHIRINI P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote5anc#sdfootnote5anc" 5 INFERTIS V630
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote6anc#sdfootnote6anc" 6 Zeferinus O93; ZEPPHERINUS V630; Zeppherinus P9629; Zephyrinus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote7anc#sdfootnote7anc" 7 episcopis fehlt I83; VD38, SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote8anc#sdfootnote8anc" 8 quae V630; I83; VD38, SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote9anc#sdfootnote9anc" 9 am Rande ad veratatem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote10anc#sdfootnote10anc" 10 fastigium korr. aus fastagium V630
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote11anc#sdfootnote11anc" 11 interlinear deduxit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote12anc#sdfootnote12anc" 12 pervexit I83
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote13anc#sdfootnote13anc" 13 interlinear sociati VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote14anc#sdfootnote14anc" 14 am Rande visione aspectu VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote15anc#sdfootnote15anc" 15 am Rande peccata quę facere non licet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote16anc#sdfootnote16anc" 16 extingit P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote17anc#sdfootnote17anc" 17 interlinear firmitatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote18anc#sdfootnote18anc" 18 vos fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote19anc#sdfootnote19anc" 19 oportet] oportet et V630
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote20anc#sdfootnote20anc" 20 scriptura O93; scripturam V630; scripturarum P9629; I83; scripturam korr. aus scriptaram SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote21anc#sdfootnote21anc" 21 legis korr. aus legi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote22anc#sdfootnote22anc" 22 am Rande De accusatis episcopis et de LXXII testibus regulariter examinatos V630; Item de eadem re zepherinus in prima epistola ita ait VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote23anc#sdfootnote23anc" 23 interlinear finem habentem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote24anc#sdfootnote24anc" 24 finitimam korr. aus finitivam V630
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote25anc#sdfootnote25anc" 25 aut VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote26anc#sdfootnote26anc" 26 interlinear inquisitos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote27anc#sdfootnote27anc" 27 minores SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote28anc#sdfootnote28anc" 28 illi] illi septuaginta duo I83
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote29anc#sdfootnote29anc" 29 ad adiumentum korr. aus adiumentum V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote30anc#sdfootnote30anc" 30 LXXIII I83
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote31anc#sdfootnote31anc" 31 am Rande detractores episcoporum O93; am Rande Episcopos nonnisi ab apostolica sede damnandos P9629; am Rande De detractoribus episcoporum N442; am Rande De detractionibus episcoporum I83
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote32anc#sdfootnote32anc" 32 qui fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote33anc#sdfootnote33anc" 33 interlinear destruendi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote34anc#sdfootnote34anc" 34 erandicandi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote35anc#sdfootnote35anc" 35 fautores N442
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote36anc#sdfootnote36anc" 36 interlinear repellimus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote37anc#sdfootnote37anc" 37 am Rande Detractores episcoporum P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote38anc#sdfootnote38anc" 38 quispiam] quispiam nec SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote39anc#sdfootnote39anc" 39 impetatur korr. aus imperatur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote40anc#sdfootnote40anc" 40 disperat O93; desperet V630; P9629; disperdat I83
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote41anc#sdfootnote41anc" 41 iudicentur I83
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote42anc#sdfootnote42anc" 42 ordinabiter P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote43anc#sdfootnote43anc" 43 interlinear factum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote44anc#sdfootnote44anc" 44 Accusator O93; N442; I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote45anc#sdfootnote45anc" 45 Accusator autem korr. aus Accusator O93; Accusator I83
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote46anc#sdfootnote46anc" 46 careat korr. aus careant N442; careat I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote47anc#sdfootnote47anc" 47 voluerat korr. aus voluerit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote48anc#sdfootnote48anc" 48 am Rande Ne absens iudicetur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote49anc#sdfootnote49anc" 49 nec SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote50anc#sdfootnote50anc" 50 non a] nam O93
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote51anc#sdfootnote51anc" 51 a fehlt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote52anc#sdfootnote52anc" 52 quibusdam I83
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote53anc#sdfootnote53anc" 53 am Rande Quot iudices episcopum iudicare debeant I83
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote54anc#sdfootnote54anc" 54 non fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote55anc#sdfootnote55anc" 55 non a korr. aus non P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote56anc#sdfootnote56anc" 56 a fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote57anc#sdfootnote57anc" 57 am Rande XII iudices quilibet episcopus accusatus si necesse fuerit eligat V630; am Rande De iudicibus erigendis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote58anc#sdfootnote58anc" 58 Christi N442; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote59anc#sdfootnote59anc" 59 vel iudicetur fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote60anc#sdfootnote60anc" 60 per se fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote61anc#sdfootnote61anc" 61 sese korr. aus se SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote62anc#sdfootnote62anc" 62 vocatur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote63anc#sdfootnote63anc" 63 conventu I83
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote64anc#sdfootnote64anc" 64 discernatur korr. aus discernantur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote65anc#sdfootnote65anc" 65 am Rande De iudicis episcoporum P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote66anc#sdfootnote66anc" 66 finietur I83
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote67anc#sdfootnote67anc" 67 am Rande firmetur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote68anc#sdfootnote68anc" 68 ea O93; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote69anc#sdfootnote69anc" 69 defendantur korr. aus defendatur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote70anc#sdfootnote70anc" 70 a fehlt O93; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote71anc#sdfootnote71anc" 71 a sede apostolica] ad sedem apostolicam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote72anc#sdfootnote72anc" 72 et sancti successores eorum cum aliis episcopis statuerunt, sunt terminandae] apostoli et sancti successores eorum cum aliis episcopis statuerunt, sunt terminanda korr. aus et minanda V630
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote73anc#sdfootnote73anc" 73 aliis episcopis] apīs SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote74anc#sdfootnote74anc" 74 terminandae korr. aus minandae O93
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote75anc#sdfootnote75anc" 75 alios] alios id korr. aus alios SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote76anc#sdfootnote76anc" 76 transferatur korr. aus transferator V630
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote77anc#sdfootnote77anc" 77 Quodcumque P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote78anc#sdfootnote78anc" 78 terram, erunt ligata et in caelis, et quaecumque solveris super terram] terram, erunt ligata in caelis, et quaecumque solveris super terram korr. aus terram SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote79anc#sdfootnote79anc" 79 erunt korr. zu erit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote80anc#sdfootnote80anc" 80 et fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote81anc#sdfootnote81anc" 81 soli korr. aus sola P9629 (zuvor sola huic korr. aus sola)
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote82anc#sdfootnote82anc" 82 que VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote83anc#sdfootnote83anc" 83 am Rande consentientibus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote84anc#sdfootnote84anc" 84 interlinear iniuncta VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote85anc#sdfootnote85anc" 85 am Rande De canonibus apostolorum P9629; am Rande Mentio canonum apostolorum N442
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote86anc#sdfootnote86anc" 86 LXXta I83; LXXa, interlinear vel XII SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote87anc#sdfootnote87anc" 87 interlinear firmaverunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote88anc#sdfootnote88anc" 88 profixerunt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote89anc#sdfootnote89anc" 89 servanda V630; P9629; I83; servanda korr. aus servan SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote90anc#sdfootnote90anc" 90 interlinear statuerunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote91anc#sdfootnote91anc" 91 am Rande presumtione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote92anc#sdfootnote92anc" 92 et fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote93anc#sdfootnote93anc" 93 videntur korr. aus videtur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote94anc#sdfootnote94anc" 94 si I83
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote95anc#sdfootnote95anc" 95 bona] bona sint korr. aus bona P9629; bona sint I83; bona korr. aus bona sint SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote96anc#sdfootnote96anc" 96 Ipse korr. aus Ipsi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote97anc#sdfootnote97anc" 97 enim I83
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote98anc#sdfootnote98anc" 98 novit] novit solus korr. aus novit P9629; novit solus I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote99anc#sdfootnote99anc" 99 domini N442
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote100anc#sdfootnote100anc" 100 Servus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote101anc#sdfootnote101anc" 101 am Rande contendere rixam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote102anc#sdfootnote102anc" 102 e SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote103anc#sdfootnote103anc" 103 plebimus I83
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote104anc#sdfootnote104anc" 104 celo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote105anc#sdfootnote105anc" 105 ut korr. aus et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote106anc#sdfootnote106anc" 106 interlinear petientię VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote107anc#sdfootnote107anc" 107 sustineant korr. aus sustinentur P9629; sustineantur korr. aus sustineatur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote108anc#sdfootnote108anc" 108 interlinear Satis agendum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote109anc#sdfootnote109anc" 109 vobis est] est vobis V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote110anc#sdfootnote110anc" 110 nostrorum I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote111anc#sdfootnote111anc" 111 Iustitia indutus sum fehlt I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote112anc#sdfootnote112anc" 112 vestivit V630; P9629; I83
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote113anc#sdfootnote113anc" 113 vestimentum, interlinear o SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote114anc#sdfootnote114anc" 114 interlinear corona VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote115anc#sdfootnote115anc" 115 oculus korr. aus oculis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote116anc#sdfootnote116anc" 116 eram korr. aus eram claudo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote117anc#sdfootnote117anc" 117 Conterebam korr. aus Conte V630
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote118anc#sdfootnote118anc" 118 et de korr. aus et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote119anc#sdfootnote119anc" 119 de fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote120anc#sdfootnote120anc" 120 periculo VD38; specula korr. aus speculo SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote121anc#sdfootnote121anc" 121 a domino estis korr. aus estis a domino P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote122anc#sdfootnote122anc" 122 am Rande summo studio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote123anc#sdfootnote123anc" 123 debeatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote124anc#sdfootnote124anc" 124 est enim korr. aus est P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote125anc#sdfootnote125anc" 125 Ideo] Id est I83
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote126anc#sdfootnote126anc" 126 hos] os hos P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote127anc#sdfootnote127anc" 127 repellere korr. aus pellere V630
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote128anc#sdfootnote128anc" 128 extinctas korr. aus extincto P9629; extincta N442; I83; SG670; extincta korr. aus exincta VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote129anc#sdfootnote129anc" 129 am Rande radicitus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote130anc#sdfootnote130anc" 130 am Rande erroris obscuritate VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote131anc#sdfootnote131anc" 131 am Rande gratia dei VD38
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote132anc#sdfootnote132anc" 132 nos N442
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote133anc#sdfootnote133anc" 133 oriatur N442; I83; VD38; SG670; oriatur korr. aus orietur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote134anc#sdfootnote134anc" 134 XI O93; XII fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \l "sdfootnote135anc#sdfootnote135anc" 135 callicano VD38
+1 In P9629 sind einige Passagen des Briefes wegen Beschädigung der Handschrift nicht lesbar; diese sind im Text durch [ ... ] gekennzeichnet
+2 am Rande DECRETA ZEPHERINI korr. aus DECRETA ZEPHIRINI P9629
+3 Überschrift] EPISTOLA ZEPHYRINI PAPAE UT OPPRESSI AD SEDEM APOSTOLICAM APPELLENT SG670
+4 ZEPHERINI korr. aus ZEPHIRINI P9629
+5 INFERTIS V630
+6 Zeferinus O93; ZEPPHERINUS V630; Zeppherinus P9629; Zephyrinus SG670
+7 episcopis fehlt I83; VD38, SG670
+8 quae V630; I83; VD38, SG670
+9 am Rande ad veratatem VD38
+10 fastigium korr. aus fastagium V630
+11 interlinear deduxit VD38
+12 pervexit I83
+13 interlinear sociati VD38
+14 am Rande visione aspectu VD38
+15 am Rande peccata quę facere non licet VD38
+16 extingit P9629
+17 interlinear firmitatis VD38
+18 vos fehlt SG670
+19 oportet] oportet et V630
+20 scriptura O93; scripturam V630; scripturarum P9629; I83; scripturam korr. aus scriptaram SG670
+21 legis korr. aus legi P9629
+22 am Rande De accusatis episcopis et de LXXII testibus regulariter examinatos V630; Item de eadem re zepherinus in prima epistola ita ait VD38
+23 interlinear finem habentem VD38
+24 finitimam korr. aus finitivam V630
+25 aut VD38
+26 interlinear inquisitos VD38
+27 minores SG670
+28 illi] illi septuaginta duo I83
+29 ad adiumentum korr. aus adiumentum V630; SG670
+30 LXXIII I83
+31 am Rande detractores episcoporum O93; am Rande Episcopos nonnisi ab apostolica sede damnandos P9629; am Rande De detractoribus episcoporum N442; am Rande De detractionibus episcoporum I83
+32 qui fehlt VD38
+33 interlinear destruendi VD38
+34 erandicandi P9629
+35 fautores N442
+36 interlinear repellimus VD38
+37 am Rande Detractores episcoporum P9629
+38 quispiam] quispiam nec SG670
+39 impetatur korr. aus imperatur SG670
+40 disperat O93; desperet V630; P9629; disperdat I83
+41 iudicentur I83
+42 ordinabiter P9629
+43 interlinear factum VD38
+44 Accusator O93; N442; I83; SG670
+45 Accusator autem korr. aus Accusator O93; Accusator I83
+46 careat korr. aus careant N442; careat I83; SG670
+47 voluerat korr. aus voluerit SG670
+48 am Rande Ne absens iudicetur P9629
+49 nec SG670
+50 non a] nam O93
+51 a fehlt P9629
+52 quibusdam I83
+53 am Rande Quot iudices episcopum iudicare debeant I83
+54 non fehlt V630
+55 non a korr. aus non P9629
+56 a fehlt VD38
+57 am Rande XII iudices quilibet episcopus accusatus si necesse fuerit eligat V630; am Rande De iudicibus erigendis P9629
+58 Christi N442; VD38
+59 vel iudicetur fehlt SG670
+60 per se fehlt V630
+61 sese korr. aus se SG670
+62 vocatur P9629
+63 conventu I83
+64 discernatur korr. aus discernantur P9629
+65 am Rande De iudicis episcoporum P9629
+66 finietur I83
+67 am Rande firmetur VD38
+68 ea O93; P9629
+69 defendantur korr. aus defendatur SG670
+70 a fehlt O93; VD38
+71 a sede apostolica] ad sedem apostolicam SG670
+72 et sancti successores eorum cum aliis episcopis statuerunt, sunt terminandae] apostoli et sancti successores eorum cum aliis episcopis statuerunt, sunt terminanda korr. aus et minanda V630
+73 aliis episcopis] apīs SG670
+74 terminandae korr. aus minandae O93
+75 alios] alios id korr. aus alios SG670
+76 transferatur korr. aus transferator V630
+77 Quodcumque P9629
+78 terram, erunt ligata et in caelis, et quaecumque solveris super terram] terram, erunt ligata in caelis, et quaecumque solveris super terram korr. aus terram SG670
+79 erunt korr. zu erit VD38
+80 et fehlt SG670
+81 soli korr. aus sola P9629 (zuvor sola huic korr. aus sola)
+82 que VD38
+83 am Rande consentientibus VD38
+84 interlinear iniuncta VD38
+85 am Rande De canonibus apostolorum P9629; am Rande Mentio canonum apostolorum N442
+86 LXXta I83; LXXa, interlinear vel XII SG670
+87 interlinear firmaverunt VD38
+88 profixerunt P9629
+89 servanda V630; P9629; I83; servanda korr. aus servan SG670
+90 interlinear statuerunt VD38
+91 am Rande presumtione VD38
+92 et fehlt VD38
+93 videntur korr. aus videtur VD38
+94 si I83
+95 bona] bona sint korr. aus bona P9629; bona sint I83; bona korr. aus bona sint SG670
+96 Ipse korr. aus Ipsi P9629
+97 enim I83
+98 novit] novit solus korr. aus novit P9629; novit solus I83; SG670
+99 domini N442
+100 Servus VD38
+101 am Rande contendere rixam VD38
+102 e SG670
+103 plebimus I83
+104 celo VD38
+105 ut korr. aus et SG670
+106 interlinear petientię VD38
+107 sustineant korr. aus sustinentur P9629; sustineantur korr. aus sustineatur SG670
+108 interlinear Satis agendum VD38
+109 vobis est] est vobis V630; P9629
+110 nostrorum I83; SG670
+111 Iustitia indutus sum fehlt I83; VD38; SG670
+112 vestivit V630; P9629; I83
+113 vestimentum, interlinear o SG670
+114 interlinear corona VD38
+115 oculus korr. aus oculis VD38
+116 eram korr. aus eram claudo VD38
+117 Conterebam korr. aus Conte V630
+118 et de korr. aus et SG670
+119 de fehlt V630
+120 periculo VD38; specula korr. aus speculo SG670
+121 a domino estis korr. aus estis a domino P9629
+122 am Rande summo studio VD38
+123 debeatis VD38
+124 est enim korr. aus est P9629
+125 Ideo] Id est I83
+126 hos] os hos P9629
+127 repellere korr. aus pellere V630
+128 extinctas korr. aus extincto P9629; extincta N442; I83; SG670; extincta korr. aus exincta VD38
+129 am Rande radicitus VD38
+130 am Rande erroris obscuritate VD38
+131 am Rande gratia dei VD38
+132 nos N442
+133 oriatur N442; I83; VD38; SG670; oriatur korr. aus orietur P9629
+134 XI O93; XII fehlt SG670
+135 callicano VD38
 
 
 
@@ -180,4 +180,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/033_zepherinus_divinae_circa_n.htm" \
 
 
 
-PAGE  1

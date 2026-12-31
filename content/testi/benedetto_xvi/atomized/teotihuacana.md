@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Mexico dioecesis Teotihuacana conditur (die tertio mensis Decembris, anno Domini bismillesimo octavo)"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/teotihuacana"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/teotihuacana" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/teotihuacana"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Mexico dioecesis Teotihuacana conditur (die tertio mensis Decembris, anno Domini bismillesimo octavo)" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2008-12-03.

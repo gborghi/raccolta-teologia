@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Dei providentia, Motu proprio, De Sacra Congragatione pro Ecclesia Orientali, d. 1 m. Maii a. 1917, Benedictus PP. XV"
 author: "Benedetto XV"
 unitType: work
 parentWork: "works/benedetto_xv/hf-ben-xv-motu-proprio-19170501-dei-providentis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xv/atomized/hf-ben-xv-motu-proprio-19170501-dei-providentis" data-author="Benedetto XV" data-workhref="works/benedetto_xv/hf-ben-xv-motu-proprio-19170501-dei-providentis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Dei providentia, Motu proprio, De Sacra Congragatione pro Ecclesia Orientali, d. 1 m. Maii a. 1917, Benedictus PP. XV" data-chapter="" data-kind="intro"></span>
 
 
 BENEDICTUS PP. XV

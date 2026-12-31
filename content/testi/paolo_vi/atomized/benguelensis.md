@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Novae Lisbonae (Benguelensis), Constitutio Apostolica, Detractis quibusdam territoriis e dioecesi Novae Lisbonae, nova dioecesis conditur «Benguelensis» appellanda, d. 6 m. Iunii a. 1970, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/benguelensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/benguelensis" data-author="Paolo VI" data-workhref="works/paolo_vi/benguelensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Novae Lisbonae (Benguelensis), Constitutio Apostolica, Detractis quibusdam territoriis e dioecesi Novae Lisbonae, nova dioecesis conditur «Benguelensis» appellanda, d. 6 m. Iunii a. 1970, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1970-06-06.

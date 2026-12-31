@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ecclesia de Eucaristia, Litterae Encyclicae de Eucharistia eiusque necessitudine cum Ecclesia, 17 Aprilis MMIII, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/eccl-de-euch"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/eccl-de-euch" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/eccl-de-euch"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ecclesia de Eucaristia, Litterae Encyclicae de Eucharistia eiusque necessitudine cum Ecclesia, 17 Aprilis MMIII, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, enciclica, 2003-04-17.

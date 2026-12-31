@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum gravissima, Litterae Apostolice Motu Proprio Datae statuitur ut omnes Patres Cardinales episcopali dignitate augeantur, d. 15 m. Aprilis a. 1962, Ioannes PP. XXIII"
 author: "Giovanni XXIII"
 unitType: work
 parentWork: "works/giovanni_xxiii/hf-j-xxiii-motu-proprio-19620415-cum-gravissima"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_xxiii/atomized/hf-j-xxiii-motu-proprio-19620415-cum-gravissima" data-author="Giovanni XXIII" data-workhref="works/giovanni_xxiii/hf-j-xxiii-motu-proprio-19620415-cum-gravissima"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum gravissima, Litterae Apostolice Motu Proprio Datae statuitur ut omnes Patres Cardinales episcopali dignitate augeantur, d. 15 m. Aprilis a. 1962, Ioannes PP. XXIII" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni XXIII, motu proprio, 1962-04-15.

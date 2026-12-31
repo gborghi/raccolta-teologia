@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Turonense — Documenta"
 author: "Concilium Turonense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_turonense/atomized/documenta" data-author="Concilium Turonense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Turonense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0567-0567- Concilium Turonense - Documenta
@@ -416,4 +416,3 @@ In christi nomine domnolus episcopus plurimum saluto.
 
 
 
-PAGE  1

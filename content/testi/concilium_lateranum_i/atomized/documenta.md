@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Lateranum I — Documenta"
 author: "Concilium Lateranum I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_lateranum_i/atomized/documenta" data-author="Concilium Lateranum I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Lateranum I — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 1123-1123- Concilium Lateranum I - Documenta
@@ -125,4 +125,3 @@ Quod si praesumptum olim fuit vel aliquando fuerit irritum erit et canonicae ult
 
 
 
-PAGE  1

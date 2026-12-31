@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sylloge Canonum Africanorum [Coll Laureshamensis]"
 author: "Concilia Africae"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilia_africae/atomized/sylloge-canonum-africanorum" data-author="Concilia Africae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sylloge Canonum Africanorum [Coll Laureshamensis]" data-chapter="" data-kind="intro"></span>
 
 
 0345-0525- Concilia Africae - Sylloge Canonum Africanorum [Coll Laureshamensis]
@@ -113,4 +113,3 @@ Ab uniuersis epis. dictum est: satis placet.
 
 
 
-PAGE  1

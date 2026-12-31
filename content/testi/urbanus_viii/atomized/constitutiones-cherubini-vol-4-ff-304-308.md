@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Constitutiones (Cherubini vol 4 ff 304-308)"
 author: "Urbanus VIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/urbanus_viii/atomized/constitutiones-cherubini-vol-4-ff-304-308" data-author="Urbanus VIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Constitutiones (Cherubini vol 4 ff 304-308)" data-chapter="" data-kind="intro"></span>
 
 
 Urbanus VIII, Constitutiones (Cherubini vol 4 ff 304-308). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Coelestis Agricola"
 author: "Pius VIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_viii/atomized/coelestis-agricola" data-author="Pius VIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Coelestis Agricola" data-chapter="" data-kind="intro"></span>
 
 
 Pio VIII 

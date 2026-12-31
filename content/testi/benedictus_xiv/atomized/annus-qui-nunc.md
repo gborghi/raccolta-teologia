@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Annus Qui Nunc"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/annus-qui-nunc" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Annus Qui Nunc" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Annus qui hunc
@@ -118,8 +118,5 @@ Dopo alcune altre considerazioni, il Cardinale Bellarmino prosegue: "So che vi s
 Noi intanto L’abbracciamo, o Venerabile Fratello, nella carità di Cristo, ed impartiamo, di gran cuore, a Lei ed al Gregge alle Sue cure affidato, la Benedizione Apostolica.
 Dato a Roma, presso Santa Maria Maggiore, il 19 febbraio 1749, anno nono del Nostro Pontificato.
 
-HYPERLINK "NA2621.htm" \t "_top"   Magistero pontificio - Copertina   
+Magistero pontificio - Copertina   
 
-HYPERLINK "NA2622.htm" \t "_blank" INCLUDEPICTURE "NAI5.gif" \* MERGEFORMATINET \d INCLUDEPICTURE "NAI6.php" \* MERGEFORMATINET \d 
-
-PAGE  1

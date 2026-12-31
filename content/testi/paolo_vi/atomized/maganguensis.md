@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Carthaginensis in Columbia-Sancti Georgii (Maganguënsis), Constitutio Apostolica, Quibusdam detractis territoriis ab archidioecesi Carthaginensi in Columbia et ab apostolico vicariatu Sancti Georgii, nova dioecesis conditur, nomine «Maganguënsis», d. 25 m. Aprilis a. 1969, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/maganguensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/maganguensis" data-author="Paolo VI" data-workhref="works/paolo_vi/maganguensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Carthaginensis in Columbia-Sancti Georgii (Maganguënsis), Constitutio Apostolica, Quibusdam detractis territoriis ab archidioecesi Carthaginensi in Columbia et ab apostolico vicariatu Sancti Georgii, nova dioecesis conditur, nomine «Maganguënsis», d. 25 m. Aprilis a. 1969, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1969-04-25.

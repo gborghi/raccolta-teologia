@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Agatense — Documenta Omnia"
 author: "Concilium Agatense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_agatense/atomized/documenta-omnia" data-author="Concilium Agatense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Agatense — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 05060-506- Concilium Agatense - Documenta Omnia
@@ -988,4 +988,3 @@ XLVIIII De clericis qui crimen capitale commiserint.
 
 
 
-PAGE  20

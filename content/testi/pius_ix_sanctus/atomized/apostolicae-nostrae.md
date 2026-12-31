@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Apostolicae Nostrae"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/apostolicae-nostrae" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Apostolicae Nostrae" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Apostolicae nostrae
@@ -34,4 +34,3 @@ Dato a Roma, presso San Pietro, il 1° agosto 1854, anno nono del Nostro Pontifi
 
 
 
-PAGE  2

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Afflictas in Hispania"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/afflictas-in-hispania" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Afflictas in Hispania" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Afflictas in Hispania
@@ -43,4 +43,3 @@ Lodiamo pure il popolo cattolico, la maggior parte del quale continua nell’att
 
 
 
-PAGE  1

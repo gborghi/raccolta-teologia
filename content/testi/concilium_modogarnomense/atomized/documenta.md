@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Modogarnomense — Documenta"
 author: "Concilium Modogarnomense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_modogarnomense/atomized/documenta" data-author="Concilium Modogarnomense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Modogarnomense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0662-0675- Concilium Modogarnomense - Documenta
@@ -82,4 +82,3 @@ Onoaldus abba missus albige urbis episcopi.
 
 
 
-PAGE  1

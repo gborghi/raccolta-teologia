@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Raipurensis (Iagdalpurensis), Constitutio Apostolica, Detracto territorio cognomine Bastar a Praefectura apostolica Raipurensi, apostolicus Exarchatus «Iagdalpurensis» conditur ritus malabarensis, d. 23 m. Martii a. 1972, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/iagdalpurensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/iagdalpurensis" data-author="Paolo VI" data-workhref="works/paolo_vi/iagdalpurensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Raipurensis (Iagdalpurensis), Constitutio Apostolica, Detracto territorio cognomine Bastar a Praefectura apostolica Raipurensi, apostolicus Exarchatus «Iagdalpurensis» conditur ritus malabarensis, d. 23 m. Martii a. 1972, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1972-03-23.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Nimian Licentiam"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/nimian-licentiam" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Nimian Licentiam" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Nimiam licentiam
@@ -42,4 +42,3 @@ A Voi, infatti, è stato provato sufficientemente, e anche troppo, sulla scorta 
 20.	Per il resto, in nome del nostro impegno Pontificio, con tutte le nostre maggiori esortazioni Apostoliche chiediamo alle Vostre Fraternità di adoperarvi a cercare con la necessaria diligenza ed a scegliere quali ministri e ufficiali delle vostre Curie i più dotati di pietà, probità, dottrina, prudenza e di tutte le altre virtù cristiane, nonché affidabili per la lunga esperienza. Raccomandate loro decisamente che ciascuno si preoccupi di sostenere il proprio incarico con assoluta rettitudine; Voi stessi non trascurate di vigilare assiduamente, tenendo presente che dovete rendere ragione a Gesù Cristo, Principe dei Pastori, del governo del gregge a voi affidato, e che verrà assegnata l’eterna mercede promessa nei Cieli a coloro che avranno operato secondo la legge.
 Noi, frattanto, quale auspicio di un prospero successo, impartiamo affettuosamente alle Vostre Fraternità la Benedizione Apostolica.
 Dato a Roma, presso Santa Maria Maggiore, sotto l’anello del Pescatore, il 18 maggio 1743, anno terzo del Nostro Pontificato.
-PAGE  4

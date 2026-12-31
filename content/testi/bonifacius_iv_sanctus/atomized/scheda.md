@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bonifacius IV Sanctus"
 author: "Bonifacius IV Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/bonifacius_iv_sanctus/atomized/scheda" data-author="Bonifacius IV Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bonifacius IV Sanctus" data-chapter="" data-kind="intro"></span>
 
 
 Bonifacius IV Sanctus. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

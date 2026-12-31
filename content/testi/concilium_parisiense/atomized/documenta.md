@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Parisiense — Documenta"
 author: "Concilium Parisiense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_parisiense/atomized/documenta" data-author="Concilium Parisiense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Parisiense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0360-0361- Concilium Parisiense - Documenta
@@ -62,4 +62,3 @@ Quem et uetera - dissimulata, iam diu licet - crimina et certa edita epistolis s
 
 
 
-PAGE  1

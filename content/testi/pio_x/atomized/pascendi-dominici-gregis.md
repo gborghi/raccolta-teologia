@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Pascendi dominici gregis (die 8 Septembris anno 1907)"
 author: "Pio X"
 unitType: work
 parentWork: "works/pio_x/pascendi-dominici-gregis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_x/atomized/pascendi-dominici-gregis" data-author="Pio X" data-workhref="works/pio_x/pascendi-dominici-gregis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Pascendi dominici gregis (die 8 Septembris anno 1907)" data-chapter="" data-kind="intro"></span>
 
 
 LITTERAE ENCYCLICAE

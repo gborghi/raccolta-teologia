@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decretalia ad Episcopos Per Aegyptum Constitutos"
 author: "Zephyrinus Sanctus Martyr"
 unitType: work
 tags:
@@ -10,183 +10,183 @@ tags:
 <div class="atom-reader" data-work="testi/zephyrinus_sanctus_martyr/atomized/decretalia-ad-episcopos-per-aegyptum-constitutos" data-author="Zephyrinus Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decretalia ad Episcopos Per Aegyptum Constitutos" data-chapter="" data-kind="intro"></span>
 
 
 0199-0217- SS Zephyrinus [ Zepherinus] - Decretalia ad Episcopos per Aegyptum Constitutos
 
 O93, f. 15ra; N442, f. 37ra; V630, f. 38va; I83, f. 79va; VD38, f. 72ra; SG670, p. 143a; P9629, f. 12v
 
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote1sym#sdfootnote1sym" 1CUIUS HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote2sym#sdfootnote2sym" 2 SUPRA AEGYPTIIS HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote3sym#sdfootnote3sym" 3  HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote4sym#sdfootnote4sym" 4 DIRECTA.<N442, f. 37rb> 
+1 CUIUS 2 SUPRA AEGYPTIIS 3  4 DIRECTA.<N442, f. 37rb> 
 
-Carissimis HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote5sym#sdfootnote5sym" 5  HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote6sym#sdfootnote6sym" 6 fratribus per Aegyptum domino militantibus Zepherinus HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote7sym#sdfootnote7sym" 7 Romanae HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote8sym#sdfootnote8sym" 8 urbis archiepiscopus.
+Carissimis 5  6 fratribus per Aegyptum domino militantibus Zepherinus 7 Romanae 8 urbis archiepiscopus.
 
-Tantam a domino huius sanctae sedis et apostolicae ecclesiae fundatore et beato Petro principe apostolorum accepimus fiduciam, ut pro universali Christi sanguine redempta HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote9sym#sdfootnote9sym" 9 ecclesia impigro HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote10sym#sdfootnote10sym" 10 laboremus HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote11sym#sdfootnote11sym" 11 effectu HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote12sym#sdfootnote12sym" 12 et omnibus domino famulantibus succurramus et cunctis pie viventibus apostolica auctoritate opem HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote13sym#sdfootnote13sym" 13 feramus HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote14sym#sdfootnote14sym" 14  HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote15sym#sdfootnote15sym" 15.
-Omnes, qui in Christo volunt pie vivere, necesse est, ut ab impiis <SG670, p. 143b> et dissimilibus patiantur HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote16sym#sdfootnote16sym" 16 opprobria HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote17sym#sdfootnote17sym" 17  HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote18sym#sdfootnote18sym" 18 et dispiciantur HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote19sym#sdfootnote19sym" 19 tamquam stulti et insani HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote20sym#sdfootnote20sym" 20, ut meliores et purgatiores HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote21sym#sdfootnote21sym" 21 efficiantur, qui temporalia bona HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote22sym#sdfootnote22sym" 22 perdunt, ut percipiant aeterna. Eorum vero dispectio HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote23sym#sdfootnote23sym" 23 et irrisio in <I83, f. 79vb> ipsos HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote24sym#sdfootnote24sym" 24 retorquebitur HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote25sym#sdfootnote25sym" 25, qui eos affligunt et contumeliis afficiunt HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote26sym#sdfootnote26sym" 26, cum HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote27sym#sdfootnote27sym" 27 et abundantia eorum in egestatem HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote28sym#sdfootnote28sym" 28 et superbia HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote29sym#sdfootnote29sym" 29 transierit in confusionem.
-Nuntiatum HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote30sym#sdfootnote30sym" 30 est enim sedi apostolicae per apocrisiarios HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote31sym#sdfootnote31sym" 31 vestros quosdam fratrum nostrorum episcoporum videlicet ab <VD38, f. 72rb> ecclesiis et HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote32sym#sdfootnote32sym" 32 sedibus propriis pelli HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote33sym#sdfootnote33sym" 33 suaque eis auferri supellectilia HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote34sym#sdfootnote34sym" 34 et sic HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote35sym#sdfootnote35sym" 35 nudos et exspoliatos HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote36sym#sdfootnote36sym" 36 ad iudicia vocari, quod omni ratione caret, cum statuta HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote37sym#sdfootnote37sym" 37 apostolorum eorumque successorum et HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote38sym#sdfootnote38sym" 38 praecepta imperatorum ac constitutiones legum idipsum HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote39sym#sdfootnote39sym" 39 prohibeant HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote40sym#sdfootnote40sym" 40 et apostolicae sedis auctoritas idipsum HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote41sym#sdfootnote41sym" 41 fieri vetet HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote42sym#sdfootnote42sym" 42.
-Praeceptum HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote43sym#sdfootnote43sym" 43 est ergo in antiquis statutis episcopos eiectos HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote44sym#sdfootnote44sym" 44 atque suis <SG670, p. 144a> rebus exspoliatos ecclesias proprias recipi HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote45sym#sdfootnote45sym" 45 et primo sua omnia eis reddi, et HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote46sym#sdfootnote46sym" 46 demum HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote47sym#sdfootnote47sym" 47, si quis eos iuste accusare voluerit aequo HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote48sym#sdfootnote48sym" 48 periculo HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote49sym#sdfootnote49sym" 49 facere iudices HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote50sym#sdfootnote50sym" 50 esse decernentes episcopos recta sapientes et in ecclesia convenientes, ubi testes essent singulorum, qui oppressi videbantur, nec prius eos respondere debere, quam omnia sua eis et HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote51sym#sdfootnote51sym" 51 ecclesiis eorum legibus integerrime HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote52sym#sdfootnote52sym" 52 restituantur.
-Nec mirum, fratres, si vos persequuntur HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote53sym#sdfootnote53sym" 53, cum caput vestrum <I83, f. 80ra> Christum dominum nostrum <P9629, f. 13r> usque ad mortem [sunt HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote54sym#sdfootnote54sym" 54 persecuti. Ipsae tamen persecutiones patienter portandae sunt, ut eius discipul]i esse cognoscamini, p[ro quo et patimini. Unde et ipse ait: Beati, qui persecutionem patiuntur propter] iustitiam. His fulti HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote55sym#sdfootnote55sym" 55  HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote56sym#sdfootnote56sym" 56 suffrag[iis] HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote57sym#sdfootnote57sym" 57 n[on multum debemus timere opprobrium hominum neque eo]rum exprobrationibus HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote58sym#sdfootnote58sym" 58 vinci, quoniam hoc HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote59sym#sdfootnote59sym" 59 nobis dominus iu[bet per Isaiam prophetam dicens: Audite me HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote60sym#sdfootnote60sym" 60, qui scitis] iudicium, po<VD38, f. 72va>pulus <SG670, p. 144b> meus, in quorum cordibus lex mea est. No[lite HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote61sym#sdfootnote61sym" 61 timere opprobrium hominu]m et blasphemias eorum, ne timeatis considerantes, quod in HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote62sym#sdfootnote62sym" 62 psalmo scriptum est: Nonne deus requi<N442, f. 37va>ret ista? <V630, f. 38vb> Ipse enim novit abscondita cordis et cogitationes talium hominum, quoniam HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote63sym#sdfootnote63sym" 63 vanae HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote64sym#sdfootnote64sym" 64 sunt. Vana HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote65sym#sdfootnote65sym" 65 autem locutus est unusquisque ad proximum suum, labia dolosa HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote66sym#sdfootnote66sym" 66 in corde HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote67sym#sdfootnote67sym" 67 et corde locuti sunt mala. Sed HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote68sym#sdfootnote68sym" 68 disperdat HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote69sym#sdfootnote69sym" 69 dominus universa labia dolosa et linguam magniloquam HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote70sym#sdfootnote70sym" 70, qui dixerunt: Labia HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote71sym#sdfootnote71sym" 71 nostra a nobis sunt HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote72sym#sdfootnote72sym" 72, quis noster est HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote73sym#sdfootnote73sym" 73 dominus? Nam si haec in memoria HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote74sym#sdfootnote74sym" 74 retinerent, minime ad tantam HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote75sym#sdfootnote75sym" 75 prosilirent HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote76sym#sdfootnote76sym" 76  HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote77sym#sdfootnote77sym" 77 iniquitatem. Non enim HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote78sym#sdfootnote78sym" 78 probabili HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote79sym#sdfootnote79sym" 79 et paterna doc<I83, f. 80rb>trina hoc faciunt, sed ut suam exerceant in HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote80sym#sdfootnote80sym" 80 servos dei vindictam. Scriptum est HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote81sym#sdfootnote81sym" 81 namque: Via stulti recta HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote82sym#sdfootnote82sym" 82 in oculis eius. Et: Sunt viae, quae videntur homini iustae, novissima autem earum deducunt ad mortem.
-Nos enim, qui HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote83sym#sdfootnote83sym" 83 haec patimur, iudicio dei haec HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote84sym#sdfootnote84sym" 84 reservare <SG670, p. 145a> debemus, qui HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote85sym#sdfootnote85sym" 85 reddet unicuique secundum opera eius, qui etiam per ministros suos intonuit HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote86sym#sdfootnote86sym" 86 dicens: Mihi vindictam, ego retribuam.
-Vos enim HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote87sym#sdfootnote87sym" 87 in recta fide et opera HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote88sym#sdfootnote88sym" 88 ac bona voluntate succurrite vicissim HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote89sym#sdfootnote89sym" 89, nec aliquis a supplemento HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote90sym#sdfootnote90sym" 90 fratris HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote91sym#sdfootnote91sym" 91 sub<VD38, f. 72vb>trahat manum, quoniam in hoc, ait dominus, cognoscent omnes, quia mei estis HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote92sym#sdfootnote92sym" 92 discipuli, si dilectionem habueritis HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote93sym#sdfootnote93sym" 93 ad invicem. Unde et ipse per prophetam loquitur dicens: Ecce quam bonum et quam iocundum habitare fratres in unum. Spiritali HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote94sym#sdfootnote94sym" 94 dico habitaculo et concordia, quae in deo est, et unitate fidei HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote95sym#sdfootnote95sym" 95, huius delectabilis secundum veritatem inhabitaculi HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote96sym#sdfootnote96sym" 96  HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote97sym#sdfootnote97sym" 97, quae HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote98sym#sdfootnote98sym" 98 videlicet in Aaron magis decorabatur HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote99sym#sdfootnote99sym" 99, atque sacerdotalem HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote100sym#sdfootnote100sym" 100 induentibus HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote101sym#sdfootnote101sym" 101 dignitatem sicut unguentum su<I83, f. 80va>per caput principalem intellectum irrigans et usque ad ipsam extremam scientiam deducens. In hoc enim habitaculo HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote102sym#sdfootnote102sym" 102 benedicti<SG670, p. 145b>onem HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote103sym#sdfootnote103sym" 103 et aeternam vitam promisit dominus. Huius igitur propheticae HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote104sym#sdfootnote104sym" 104 vaticinationis HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote105sym#sdfootnote105sym" 105 meritum amplectentes HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote106sym#sdfootnote106sym" 106 praesentem fraternam syllabam HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote107sym#sdfootnote107sym" 107 exposuimus HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote108sym#sdfootnote108sym" 108, nostra HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote109sym#sdfootnote109sym" 109 propter caritatem minime quaerentes aut quaesituri.
-Non enim detrahentibus HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote110sym#sdfootnote110sym" 110  HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote111sym#sdfootnote111sym" 111 bonum est detrahere HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote112sym#sdfootnote112sym" 112 aut palo HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote113sym#sdfootnote113sym" 113  HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote114sym#sdfootnote114sym" 114 <O93, f. 15rb> secundum vulgarem fabulam excutere palam HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote115sym#sdfootnote115sym" 115. Absit HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote116sym#sdfootnote116sym" 116, non sunt nostra ista. Haec enim avertat divinitas.
-Iusto iudicio dei datur HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote117sym#sdfootnote117sym" 117 plerumque peccato<N442, f. 37vb>ribus potestas, qua HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote118sym#sdfootnote118sym" 118 sanctos ipsius persequantur, ut qui HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote119sym#sdfootnote119sym" 119 spiritu dei iuvantur et aguntur HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote120sym#sdfootnote120sym" 120, fiant per laborum exercitia HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote121sym#sdfootnote121sym" 121 clariores. Ipsis HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote122sym#sdfootnote122sym" 122 tamen, <VD38, f. 73ra> qui eos persequuntur et exprobrantur HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote123sym#sdfootnote123sym" 123 atque detrahunt, erit procul dubio vae. Vae, vae illis, qui detrahunt servos HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote124sym#sdfootnote124sym" 124 dei, quia detractio eorum ad eum pertinet, cuius ministerium agunt et vice funguntur. Oramus autem ostium <V630, f. 39ra> circumstantiae HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote125sym#sdfootnote125sym" 125, qui neminem perire aut labiis suis pollui volumus, eorum moribus HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote126sym#sdfootnote126sym" 126  HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote127sym#sdfootnote127sym" 127 imponi et verbum minime nocivum concipere HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote128sym#sdfootnote128sym" 128 <I83, f. 80vb> nec ore proferre. Unde et <SG670, p. 146a> dominus per prophetam loquitur dicens: Dixi, custodiam vias meas, ut non delinquam HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote129sym#sdfootnote129sym" 129  HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote130sym#sdfootnote130sym" 130 in lingua mea.
-Dominus omnipotens et huius unigenitus filius et salvator noster Iesus Christus hoc vobis tribuat incitamentum HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote131sym#sdfootnote131sym" 131, ut omnibus fratribus HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote132sym#sdfootnote132sym" 132 quibuscumque tribulationum molestiis HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote133sym#sdfootnote133sym" 133 laborantibus viribus, quibus potestis, succurratis et eorum, ut dignum est, iniurias vestras aestimetis HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote134sym#sdfootnote134sym" 134, maximum adminiculum HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote135sym#sdfootnote135sym" 135 eis verbis et factis HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote136sym#sdfootnote136sym" 136 praebeatis, ut eius discipuli inveniamini veri, qui fratres ut HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote137sym#sdfootnote137sym" 137 se omnibus diligere praecepit.
-Ordinationes HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote138sym#sdfootnote138sym" 138 vero presbyterorum et levitarum tempore congruo et multis coram adstantibus sollemniter HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote139sym#sdfootnote139sym" 139  HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote140sym#sdfootnote140sym" 140 agite HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote141sym#sdfootnote141sym" 141 et probabiles HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote142sym#sdfootnote142sym" 142 ac doctos viros ad hoc opus provehite HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote143sym#sdfootnote143sym" 143  HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote144sym#sdfootnote144sym" 144, ut de eorum societate et adiumento HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote145sym#sdfootnote145sym" 145 plurimum gaudeatis.
-Ponite indesi<VD38, f. 73rb>nenter corda vestra in virtute dei et enarrate haec et cetera divina verba in progenies HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote146sym#sdfootnote146sym" 146 alteras, quoniam hic est deus HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote147sym#sdfootnote147sym" 147, deus noster in aeternum, et ipse reget nos in saecula.
+Tantam a domino huius sanctae sedis et apostolicae ecclesiae fundatore et beato Petro principe apostolorum accepimus fiduciam, ut pro universali Christi sanguine redempta 9 ecclesia impigro 10 laboremus 11 effectu 12 et omnibus domino famulantibus succurramus et cunctis pie viventibus apostolica auctoritate opem 13 feramus 14  15.
+Omnes, qui in Christo volunt pie vivere, necesse est, ut ab impiis <SG670, p. 143b> et dissimilibus patiantur 16 opprobria 17  18 et dispiciantur 19 tamquam stulti et insani 20, ut meliores et purgatiores 21 efficiantur, qui temporalia bona 22 perdunt, ut percipiant aeterna. Eorum vero dispectio 23 et irrisio in <I83, f. 79vb> ipsos 24 retorquebitur 25, qui eos affligunt et contumeliis afficiunt 26, cum 27 et abundantia eorum in egestatem 28 et superbia 29 transierit in confusionem.
+Nuntiatum 30 est enim sedi apostolicae per apocrisiarios 31 vestros quosdam fratrum nostrorum episcoporum videlicet ab <VD38, f. 72rb> ecclesiis et 32 sedibus propriis pelli 33 suaque eis auferri supellectilia 34 et sic 35 nudos et exspoliatos 36 ad iudicia vocari, quod omni ratione caret, cum statuta 37 apostolorum eorumque successorum et 38 praecepta imperatorum ac constitutiones legum idipsum 39 prohibeant 40 et apostolicae sedis auctoritas idipsum 41 fieri vetet 42.
+Praeceptum 43 est ergo in antiquis statutis episcopos eiectos 44 atque suis <SG670, p. 144a> rebus exspoliatos ecclesias proprias recipi 45 et primo sua omnia eis reddi, et 46 demum 47, si quis eos iuste accusare voluerit aequo 48 periculo 49 facere iudices 50 esse decernentes episcopos recta sapientes et in ecclesia convenientes, ubi testes essent singulorum, qui oppressi videbantur, nec prius eos respondere debere, quam omnia sua eis et 51 ecclesiis eorum legibus integerrime 52 restituantur.
+Nec mirum, fratres, si vos persequuntur 53, cum caput vestrum <I83, f. 80ra> Christum dominum nostrum <P9629, f. 13r> usque ad mortem [sunt 54 persecuti. Ipsae tamen persecutiones patienter portandae sunt, ut eius discipul]i esse cognoscamini, p[ro quo et patimini. Unde et ipse ait: Beati, qui persecutionem patiuntur propter] iustitiam. His fulti 55  56 suffrag[iis] 57 n[on multum debemus timere opprobrium hominum neque eo]rum exprobrationibus 58 vinci, quoniam hoc 59 nobis dominus iu[bet per Isaiam prophetam dicens: Audite me 60, qui scitis] iudicium, po<VD38, f. 72va>pulus <SG670, p. 144b> meus, in quorum cordibus lex mea est. No[lite 61 timere opprobrium hominu]m et blasphemias eorum, ne timeatis considerantes, quod in 62 psalmo scriptum est: Nonne deus requi<N442, f. 37va>ret ista? <V630, f. 38vb> Ipse enim novit abscondita cordis et cogitationes talium hominum, quoniam 63 vanae 64 sunt. Vana 65 autem locutus est unusquisque ad proximum suum, labia dolosa 66 in corde 67 et corde locuti sunt mala. Sed 68 disperdat 69 dominus universa labia dolosa et linguam magniloquam 70, qui dixerunt: Labia 71 nostra a nobis sunt 72, quis noster est 73 dominus? Nam si haec in memoria 74 retinerent, minime ad tantam 75 prosilirent 76  77 iniquitatem. Non enim 78 probabili 79 et paterna doc<I83, f. 80rb>trina hoc faciunt, sed ut suam exerceant in 80 servos dei vindictam. Scriptum est 81 namque: Via stulti recta 82 in oculis eius. Et: Sunt viae, quae videntur homini iustae, novissima autem earum deducunt ad mortem.
+Nos enim, qui 83 haec patimur, iudicio dei haec 84 reservare <SG670, p. 145a> debemus, qui 85 reddet unicuique secundum opera eius, qui etiam per ministros suos intonuit 86 dicens: Mihi vindictam, ego retribuam.
+Vos enim 87 in recta fide et opera 88 ac bona voluntate succurrite vicissim 89, nec aliquis a supplemento 90 fratris 91 sub<VD38, f. 72vb>trahat manum, quoniam in hoc, ait dominus, cognoscent omnes, quia mei estis 92 discipuli, si dilectionem habueritis 93 ad invicem. Unde et ipse per prophetam loquitur dicens: Ecce quam bonum et quam iocundum habitare fratres in unum. Spiritali 94 dico habitaculo et concordia, quae in deo est, et unitate fidei 95, huius delectabilis secundum veritatem inhabitaculi 96  97, quae 98 videlicet in Aaron magis decorabatur 99, atque sacerdotalem 100 induentibus 101 dignitatem sicut unguentum su<I83, f. 80va>per caput principalem intellectum irrigans et usque ad ipsam extremam scientiam deducens. In hoc enim habitaculo 102 benedicti<SG670, p. 145b>onem 103 et aeternam vitam promisit dominus. Huius igitur propheticae 104 vaticinationis 105 meritum amplectentes 106 praesentem fraternam syllabam 107 exposuimus 108, nostra 109 propter caritatem minime quaerentes aut quaesituri.
+Non enim detrahentibus 110  111 bonum est detrahere 112 aut palo 113  114 <O93, f. 15rb> secundum vulgarem fabulam excutere palam 115. Absit 116, non sunt nostra ista. Haec enim avertat divinitas.
+Iusto iudicio dei datur 117 plerumque peccato<N442, f. 37vb>ribus potestas, qua 118 sanctos ipsius persequantur, ut qui 119 spiritu dei iuvantur et aguntur 120, fiant per laborum exercitia 121 clariores. Ipsis 122 tamen, <VD38, f. 73ra> qui eos persequuntur et exprobrantur 123 atque detrahunt, erit procul dubio vae. Vae, vae illis, qui detrahunt servos 124 dei, quia detractio eorum ad eum pertinet, cuius ministerium agunt et vice funguntur. Oramus autem ostium <V630, f. 39ra> circumstantiae 125, qui neminem perire aut labiis suis pollui volumus, eorum moribus 126  127 imponi et verbum minime nocivum concipere 128 <I83, f. 80vb> nec ore proferre. Unde et <SG670, p. 146a> dominus per prophetam loquitur dicens: Dixi, custodiam vias meas, ut non delinquam 129  130 in lingua mea.
+Dominus omnipotens et huius unigenitus filius et salvator noster Iesus Christus hoc vobis tribuat incitamentum 131, ut omnibus fratribus 132 quibuscumque tribulationum molestiis 133 laborantibus viribus, quibus potestis, succurratis et eorum, ut dignum est, iniurias vestras aestimetis 134, maximum adminiculum 135 eis verbis et factis 136 praebeatis, ut eius discipuli inveniamini veri, qui fratres ut 137 se omnibus diligere praecepit.
+Ordinationes 138 vero presbyterorum et levitarum tempore congruo et multis coram adstantibus sollemniter 139  140 agite 141 et probabiles 142 ac doctos viros ad hoc opus provehite 143  144, ut de eorum societate et adiumento 145 plurimum gaudeatis.
+Ponite indesi<VD38, f. 73rb>nenter corda vestra in virtute dei et enarrate haec et cetera divina verba in progenies 146 alteras, quoniam hic est deus 147, deus noster in aeternum, et ipse reget nos in saecula.
 
-Data <SG670, p. 146b> VII HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote148sym#sdfootnote148sym" 148 Id. Novemb. Saturnino et Gallicano vv. HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote149sym#sdfootnote149sym" 149 cc. consulibus.
+Data <SG670, p. 146b> VII 148 Id. Novemb. Saturnino et Gallicano vv. 149 cc. consulibus.
 
 O93, f. 15rb; N442, f. 38 vb; V630, f. 39ra; I83, f. 80vb; VD38, f. 73rb; SG670, p. 146b; P9629, f. 13r
 
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote1anc#sdfootnote1anc" 1 In P9629 sind einige Passagen des Briefes wegen Beschädigung der Handschrift nicht lesbar; diese sind im Text durch [ ... ] gekennzeichnet
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote2anc#sdfootnote2anc" 2 EPISTOLA ZEPHYRINI PAPAE DE EPISCOPIS EXPULSIS SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote3anc#sdfootnote3anc" 3 AEGYPTO V630; AEGIPTIis korr. aus AEGIPTI P9629; ĘGIPTI VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote4anc#sdfootnote4anc" 4 AEGYPTIIS DIRECTA fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote5anc#sdfootnote5anc" 5 am Rande Et unde supra abhinc VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote6anc#sdfootnote6anc" 6 Clarissimis V630
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote7anc#sdfootnote7anc" 7 zeferinus O93; zeppherinus V630
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote8anc#sdfootnote8anc" 8 Romanae korr. aus Romae N442
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote9anc#sdfootnote9anc" 9 redempta korr. aus redemptam P9629
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote10anc#sdfootnote10anc" 10 am Rande Non pigro sed studioso VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote11anc#sdfootnote11anc" 11 laboremus korr. aus laboramus V630
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote12anc#sdfootnote12anc" 12 affectu SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote13anc#sdfootnote13anc" 13 interlinear auxilium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote14anc#sdfootnote14anc" 14 am Rande tribuamus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote15anc#sdfootnote15anc" 15 feramus korr. aus foramus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote16anc#sdfootnote16anc" 16 interlinear sustineant VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote17anc#sdfootnote17anc" 17 interlinear inproperia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote18anc#sdfootnote18anc" 18 obprobria korr. aus obpobria P9629
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote19anc#sdfootnote19anc" 19 despiciantur VD38; despiciantur korr. aus dispiciantur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote20anc#sdfootnote20anc" 20 interlinear furiosi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote21anc#sdfootnote21anc" 21 interlinear mundiores VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote22anc#sdfootnote22anc" 22 bona fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote23anc#sdfootnote23anc" 23 despectio korr. aus dispectio V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote24anc#sdfootnote24anc" 24 ipso N442; korr. aus ipso V630
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote25anc#sdfootnote25anc" 25 torquebitur N442
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote26anc#sdfootnote26anc" 26 efficiunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote27anc#sdfootnote27anc" 27 cum et] quando korr. aus quod SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote28anc#sdfootnote28anc" 28 am Rande indigentiam paupertatem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote29anc#sdfootnote29anc" 29 superbiam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote30anc#sdfootnote30anc" 30 am Rande De accusationibus V630; am Rande Episcopus suis nudatus ad iuditium nec vocetur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote31anc#sdfootnote31anc" 31 interlinear missos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote32anc#sdfootnote32anc" 32 et korr. aus et a P9629
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote33anc#sdfootnote33anc" 33 am Rande expelli VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote34anc#sdfootnote34anc" 34 suppellectilia korr. aus supplectilia P9629
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote35anc#sdfootnote35anc" 35 sic korr. aus si VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote36anc#sdfootnote36anc" 36 poliatos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote37anc#sdfootnote37anc" 37 constituta V630
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote38anc#sdfootnote38anc" 38 am Rande sal SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote39anc#sdfootnote39anc" 39 idipsum prohibeant et apostolicae sedis auctoritas fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote40anc#sdfootnote40anc" 40 provideant SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote41anc#sdfootnote41anc" 41 idipsum fieri fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote42anc#sdfootnote42anc" 42 vetet korr. aus vitet SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote43anc#sdfootnote43anc" 43 am Rande Ut suis dispoliati non cogantur ad iudicia convocare I83
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote44anc#sdfootnote44anc" 44 interlinear expulsos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote45anc#sdfootnote45anc" 45 recipere SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote46anc#sdfootnote46anc" 46 et] et ita SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote47anc#sdfootnote47anc" 47 am Rande postea VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote48anc#sdfootnote48anc" 48 am Rande simili VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote49anc#sdfootnote49anc" 49 interlinear experimento id SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote50anc#sdfootnote50anc" 50 am Rande De acusatis episcopis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote51anc#sdfootnote51anc" 51 et fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote52anc#sdfootnote52anc" 52 am Rande plenissime VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote53anc#sdfootnote53anc" 53 persequuntur korr. aus persequntur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote54anc#sdfootnote54anc" 54 am Rande vel sint V630
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote55anc#sdfootnote55anc" 55 am Rande sustentati VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote56anc#sdfootnote56anc" 56 fulti korr. aus fultis V630
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote57anc#sdfootnote57anc" 57 am Rande auxiliis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote58anc#sdfootnote58anc" 58 interlinear iniuriis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote59anc#sdfootnote59anc" 59 hoc] hoc est quod SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote60anc#sdfootnote60anc" 60 ne O93
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote61anc#sdfootnote61anc" 61 Noli VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote62anc#sdfootnote62anc" 62 in psalmo scriptum est] scriptum est in psalmo korr. aus inscriptum est in psalmo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote63anc#sdfootnote63anc" 63 qm O93
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote64anc#sdfootnote64anc" 64 vana I83
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote65anc#sdfootnote65anc" 65 Vane SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote66anc#sdfootnote66anc" 66 am Rande fraudulenta VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote67anc#sdfootnote67anc" 67 ore korr. aus orde VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote68anc#sdfootnote68anc" 68 Sed disperdat dominus universa labia dolosa et linguam magniloquam fehlt I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote69anc#sdfootnote69anc" 69 disperdet P9629; N442
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote70anc#sdfootnote70anc" 70 interlinear superbam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote71anc#sdfootnote71anc" 71 lingua I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote72anc#sdfootnote72anc" 72 est SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote73anc#sdfootnote73anc" 73 est dominus] dominus est V630; P9629; I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote74anc#sdfootnote74anc" 74 memoriam I83
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote75anc#sdfootnote75anc" 75 tentam I83
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote76anc#sdfootnote76anc" 76 am Rande insurgerent VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote77anc#sdfootnote77anc" 77 prosilerent V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote78anc#sdfootnote78anc" 78 enim] enim propter korr. aus enim P9629
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote79anc#sdfootnote79anc" 79 probabili et paterna doctrina] probabilem et paternam doctrinam O93; N442; propter probabilem et paternam doctrinam I83; SG670; per probabilem et paternam doctrinam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote80anc#sdfootnote80anc" 80 interlinear contra VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote81anc#sdfootnote81anc" 81 est namque] namque est V630
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote82anc#sdfootnote82anc" 82 recta korr. aus recti V630
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote83anc#sdfootnote83anc" 83 qui korr. aus quia SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote84anc#sdfootnote84anc" 84 haec fehlt P9629; haec] hec ei VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote85anc#sdfootnote85anc" 85 quia O93
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote86anc#sdfootnote86anc" 86 intimavit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote87anc#sdfootnote87anc" 87 autem korr. aus enim SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote88anc#sdfootnote88anc" 88 opere N442; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote89anc#sdfootnote89anc" 89 interlinear in invicem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote90anc#sdfootnote90anc" 90 interlinear auxilio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote91anc#sdfootnote91anc" 91 fratris korr. aus fratri SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote92anc#sdfootnote92anc" 92 estis discipuli] discipuli estis V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote93anc#sdfootnote93anc" 93 habueris SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote94anc#sdfootnote94anc" 94 Spiritali] In spiritali VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote95anc#sdfootnote95anc" 95 fidei] fidei in SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote96anc#sdfootnote96anc" 96 interlinear ecce quam bonum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote97anc#sdfootnote97anc" 97 habitaculi VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote98anc#sdfootnote98anc" 98 quod SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote99anc#sdfootnote99anc" 99 decorabitur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote100anc#sdfootnote100anc" 100 sacerdotibus korr. aus sacerdotalibus V630
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote101anc#sdfootnote101anc" 101 induentes V630
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote102anc#sdfootnote102anc" 102 habitacula O93; I83
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote103anc#sdfootnote103anc" 103 benedictionem et korr. aus benedictionem VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote104anc#sdfootnote104anc" 104 propheticae korr. aus prophetiae SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote105anc#sdfootnote105anc" 105 interlinear ecce quam bonum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote106anc#sdfootnote106anc" 106 am Rande diligentes continentes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote107anc#sdfootnote107anc" 107 interlinear id est praeceptum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote108anc#sdfootnote108anc" 108 exposuimus, nostra propter caritatem minime quaerentes aut quaesituri.exposuimus, nostra propter caritatem minime quaerentes aut quaesituri. Non enim fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote109anc#sdfootnote109anc" 109 nostram I83
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote110anc#sdfootnote110anc" 110 interlinear vi auferentibus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote111anc#sdfootnote111anc" 111 trahentibus I83; extrahentibus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote112anc#sdfootnote112anc" 112 interlinear de manibus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote113anc#sdfootnote113anc" 113 interlinear id est olavo SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote114anc#sdfootnote114anc" 114 palo] palum korr. aus palo V630; paulo N442; I83; palo korr. aus paulo SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote115anc#sdfootnote115anc" 115 palum korr. aus paulum P9629; palum korr. aus palam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote116anc#sdfootnote116anc" 116 abscit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote117anc#sdfootnote117anc" 117 datur plerumque peccatoribus potestas] plerumque peccatoribus potestas data est SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote118anc#sdfootnote118anc" 118 quas P9629
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote119anc#sdfootnote119anc" 119 qui spiritu] quis perituri P9629
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote120anc#sdfootnote120anc" 120 interlinear reguntur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote121anc#sdfootnote121anc" 121 am Rande afflictiones fatigationes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote122anc#sdfootnote122anc" 122 Ipsis korr. aus Ipsi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote123anc#sdfootnote123anc" 123 exprobrant P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote124anc#sdfootnote124anc" 124 servis I83; SG670; servi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote125anc#sdfootnote125anc" 125 circumstantię korr. aus circum eorum stantię VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote126anc#sdfootnote126anc" 126 interlinear iniquis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote127anc#sdfootnote127anc" 127 oribus O93; moribus] in oribus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote128anc#sdfootnote128anc" 128 interlinear mente cupere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote129anc#sdfootnote129anc" 129 interlinear peccem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote130anc#sdfootnote130anc" 130 delinqua P9629
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote131anc#sdfootnote131anc" 131 am Rande inspirationem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote132anc#sdfootnote132anc" 132 fratribus quibuscumque tribulationum molestiis laborantibus fehlt I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote133anc#sdfootnote133anc" 133 am Rande afflictionibus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote134anc#sdfootnote134anc" 134 aestametis I83
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote135anc#sdfootnote135anc" 135 interlinear adiutorium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote136anc#sdfootnote136anc" 136 interlinear operibus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote137anc#sdfootnote137anc" 137 et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote138anc#sdfootnote138anc" 138 am Rande De ordinationibus presbyterorum et levitarum V630; am Rande De ordinationibus P9629; am Rande De ordinatione quod multis coram astantibus fieri debet I83
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote139anc#sdfootnote139anc" 139 am Rande Festive honorifice VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote140anc#sdfootnote140anc" 140 sollempniter korr. aus sollempter VD38
+1 In P9629 sind einige Passagen des Briefes wegen Beschädigung der Handschrift nicht lesbar; diese sind im Text durch [ ... ] gekennzeichnet
+2 EPISTOLA ZEPHYRINI PAPAE DE EPISCOPIS EXPULSIS SG670
+3 AEGYPTO V630; AEGIPTIis korr. aus AEGIPTI P9629; ĘGIPTI VD38
+4 AEGYPTIIS DIRECTA fehlt I83
+5 am Rande Et unde supra abhinc VD38
+6 Clarissimis V630
+7 zeferinus O93; zeppherinus V630
+8 Romanae korr. aus Romae N442
+9 redempta korr. aus redemptam P9629
+10 am Rande Non pigro sed studioso VD38
+11 laboremus korr. aus laboramus V630
+12 affectu SG670
+13 interlinear auxilium VD38
+14 am Rande tribuamus VD38
+15 feramus korr. aus foramus P9629
+16 interlinear sustineant VD38
+17 interlinear inproperia VD38
+18 obprobria korr. aus obpobria P9629
+19 despiciantur VD38; despiciantur korr. aus dispiciantur SG670
+20 interlinear furiosi VD38
+21 interlinear mundiores VD38
+22 bona fehlt SG670
+23 despectio korr. aus dispectio V630; SG670
+24 ipso N442; korr. aus ipso V630
+25 torquebitur N442
+26 efficiunt VD38
+27 cum et] quando korr. aus quod SG670
+28 am Rande indigentiam paupertatem VD38
+29 superbiam VD38
+30 am Rande De accusationibus V630; am Rande Episcopus suis nudatus ad iuditium nec vocetur P9629
+31 interlinear missos VD38
+32 et korr. aus et a P9629
+33 am Rande expelli VD38
+34 suppellectilia korr. aus supplectilia P9629
+35 sic korr. aus si VD38
+36 poliatos VD38
+37 constituta V630
+38 am Rande sal SG670
+39 idipsum prohibeant et apostolicae sedis auctoritas fehlt VD38
+40 provideant SG670
+41 idipsum fieri fehlt V630
+42 vetet korr. aus vitet SG670
+43 am Rande Ut suis dispoliati non cogantur ad iudicia convocare I83
+44 interlinear expulsos VD38
+45 recipere SG670
+46 et] et ita SG670
+47 am Rande postea VD38
+48 am Rande simili VD38
+49 interlinear experimento id SG670
+50 am Rande De acusatis episcopis P9629
+51 et fehlt VD38
+52 am Rande plenissime VD38
+53 persequuntur korr. aus persequntur SG670
+54 am Rande vel sint V630
+55 am Rande sustentati VD38
+56 fulti korr. aus fultis V630
+57 am Rande auxiliis VD38
+58 interlinear iniuriis VD38
+59 hoc] hoc est quod SG670
+60 ne O93
+61 Noli VD38
+62 in psalmo scriptum est] scriptum est in psalmo korr. aus inscriptum est in psalmo VD38
+63 qm O93
+64 vana I83
+65 Vane SG670
+66 am Rande fraudulenta VD38
+67 ore korr. aus orde VD38
+68 Sed disperdat dominus universa labia dolosa et linguam magniloquam fehlt I83; SG670
+69 disperdet P9629; N442
+70 interlinear superbam VD38
+71 lingua I83; SG670
+72 est SG670
+73 est dominus] dominus est V630; P9629; I83; SG670
+74 memoriam I83
+75 tentam I83
+76 am Rande insurgerent VD38
+77 prosilerent V630; SG670
+78 enim] enim propter korr. aus enim P9629
+79 probabili et paterna doctrina] probabilem et paternam doctrinam O93; N442; propter probabilem et paternam doctrinam I83; SG670; per probabilem et paternam doctrinam VD38
+80 interlinear contra VD38
+81 est namque] namque est V630
+82 recta korr. aus recti V630
+83 qui korr. aus quia SG670
+84 haec fehlt P9629; haec] hec ei VD38
+85 quia O93
+86 intimavit SG670
+87 autem korr. aus enim SG670
+88 opere N442; VD38; SG670
+89 interlinear in invicem VD38
+90 interlinear auxilio VD38
+91 fratris korr. aus fratri SG670
+92 estis discipuli] discipuli estis V630; P9629
+93 habueris SG670
+94 Spiritali] In spiritali VD38
+95 fidei] fidei in SG670
+96 interlinear ecce quam bonum SG670
+97 habitaculi VD38; SG670
+98 quod SG670
+99 decorabitur SG670
+100 sacerdotibus korr. aus sacerdotalibus V630
+101 induentes V630
+102 habitacula O93; I83
+103 benedictionem et korr. aus benedictionem VD38; SG670
+104 propheticae korr. aus prophetiae SG670
+105 interlinear ecce quam bonum SG670
+106 am Rande diligentes continentes VD38
+107 interlinear id est praeceptum SG670
+108 exposuimus, nostra propter caritatem minime quaerentes aut quaesituri.exposuimus, nostra propter caritatem minime quaerentes aut quaesituri. Non enim fehlt SG670
+109 nostram I83
+110 interlinear vi auferentibus SG670
+111 trahentibus I83; extrahentibus SG670
+112 interlinear de manibus SG670
+113 interlinear id est olavo SG670
+114 palo] palum korr. aus palo V630; paulo N442; I83; palo korr. aus paulo SG670
+115 palum korr. aus paulum P9629; palum korr. aus palam SG670
+116 abscit VD38
+117 datur plerumque peccatoribus potestas] plerumque peccatoribus potestas data est SG670
+118 quas P9629
+119 qui spiritu] quis perituri P9629
+120 interlinear reguntur VD38
+121 am Rande afflictiones fatigationes VD38
+122 Ipsis korr. aus Ipsi SG670
+123 exprobrant P9629; SG670
+124 servis I83; SG670; servi VD38
+125 circumstantię korr. aus circum eorum stantię VD38
+126 interlinear iniquis VD38
+127 oribus O93; moribus] in oribus P9629
+128 interlinear mente cupere VD38
+129 interlinear peccem VD38
+130 delinqua P9629
+131 am Rande inspirationem VD38
+132 fratribus quibuscumque tribulationum molestiis laborantibus fehlt I83; SG670
+133 am Rande afflictionibus VD38
+134 aestametis I83
+135 interlinear adiutorium VD38
+136 interlinear operibus VD38
+137 et SG670
+138 am Rande De ordinationibus presbyterorum et levitarum V630; am Rande De ordinationibus P9629; am Rande De ordinatione quod multis coram astantibus fieri debet I83
+139 am Rande Festive honorifice VD38
+140 sollempniter korr. aus sollempter VD38
 141 interlinear facite VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote142anc#sdfootnote142anc" 142 interlinear perfectios (!) VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote143anc#sdfootnote143anc" 143 am Rande promovete VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote144anc#sdfootnote144anc" 144 provertite I83; constituite SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote145anc#sdfootnote145anc" 145 adiumentum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote146anc#sdfootnote146anc" 146 progenies korr. aus progenias SG670
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote147anc#sdfootnote147anc" 147 deus fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote148anc#sdfootnote148anc" 148 VII fehlt I83; VIII<SG670, p. 14>
-HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \l "sdfootnote149anc#sdfootnote149anc" 149 vv. fehlt V630
+142 interlinear perfectios (!) VD38
+143 am Rande promovete VD38
+144 provertite I83; constituite SG670
+145 adiumentum VD38
+146 progenies korr. aus progenias SG670
+147 deus fehlt V630
+148 VII fehlt I83; VIII<SG670, p. 14>
+149 vv. fehlt V630
 
 
 
@@ -195,4 +195,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/034_zepherinus_tantam_a_domino.htm" \
 
 
 
-PAGE  1

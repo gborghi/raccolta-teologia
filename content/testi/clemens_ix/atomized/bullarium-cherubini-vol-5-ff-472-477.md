@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 5 ff 472-477)"
 author: "Clemens IX"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_ix/atomized/bullarium-cherubini-vol-5-ff-472-477" data-author="Clemens IX"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 5 ff 472-477)" data-chapter="" data-kind="intro"></span>
 
 
 Clemens IX, Bullarium (Cherubini vol 5 ff 472-477). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

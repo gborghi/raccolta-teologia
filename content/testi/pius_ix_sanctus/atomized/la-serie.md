@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "La Serie"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/la-serie" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="La Serie" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX La serie
@@ -31,4 +31,3 @@ Gaeta, 14 febbraio 1849.
 
 
 
-PAGE  1

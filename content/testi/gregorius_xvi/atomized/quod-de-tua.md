@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quod de Tua"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/quod-de-tua" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quod de Tua" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Quod de tua
@@ -34,4 +34,3 @@ Dato a Roma, presso San Pietro, il 28 dicembre 1833, anno terzo del Nostro Ponti
 
 
 
-PAGE  1

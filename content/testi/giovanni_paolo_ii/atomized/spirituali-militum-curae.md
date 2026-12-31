@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Constitutio apostolica Spirituali militum curae, die XXIV mensis Aprilis, anno Domini MCMLXXXVI"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/spirituali-militum-curae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/spirituali-militum-curae" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/spirituali-militum-curae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Constitutio apostolica Spirituali militum curae, die XXIV mensis Aprilis, anno Domini MCMLXXXVI" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1986-04-21.

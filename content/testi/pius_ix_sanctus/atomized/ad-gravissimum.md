@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ad Gravissimum"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/ad-gravissimum" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ad Gravissimum" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Ad gravissimum
@@ -35,4 +35,3 @@ Intanto, mentre spinti dal dovere del Nostro ufficio siamo costretti, non senza 
 
 
 
-PAGE  2

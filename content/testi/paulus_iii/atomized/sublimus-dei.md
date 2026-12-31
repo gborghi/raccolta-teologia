@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sublimus Dei"
 author: "Paulus III"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/paulus_iii/atomized/sublimus-dei" data-author="Paulus III"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sublimus Dei" data-chapter="" data-kind="intro"></span>
 
 
 1537-05-27- SS Paulus III - Sublimus Dei
@@ -36,4 +36,3 @@ By virtue of Our apostolic authority We define and declare by these present lett
 
 
 
-PAGE  1

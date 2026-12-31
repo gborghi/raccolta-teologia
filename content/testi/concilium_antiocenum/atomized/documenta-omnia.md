@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Antiocenum — Documenta Omnia"
 author: "Concilium Antiocenum"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_antiocenum/atomized/documenta-omnia" data-author="Concilium Antiocenum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Antiocenum — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0341-0341- Concilium Antiocenum - Documenta Omnia
@@ -613,4 +613,3 @@ O93, f. 41vb; V630, f. 86vb; W411, f. 22r; V1341, f. 18va; E97, f. 256rb
 
 
 
-PAGE  10

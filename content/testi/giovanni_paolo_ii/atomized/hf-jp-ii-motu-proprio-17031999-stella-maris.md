@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "LITTERÆ APOSTOLICÆ «MOTU PROPRIO» DATÆ DE APOSTOLATU MARITIMO «STELLA MARIS»"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/hf-jp-ii-motu-proprio-17031999-stella-maris"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/hf-jp-ii-motu-proprio-17031999-stella-maris" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/hf-jp-ii-motu-proprio-17031999-stella-maris"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="LITTERÆ APOSTOLICÆ «MOTU PROPRIO» DATÆ DE APOSTOLATU MARITIMO «STELLA MARIS»" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, motu proprio, 1999-03-17.

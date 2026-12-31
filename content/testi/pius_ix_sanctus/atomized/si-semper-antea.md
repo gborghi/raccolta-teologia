@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Si Semper Antea"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/si-semper-antea" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Si Semper Antea" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Si semper antea
@@ -39,4 +39,3 @@ Finalmente, Venerabili Fratelli, non tralasciamo giammai col maggiore possibile 
 
 
 
-PAGE  3

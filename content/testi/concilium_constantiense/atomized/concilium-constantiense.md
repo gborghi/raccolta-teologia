@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Constantiense"
 author: "Concilium Constantiense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_constantiense/atomized/concilium-constantiense" data-author="Concilium Constantiense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Constantiense" data-chapter="" data-kind="intro"></span>
 
 
 Concilio di Costanza
@@ -354,4 +354,3 @@ NOTE
 
 
 
-PAGE  1

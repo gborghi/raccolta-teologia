@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Mirae caritatis (28 Maii 1902)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/mirae-caritatis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/mirae-caritatis" data-author="Leone XIII" data-workhref="works/leone_xiii/mirae-caritatis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Mirae caritatis (28 Maii 1902)" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA ENCYCLICA

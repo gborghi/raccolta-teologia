@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Dialogus Inter Deum et Peccatorem"
 author: "Innocentius III"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/innocentius_iii/atomized/dialogus-inter-deum-et-peccatorem" data-author="Innocentius III"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Dialogus Inter Deum et Peccatorem" data-chapter="" data-kind="intro"></span>
 
 
 1198-1216- SS Innocentius III - Dialogus inter Deum et Peccatorem
@@ -69,4 +69,3 @@ Domine Deus salutis meae, verba sunt vitae aeternae, quae loqueris, et salutaria
 
 
 
-PAGE  1

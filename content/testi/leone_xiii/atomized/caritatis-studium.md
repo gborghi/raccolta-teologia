@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Caritatis studium (die 25 Iulii 1898)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/caritatis-studium"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/caritatis-studium" data-author="Leone XIII" data-workhref="works/leone_xiii/caritatis-studium"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Caritatis studium (die 25 Iulii 1898)" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA ENCYCLICA

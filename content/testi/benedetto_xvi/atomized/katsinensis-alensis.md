@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Fidem intuentes: In Nigeria nova conditur dioecesis Katsinensis-Alensis (die undetricesimo mensis Decembris, A.D. MMII)"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/katsinensis-alensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/katsinensis-alensis" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/katsinensis-alensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Fidem intuentes: In Nigeria nova conditur dioecesis Katsinensis-Alensis (die undetricesimo mensis Decembris, A.D. MMII)" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2012-12-29.

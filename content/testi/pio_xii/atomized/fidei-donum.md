@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Fidei donum, Litterae Encyclicae, De catholicarum missionum condicionibus praesertim in Africa, d. 21 m. Aprlis a. 1957, Pius PP. XII"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/fidei-donum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/fidei-donum" data-author="Pio XII" data-workhref="works/pio_xii/fidei-donum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Fidei donum, Litterae Encyclicae, De catholicarum missionum condicionibus praesertim in Africa, d. 21 m. Aprlis a. 1957, Pius PP. XII" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 1957-04-21.

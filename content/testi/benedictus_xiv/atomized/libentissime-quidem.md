@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Libentissime Quidem"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/libentissime-quidem" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Libentissime Quidem" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Libentissime quidem
@@ -57,4 +57,3 @@ Quando poi si propone di introdurre tale provvedimento a favore di tutti i citta
 Ritenemmo di dovervi indicare queste questioni. Non resta che esortarvi perché non troppo facilmente chiediate il permesso, per tutta la Comunità o la Diocesi, di consumare carni e latticini in tempo di Quaresima. Anzi, bisogna finalmente stroncare la consuetudine per la quale già da molti anni in certi luoghi queste facoltà erano solitamente concesse. Per esperienza voi potrete scoprire che l’astinenza della Quaresima non reca alcun danno alle persone delicate o fiacche e che non si contano molte persone fra gli ammalati o i morti per questa causa.
 Noi stessi abbiamo seguito questa consueta regola a Roma e a Bologna (la cui sede ancora Ci appartiene) quando si era al tempo di Quaresima. Se anche voi rispetterete tale regola e non Ci chiederete facilmente la facoltà di dispensare dall’astinenza quaresimale tutta una Cittadinanza o Diocesi oppure (se sia necessario giudicatelo voi) non Ci sarà sottoposta una istanza di dispensa se non quando siano rispettate le condizioni predette, allora non solo matureranno quei frutti che già indicammo, ma eviterete anche l’onta della ripulsa e inoltre Ci risarcirete di quella pena che proviamo quando non accogliamo affatto di vostri voti. Infine con grande amore abbracciamo Voi tutti e impartiamo a Voi e ai Vostri Popoli l’Apostolica Benedizione.
 Dato dalla Residenza di Castel Gandolfo, il 10 giugno 1745, anno quinto del Nostro Pontificato.
-PAGE  6

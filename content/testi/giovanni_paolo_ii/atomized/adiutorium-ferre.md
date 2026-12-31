@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Orizabensis, Costitutio apostolica, In Republica Mexicana nova dioecesis Orizabensis appellanda erigitur, d. 15 m. Aprilis a. 2000, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/adiutorium-ferre"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/adiutorium-ferre" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/adiutorium-ferre"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Orizabensis, Costitutio apostolica, In Republica Mexicana nova dioecesis Orizabensis appellanda erigitur, d. 15 m. Aprilis a. 2000, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2000-04-15.

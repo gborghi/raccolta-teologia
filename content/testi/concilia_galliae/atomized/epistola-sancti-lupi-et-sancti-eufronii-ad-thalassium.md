@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola Sancti Lupi et Sancti Eufronii ad Thalassium"
 author: "Concilia Galliae"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilia_galliae/atomized/epistola-sancti-lupi-et-sancti-eufronii-ad-thalassium" data-author="Concilia Galliae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola Sancti Lupi et Sancti Eufronii ad Thalassium" data-chapter="" data-kind="intro"></span>
 
 
 0314-0506- Concilia Galliae - Epistola Sancti Lupi et Sancti Eufronii ad Thalassium
@@ -58,4 +58,3 @@ Si autem illius amentiae fuerit uel exorcista uel subdiaconus uel etiam sicut su
 
 
 
-PAGE  1

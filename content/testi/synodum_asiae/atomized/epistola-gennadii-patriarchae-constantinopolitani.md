@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola Gennadii Patriarchae Constantinopolitani"
 author: "Synodum Asiae"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/synodum_asiae/atomized/epistola-gennadii-patriarchae-constantinopolitani" data-author="Synodum Asiae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola Gennadii Patriarchae Constantinopolitani" data-chapter="" data-kind="intro"></span>
 
 
 Synodum Asiae, Epistola Gennadii Patriarchae Constantinopolitani. Lingua sul sito: GR. Il file è una scansione, senza strato di testo.

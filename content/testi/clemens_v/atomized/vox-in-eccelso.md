@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Vox in Eccelso"
 author: "Clemens V"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_v/atomized/vox-in-eccelso" data-author="Clemens V"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Vox in Eccelso" data-chapter="" data-kind="intro"></span>
 
 
 Vox in eccelso
@@ -38,4 +38,3 @@ Se poi qualcuno facesse diversamente, incorra la sentenza di scomunica ipso fact
 Quanto alle persone e agli stessi beni, li riserviamo a disposizione nostra e della sede apostolica. E ne disporremo, con la grazia divina, ad onore di Dio, ad esaltazione della fede cristiana e per il prospero stato della Terra Santa, prima della fine di questo concilio. E proibiamo assolutamente che chiunque, di qualsiasi condizione o stato esso sia, si intrometta in qualsiasi modo in ciò che riguarda tali persone o tali beni, faccia, innovi, tenti qualche cosa che porti pregiudizio, in ciò, a quanto noi, conforme a quanto abbiamo detto, ordineremo o disporremo, e stabiliamo fin da questo momento che sarà senza alcun valore e del tutto vano, se qualcuno diversamente - consapevolmente o senza saperlo - tenterà qualche cosa. 
 Con ciò, tuttavia, non vogliamo che si deroghi ai processi fatti o da farsi circa le singole persone degli stessi Templari dai vescovi diocesani o dai concili provinciali, conforme a quanto noi abbiamo con altre disposizioni ordinato.
 Vienne, 22 marzo (1312), anno settimo del nostro pontificato.
-PAGE  4

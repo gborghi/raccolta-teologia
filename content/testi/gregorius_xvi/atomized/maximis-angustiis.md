@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Maximis Angustiis"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/maximis-angustiis" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Maximis Angustiis" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Maximis angustiis
@@ -30,4 +30,3 @@ Dato a Roma, presso San Pietro, il 27 aprile 1844, anno quattordicesimo del Nost
 
 
 
-PAGE  2

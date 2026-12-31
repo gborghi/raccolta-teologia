@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Constantinopolitanum IV"
 author: "Concilium Constantinopolitanum IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_constantinopolitanum_iv/atomized/concilium-constantinopolitanum-iv" data-author="Concilium Constantinopolitanum IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Constantinopolitanum IV" data-chapter="" data-kind="intro"></span>
 
 
 Quarto Concilio di Costantinopoli
@@ -65,4 +65,3 @@ Similmente poi onoriamo e veneriamo anche l’immagine della sua immacolata Madr
 
 
 
-PAGE  2

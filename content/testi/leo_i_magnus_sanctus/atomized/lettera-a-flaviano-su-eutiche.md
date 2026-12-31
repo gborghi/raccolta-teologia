@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Lettera A Flaviano Su Eutiche"
 author: "Leo I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_i_magnus_sanctus/atomized/lettera-a-flaviano-su-eutiche" data-author="Leo I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Lettera A Flaviano Su Eutiche" data-chapter="" data-kind="intro"></span>
 
 
 Concilio di Calcedonia
@@ -120,4 +120,3 @@ Note
 
 
 
-PAGE  12

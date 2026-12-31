@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Multa"
 author: "Leo XII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_xii/atomized/cum-multa" data-author="Leo XII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Multa" data-chapter="" data-kind="intro"></span>
 
 
 + Leone XII Cum multa
@@ -43,4 +43,3 @@ Dato a Roma, presso San Pietro, sotto l’anello del Pescatore, il 17 maggio 182
 
 
 
-PAGE  1

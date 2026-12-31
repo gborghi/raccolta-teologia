@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Innocentius XIII"
 author: "Innocentius XIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/innocentius_xiii/atomized/scheda" data-author="Innocentius XIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Innocentius XIII" data-chapter="" data-kind="intro"></span>
 
 
 Innocentius XIII. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

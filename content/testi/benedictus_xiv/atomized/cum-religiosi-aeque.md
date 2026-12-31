@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Religiosi Aeque"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/cum-religiosi-aeque" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Religiosi Aeque" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Cum religiosi aeque
@@ -23,4 +23,3 @@ A tale gravissimo inconveniente, quantunque i ricordati Ministri non manchino di
 4.	Noi, conformandoci a questo pratico insegnamento di San Carlo Borromeo, nonostante le diligenze finora praticate da Voi, Vi esortiamo, pregandovi per le viscere di Gesù Cristo, a non perdervi d’animo nella grande opera dell’insegnamento della Dottrina Cristiana. Fate che ogni Parroco faccia ciò che gli viene prescritto dal Sacro Concilio Tridentino ed anche dai Vostri Sinodi: che s’insegni in giorni determinati la Dottrina Cristiana dai Maestri e dalle Maestre delle Scuole; che i Confessori facciano il loro dovere quando qualcuno si accosta al loro Tribunale ignorando le cose necessitate Medii per salvarsi; e che lo stesso si faccia anche dai Parroci prima di congiungere in Matrimonio coloro che vogliono sposarsi. S’inculchi ai Padri di Famiglia e ai Padroni delle Case l’obbligo d’istruire e fare istruire i loro figlie i familiari nella Dottrina Cristiana.
 Nelle Diocesi nelle quali è introdotta la disciplina, si prosegua; dove non è introdotta, si introduca che, prima o dopo la Messa Parrocchiale, si dicano ad alta voce, da parte dello stesso Parroco, gli Atti di Fede, Speranza e Carità, ben composti, ripetendo il Popolo le parole del Parroco. Non si trascuri l’adempimento dell’obbligo che ha il Parroco, se non di predicare nei giorni festivi, almeno di esporre dall’Altare il Vangelo al Popolo, e d’istruirlo nei Misteri principali della nostra Santa Religione, nei precetti di Dio e della Chiesa e in quanto è necessario per degnamente ricevere i Sacramenti. Si seguano le stesse orme dei Predicatori, ai quali si dia il salutare avvertimento di unire l’istruzione all’esortazione, dato che gli uditori hanno bisogno dell’una e dell’altra. Infine, il metodo d’insegnare (a chi è impreparato) la Dottrina Cristiana viene indicato da Sant’Agostino (De Catechizandis rudibus, cap. 10), dice essere utilissimo quello delle interrogazioni familiari, dopo aver fatto la spiegazione; dalla interrogazione familiare si rileva se chi l’ha udita l’ha capita, e se per farla capire occorre un’altra spiegazione: "Interrogatione quaerendum est, utrum is, qui catechizatur, intelligat; et agendum, pro eius responsione, ut aut planius, et enodatius loquamur, aut quae illis nota sunt, non explicemus latius, etc. Quod si nimis tardus est, misericorditer succurrendus est, breviterque ea, quae maxime necessaria sunt, ipsi potissimum inculcanda".
 Teniamo per certo che da parte Vostra si farà sempre di più di quanto con questa Nostra Lettera Enciclica Vi additiamo. Nel frattempo, con pienezza di cuore, impartiamo a Voi, Venerabili Fratelli ed al Vostro Gregge, l’Apostolica Benedizione.
-PAGE  1

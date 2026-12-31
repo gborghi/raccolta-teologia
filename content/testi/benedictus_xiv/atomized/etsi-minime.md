@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Etsi Minime"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/etsi-minime" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Etsi Minime" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Etsi minime
@@ -56,4 +56,3 @@ Indicazioni desunte peraltro dalle Costituzioni Pontificie, riconosciute valide 
 Poiché sappiamo per esperienza che ne deriverà una grandissima utilità, Vi esortiamo e Vi incitiamo con tutto l’ardore possibile e Vi scongiuriamo, per le Viscere di misericordia del Nostro Dio, di attendere con deciso e fermo animo, in forza del compito affidato al vostro Ministero pastorale, all’attuazione di quanto premesso, considerando attentamente che tutta la fatica, l’impegno e l’attenzione profusi a questo scopo, saranno ricompensati da Dio, datore di ogni bene.
 Vi impartiamo di cuore l’Apostolica Benedizione.
 Dato a Roma, presso Santa Maria Maggiore, il 7 febbraio 1742, nel secondo anno del nostro Pontificato.
-PAGE  1

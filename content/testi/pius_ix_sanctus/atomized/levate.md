@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Levate"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/levate" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Levate" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Levate
@@ -35,4 +35,3 @@ Dato in Roma, presso San Pietro, il 27 ottobre 1867, anno ventiduesimo del Nostr
 
 
 
-PAGE  2

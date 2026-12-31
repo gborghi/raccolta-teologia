@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Mangana, die altero mensis Ianuarii, anno Domini millesimo nongentesimo nonagesimo septimo - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/mangana"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/mangana" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/mangana"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Mangana, die altero mensis Ianuarii, anno Domini millesimo nongentesimo nonagesimo septimo - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1997-01-02.

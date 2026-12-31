@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Benedictus II Sanctus"
 author: "Benedictus II Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_ii_sanctus/atomized/scheda" data-author="Benedictus II Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Benedictus II Sanctus" data-chapter="" data-kind="intro"></span>
 
 
 Benedictus II Sanctus. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

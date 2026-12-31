@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quanta Cura [Syllabus]"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/quanta-cura" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quanta Cura [Syllabus]" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX
@@ -258,4 +258,3 @@ Alloc. Iamdudum cernimus, 18 marzo 1861.
 
 
 
-PAGE  1

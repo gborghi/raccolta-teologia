@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quod auctoritate (22 Decembris 1855)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/quod-auctoritate"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/quod-auctoritate" data-author="Leone XIII" data-workhref="works/leone_xiii/quod-auctoritate"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quod auctoritate (22 Decembris 1855)" data-chapter="" data-kind="intro"></span>
 
 
 LITTERAE ENCYCLICAE SSMI D. N. LEONIS PAPAE XIII,

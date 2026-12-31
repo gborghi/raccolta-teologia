@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Summorum Pontificum, Litterae Apostolicae Motu Proprio Datae, die septima m. Iulii, A.D. MMVII - Benedictus XVI"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/hf-ben-xvi-motu-proprio-20070707-summorum-pontificum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/hf-ben-xvi-motu-proprio-20070707-summorum-pontificum" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/hf-ben-xvi-motu-proprio-20070707-summorum-pontificum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Summorum Pontificum, Litterae Apostolicae Motu Proprio Datae, die septima m. Iulii, A.D. MMVII - Benedictus XVI" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, motu proprio, 2007-07-07.

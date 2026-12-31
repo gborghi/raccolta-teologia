@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Scopiensis-Prisrianensis (Scopiensis), Constitutio Apostolica, Dioecesis Scopiensis, quibusdam detractis territoriis, nomine «Scopiensis-Prisrianensis» appellatur et suffraganea «ad instar et ad tempus» Sedis metropolitanae Vrhbosnensis seu Serajensis constituitur, d. 2 m. Octobris a. 1969, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/scopiensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/scopiensis" data-author="Paolo VI" data-workhref="works/paolo_vi/scopiensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Scopiensis-Prisrianensis (Scopiensis), Constitutio Apostolica, Dioecesis Scopiensis, quibusdam detractis territoriis, nomine «Scopiensis-Prisrianensis» appellatur et suffraganea «ad instar et ad tempus» Sedis metropolitanae Vrhbosnensis seu Serajensis constituitur, d. 2 m. Octobris a. 1969, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1969-10-02.

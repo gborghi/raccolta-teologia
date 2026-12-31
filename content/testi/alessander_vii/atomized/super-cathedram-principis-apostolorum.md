@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Super Cathedram Principis Apostolorum"
 author: "Alessander VII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/alessander_vii/atomized/super-cathedram-principis-apostolorum" data-author="Alessander VII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Super Cathedram Principis Apostolorum" data-chapter="" data-kind="intro"></span>
 
 
 Pope Alexander VII
@@ -37,4 +37,3 @@ Venerabliis frater, salutem et apostolicam beneditinionem
 
 
 
-PAGE  1

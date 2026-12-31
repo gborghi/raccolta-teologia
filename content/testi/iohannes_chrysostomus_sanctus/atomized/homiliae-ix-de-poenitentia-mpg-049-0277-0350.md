@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Homiliae IX de Poenitentia (MPG 049 0277 0350)"
 author: "Iohannes Chrysostomus Sanctus"
 unitType: work
 parentWork: "works/iohannes_chrysostomus_sanctus/homiliae-ix-de-poenitentia-mpg-049-0277-0350"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_chrysostomus_sanctus/atomized/homiliae-ix-de-poenitentia-mpg-049-0277-0350" data-author="Iohannes Chrysostomus Sanctus" data-workhref="works/iohannes_chrysostomus_sanctus/homiliae-ix-de-poenitentia-mpg-049-0277-0350"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Homiliae IX de Poenitentia (MPG 049 0277 0350)" data-chapter="" data-kind="intro"></span>
 
 
 0345-0407- Iohannes Chrysostomus, Sanctus, Homiliae IX de Poenitentia (MPG 049 0277 0350). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ne Super His"
 author: "Benedictus XII Venerabilis"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xii_venerabilis/atomized/ne-super-his" data-author="Benedictus XII Venerabilis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ne Super His" data-chapter="" data-kind="intro"></span>
 
 
 Bolla "Ne super his"
@@ -23,4 +23,3 @@ Se poi altre cose o in altro modo, a proposito di questa materia, in una qualsia
 NOTA
 Contrariamente alla concezione teologica già allora comune Giovanni XXII sosteneva l’opinione che le anime dei defunti dimoranti "sotto l’altare" di Dio (cf. Ap 6.9) avessero solo la visione della natura umana di Cristo e venissero ammesse alla piena beatitudine unicamente dopo il giudizio universale. Egli presentò questa sua concezione soprattutto in tre omelie: il 1° nov. e il 15 dic. 1331 e il 5 genn. 1332. Le prime due sono state pubblicate da Mariano Prados SJ, in ArchTGran 23[1960] 155-184; cf. i manoscritti in DenCh 2. 414. Nella seconda omelia il papa spiega che il premio della visione di Dio è dovuta (secondo Agostino, Enarrationes in Psalmos, 90, scrmo 2, n. 13 [CpChL 39, 1277i3.is / PL 37, 1170A]) solo all’uomo come soggetto che nella resurrezione ha corpo e anima uniti, non già all’anima separata dal corpo. Nella terza omelia afferma che sia i demoni che gli uomini riprovati andranno al castigo eterno dell’inferno solo dopo il giudizio universale. Per avvalorare la sua concezione Giovanni XXII redasse nell’anno 1333 anche una dissertazione. Il re Filippo VI di Francia fece fare un esame dall’inquisizione. L’esame iniziò il 19 dic. 1333. Da parte sua anche il papa convocò una commissione di cardinali e di teologi, che il 3 gen. 1334 in concistoro lo indusse a dichiarare che avrebbe revocato la sua concezione, se essa fosse trovata in contrapposizione alla comune dottrina della chiesa. Il 3 dic. 1334, un giorno prima della sua morte, egli revocò solennemente in presenza del collegio dei cardinali la sua concezione con le parole tramandate in questa bolla, che fu emanata dal suo successore Benedetto XII.
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Documenta [Altera Lectio]"
 author: "Concilium Regense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_regense/atomized/documenta" data-author="Concilium Regense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Documenta [Altera Lectio]" data-chapter="" data-kind="intro"></span>
 
 
 0439-0439- Concilium Regense - Documenta
@@ -80,4 +80,3 @@ Quae uoluntate communi in uoluntate domini constituta, omnes communi consensu co
 
 
 
-PAGE  1

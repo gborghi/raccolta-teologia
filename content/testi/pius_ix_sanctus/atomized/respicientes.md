@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Respicientes"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/respicientes" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Respicientes" data-chapter="" data-kind="intro"></span>
 
 
 1870-11-01- SS Pius IX - Respicientes
@@ -77,4 +77,3 @@ Given in Rome at St. Peter's, November 1, 1870, the 25th year of Our Pontificate
 
 
 
-PAGE  1

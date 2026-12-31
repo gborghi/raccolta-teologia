@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Carthaginense I — Documenta"
 author: "Concilium Carthaginense I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_carthaginense_i/atomized/documenta" data-author="Concilium Carthaginense I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Carthaginense I — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0345-0348- Concilium Carthaginense I - Documenta
@@ -196,4 +196,3 @@ Et subscripserunt.
 
 
 
-PAGE  1

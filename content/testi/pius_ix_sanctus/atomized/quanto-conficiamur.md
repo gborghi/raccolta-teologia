@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quanto Conficiamur"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/quanto-conficiamur" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quanto Conficiamur" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Quanto conficiamur
@@ -39,4 +39,3 @@ Dato a Roma, presso San Pietro, il 10 Agosto 1863, anno decimo ottavo del Nostro
 
 
 
-PAGE  4

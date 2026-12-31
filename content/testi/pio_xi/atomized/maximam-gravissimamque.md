@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Maximam gravissimamque, Litterae Encyclicae, De consociationibus dioecesanis, d. 18 m. Ianuarii a. 1924, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/maximam-gravissimamque"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/maximam-gravissimamque" data-author="Pio XI" data-workhref="works/pio_xi/maximam-gravissimamque"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Maximam gravissimamque, Litterae Encyclicae, De consociationibus dioecesanis, d. 18 m. Ianuarii a. 1924, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 EPISTULAE ENCYCLICAE

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 1 ff 309-338)"
 author: "Martinus V"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/martinus_v/atomized/bullarium-cherubini-vol-1-ff-309-338" data-author="Martinus V"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 1 ff 309-338)" data-chapter="" data-kind="intro"></span>
 
 
 Martinus V, Bullarium (Cherubini vol 1 ff 309-338). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sinuvitullensis-Miragoanensis, d. XIII m. Iulii, A.D. MMVIII - Constitutio Apostolica, Benedictus XVII"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/sinuvitullensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/sinuvitullensis" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/sinuvitullensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sinuvitullensis-Miragoanensis, d. XIII m. Iulii, A.D. MMVIII - Constitutio Apostolica, Benedictus XVII" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2008-07-13.

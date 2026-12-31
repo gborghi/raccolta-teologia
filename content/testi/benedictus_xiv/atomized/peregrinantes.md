@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Peregrinantes"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/peregrinantes" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Peregrinantes" data-chapter="" data-kind="intro"></span>
 
 
 1749-03-05- SS Benedictus XIV - Peregrinantes
@@ -62,4 +62,3 @@ Given in Rome, at St. Mary Major, in the year of the Incarnation of our Lord 114
 
 
 
-PAGE  3

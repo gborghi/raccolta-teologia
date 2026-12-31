@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Urbis (Templum Ss. mi Cordis Iesu), Constitutio Apostolica, Templum Ss.mi Cordis Iesu ad Castrum Praetorium diaconia fit, d. 5 m. Februarii a. 1965, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/urbis-ss-cordis-iesu"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/urbis-ss-cordis-iesu" data-author="Paolo VI" data-workhref="works/paolo_vi/urbis-ss-cordis-iesu"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Urbis (Templum Ss. mi Cordis Iesu), Constitutio Apostolica, Templum Ss.mi Cordis Iesu ad Castrum Praetorium diaconia fit, d. 5 m. Februarii a. 1965, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1965-02-05.

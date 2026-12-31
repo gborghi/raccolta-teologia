@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Barquisimetensis - Valentinae in Venezuela (S. Philippi in Venetiola), Constitutio Apostolica, Quaedam territoria ab Ecclesiis Barquisimetensi atque Valentina in Venezuela detrahuntur, quibus nova dioecesis conditur, «S. Philippi in Venetiola» appellanda, d. 7 m. Octobris a. 1966, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/s-philippi"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/s-philippi" data-author="Paolo VI" data-workhref="works/paolo_vi/s-philippi"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Barquisimetensis - Valentinae in Venezuela (S. Philippi in Venetiola), Constitutio Apostolica, Quaedam territoria ab Ecclesiis Barquisimetensi atque Valentina in Venezuela detrahuntur, quibus nova dioecesis conditur, «S. Philippi in Venetiola» appellanda, d. 7 m. Octobris a. 1966, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1966-10-07.

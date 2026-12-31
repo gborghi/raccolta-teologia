@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bulla 'In Nomine Domine' [Papal Version]"
 author: "Nicholaus II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/nicholaus_ii/atomized/bulla-in-nomine-domine" data-author="Nicholaus II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bulla 'In Nomine Domine' [Papal Version]" data-chapter="" data-kind="intro"></span>
 
 
 1059-04-12 – SS Nicholaus II – Bulla 'In Nomine Domine' [Papal Version]

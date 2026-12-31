@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decretum Hilario Episcopo Directum"
 author: "Stephanus I Sanctus"
 unitType: work
 tags:
@@ -10,233 +10,233 @@ tags:
 <div class="atom-reader" data-work="testi/stephanus_i_sanctus/atomized/decretum-hilario-episcopo-directum" data-author="Stephanus I Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decretum Hilario Episcopo Directum" data-chapter="" data-kind="intro"></span>
 
 
 0254-0257- SS Stephanus I - Decretum Hilario Episcopo Directum
 
 O93, f. 22rb; N442, f. 50va; V630, f. 52va; I83, f. 109va; VD38, f. 102rb; SG670, p. 212b; P9629, f. 26v
 
-INCIPIT HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote1sym#sdfootnote1sym" 1 EPISTOLA DECRETALIS STEPHANI PAPAE HILARIO EPISCOPO DIRECTA. <P9629, f. 27r> 
+INCIPIT 1 EPISTOLA DECRETALIS STEPHANI PAPAE HILARIO EPISCOPO DIRECTA. <P9629, f. 27r> 
 
 Dilectissimo fratri atque familiari amico Hilario Stephanus episcopus intimae caritatis salutem.
 
-Quamquam sperem dilectionem tuam ad omne opus bonum HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote2sym#sdfootnote2sym" 2 esse devotam, tamen pro familiaritate HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote3sym#sdfootnote3sym" 3, qua nobis coniunctus HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote4sym#sdfootnote4sym" 4 esse cognosceris HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote5sym#sdfootnote5sym" 5, ut tua HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote6sym#sdfootnote6sym" 6 efficacior HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote7sym#sdfootnote7sym" 7  HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote8sym#sdfootnote8sym" 8 fiat industria HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote9sym#sdfootnote9sym" 9  HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote10sym#sdfootnote10sym" 10, congruum nobis visum est, has fraternitatis litteras tuae dilectioni HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote11sym#sdfootnote11sym" 11 debere dirigere HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote12sym#sdfootnote12sym" 12.
-Monemus te, carissime HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote13sym#sdfootnote13sym" 13, semper in bonis manere et a malis cavere, cum bonis et rectae fidei ac sanctae conversationis hominibus assidue esse et a perversis ac fratrum insidiatoribus, nisi ut eos convertas et ad HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote14sym#sdfootnote14sym" 14 concordiam reducas HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote15sym#sdfootnote15sym" 15, separare, quoniam, ut ait apostolus, corrumpunt mores <VD38, f. 102va> bonos colloquia <N442, f. 50va> mala.
+Quamquam sperem dilectionem tuam ad omne opus bonum 2 esse devotam, tamen pro familiaritate 3, qua nobis coniunctus 4 esse cognosceris 5, ut tua 6 efficacior 7  8 fiat industria 9  10, congruum nobis visum est, has fraternitatis litteras tuae dilectioni 11 debere dirigere 12.
+Monemus te, carissime 13, semper in bonis manere et a malis cavere, cum bonis et rectae fidei ac sanctae conversationis hominibus assidue esse et a perversis ac fratrum insidiatoribus, nisi ut eos convertas et ad 14 concordiam reducas 15, separare, quoniam, ut ait apostolus, corrumpunt mores <VD38, f. 102va> bonos colloquia <N442, f. 50va> mala.
 Et ipsa per se veritas dicit: Si oculus tuus scandalizaverit te, erue eum <SG670, p. 213a> et proice abs te. Et si manus tua scandalizaverit te, abscide eam et proice <V630, f. 52vb> abs te. <I83, f. 109vb> Similiter et de pede agendum est, quia melius est tibi luscum aut claudum intrare in regnum caelorum quam duos oculos aut duas manus vel duos pedes habentem mitti in gehennam ignis.
-Et in ecclesiastico invenitur HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote16sym#sdfootnote16sym" 16 libro: In bonis viri inimici illius, in <O93, f. 22va> tristitia vero et HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote17sym#sdfootnote17sym" 17  HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote18sym#sdfootnote18sym" 18 in HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote19sym#sdfootnote19sym" 19 malicia illius amicus agnitus est. In labiis suis HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote20sym#sdfootnote20sym" 20 indulcat HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote21sym#sdfootnote21sym" 21 inimicos HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote22sym#sdfootnote22sym" 22 et in corde suo insidiatur, ut subvertat HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote23sym#sdfootnote23sym" 23 te in foveam. Et qui tetigerit picem, inquinabitur ab ea. Et qui communicaverit superbo HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote24sym#sdfootnote24sym" 24, induetur superbia HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote25sym#sdfootnote25sym" 25. Pondus super se tollit, qui honestiori HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote26sym#sdfootnote26sym" 26 se communicat, et ditiori te HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote27sym#sdfootnote27sym" 27, ne socius fueris. Quid HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote28sym#sdfootnote28sym" 28 communicabit cacabus ad ollam? Quando enim se colliserint, confringentur HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote29sym#sdfootnote29sym" 29  HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote30sym#sdfootnote30sym" 30. Dives iniuste HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote31sym#sdfootnote31sym" 31 eget HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote32sym#sdfootnote32sym" 32 et HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote33sym#sdfootnote33sym" 33 fremebit HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote34sym#sdfootnote34sym" 34, pauper autem laesus tacebit. Si largitus ei HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote35sym#sdfootnote35sym" 35 fueris HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote36sym#sdfootnote36sym" 36, assumet HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote37sym#sdfootnote37sym" 37 te, et HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote38sym#sdfootnote38sym" 38 si non habueris, derelinquet te. Si HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote39sym#sdfootnote39sym" 39 habes, convivet tecum et evacuabit HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote40sym#sdfootnote40sym" 40 te et ipse non dolebit super te. Si necessarius illi <SG670, p. 213b> fueris, supplantabit HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote41sym#sdfootnote41sym" 41 te et subridens <VD38, f. 102b> spem dabit narrans tibi bona et dicet: Quid opus est tibi? Et confundet te in cibis suis, donec te exinaniat HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote42sym#sdfootnote42sym" 42  HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote43sym#sdfootnote43sym" 43 bis et ter HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote44sym#sdfootnote44sym" 44, et in novissimo deridet te. <I83, f. 110ra> Postea HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote45sym#sdfootnote45sym" 45 videns derelinquet HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote46sym#sdfootnote46sym" 46 te, et caput suum movebit ad HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote47sym#sdfootnote47sym" 47 te. Humiliare deo et exspecta manus HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote48sym#sdfootnote48sym" 48 eius. Attende, ne HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote49sym#sdfootnote49sym" 49 seductus in stultitia HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote50sym#sdfootnote50sym" 50 humilieris HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote51sym#sdfootnote51sym" 51. Noli esse humilis in sapientia tua, ne humiliatus in stultitiam HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote52sym#sdfootnote52sym" 52 seducaris HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote53sym#sdfootnote53sym" 53. Advocatus a HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote54sym#sdfootnote54sym" 54 potentiori HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote55sym#sdfootnote55sym" 55 discede HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote56sym#sdfootnote56sym" 56, ex hoc enim magis HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote57sym#sdfootnote57sym" 57 te advocabit. Ne improbus HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote58sym#sdfootnote58sym" 58 sis, ne impingaris et ne longe sis ab eo et eas in oblivionem. Ne HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote59sym#sdfootnote59sym" 59 retineas HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote60sym#sdfootnote60sym" 60 ex HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote61sym#sdfootnote61sym" 61 aequo loqui HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote62sym#sdfootnote62sym" 62 cum illo et HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote63sym#sdfootnote63sym" 63 credas multis verbis illius. Ex multa enim loquela temptabit HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote64sym#sdfootnote64sym" 64 te et subridens interrogabit te de absconditis tuis. Immitis HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote65sym#sdfootnote65sym" 65  HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote66sym#sdfootnote66sym" 66 animus HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote67sym#sdfootnote67sym" 67 illius conservabit verba tua et non HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote68sym#sdfootnote68sym" 68 parcet de malicia et de vinculis. Cave tibi et attende diligenter auditui tuo, quoniam HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote69sym#sdfootnote69sym" 69 cum HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote70sym#sdfootnote70sym" 70 subversione HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote71sym#sdfootnote71sym" 71  HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote72sym#sdfootnote72sym" 72  HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote73sym#sdfootnote73sym" 73 tua ambulabas HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote74sym#sdfootnote74sym" 74. Audiens vero illa HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote75sym#sdfootnote75sym" 75 quasi in somnis vide et vigilabis. Omni vita tua dilige deum et invoca eum in salute tua.
-Omne animal diligit <SG670, p. 214a> similem HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote76sym#sdfootnote76sym" 76 sibi, sic HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote77sym#sdfootnote77sym" 77 et omnis homo proximum sibi. <VD38, f. 103rb> Omnis caro ad HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote78sym#sdfootnote78sym" 78 similem HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote79sym#sdfootnote79sym" 79 sibi coniungitur et omnis homo simili sibi sociatur. Si communicabit lupus agno aliquando, sic peccator iusto. Quae com<V630, f. 53ra>municatio sancto homini ad canem? Aut quae pax HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote80sym#sdfootnote80sym" 80  HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote81sym#sdfootnote81sym" 81 bona HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote82sym#sdfootnote82sym" 82 diviti ad pauperem? Venatio <I83, f. 110rb> leonis onager in eremo, sic pascua sunt divitum pauperes. Et sicut abominatio est superbo humilitas, <N442, f. 51ra> sic exsecratio divitis HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote83sym#sdfootnote83sym" 83 pauper HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote84sym#sdfootnote84sym" 84. Dives commotus HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote85sym#sdfootnote85sym" 85 confirmatur ab amicis, humilis autem, cum ceciderit, expelletur et a notis HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote86sym#sdfootnote86sym" 86. Diviti decepto multi recuperatores, locutus HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote87sym#sdfootnote87sym" 87 est superba HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote88sym#sdfootnote88sym" 88 et iustificaverunt illum, humilis deceptus est, insuper et arguitur HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote89sym#sdfootnote89sym" 89, locutus est sensate et non est datus ei locus. Dives locutus est et omnes tacuerunt, et verbum illius usque ad nubes perducent. Pauper locutus est, et dicunt: Quis est hic? Et si offenderit HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote90sym#sdfootnote90sym" 90  HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote91sym#sdfootnote91sym" 91, subvertunt HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote92sym#sdfootnote92sym" 92 illum. Bona est substantia, cui non est peccatum in conscientia, et HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote93sym#sdfootnote93sym" 93 nequissima paupertas in ore impii. Cor HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote94sym#sdfootnote94sym" 94 homi<SG670, p. 214b>nis immutat faciem illius, sive in bona, sive in mala. Vestigium HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote95sym#sdfootnote95sym" 95 cordis boni et faciem bonam difficile HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote96sym#sdfootnote96sym" 96 invenies et cum labore. Haec HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote97sym#sdfootnote97sym" 97, frater, cave tibi, et post concupiscentias tuas HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote98sym#sdfootnote98sym" 98  HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote99sym#sdfootnote99sym" 99 non vadas.
-Quod HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote100sym#sdfootnote100sym" 100 vero HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote101sym#sdfootnote101sym" 101 consuluisti <VD38, f. 103rb> sedem apostolicam, qui HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote102sym#sdfootnote102sym" 102 sint infames, aut qui HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote103sym#sdfootnote103sym" 103 ad HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote104sym#sdfootnote104sym" 104 gradus ecclesiasticos non sint HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote105sym#sdfootnote105sym" 105 admittendi HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote106sym#sdfootnote106sym" 106, et HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote107sym#sdfootnote107sym" 107 nosse HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote108sym#sdfootnote108sym" 108 te credimus, et HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote109sym#sdfootnote109sym" 109 pro HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote110sym#sdfootnote110sym" 110 <I83, f. 110va> auctoritate sedis apostolicae HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote111sym#sdfootnote111sym" 111 te informare HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote112sym#sdfootnote112sym" 112 non denegamus. Infames HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote113sym#sdfootnote113sym" 113 autem HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote114sym#sdfootnote114sym" 114 esse eas personas dicimus, qui HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote115sym#sdfootnote115sym" 115 pro aliqua culpa notantur infamia, id HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote116sym#sdfootnote116sym" 116 est, omnes, qui christianae legis normam abiciunt HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote117sym#sdfootnote117sym" 117 et statuta ecclesiastica contemnunt, similiter fures, sacrilegos et omnes capitalibus HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote118sym#sdfootnote118sym" 118 criminibus irretitos HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote119sym#sdfootnote119sym" 119, sepulchrorum quoque violatores et apostolorum atque successorum HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote120sym#sdfootnote120sym" 120 eorum reliquorumque HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote121sym#sdfootnote121sym" 121 patrum statuta HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote122sym#sdfootnote122sym" 122 libenter HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote123sym#sdfootnote123sym" 123 violatores HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote124sym#sdfootnote124sym" 124 et omnes, qui adversus patres armantur, qui in omni mundo HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote125sym#sdfootnote125sym" 125 infamia notantur, similiter et HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote126sym#sdfootnote126sym" 126 incestuosos HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote127sym#sdfootnote127sym" 127, homicidas HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote128sym#sdfootnote128sym" 128, periuros, raptores, maleficos, veneficos, adulteros, de HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote129sym#sdfootnote129sym" 129 bellis fugientes, et qui indigna sibi pe<SG670, p. 215a>tunt loca tenere aut facultates ecclesiae abstrahunt iniuste, et qui fratres calumniant HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote130sym#sdfootnote130sym" 130 aut accusant et non HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote131sym#sdfootnote131sym" 131 probant, vel qui contra innocentes principum animos HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote132sym#sdfootnote132sym" 132 ad iracundiam provocant, <P9629, f. 27v> et omnes anathematizatos HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote133sym#sdfootnote133sym" 133 vel pro suis sceleribus ab ecclesia pul<I83, f. 110vb>sos HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote134sym#sdfootnote134sym" 134 et omnes, quos HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote135sym#sdfootnote135sym" 135 ecclesiasticae vel saeculi leges infames pronuntiant. Hos HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote136sym#sdfootnote136sym" 136 vero non HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote137sym#sdfootnote137sym" 137 ordines nec servos ante legitimam libertatem <VD38, f. 103va> nec poenitentes HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote138sym#sdfootnote138sym" 138, nec digamos, nec eos, qui curiae deserviunt, vel qui non sunt integri corpore HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote139sym#sdfootnote139sym" 139 aut sanam non habent mentem <V630, f. 53rb> vel intellectum aut inoboedientes sanctorum decretis exsistunt aut furiosi manifestantur.
-Hi HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote140sym#sdfootnote140sym" 140 omnes nec ad sacros gradus <O93, f. 22vb> debent provehi HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote141sym#sdfootnote141sym" 141, nec isti nec liberti HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote142sym#sdfootnote142sym" 142 neque suspecti HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote143sym#sdfootnote143sym" 143 nec rectam fidem HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote144sym#sdfootnote144sym" 144 vel dignam conversationem non habentes summos sacerdotes HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote145sym#sdfootnote145sym" 145 possunt accusare.
-Sed HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote146sym#sdfootnote146sym" 146 et qualiter oboedientia vel reverentia sit praepositis HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote147sym#sdfootnote147sym" 147 exhibenda, ex tuis quoque subiectis ipse non ambigis. In qua re valde est <SG670, p. 215b> utile, si id, quod disci<N442, f. 51rb>plinae vigor HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote148sym#sdfootnote148sym" 148 imponit, nullo cogente humilitas laudanda servaverit. Omnipotens deus, in cuius manu HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote149sym#sdfootnote149sym" 149 sunt omnia, de quo scriptum est: Non est sapientia, non est prudentia, non est consilium contra deum HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote150sym#sdfootnote150sym" 150  HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote151sym#sdfootnote151sym" 151, ipse te tuosque et divina HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote152sym#sdfootnote152sym" 152 et HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote153sym#sdfootnote153sym" 153 apostolicae sedis statuta HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote154sym#sdfootnote154sym" 154 illibata servare et ad HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote155sym#sdfootnote155sym" 155 potiora HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote156sym#sdfootnote156sym" 156  HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote157sym#sdfootnote157sym" 157 semper conscendere et de die in diem <I83, f. 111ra> deteriora HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote158sym#sdfootnote158sym" 158 cavere et meliora ac deo placita sectari HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote159sym#sdfootnote159sym" 159 atque perficere concedat.
-Vestimenta HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote160sym#sdfootnote160sym" 160 vero ecclesiastica, quibus domino HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote161sym#sdfootnote161sym" 161 ministratur, et sacrata debent esse et honesta. <VD38, f. 103vb> Quibus HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote162sym#sdfootnote162sym" 162 aliis HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote163sym#sdfootnote163sym" 163 usibus nemo HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote164sym#sdfootnote164sym" 164 debet frui quam ecclesiasticis HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote165sym#sdfootnote165sym" 165 in HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote166sym#sdfootnote166sym" 166  HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote167sym#sdfootnote167sym" 167 deo dignis officiis. Quae HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote168sym#sdfootnote168sym" 168 nec ab aliis debent contingi HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote169sym#sdfootnote169sym" 169 aut ferri HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote170sym#sdfootnote170sym" 170 nisi a sacratis hominibus HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote171sym#sdfootnote171sym" 171, ne HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote172sym#sdfootnote172sym" 172 ultio, quae Balthasar percussit, super haec transgredientibus et talia presumentibus veniat divina et corruere eos faciat ad ima.
-Haec HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote173sym#sdfootnote173sym" 173 illis in HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote174sym#sdfootnote174sym" 174 partibus, quibus moraris, et in omnibus, quibus potueris, cunctis HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote175sym#sdfootnote175sym" 175 nota facito, et observare HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote176sym#sdfootnote176sym" 176 apostolica HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote177sym#sdfootnote177sym" 177 mandato HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote178sym#sdfootnote178sym" 178  HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote179sym#sdfootnote179sym" 179 auctoritate, quia et <SG670, p. 216a> nostri nobisque commissi in sancta HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote180sym#sdfootnote180sym" 180 apostolica et universali ecclesia omnes haec observare nunc et futuris temporibus professi HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote181sym#sdfootnote181sym" 181 sunt.
-His breviter tuis, frater magnifice HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote182sym#sdfootnote182sym" 182, respondi litteris HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote183sym#sdfootnote183sym" 183. Quibus tua dilectio ita societur, ut nihil in his, quae HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote184sym#sdfootnote184sym" 184 ad universalis ecclesiae statum HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote185sym#sdfootnote185sym" 185 pertinent, aut dubie HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote186sym#sdfootnote186sym" 186 agatur aut segniter HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote187sym#sdfootnote187sym" 187. Et cum tali moderatione HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote188sym#sdfootnote188sym" 188 agantur cuncta, ut nec benivolentiae partes nec iustitiae neglegantur HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote189sym#sdfootnote189sym" 189, <I83, f. 111rb> sed HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote190sym#sdfootnote190sym" 190 absque HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote191sym#sdfootnote191sym" 191 personarum acceptione divinum in omnibus iudicium cogitetur. Quod HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote192sym#sdfootnote192sym" 192, ut recta observantia valeant custodire HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote193sym#sdfootnote193sym" 193, catholicae primitus fidei HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote194sym#sdfootnote194sym" 194 servetur integritas, et quia per omnia <VD38, f. 104ra> angusta HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote195sym#sdfootnote195sym" 195 et ardua via HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote196sym#sdfootnote196sym" 196 est, quae ducit ad vitam, neque in sinistram neque in dextram HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote197sym#sdfootnote197sym" 197 ab eius tramite HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote198sym#sdfootnote198sym" 198 devietur HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote199sym#sdfootnote199sym" 199  HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote200sym#sdfootnote200sym" 200.
-Data V Nonas Maii HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote201sym#sdfootnote201sym" 201 Valeriano et Gallicano vv. HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote202sym#sdfootnote202sym" 202 cc. conss.
+Et in ecclesiastico invenitur 16 libro: In bonis viri inimici illius, in <O93, f. 22va> tristitia vero et 17  18 in 19 malicia illius amicus agnitus est. In labiis suis 20 indulcat 21 inimicos 22 et in corde suo insidiatur, ut subvertat 23 te in foveam. Et qui tetigerit picem, inquinabitur ab ea. Et qui communicaverit superbo 24, induetur superbia 25. Pondus super se tollit, qui honestiori 26 se communicat, et ditiori te 27, ne socius fueris. Quid 28 communicabit cacabus ad ollam? Quando enim se colliserint, confringentur 29  30. Dives iniuste 31 eget 32 et 33 fremebit 34, pauper autem laesus tacebit. Si largitus ei 35 fueris 36, assumet 37 te, et 38 si non habueris, derelinquet te. Si 39 habes, convivet tecum et evacuabit 40 te et ipse non dolebit super te. Si necessarius illi <SG670, p. 213b> fueris, supplantabit 41 te et subridens <VD38, f. 102b> spem dabit narrans tibi bona et dicet: Quid opus est tibi? Et confundet te in cibis suis, donec te exinaniat 42  43 bis et ter 44, et in novissimo deridet te. <I83, f. 110ra> Postea 45 videns derelinquet 46 te, et caput suum movebit ad 47 te. Humiliare deo et exspecta manus 48 eius. Attende, ne 49 seductus in stultitia 50 humilieris 51. Noli esse humilis in sapientia tua, ne humiliatus in stultitiam 52 seducaris 53. Advocatus a 54 potentiori 55 discede 56, ex hoc enim magis 57 te advocabit. Ne improbus 58 sis, ne impingaris et ne longe sis ab eo et eas in oblivionem. Ne 59 retineas 60 ex 61 aequo loqui 62 cum illo et 63 credas multis verbis illius. Ex multa enim loquela temptabit 64 te et subridens interrogabit te de absconditis tuis. Immitis 65  66 animus 67 illius conservabit verba tua et non 68 parcet de malicia et de vinculis. Cave tibi et attende diligenter auditui tuo, quoniam 69 cum 70 subversione 71  72  73 tua ambulabas 74. Audiens vero illa 75 quasi in somnis vide et vigilabis. Omni vita tua dilige deum et invoca eum in salute tua.
+Omne animal diligit <SG670, p. 214a> similem 76 sibi, sic 77 et omnis homo proximum sibi. <VD38, f. 103rb> Omnis caro ad 78 similem 79 sibi coniungitur et omnis homo simili sibi sociatur. Si communicabit lupus agno aliquando, sic peccator iusto. Quae com<V630, f. 53ra>municatio sancto homini ad canem? Aut quae pax 80  81 bona 82 diviti ad pauperem? Venatio <I83, f. 110rb> leonis onager in eremo, sic pascua sunt divitum pauperes. Et sicut abominatio est superbo humilitas, <N442, f. 51ra> sic exsecratio divitis 83 pauper 84. Dives commotus 85 confirmatur ab amicis, humilis autem, cum ceciderit, expelletur et a notis 86. Diviti decepto multi recuperatores, locutus 87 est superba 88 et iustificaverunt illum, humilis deceptus est, insuper et arguitur 89, locutus est sensate et non est datus ei locus. Dives locutus est et omnes tacuerunt, et verbum illius usque ad nubes perducent. Pauper locutus est, et dicunt: Quis est hic? Et si offenderit 90  91, subvertunt 92 illum. Bona est substantia, cui non est peccatum in conscientia, et 93 nequissima paupertas in ore impii. Cor 94 homi<SG670, p. 214b>nis immutat faciem illius, sive in bona, sive in mala. Vestigium 95 cordis boni et faciem bonam difficile 96 invenies et cum labore. Haec 97, frater, cave tibi, et post concupiscentias tuas 98  99 non vadas.
+Quod 100 vero 101 consuluisti <VD38, f. 103rb> sedem apostolicam, qui 102 sint infames, aut qui 103 ad 104 gradus ecclesiasticos non sint 105 admittendi 106, et 107 nosse 108 te credimus, et 109 pro 110 <I83, f. 110va> auctoritate sedis apostolicae 111 te informare 112 non denegamus. Infames 113 autem 114 esse eas personas dicimus, qui 115 pro aliqua culpa notantur infamia, id 116 est, omnes, qui christianae legis normam abiciunt 117 et statuta ecclesiastica contemnunt, similiter fures, sacrilegos et omnes capitalibus 118 criminibus irretitos 119, sepulchrorum quoque violatores et apostolorum atque successorum 120 eorum reliquorumque 121 patrum statuta 122 libenter 123 violatores 124 et omnes, qui adversus patres armantur, qui in omni mundo 125 infamia notantur, similiter et 126 incestuosos 127, homicidas 128, periuros, raptores, maleficos, veneficos, adulteros, de 129 bellis fugientes, et qui indigna sibi pe<SG670, p. 215a>tunt loca tenere aut facultates ecclesiae abstrahunt iniuste, et qui fratres calumniant 130 aut accusant et non 131 probant, vel qui contra innocentes principum animos 132 ad iracundiam provocant, <P9629, f. 27v> et omnes anathematizatos 133 vel pro suis sceleribus ab ecclesia pul<I83, f. 110vb>sos 134 et omnes, quos 135 ecclesiasticae vel saeculi leges infames pronuntiant. Hos 136 vero non 137 ordines nec servos ante legitimam libertatem <VD38, f. 103va> nec poenitentes 138, nec digamos, nec eos, qui curiae deserviunt, vel qui non sunt integri corpore 139 aut sanam non habent mentem <V630, f. 53rb> vel intellectum aut inoboedientes sanctorum decretis exsistunt aut furiosi manifestantur.
+Hi 140 omnes nec ad sacros gradus <O93, f. 22vb> debent provehi 141, nec isti nec liberti 142 neque suspecti 143 nec rectam fidem 144 vel dignam conversationem non habentes summos sacerdotes 145 possunt accusare.
+Sed 146 et qualiter oboedientia vel reverentia sit praepositis 147 exhibenda, ex tuis quoque subiectis ipse non ambigis. In qua re valde est <SG670, p. 215b> utile, si id, quod disci<N442, f. 51rb>plinae vigor 148 imponit, nullo cogente humilitas laudanda servaverit. Omnipotens deus, in cuius manu 149 sunt omnia, de quo scriptum est: Non est sapientia, non est prudentia, non est consilium contra deum 150  151, ipse te tuosque et divina 152 et 153 apostolicae sedis statuta 154 illibata servare et ad 155 potiora 156  157 semper conscendere et de die in diem <I83, f. 111ra> deteriora 158 cavere et meliora ac deo placita sectari 159 atque perficere concedat.
+Vestimenta 160 vero ecclesiastica, quibus domino 161 ministratur, et sacrata debent esse et honesta. <VD38, f. 103vb> Quibus 162 aliis 163 usibus nemo 164 debet frui quam ecclesiasticis 165 in 166  167 deo dignis officiis. Quae 168 nec ab aliis debent contingi 169 aut ferri 170 nisi a sacratis hominibus 171, ne 172 ultio, quae Balthasar percussit, super haec transgredientibus et talia presumentibus veniat divina et corruere eos faciat ad ima.
+Haec 173 illis in 174 partibus, quibus moraris, et in omnibus, quibus potueris, cunctis 175 nota facito, et observare 176 apostolica 177 mandato 178  179 auctoritate, quia et <SG670, p. 216a> nostri nobisque commissi in sancta 180 apostolica et universali ecclesia omnes haec observare nunc et futuris temporibus professi 181 sunt.
+His breviter tuis, frater magnifice 182, respondi litteris 183. Quibus tua dilectio ita societur, ut nihil in his, quae 184 ad universalis ecclesiae statum 185 pertinent, aut dubie 186 agatur aut segniter 187. Et cum tali moderatione 188 agantur cuncta, ut nec benivolentiae partes nec iustitiae neglegantur 189, <I83, f. 111rb> sed 190 absque 191 personarum acceptione divinum in omnibus iudicium cogitetur. Quod 192, ut recta observantia valeant custodire 193, catholicae primitus fidei 194 servetur integritas, et quia per omnia <VD38, f. 104ra> angusta 195 et ardua via 196 est, quae ducit ad vitam, neque in sinistram neque in dextram 197 ab eius tramite 198 devietur 199  200.
+Data V Nonas Maii 201 Valeriano et Gallicano vv. 202 cc. conss.
 O93, f. 22vb; N442, f. 51rb; V630, f. 53rb; I83, f. 111rb; VD38, f. 104ra; SG670, p. 216a; P9629, f. 27v
 
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote1anc#sdfootnote1anc" 1 Überschrift] EPISTOLA STEPHANI PAPAE SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote2anc#sdfootnote2anc" 2 bonum fehlt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote3anc#sdfootnote3anc" 3 familiaritate korr. aus familiaritatem P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote4anc#sdfootnote4anc" 4 coniunctus korr. aus coniunctos V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote5anc#sdfootnote5anc" 5 cognosceris ut korr. aus cognosceris SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote6anc#sdfootnote6anc" 6 tua] vitae tuae SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote7anc#sdfootnote7anc" 7 am Rande Perfectior VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote8anc#sdfootnote8anc" 8 efficior V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote9anc#sdfootnote9anc" 9 am Rande Diligentia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote10anc#sdfootnote10anc" 10 industria korr. aus industra VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote11anc#sdfootnote11anc" 11 directioni O93; dilectioni korr. aus dilectione P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote12anc#sdfootnote12anc" 12 diligere V630; VD38; dirigi I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote13anc#sdfootnote13anc" 13 christe I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote14anc#sdfootnote14anc" 14 a VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote15anc#sdfootnote15anc" 15 ducas V630; reducas] reducas te korr. aus reducas SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote16anc#sdfootnote16anc" 16 legitur I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote17anc#sdfootnote17anc" 17 et fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote18anc#sdfootnote18anc" 18 et in fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote19anc#sdfootnote19anc" 19 in fehlt P9629; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote20anc#sdfootnote20anc" 20 tuis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote21anc#sdfootnote21anc" 21 indulcat korr. aus inducat V630; indulca SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote22anc#sdfootnote22anc" 22 inimicus P9629; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote23anc#sdfootnote23anc" 23 subvertat korr. aus subverversita V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote24anc#sdfootnote24anc" 24 superbis korr. aus super SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote25anc#sdfootnote25anc" 25 superbiam P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote26anc#sdfootnote26anc" 26 honesteriori korr. aus honesterio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote27anc#sdfootnote27anc" 27 se V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote28anc#sdfootnote28anc" 28 Quis korr. aus Qui V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote29anc#sdfootnote29anc" 29 am Rande corrumpentur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote30anc#sdfootnote30anc" 30 confringetur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote31anc#sdfootnote31anc" 31 in SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote32anc#sdfootnote32anc" 32 aget V630; aget VD38; egit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote33anc#sdfootnote33anc" 33 et fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote34anc#sdfootnote34anc" 34 fremet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote35anc#sdfootnote35anc" 35 ei korr. aus eis V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote36anc#sdfootnote36anc" 36 fueris korr. aus fuerit P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote37anc#sdfootnote37anc" 37 am Rande Suscipiet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote38anc#sdfootnote38anc" 38 et si korr. aus et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote39anc#sdfootnote39anc" 39 Si habes, convivet tecum et evacuabit te fehlt I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote40anc#sdfootnote40anc" 40 vacuabit V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote41anc#sdfootnote41anc" 41 am Rande Decipiet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote42anc#sdfootnote42anc" 42 am Rande evidet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote43anc#sdfootnote43anc" 43 exinaniet V630; P9629; exaniet I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote44anc#sdfootnote44anc" 44 ter et korr. aus ter SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote45anc#sdfootnote45anc" 45 Postea videns derelinquet te, et caput suum movebit ad te fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote46anc#sdfootnote46anc" 46 derelinquet korr. aus delinquet O93; relinquet P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote47anc#sdfootnote47anc" 47 am Rande contra te VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote48anc#sdfootnote48anc" 48 manum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote49anc#sdfootnote49anc" 49 ne] ne sis I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote50anc#sdfootnote50anc" 50 stultitiam I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote51anc#sdfootnote51anc" 51 mulieris I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote52anc#sdfootnote52anc" 52 stultitia P9629; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote53anc#sdfootnote53anc" 53 am Rande decipieris VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote54anc#sdfootnote54anc" 54 ad I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote55anc#sdfootnote55anc" 55 potentiore V630; P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote56anc#sdfootnote56anc" 56 discende I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote57anc#sdfootnote57anc" 57 magis te] magister I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote58anc#sdfootnote58anc" 58 am Rande Insociabilis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote59anc#sdfootnote59anc" 59 Ne fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote60anc#sdfootnote60anc" 60 timeas VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote61anc#sdfootnote61anc" 61 am Rande Equaliter VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote62anc#sdfootnote62anc" 62 loqui korr. aus lo P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote63anc#sdfootnote63anc" 63 et] et ne V630; et non SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote64anc#sdfootnote64anc" 64 am Rande probabit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote65anc#sdfootnote65anc" 65 am Rande Crudelis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote66anc#sdfootnote66anc" 66 Inmitis] In multis N442
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote67anc#sdfootnote67anc" 67 animus korr. aus animis V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote68anc#sdfootnote68anc" 68 non fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote69anc#sdfootnote69anc" 69 quoniam cum] quoniam in korr. aus quoniam V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote70anc#sdfootnote70anc" 70 cum fehlt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote71anc#sdfootnote71anc" 71 am Rande Perditione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote72anc#sdfootnote72anc" 72 conversione I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote73anc#sdfootnote73anc" 73 subversione tua korr. aus subversione O93
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote74anc#sdfootnote74anc" 74 ambulas V630; P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote75anc#sdfootnote75anc" 75 illam V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote76anc#sdfootnote76anc" 76 simile korr. aus similem N442; simile VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote77anc#sdfootnote77anc" 77 sic et] et sic VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote78anc#sdfootnote78anc" 78 ad similem korr. aus assimilem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote79anc#sdfootnote79anc" 79 simile SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote80anc#sdfootnote80anc" 80 pax bona korr. aus bona pax P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote81anc#sdfootnote81anc" 81 pax bona diviti ad pauperem? Venatio leonis onager fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote82anc#sdfootnote82anc" 82 bona fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote83anc#sdfootnote83anc" 83 diviti I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote84anc#sdfootnote84anc" 84 pauperi V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote85anc#sdfootnote85anc" 85 am Rande Deiectus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote86anc#sdfootnote86anc" 86 am Rande A propinquis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote87anc#sdfootnote87anc" 87 Locutus est korr. aus Locutus I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote88anc#sdfootnote88anc" 88 superbo I83; superbe SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote89anc#sdfootnote89anc" 89 am Rande reprehendatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote90anc#sdfootnote90anc" 90 am Rande Peccaverit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote91anc#sdfootnote91anc" 91 offenderit korr. aus offenderit te P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote92anc#sdfootnote92anc" 92 am Rande Deserunt Perdunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote93anc#sdfootnote93anc" 93 et nequissima paupertas in ore impii fehlt N442
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote94anc#sdfootnote94anc" 94 Cor korr. aus Cur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote95anc#sdfootnote95anc" 95 am Rande Sginum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote96anc#sdfootnote96anc" 96 deficile P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote97anc#sdfootnote97anc" 97 Hac VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote98anc#sdfootnote98anc" 98 tuas fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote99anc#sdfootnote99anc" 99 tuas non korr. aus tuas P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote100anc#sdfootnote100anc" 100 am Rande Qui sint infames vel qui ad gradus ecclesiasticos non sint admittendi V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote101anc#sdfootnote101anc" 101 vera, interlinear o SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote102anc#sdfootnote102anc" 102 qui korr. aus quid P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote103anc#sdfootnote103anc" 103 am Rande De non admittendis ad grados ecclesiasticos P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote104anc#sdfootnote104anc" 104 ad fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote105anc#sdfootnote105anc" 105 sint korr. aus sit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote106anc#sdfootnote106anc" 106 am Rande Suscipiendi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote107anc#sdfootnote107anc" 107 Hęc SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote108anc#sdfootnote108anc" 108 nosse te] te nosse I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote109anc#sdfootnote109anc" 109 et] et nos I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote110anc#sdfootnote110anc" 110 pro auctoritate] per auctoritatem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote111anc#sdfootnote111anc" 111 apostolicae korr. aus apostolicam P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote112anc#sdfootnote112anc" 112 am Rande Docere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote113anc#sdfootnote113anc" 113 Infames] De infamibus Infames, am Rande De infamibus personis quae non possint promovere I83; am Rande Hic dicit quae sint infames pesone VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote114anc#sdfootnote114anc" 114 autem fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote115anc#sdfootnote115anc" 115 quae V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote116anc#sdfootnote116anc" 116 am Rande Quid sit infames P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote117anc#sdfootnote117anc" 117 abiciunt korr. aus obiciunt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote118anc#sdfootnote118anc" 118 am Rande Maioribus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote119anc#sdfootnote119anc" 119 irretitos korr. aus retitos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote120anc#sdfootnote120anc" 120 successores P9629; I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote121anc#sdfootnote121anc" 121 reliquorumque] reliquorumque sanctorum P9629; N442; VD38; religiosorumque sanctorum I83; reliquaque sanctorum korr. aus religiosa sanctorum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote122anc#sdfootnote122anc" 122 statute reliquorumque sanctorum P9629; N442; VD38;
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote123anc#sdfootnote123anc" 123 libent V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote124anc#sdfootnote124anc" 124 violantes SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote125anc#sdfootnote125anc" 125 mundo korr. aus mudo P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote126anc#sdfootnote126anc" 126 et fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote127anc#sdfootnote127anc" 127 am Rande Qui propinquos corrumpunt vel propinquos occidunt Hic refert qui non sunt ad accusationem suscipiendi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote128anc#sdfootnote128anc" 128 homicidos P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote129anc#sdfootnote129anc" 129 de bellis korr. aus debelles V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote130anc#sdfootnote130anc" 130 calumpniantur I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote131anc#sdfootnote131anc" 131 non probant] improbant korr. aus non probant SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote132anc#sdfootnote132anc" 132 animas SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote133anc#sdfootnote133anc" 133 anathematizati SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote134anc#sdfootnote134anc" 134 expulsi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote135anc#sdfootnote135anc" 135 quod VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote136anc#sdfootnote136anc" 136 Nos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote137anc#sdfootnote137anc" 137 extraneos korr. aus nos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote138anc#sdfootnote138anc" 138 poenites I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote139anc#sdfootnote139anc" 139 corpore aut] mente id est qui N442
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote140anc#sdfootnote140anc" 140 Hi omnes] Hi omnes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote141anc#sdfootnote141anc" 141 provehere O93; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote142anc#sdfootnote142anc" 142 liberti korr. aus libertate P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote143anc#sdfootnote143anc" 143 suscepti V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote144anc#sdfootnote144anc" 144 fide O93
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote145anc#sdfootnote145anc" 145 sacerdotes korr. aus sacerdotes non SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote146anc#sdfootnote146anc" 146 am Rande De oboedientia praepositis exibenda V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote147anc#sdfootnote147anc" 147 propositis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote148anc#sdfootnote148anc" 148 virga I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote149anc#sdfootnote149anc" 149 manu korr. aus manus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote150anc#sdfootnote150anc" 150 dominum V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote151anc#sdfootnote151anc" 151 deum ipse korr. aus deum O93
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote152anc#sdfootnote152anc" 152 divina et] divinę VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote153anc#sdfootnote153anc" 153 et fehlt I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote154anc#sdfootnote154anc" 154 instituta SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote155anc#sdfootnote155anc" 155 ad korr. aus a O93
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote156anc#sdfootnote156anc" 156 altiora SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote157anc#sdfootnote157anc" 157 potiora semper korr. aus potiora P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote158anc#sdfootnote158anc" 158 am Rande Peiora VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote159anc#sdfootnote159anc" 159 am Rande Inmitari (!) VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote160anc#sdfootnote160anc" 160 am Rande De vestimentis ecclesiasticis V630; am Rande Non utendum vestimentis sacris nisi in divinis offitiis P9629; am Rande De vestimentis ecclesiasticis quod nullo deberet frui nisi ecclesiastico officio nec contingi a sacratis hominibus I83; Quod vestimenta ecclesiastica Sacrata debent esse et honesta et a sacratis contigi et ferri hominibus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote161anc#sdfootnote161anc" 161 domino ministratur korr. aus domino P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote162anc#sdfootnote162anc" 162 Quibus] quibus in I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote163anc#sdfootnote163anc" 163 aliis] aliis in V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote164anc#sdfootnote164anc" 164 non V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote165anc#sdfootnote165anc" 165 ecclesiasticos O93; ecclesiasticis korr. aus ecclesiasticas P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote166anc#sdfootnote166anc" 166 interlinear et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote167anc#sdfootnote167anc" 167 et V630; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote168anc#sdfootnote168anc" 168 quia I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote169anc#sdfootnote169anc" 169 contingi korr. aus contigi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote170anc#sdfootnote170anc" 170 am Rande Promiserunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote171anc#sdfootnote171anc" 171 hominibus korr. aus omnibus O93
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote172anc#sdfootnote172anc" 172 ne korr. aus nec P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote173anc#sdfootnote173anc" 173 Hęc korr. aus Nec SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote174anc#sdfootnote174anc" 174 in fehlt V630; in] in se VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote175anc#sdfootnote175anc" 175 cuntis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote176anc#sdfootnote176anc" 176 observate O93
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote177anc#sdfootnote177anc" 177 apostolico VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote178anc#sdfootnote178anc" 178 am Rande Precepito VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote179anc#sdfootnote179anc" 179 mandata O93; P9629; manda I83; mandato korr. aus mandata SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote180anc#sdfootnote180anc" 180 sede VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote181anc#sdfootnote181anc" 181 am Rande Promiserunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote182anc#sdfootnote182anc" 182 honeste magnifica VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote183anc#sdfootnote183anc" 183 litteris korr. aus litteras P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote184anc#sdfootnote184anc" 184 quae ad korr. aus quae O93
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote185anc#sdfootnote185anc" 185 am Rande Ordinem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote186anc#sdfootnote186anc" 186 dubie korr. aus dubio SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote187anc#sdfootnote187anc" 187 am Rande Pigre
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote188anc#sdfootnote188anc" 188 am Rande Temperantia rectitudine VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote189anc#sdfootnote189anc" 189 neglegantur korr. aus neglegatur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote190anc#sdfootnote190anc" 190 sed] Sed in his korr. aus Sed ab his SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote191anc#sdfootnote191anc" 191 absque korr. aus quae SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote192anc#sdfootnote192anc" 192 quod ut korr. aus quod SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote193anc#sdfootnote193anc" 193 custodiri V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote194anc#sdfootnote194anc" 194 fidei servetur] servet fidei V630; servetur fidei P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote195anc#sdfootnote195anc" 195 angusta korr. aus angustia I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote196anc#sdfootnote196anc" 196 vita O93; N442; I83
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote197anc#sdfootnote197anc" 197 dexteram V630
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote198anc#sdfootnote198anc" 198 am Rande Rectitudine VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote199anc#sdfootnote199anc" 199 am Rande Devietur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote200anc#sdfootnote200anc" 200 divitetur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote201anc#sdfootnote201anc" 201 Maias SG670
-HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l "sdfootnote202anc#sdfootnote202anc" 202 vv. cc.] v. c. SG670
+1 Überschrift] EPISTOLA STEPHANI PAPAE SG670
+2 bonum fehlt P9629
+3 familiaritate korr. aus familiaritatem P9629
+4 coniunctus korr. aus coniunctos V630
+5 cognosceris ut korr. aus cognosceris SG670
+6 tua] vitae tuae SG670
+7 am Rande Perfectior VD38
+8 efficior V630
+9 am Rande Diligentia VD38
+10 industria korr. aus industra VD38
+11 directioni O93; dilectioni korr. aus dilectione P9629
+12 diligere V630; VD38; dirigi I83; SG670
+13 christe I83
+14 a VD38
+15 ducas V630; reducas] reducas te korr. aus reducas SG670
+16 legitur I83
+17 et fehlt SG670
+18 et in fehlt I83
+19 in fehlt P9629; VD38
+20 tuis SG670
+21 indulcat korr. aus inducat V630; indulca SG670
+22 inimicus P9629; VD38
+23 subvertat korr. aus subverversita V630
+24 superbis korr. aus super SG670
+25 superbiam P9629
+26 honesteriori korr. aus honesterio VD38
+27 se V630
+28 Quis korr. aus Qui V630
+29 am Rande corrumpentur VD38
+30 confringetur P9629
+31 in SG670
+32 aget V630; aget VD38; egit SG670
+33 et fehlt SG670
+34 fremet VD38
+35 ei korr. aus eis V630
+36 fueris korr. aus fuerit P9629
+37 am Rande Suscipiet VD38
+38 et si korr. aus et SG670
+39 Si habes, convivet tecum et evacuabit te fehlt I83; VD38; SG670
+40 vacuabit V630
+41 am Rande Decipiet VD38
+42 am Rande evidet VD38
+43 exinaniet V630; P9629; exaniet I83
+44 ter et korr. aus ter SG670
+45 Postea videns derelinquet te, et caput suum movebit ad te fehlt SG670
+46 derelinquet korr. aus delinquet O93; relinquet P9629
+47 am Rande contra te VD38
+48 manum SG670
+49 ne] ne sis I83
+50 stultitiam I83
+51 mulieris I83
+52 stultitia P9629; VD38
+53 am Rande decipieris VD38
+54 ad I83
+55 potentiore V630; P9629; SG670
+56 discende I83
+57 magis te] magister I83
+58 am Rande Insociabilis VD38
+59 Ne fehlt SG670
+60 timeas VD38
+61 am Rande Equaliter VD38
+62 loqui korr. aus lo P9629
+63 et] et ne V630; et non SG670
+64 am Rande probabit VD38
+65 am Rande Crudelis VD38
+66 Inmitis] In multis N442
+67 animus korr. aus animis V630
+68 non fehlt VD38
+69 quoniam cum] quoniam in korr. aus quoniam V630
+70 cum fehlt P9629
+71 am Rande Perditione VD38
+72 conversione I83
+73 subversione tua korr. aus subversione O93
+74 ambulas V630; P9629; SG670
+75 illam V630
+76 simile korr. aus similem N442; simile VD38
+77 sic et] et sic VD38
+78 ad similem korr. aus assimilem SG670
+79 simile SG670
+80 pax bona korr. aus bona pax P9629
+81 pax bona diviti ad pauperem? Venatio leonis onager fehlt VD38
+82 bona fehlt SG670
+83 diviti I83
+84 pauperi V630
+85 am Rande Deiectus VD38
+86 am Rande A propinquis VD38
+87 Locutus est korr. aus Locutus I83
+88 superbo I83; superbe SG670
+89 am Rande reprehendatur VD38
+90 am Rande Peccaverit VD38
+91 offenderit korr. aus offenderit te P9629
+92 am Rande Deserunt Perdunt VD38
+93 et nequissima paupertas in ore impii fehlt N442
+94 Cor korr. aus Cur SG670
+95 am Rande Sginum VD38
+96 deficile P9629
+97 Hac VD38
+98 tuas fehlt SG670
+99 tuas non korr. aus tuas P9629
+100 am Rande Qui sint infames vel qui ad gradus ecclesiasticos non sint admittendi V630
+101 vera, interlinear o SG670
+102 qui korr. aus quid P9629; SG670
+103 am Rande De non admittendis ad grados ecclesiasticos P9629
+104 ad fehlt I83
+105 sint korr. aus sit SG670
+106 am Rande Suscipiendi VD38
+107 Hęc SG670
+108 nosse te] te nosse I83
+109 et] et nos I83; SG670
+110 pro auctoritate] per auctoritatem SG670
+111 apostolicae korr. aus apostolicam P9629
+112 am Rande Docere VD38
+113 Infames] De infamibus Infames, am Rande De infamibus personis quae non possint promovere I83; am Rande Hic dicit quae sint infames pesone VD38
+114 autem fehlt I83
+115 quae V630
+116 am Rande Quid sit infames P9629
+117 abiciunt korr. aus obiciunt SG670
+118 am Rande Maioribus VD38
+119 irretitos korr. aus retitos SG670
+120 successores P9629; I83
+121 reliquorumque] reliquorumque sanctorum P9629; N442; VD38; religiosorumque sanctorum I83; reliquaque sanctorum korr. aus religiosa sanctorum SG670
+122 statute reliquorumque sanctorum P9629; N442; VD38;
+123 libent V630
+124 violantes SG670
+125 mundo korr. aus mudo P9629
+126 et fehlt V630
+127 am Rande Qui propinquos corrumpunt vel propinquos occidunt Hic refert qui non sunt ad accusationem suscipiendi VD38
+128 homicidos P9629
+129 de bellis korr. aus debelles V630
+130 calumpniantur I83; VD38; SG670
+131 non probant] improbant korr. aus non probant SG670
+132 animas SG670
+133 anathematizati SG670
+134 expulsi SG670
+135 quod VD38
+136 Nos SG670
+137 extraneos korr. aus nos SG670
+138 poenites I83
+139 corpore aut] mente id est qui N442
+140 Hi omnes] Hi omnes VD38
+141 provehere O93; P9629
+142 liberti korr. aus libertate P9629
+143 suscepti V630
+144 fide O93
+145 sacerdotes korr. aus sacerdotes non SG670
+146 am Rande De oboedientia praepositis exibenda V630
+147 propositis P9629
+148 virga I83; SG670
+149 manu korr. aus manus P9629
+150 dominum V630
+151 deum ipse korr. aus deum O93
+152 divina et] divinę VD38
+153 et fehlt I83; SG670
+154 instituta SG670
+155 ad korr. aus a O93
+156 altiora SG670
+157 potiora semper korr. aus potiora P9629
+158 am Rande Peiora VD38
+159 am Rande Inmitari (!) VD38
+160 am Rande De vestimentis ecclesiasticis V630; am Rande Non utendum vestimentis sacris nisi in divinis offitiis P9629; am Rande De vestimentis ecclesiasticis quod nullo deberet frui nisi ecclesiastico officio nec contingi a sacratis hominibus I83; Quod vestimenta ecclesiastica Sacrata debent esse et honesta et a sacratis contigi et ferri hominibus VD38
+161 domino ministratur korr. aus domino P9629
+162 Quibus] quibus in I83; SG670
+163 aliis] aliis in V630
+164 non V630
+165 ecclesiasticos O93; ecclesiasticis korr. aus ecclesiasticas P9629
+166 interlinear et SG670
+167 et V630; VD38
+168 quia I83
+169 contingi korr. aus contigi P9629
+170 am Rande Promiserunt VD38
+171 hominibus korr. aus omnibus O93
+172 ne korr. aus nec P9629
+173 Hęc korr. aus Nec SG670
+174 in fehlt V630; in] in se VD38
+175 cuntis P9629
+176 observate O93
+177 apostolico VD38
+178 am Rande Precepito VD38
+179 mandata O93; P9629; manda I83; mandato korr. aus mandata SG670
+180 sede VD38
+181 am Rande Promiserunt VD38
+182 honeste magnifica VD38
+183 litteris korr. aus litteras P9629
+184 quae ad korr. aus quae O93
+185 am Rande Ordinem VD38
+186 dubie korr. aus dubio SG670
+187 am Rande Pigre
+188 am Rande Temperantia rectitudine VD38
+189 neglegantur korr. aus neglegatur P9629
+190 sed] Sed in his korr. aus Sed ab his SG670
+191 absque korr. aus quae SG670
+192 quod ut korr. aus quod SG670
+193 custodiri V630
+194 fidei servetur] servet fidei V630; servetur fidei P9629
+195 angusta korr. aus angustia I83
+196 vita O93; N442; I83
+197 dexteram V630
+198 am Rande Rectitudine VD38
+199 am Rande Devietur VD38
+200 divitetur P9629
+201 Maias SG670
+202 vv. cc.] v. c. SG670
 
 
 
@@ -245,4 +245,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/047_stephanus_quamquam_sperem.htm" \l
 
 
 
-PAGE  1

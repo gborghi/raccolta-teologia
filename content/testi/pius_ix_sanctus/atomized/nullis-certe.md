@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Nullis Certe"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/nullis-certe" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Nullis Certe" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Nullis certe
@@ -36,4 +36,3 @@ Dato in Roma, presso San Pietro, il 19 gennaio 1860, anno decimoquarto del Nostr
 
 
 
-PAGE  3

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sanensis, Constitutio Apostolica, Missio Sanensis, quae sui iuris erat, in formam dioecesis redigitur, eodem quidem nomine, at mutatis finibus, d. 29 m. Septembris a. 1964, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/sanensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/sanensis" data-author="Paolo VI" data-workhref="works/paolo_vi/sanensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sanensis, Constitutio Apostolica, Missio Sanensis, quae sui iuris erat, in formam dioecesis redigitur, eodem quidem nomine, at mutatis finibus, d. 29 m. Septembris a. 1964, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1964-09-29.

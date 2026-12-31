@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Gravibus Ecclesiae"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/gravibus-ecclesiae" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Gravibus Ecclesiae" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Gravibus Ecclesiae
@@ -40,4 +40,3 @@ Dato a Roma, presso San Pietro, il 24 dicembre 1874, anno ventinovesimo del Nost
 
 
 
-PAGE  4

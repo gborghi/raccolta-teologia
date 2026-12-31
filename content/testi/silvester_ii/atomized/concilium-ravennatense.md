@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Ravennatense [AD 0997]"
 author: "Silvester II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/silvester_ii/atomized/concilium-ravennatense" data-author="Silvester II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Ravennatense [AD 0997]" data-chapter="" data-kind="intro"></span>
 
 
 0999-1003- Silvester II - Concilium Ravennatense
@@ -56,4 +56,3 @@ Anastasius, et Deus dedit, Paulus, et Leo.
 
 
 
-PAGE  2

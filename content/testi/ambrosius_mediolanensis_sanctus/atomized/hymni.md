@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Hymni"
 author: "Ambrosius Mediolanensis Sanctus"
 unitType: work
 parentWork: "works/ambrosius_mediolanensis_sanctus/hymni"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/ambrosius_mediolanensis_sanctus/atomized/hymni" data-author="Ambrosius Mediolanensis Sanctus" data-workhref="works/ambrosius_mediolanensis_sanctus/hymni"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Hymni" data-chapter="" data-kind="intro"></span>
 
 
 0339-0397- Ambrosius Mediolanensis, Sanctus, Hymni. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

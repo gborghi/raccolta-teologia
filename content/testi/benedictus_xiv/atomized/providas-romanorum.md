@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Providas Romanorum"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/providas-romanorum" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Providas Romanorum" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Providas Romanorum
@@ -43,4 +43,3 @@ Dato in Roma, presso Santa Maria Maggiore, il 18 marzo dell’anno dell’Incarn
 
 
 
-PAGE  3

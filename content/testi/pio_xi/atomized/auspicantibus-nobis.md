@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Auspicantibus nobis, Iubilaeum universale extra ordinem indicitur ad totim annum MCMXXIX (d. 6 m. Ianuarii a. 1929)"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/auspicantibus-nobis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/auspicantibus-nobis" data-author="Pio XI" data-workhref="works/pio_xi/auspicantibus-nobis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Auspicantibus nobis, Iubilaeum universale extra ordinem indicitur ad totim annum MCMXXIX (d. 6 m. Ianuarii a. 1929)" data-chapter="" data-kind="intro"></span>
 
 
 PIUS EPISCOPUS

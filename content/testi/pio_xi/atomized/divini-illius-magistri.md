@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Divini illius magistri, Litterae Encyclicae de christiana iuventutis educatione, d. 31 m. Decembris a. 1929, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/divini-illius-magistri"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/divini-illius-magistri" data-author="Pio XI" data-workhref="works/pio_xi/divini-illius-magistri"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Divini illius magistri, Litterae Encyclicae de christiana iuventutis educatione, d. 31 m. Decembris a. 1929, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. XI

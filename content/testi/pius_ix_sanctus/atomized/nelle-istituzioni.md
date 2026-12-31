@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Nelle Istituzioni"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/nelle-istituzioni" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Nelle Istituzioni" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Nelle istituzioni
@@ -177,4 +177,3 @@ Dato a Roma, presso Santa Maria Maggiore, il 14 marzo 1848, anno secondo del Nos
 
 
 
-PAGE  9

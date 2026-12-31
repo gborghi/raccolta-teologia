@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Carthaginense — Documenta"
 author: "Concilium Carthaginense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_carthaginense/atomized/documenta" data-author="Concilium Carthaginense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Carthaginense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0525-0525- Concilium Carthaginense - Documenta
@@ -713,4 +713,3 @@ Datvm svb die kalendas madias anno xxi gloriosissimi regis thrasamvndi.
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Orientales Ecclesias, Epistula Encyclica Pii XII, d. 15 m. Decembris a. 1952"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/orientales"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/orientales" data-author="Pio XII" data-workhref="works/pio_xii/orientales"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Orientales Ecclesias, Epistula Encyclica Pii XII, d. 15 m. Decembris a. 1952" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 1952-12-15.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Pastoris Aeterni"
 author: "Leo XII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_xii/atomized/pastoris-aeterni" data-author="Leo XII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Pastoris Aeterni" data-chapter="" data-kind="intro"></span>
 
 
 + Leone XII Pastoris aeterni
@@ -49,4 +49,3 @@ Dato a Roma, presso San Pietro, il 2 luglio 1826, anno terzo del Nostro Pontific
 
 
 
-PAGE  4

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Agro Dominico"
 author: "Ioannes XXII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/ioannes_xxii/atomized/in-agro-dominico" data-author="Ioannes XXII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Agro Dominico" data-chapter="" data-kind="intro"></span>
 
 
 Costituzione "In agro dominico"
@@ -52,8 +52,5 @@ Inoltre fu imputato al suddetto Eckhart di aver predicato altri due articoli con
 D’altra parte ... vogliamo che sia noto, come consta dal pubblico documento in seguito elaborato, che il sunnominato Eckahrt al termine della sua vita, professando la fede cattolica, i suddetti ventisei articoli che confessò di aver predicato, e anche tutte le altre cose da lui scritte e insegnate ..., cose che possono generare nelle menti dei fedeli un giudizio eretico o erroneo e nemico della vera fede, ha ritrattato e anche condannato in quanto a quel giudizio ..., sottomettendo se stesso, i suoi scritti e tutte le cose dette al modo di pensare della sede apostolica e Nostro.
 (*) Maestro Eckhart O.P. (in latino oltre Echardus anche Ekkardus [come egli stesso scrive], Aychardus, e diversamente) dovette per la prima volta rispondere delle sue dottrine il 26 sett. 1326 per ordine dell’arcivescovo di Colonia Enrico di Virneburg. Dapprima gli furono rimproverati 49 articoli, poi altri 59. L’appello di Eckhart al papa (13 febbr. 1327) fu impedito dai suoi avversari; tuttavia la sua causa fu portata alla curia avignonese. Di essa abbiamo un "votum teologico avignonese", in cui vengono trattate tutte quelle proposizioni, che più tardi, dopo la morte di Eckhart, furono condannate nella bolla di Giovanni XXII. Il papa si limitò a mandare il 15 aprile 1329 una copia di questa bolla all’arcivescovo di Colonia, affinchè venisse resa pubblica unicamente nella sua diocesi e provincia ecclesiastica.
 
-HYPERLINK "NA33.htm" \t "_top"   Denziger - Copertina   
+Denziger - Copertina   
 
-HYPERLINK "NA34.htm" \t "_blank" INCLUDEPICTURE "NAI0.gif" \* MERGEFORMATINET \d INCLUDEPICTURE "NAI1.php" \* MERGEFORMATINET \d 
-
-PAGE  2

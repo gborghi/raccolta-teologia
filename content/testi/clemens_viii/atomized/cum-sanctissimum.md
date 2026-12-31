@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Sanctissimum"
 author: "Clemens VIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_viii/atomized/cum-sanctissimum" data-author="Clemens VIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Sanctissimum" data-chapter="" data-kind="intro"></span>
 
 
 1604-07-07- Clemens VIII - Cum Sanctissimum
@@ -30,4 +30,3 @@ Cum sanctissimum Eucharistiae Sacramentum, quo Nos Christus Dominus sacri sui Co
 
 
 
-PAGE  1

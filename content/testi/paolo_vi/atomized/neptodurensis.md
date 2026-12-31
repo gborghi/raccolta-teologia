@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Parisiensis - Versaliensis (Nemptodurensis et Aliarum), Constitutio Apostolica, Ecclesiis Parisiensi atque Versaliensi divisis, novae constituuntur: «Nemptodurensis», «S. Dionysii in Francia», «Christoliensis», «Corbiliensis» atque «Pontisarensis», d. 9 m. Octobris a. 1966, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/neptodurensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/neptodurensis" data-author="Paolo VI" data-workhref="works/paolo_vi/neptodurensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Parisiensis - Versaliensis (Nemptodurensis et Aliarum), Constitutio Apostolica, Ecclesiis Parisiensi atque Versaliensi divisis, novae constituuntur: «Nemptodurensis», «S. Dionysii in Francia», «Christoliensis», «Corbiliensis» atque «Pontisarensis», d. 9 m. Octobris a. 1966, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1966-10-09.

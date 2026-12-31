@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Leudegarii — Documenta"
 author: "Concilium Leudegarii"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_leudegarii/atomized/documenta" data-author="Concilium Leudegarii"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Leudegarii — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0663-0680- Concilium Leudegarii - Documenta
@@ -60,4 +60,3 @@ Iustum enim est, ut subripientia uitiorum semina falce iustitiae resecentur, ne,
 
 
 
-PAGE  1

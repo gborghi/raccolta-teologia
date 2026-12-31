@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Expositio fidei [Schaff]"
 author: "Iohannes Damascenus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_damascenus_sanctus/atomized/expositio-fidei" data-author="Iohannes Damascenus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Expositio fidei [Schaff]" data-chapter="" data-kind="intro"></span>
 
 
 0675-0749- Iohannes Damascenus, Sanctus. Su Documenta Catholica Omnia questa opera c'è in EN, non nella lingua originale.

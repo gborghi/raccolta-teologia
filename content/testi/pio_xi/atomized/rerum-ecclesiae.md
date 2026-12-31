@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Rerum Ecclesiae, Litterae Encyclicae de sacris missionibus provehendis, d. 28 m. Februarii a. 1926, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/rerum-ecclesiae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/rerum-ecclesiae" data-author="Pio XI" data-workhref="works/pio_xi/rerum-ecclesiae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Rerum Ecclesiae, Litterae Encyclicae de sacris missionibus provehendis, d. 28 m. Februarii a. 1926, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. XI

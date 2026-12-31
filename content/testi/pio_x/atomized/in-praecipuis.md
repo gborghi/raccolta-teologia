@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In praecipuis (29 Iunii 1913)"
 author: "Pio X"
 unitType: work
 parentWork: "works/pio_x/in-praecipuis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_x/atomized/in-praecipuis" data-author="Pio X" data-workhref="works/pio_x/in-praecipuis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In praecipuis (29 Iunii 1913)" data-chapter="" data-kind="intro"></span>
 
 
 PIUS EPISCOPUS

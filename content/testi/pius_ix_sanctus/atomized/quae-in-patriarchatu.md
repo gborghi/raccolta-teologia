@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quae in Patriarchatu"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/quae-in-patriarchatu" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quae in Patriarchatu" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Quae in Patriarchatu
@@ -99,4 +99,3 @@ Dato a Roma, presso San Pietro, il primo settembre 1876, anno trentunesimo del N
 
 
 
-PAGE  13

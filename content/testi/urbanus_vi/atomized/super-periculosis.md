@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Super Periculosis"
 author: "Urbanus VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/urbanus_vi/atomized/super-periculosis" data-author="Urbanus VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Super Periculosis" data-chapter="" data-kind="intro"></span>
 
 
 Lettera "Super periculosis"
@@ -41,4 +41,3 @@ Errori di John Wyclif sul potere nelle cose temporali
 19. Un ecclesiastico, fosse anche il pontefice romano, può essere rimproverato e anche accusato in modo legittimo dai sudditi e dai laici.
 URBANO VI, 8 aprile 1378 - 15 ottobre 1389
 
-PAGE  1

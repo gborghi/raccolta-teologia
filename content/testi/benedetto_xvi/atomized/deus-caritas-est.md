@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Deus Caritas Est - Litterae Encyclicae, Benedictus PP. XVI"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/deus-caritas-est"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/deus-caritas-est" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/deus-caritas-est"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Deus Caritas Est - Litterae Encyclicae, Benedictus PP. XVI" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, enciclica, 2005-12-25.

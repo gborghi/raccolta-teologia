@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Romanus"
 author: "Romanus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/romanus/atomized/scheda" data-author="Romanus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Romanus" data-chapter="" data-kind="intro"></span>
 
 
 Romanus. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

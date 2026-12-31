@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Chalcedonense"
 author: "Concilium Chalcedonense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_chalcedonense/atomized/concilium-chalcedonense" data-author="Concilium Chalcedonense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Chalcedonense" data-chapter="" data-kind="intro"></span>
 
 
 0451- Concilio di Calcedonia
@@ -132,4 +132,3 @@ Allora i magnificentissimi e gloriosissimi principi e il glorioso senato dissero
 
 
 
-PAGE  1

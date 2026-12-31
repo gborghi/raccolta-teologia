@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Sancta Mater"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/cum-sancta-mater" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Sancta Mater" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Cum Sancta Mater
@@ -30,4 +30,3 @@ Dato a Roma, presso San Pietro, il 27 aprile 1859, anno tredicesimo del Nostro P
 
 
 
-PAGE  1

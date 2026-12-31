@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Religiosam Vitam"
 author: "Gregorius VIIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_viiii/atomized/religiosam-vitam" data-author="Gregorius VIIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Religiosam Vitam" data-chapter="" data-kind="intro"></span>
 
 
 1229-01-13- Gregorius IX - Religiosam Vitam
@@ -37,4 +37,3 @@ Gregório etc. Às diletas filhas em Cristo... a abadessa do mosteiro de Santa M
 
 
 
-PAGE  1

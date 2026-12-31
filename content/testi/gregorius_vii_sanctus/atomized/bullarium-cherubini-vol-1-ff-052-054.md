@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 1 ff 052-054)"
 author: "Gregorius VII Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_vii_sanctus/atomized/bullarium-cherubini-vol-1-ff-052-054" data-author="Gregorius VII Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 1 ff 052-054)" data-chapter="" data-kind="intro"></span>
 
 
 Gregorius VII Sanctus, Bullarium (Cherubini vol 1 ff 052-054). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

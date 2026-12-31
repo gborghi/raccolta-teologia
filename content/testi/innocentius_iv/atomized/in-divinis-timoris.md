@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Divinis Timoris"
 author: "Innocentius IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/innocentius_iv/atomized/in-divinis-timoris" data-author="Innocentius IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Divinis Timoris" data-chapter="" data-kind="intro"></span>
 
 
 Innocentius IV, In Divinis Timoris. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

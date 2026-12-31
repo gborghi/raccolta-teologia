@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Tuas Libenter"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/tuas-libenter" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Tuas Libenter" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Tuas libenter
@@ -34,4 +34,3 @@ Dato a Roma, presso San Pietro, il 21 dicembre 1863, anno decimo ottavo del Nost
 
 
 
-PAGE  3

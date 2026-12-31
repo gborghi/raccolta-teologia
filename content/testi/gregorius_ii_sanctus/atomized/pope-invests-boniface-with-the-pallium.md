@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Pope Invests Boniface With The Pallium"
 author: "Gregorius II Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_ii_sanctus/atomized/pope-invests-boniface-with-the-pallium" data-author="Gregorius II Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Pope Invests Boniface With The Pallium" data-chapter="" data-kind="intro"></span>
 
 
 0732- SS Gregorius II - Pope Invests Boniface with the Pallium
@@ -43,4 +43,3 @@ The privilege for which you asked is sent together with this letter. We pray God
 
 
 
-PAGE  1

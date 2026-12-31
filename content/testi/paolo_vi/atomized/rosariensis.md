@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Rosariensis, Constitutio Apostolica, Rosariensis dioecesis ad gradum et dignitatem metropolitanae Ecclesiae evehitur, cui suffraganeae subiciuntur dioeceses S. Nicolai de Los Arroyos et Cervi Lusci, d. 12 m. Augusti a. 1963, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/rosariensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/rosariensis" data-author="Paolo VI" data-workhref="works/paolo_vi/rosariensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Rosariensis, Constitutio Apostolica, Rosariensis dioecesis ad gradum et dignitatem metropolitanae Ecclesiae evehitur, cui suffraganeae subiciuntur dioeceses S. Nicolai de Los Arroyos et Cervi Lusci, d. 12 m. Augusti a. 1963, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1963-08-12.

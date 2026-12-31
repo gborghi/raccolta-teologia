@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ad Illuminandos Catechesis I (MPG 049 0223 0240)"
 author: "Iohannes Chrysostomus Sanctus"
 unitType: work
 parentWork: "works/iohannes_chrysostomus_sanctus/ad-illuminandos-catechesis-i-mpg-049-0223-0240"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_chrysostomus_sanctus/atomized/ad-illuminandos-catechesis-i-mpg-049-0223-0240" data-author="Iohannes Chrysostomus Sanctus" data-workhref="works/iohannes_chrysostomus_sanctus/ad-illuminandos-catechesis-i-mpg-049-0223-0240"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ad Illuminandos Catechesis I (MPG 049 0223 0240)" data-chapter="" data-kind="intro"></span>
 
 
 0345-0407- Iohannes Chrysostomus, Sanctus, Ad Illuminandos Catechesis I (MPG 049 0223 0240). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

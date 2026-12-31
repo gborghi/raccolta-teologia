@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 5 ff 001 167)"
 author: "Urbanus VIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/urbanus_viii/atomized/bullarium-cherubini-vol-5-ff-001-167" data-author="Urbanus VIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 5 ff 001 167)" data-chapter="" data-kind="intro"></span>
 
 
 Urbanus VIII, Bullarium (Cherubini vol 5 ff 001 167). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

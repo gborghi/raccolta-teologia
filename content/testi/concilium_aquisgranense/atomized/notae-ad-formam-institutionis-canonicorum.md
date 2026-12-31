@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Notae ad Formam Institutionis Canonicorum"
 author: "Concilium Aquisgranense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_aquisgranense/atomized/notae-ad-formam-institutionis-canonicorum" data-author="Concilium Aquisgranense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Notae ad Formam Institutionis Canonicorum" data-chapter="" data-kind="intro"></span>
 
 
 Miraeus, Aubertus - Notae ad formam institutionis canonicorum
@@ -259,4 +259,3 @@ Epistola Ludovici Pii. Institutionum seu Regularum, canonicis et sanctimonialibu
 
 
 
-PAGE  1

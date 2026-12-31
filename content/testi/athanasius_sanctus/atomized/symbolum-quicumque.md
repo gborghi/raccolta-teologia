@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Symbolum Quicumque"
 author: "Athanasius Sanctus"
 unitType: work
 parentWork: "works/athanasius_sanctus/symbolum-quicumque"
@@ -11,10 +11,10 @@ tags:
 <div class="atom-reader" data-work="testi/athanasius_sanctus/atomized/symbolum-quicumque" data-author="Athanasius Sanctus" data-workhref="works/athanasius_sanctus/symbolum-quicumque"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Symbolum Quicumque" data-chapter="" data-kind="intro"></span>
 
 
-0296-0373- Athanasius -  HYPERLINK "http://65.108.168.229/Quicumque.htm" Symbolum quicumque
+0296-0373- Athanasius -  Symbolum quicumque
 
 
 
@@ -114,4 +114,3 @@ This is the Catholic faith. Everyone must believe it, firmly and steadfastly; ot
 
 
 
-PAGE  1

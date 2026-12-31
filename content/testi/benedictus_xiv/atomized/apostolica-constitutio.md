@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Apostolica Constitutio"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/apostolica-constitutio" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Apostolica Constitutio" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Apostolica constitutio
@@ -78,4 +78,3 @@ Bonifacio VIII prescrisse la devota visita delle Chiese ai Forestieri per 15 vol
 Ecco quanto dovevamo comunicarti. Con pienezza di cuore impartiamo a Te e al gregge affidato alla Tua cura l’Apostolica Benedizione.
 Da Castel Gandolfo, il 26 giugno 1749, anno nono del Nostro Pontificato. 
 
-PAGE  1

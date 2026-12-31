@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Afflictas in Tunquino"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/afflictas-in-tunquino" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Afflictas in Tunquino" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Afflictas in Tunquino
@@ -37,4 +37,3 @@ Intanto siamo sostenuti dalla ferma speranza che l’autore e perfezionatore del
 
 
 
-PAGE  3

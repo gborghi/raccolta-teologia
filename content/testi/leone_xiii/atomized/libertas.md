@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Libertas, praestantissimum (20 Iunii 1888)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/libertas"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/libertas" data-author="Leone XIII" data-workhref="works/leone_xiii/libertas"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Libertas, praestantissimum (20 Iunii 1888)" data-chapter="" data-kind="intro"></span>
 
 
 Leone XIII, enciclica, 2006-18-88.

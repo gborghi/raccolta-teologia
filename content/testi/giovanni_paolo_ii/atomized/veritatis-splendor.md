@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Veritatis Splendor, Litterae Encyclicae Cunctis catholicae Ecclesiae Episcopis de quibusdam quaestionibus fundamentalibus doctrinae moralis Ecclesiae, VI Augusti MCMXCIII, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/veritatis-splendor"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/veritatis-splendor" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/veritatis-splendor"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Veritatis Splendor, Litterae Encyclicae Cunctis catholicae Ecclesiae Episcopis de quibusdam quaestionibus fundamentalibus doctrinae moralis Ecclesiae, VI Augusti MCMXCIII, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, enciclica, 1993-08-06.

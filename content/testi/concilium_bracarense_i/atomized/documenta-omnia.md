@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Bracarense I — Documenta Omnia"
 author: "Concilium Bracarense I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_bracarense_i/atomized/documenta-omnia" data-author="Concilium Bracarense I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Bracarense I — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0563-0563- Concilium Bracarense I - Documenta Omnia
@@ -557,4 +557,3 @@ O93, f. 95rb; V630, f. 171vb; W411, f. 182r; V1341, f. 110ra; E97, f. 351rb
 
 
 
-PAGE  12

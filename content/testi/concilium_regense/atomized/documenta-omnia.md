@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Regense — Documenta Omnia"
 author: "Concilium Regense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_regense/atomized/documenta-omnia" data-author="Concilium Regense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Regense — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0439-0439- Concilium Regense - Documenta Omnia
@@ -283,4 +283,3 @@ O93, f. 60rb; V630, f. 118ra; W411, f. 75v; V1341, f. 49rb
 
 
 
-PAGE  6

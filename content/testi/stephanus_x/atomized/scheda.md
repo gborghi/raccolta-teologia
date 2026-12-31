@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Stephanus X"
 author: "Stephanus X"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/stephanus_x/atomized/scheda" data-author="Stephanus X"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Stephanus X" data-chapter="" data-kind="intro"></span>
 
 
 Stephanus X. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Policarpus"
 author: "Synodorum Conciliarumque Historiae et Documenta"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/synodorum_conciliarumque_historiae_et_documenta/atomized/policarpus" data-author="Synodorum Conciliarumque Historiae et Documenta"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Policarpus" data-chapter="" data-kind="intro"></span>
 
 
 1045-1113- Gregor von S. Grisogono, Kardinal - Policarpus
@@ -64,7 +64,7 @@ Wie stark das Bedürfnis besteht, einen brauchbaren Text des Policarp zur Hand z
 Sie beruht nach Auskunft der Web-Seite auf einer kirchenrechtlichen Dissertation, die von D. José Ramón Arrieta Ochoa de Chinchetru im Jahre 1983 an der vom Opus Dei unterhaltenen Universidad de Navarra eingereicht worden sei. Als Grundtext wird merkwürdigerweise der phantasievolle und nicht fehlerfreie Codex Vat. Lat. 1354 (V) vorgestellt (vgl.: A Catalogue of Canon and Roman Law Manuscripts in the Vatican Library, hg. von St. Kuttner und R. Elze, Bd. I, Studi e testi 322, 1986, S. 118 f.). Diese Handschrift enthält als Zusatz u. a. Papstschreiben Urbans II. und Paschalis II. (vgl. H. Fuhrmann, Zwei Papstbriefe aus der Überlieferung der Rechtssammlung „Polycarpus“, in: Aus Reichsgeschichte und Nordischer Geschichte. Festschrift K. Jordan, hg. von H. Fuhrmann, H. E. Mayer, K. Wriedt, 1972, S. 131 ff.); der dargebotene Text des 1. Buches entspricht einem guten Zehntel des Gesamtwerks.
 Es sei noch einmal der provisorische Charakter unseres Internet-Auftritts betont. Die Erklärung der Titelei wird durch eine ausführlichere Einleitung ersetzt werden, die Handschriften und die Überlieferungszusammenhänge sollen präzise beschrieben, neue Quellenidentifizierungen (z. B. von G. Fransen, J. Gilchrist, G. Motta) eingearbeitet werden.
 
-  HYPERLINK "http://www.mgh.de/impressum.html" Copyright © Monumenta Germaniae Historica (MGH) 
+  Copyright © Monumenta Germaniae Historica (MGH) 
 Polycarpus (Gregory, cardinal presbyter of San Crisogono)
  Collectio Canonum  
 Incipit liber primus . a b
@@ -25391,4 +25391,3 @@ k) hûs L.
 
 
 
-PAGE  908

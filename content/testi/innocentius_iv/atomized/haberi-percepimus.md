@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Haberi Percepimus"
 author: "Innocentius IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/innocentius_iv/atomized/haberi-percepimus" data-author="Innocentius IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Haberi Percepimus" data-chapter="" data-kind="intro"></span>
 
 
 Innocentius IV, Haberi Percepimus. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

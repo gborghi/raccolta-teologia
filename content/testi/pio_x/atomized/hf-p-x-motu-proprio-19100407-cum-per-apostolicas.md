@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum per Apostolicas (7 Aprilis 1910)"
 author: "Pio X"
 unitType: work
 parentWork: "works/pio_x/hf-p-x-motu-proprio-19100407-cum-per-apostolicas"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_x/atomized/hf-p-x-motu-proprio-19100407-cum-per-apostolicas" data-author="Pio X" data-workhref="works/pio_x/hf-p-x-motu-proprio-19100407-cum-per-apostolicas"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum per Apostolicas (7 Aprilis 1910)" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. X

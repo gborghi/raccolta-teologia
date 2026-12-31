@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Giorno Natalizio-Omelia 5"
 author: "Leo I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_i_magnus_sanctus/atomized/giorno-natalizio-omelia-5" data-author="Leo I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Giorno Natalizio-Omelia 5" data-chapter="" data-kind="intro"></span>
 
 
 San Leone Magno
@@ -35,4 +35,3 @@ Ma poiché ai nostri giorni la tristezza è cambiata in letizia, la fatica in ri
 
 
 
-PAGE  1

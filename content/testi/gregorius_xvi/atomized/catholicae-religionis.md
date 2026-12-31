@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Catholicae Religionis"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/catholicae-religionis" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Catholicae Religionis" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Catholicae Religionis
@@ -34,4 +34,3 @@ Dato a Roma, presso San Pietro, sotto l’anello del Pescatore, il 22 febbraio 1
 
 
 
-PAGE  2

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Pacem in terris, Litterae Encyclicae de pace omium gentium, in veritate, iustititia, caritate libertate costituenda, Ioannes PP. XXIII"
 author: "Giovanni XXIII"
 unitType: work
 parentWork: "works/giovanni_xxiii/pacem"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_xxiii/atomized/pacem" data-author="Giovanni XXIII" data-workhref="works/giovanni_xxiii/pacem"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Pacem in terris, Litterae Encyclicae de pace omium gentium, in veritate, iustititia, caritate libertate costituenda, Ioannes PP. XXIII" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni XXIII, enciclica, 1963-04-11.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ad Tuendam Fidem - Ioannes Paulus PP.II - Motu Proprio - die XVIII mensis Maii, anno MCMXCVIII"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/hf-jp-ii-motu-proprio-30061998-ad-tuendam-fidem"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/hf-jp-ii-motu-proprio-30061998-ad-tuendam-fidem" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/hf-jp-ii-motu-proprio-30061998-ad-tuendam-fidem"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ad Tuendam Fidem - Ioannes Paulus PP.II - Motu Proprio - die XVIII mensis Maii, anno MCMXCVIII" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, motu proprio, 1998-06-30.

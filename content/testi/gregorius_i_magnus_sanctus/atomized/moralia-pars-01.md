@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Moralia Pars 01"
 author: "Gregorius I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_i_magnus_sanctus/atomized/moralia-pars-01" data-author="Gregorius I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Moralia Pars 01" data-chapter="" data-kind="intro"></span>
 
 
 Gregorius I Magnus Sanctus, Moralia Pars 01. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

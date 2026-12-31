@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Accedamus Cum Fiducia"
 author: "Clemens XIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_xiii/atomized/accedamus-cum-fiducia" data-author="Clemens XIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Accedamus Cum Fiducia" data-chapter="" data-kind="intro"></span>
 
 
 + Clemente XIII

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Hadrianus III Sanctus"
 author: "Hadrianus III Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/hadrianus_iii_sanctus/atomized/scheda" data-author="Hadrianus III Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Hadrianus III Sanctus" data-chapter="" data-kind="intro"></span>
 
 
 Hadrianus III Sanctus. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Charitas"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/charitas" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Charitas" data-chapter="" data-kind="intro"></span>
 
 
 1791-04-13- SS Pius VI - Charitas
@@ -82,4 +82,3 @@ Given at Rome in St. Peter’s under the Ring of the Fisherman on April 13, 1791
 
 
 
-PAGE  1

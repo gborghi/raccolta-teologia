@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Benedictus I"
 author: "Benedictus I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_i/atomized/scheda" data-author="Benedictus I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Benedictus I" data-chapter="" data-kind="intro"></span>
 
 
 Benedictus I. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

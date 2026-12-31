@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Breuiarium Hipponense"
 author: "Concilia Africae"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilia_africae/atomized/breuiarium-hipponense" data-author="Concilia Africae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Breuiarium Hipponense" data-chapter="" data-kind="intro"></span>
 
 
 0345-0525- Concilia Africae - Breuiarium Hipponense
@@ -192,4 +192,3 @@ Hinc enim legati maurorum fratres nostri consuluerunt, quia multos tales a barba
 
 
 
-PAGE  5

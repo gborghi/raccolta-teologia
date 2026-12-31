@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Dillecti Filij"
 author: "Pius V Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_v_sanctus/atomized/dillecti-filij" data-author="Pius V Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Dillecti Filij" data-chapter="" data-kind="intro"></span>
 
 
 1571, julio, 25.  Roma.  Breve de Pío V en que confirma la erección real de la Universidad de Lima, con los privilegios de la de Salamanca.
@@ -31,4 +31,3 @@ Datum Romae apud sanetum petrum sub annulo piscatoris die 25 Julij M.D.LXXI, pon
 
 
 
-PAGE  2

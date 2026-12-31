@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Magnae Nobis"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/magnae-nobis" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Magnae Nobis" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Magnae nobis
@@ -29,4 +29,3 @@ Il Nostro discorso si fa troppo lungo, più di quanto all’inizio di questa Let
 Perché la fine della Nostra Lettera torni là dove ebbe il principio, a Te, Venerabile Fratello e a tutti i Presuli Ordinari di codesto Regno, ancora raccomandiamo fortemente di disporre che dai vostri Ufficiali siano considerate attentamente le Lettere di dispensa che vi sono inviate per l’esecuzione, né vogliate ritenere superfluo – se in esse sembri esservi qualcosa di abnorme o di nuovo – dissertare sulla verità o falsità di esse. Infatti è molta la malizia dell’uomo sulla terra e a Noi non è dato sapere fin dove possa arrivare l’audacia dei falsari. Giunse inoltre al Nostro orecchio che vi fu un tale il quale, disattendendo l’impedimento di grado, unì in matrimonio un uomo eretico con una donna cattolica; ed avendo saputo che la sua azione era criticata, non si peritò di affermare che in tale occasione era dotato della Dispensa Apostolica che aveva ricevuta da Roma; ed essendo stato invitato a produrre la lettera di dispensa, non poté mai mostrarla perché non l’aveva mai ricevuta. Ma Noi, in verità, che abbiamo un giudizio più positivo dell’inclita Nazione Polacca (che abbracciamo con affetto di paterna carità) e dei Presuli consacrati di codesto Regno (che tutti e singolarmente teniamo in grande considerazione), non crediamo che un delitto così efferato sia mai stato tollerato.
 A Te, Venerabile Fratello e al Gregge a Te affidato impartiamo con tutto il cuore la Benedizione Apostolica.
 Dato a Roma, presso San Pietro, il 29 giugno 1748, anno ottavo del Nostro Pontificato.
-PAGE  3

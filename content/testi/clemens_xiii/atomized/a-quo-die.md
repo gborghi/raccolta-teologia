@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "A Quo Die"
 author: "Clemens XIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_xiii/atomized/a-quo-die" data-author="Clemens XIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="A Quo Die" data-chapter="" data-kind="intro"></span>
 
 
 + Clemente XIII

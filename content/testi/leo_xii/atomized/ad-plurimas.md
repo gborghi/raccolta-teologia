@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ad Plurimas"
 author: "Leo XII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_xii/atomized/ad-plurimas" data-author="Leo XII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ad Plurimas" data-chapter="" data-kind="intro"></span>
 
 
 + Leone XII Ad plurimas
@@ -38,4 +38,3 @@ Dato a Roma, presso San Pietro, il 25 gennaio 1825, anno secondo del Nostro Pont
 
 
 
-PAGE  2

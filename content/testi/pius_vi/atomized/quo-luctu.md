@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quo Luctu"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/quo-luctu" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quo Luctu" data-chapter="" data-kind="intro"></span>
 
 
 + Pio VI Quo luctu
@@ -29,4 +29,3 @@ Dato a Terracina, sotto l’anello del Pescatore, il 4 maggio 1791, anno diciass
 
 
 
-PAGE  1

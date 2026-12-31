@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Duabus in Christo Voluntatibus (MPG 95 0127 0185)"
 author: "Iohannes Damascenus Sanctus"
 unitType: work
 parentWork: "works/iohannes_damascenus_sanctus/de-duabus-in-christo-voluntatibus-mpg-95-0127-0185"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_damascenus_sanctus/atomized/de-duabus-in-christo-voluntatibus-mpg-95-0127-0185" data-author="Iohannes Damascenus Sanctus" data-workhref="works/iohannes_damascenus_sanctus/de-duabus-in-christo-voluntatibus-mpg-95-0127-0185"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Duabus in Christo Voluntatibus (MPG 95 0127 0185)" data-chapter="" data-kind="intro"></span>
 
 
 0675-0749- Iohannes Damascenus, Sanctus, De Duabus in Christo Voluntatibus (MPG 95 0127 0185). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Liste Von Konzilen Und Synoden"
 author: "Synodorum Conciliarumque Historiae et Documenta"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/synodorum_conciliarumque_historiae_et_documenta/atomized/liste-von-konzilen-und-synoden" data-author="Synodorum Conciliarumque Historiae et Documenta"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Liste Von Konzilen Und Synoden" data-chapter="" data-kind="intro"></span>
 
 
 Synodorum Conciliarumque Historiae et Documenta, Liste Von Konzilen Und Synoden. Sul sito questa opera è segnata in GE.

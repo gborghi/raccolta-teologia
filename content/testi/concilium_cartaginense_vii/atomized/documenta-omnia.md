@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Cartaginense VII — Documenta Omnia"
 author: "Concilium Cartaginense VII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_cartaginense_vii/atomized/documenta-omnia" data-author="Concilium Cartaginense VII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Cartaginense VII — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0402-0402- Concilium Cartaginense VII - Documenta  Omnia
@@ -203,4 +203,3 @@ Item placuit ut accustus vel accusator in eo loco unde est ille qui accusatur si
 
 
 
-PAGE  1

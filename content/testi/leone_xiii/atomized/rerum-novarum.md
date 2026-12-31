@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Rerum Novarum (15 Maii 1891)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/rerum-novarum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/rerum-novarum" data-author="Leone XIII" data-workhref="works/leone_xiii/rerum-novarum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Rerum Novarum (15 Maii 1891)" data-chapter="" data-kind="intro"></span>
 
 
 LITTERAE ENCYCLICAE

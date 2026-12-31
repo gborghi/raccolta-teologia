@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Incredibili Afflictamur"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/incredibili-afflictamur" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Incredibili Afflictamur" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Incredibili afflictamur
@@ -47,4 +47,3 @@ Dato a Roma, presso San Pietro, il 17 settembre 1863, anno diciottesimo del Nost
 
 
 
-PAGE  2

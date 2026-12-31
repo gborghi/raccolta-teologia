@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Divini Cultus (20 dicembre 1928)"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/hf-p-xi-bulls-19281220-divini-cultus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/hf-p-xi-bulls-19281220-divini-cultus" data-author="Pio XI" data-workhref="works/pio_xi/hf-p-xi-bulls-19281220-divini-cultus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Divini Cultus (20 dicembre 1928)" data-chapter="" data-kind="intro"></span>
 
 
 BOLLA

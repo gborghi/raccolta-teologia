@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola Supra Quod Christus Sit Caput et Sponsus Ecclesiae"
 author: "Evaristus Sanctus Martyr"
 unitType: work
 tags:
@@ -10,322 +10,322 @@ tags:
 <div class="atom-reader" data-work="testi/evaristus_sanctus_martyr/atomized/epistola-supra-quod-christus-sit-caput-et-sponsus-ecclesiae" data-author="Evaristus Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola Supra Quod Christus Sit Caput et Sponsus Ecclesiae" data-chapter="" data-kind="intro"></span>
 
 
 0097-0105- SS Evaristus - Epistola supra quod Christus sit Caput et Sponsus Ecclesiae
 
 O93, f. 8rb; N442, f. 25va; V630, f. 26ra; I83, f. 51 ra; VD38, f. 46vb; SG670, p. 76; Bcan4, f. 49r
 
-CUIUS HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote1sym#sdfootnote1sym" 1 SUPRA QUOD CHRISTUS SIT CA<I83, f. 51rb>PUT ET SPONSUS ECCLESIAE ET SACERDOTES, QUI EIUS VICE LEGATIONE FUNGUNTUR, SIMILITER SINT ECCLESIIS SUIS, ET QUALITER SACERDOTES <Bcan4, f. 49v> SUAS ECCLESIAS ET ECCLESIAE EORUM EOS DEBEANT DILIGERE. HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote2sym#sdfootnote2sym" 2 <N442, f. 25vb; VD38, f. 47ra> 
+CUIUS 1 SUPRA QUOD CHRISTUS SIT CA<I83, f. 51rb>PUT ET SPONSUS ECCLESIAE ET SACERDOTES, QUI EIUS VICE LEGATIONE FUNGUNTUR, SIMILITER SINT ECCLESIIS SUIS, ET QUALITER SACERDOTES <Bcan4, f. 49v> SUAS ECCLESIAS ET ECCLESIAE EORUM EOS DEBEANT DILIGERE. 2 <N442, f. 25vb; VD38, f. 47ra> 
 
-Evaristus HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote3sym#sdfootnote3sym" 3 urbis Romae episcopus omnibus per Aegyptum domino conglutinatis HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote4sym#sdfootnote4sym" 4 fratribus in domino salutem.
-Unum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote5sym#sdfootnote5sym" 5 nos, fratres, sentire oportet et agere, ut, sicut legimus, in nobis unum cor et una HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote6sym#sdfootnote6sym" 6 anima esse probetur. Scimus namque, sicut HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote7sym#sdfootnote7sym" 7 et HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote8sym#sdfootnote8sym" 8 a HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote9sym#sdfootnote9sym" 9 patribus accepimus, Christum esse HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote10sym#sdfootnote10sym" 10 caput, cuius et membra sumus. Ipse enim est HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote11sym#sdfootnote11sym" 11 sponsus, et HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote12sym#sdfootnote12sym" 12 ecclesia sponsa, cuius filii nos HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote13sym#sdfootnote13sym" 13 sumus. Et ideo unum patrem habemus deum in caelis.
-Sacerdotes HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote14sym#sdfootnote14sym" 14 vero vice Christi legatione funguntur HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote15sym#sdfootnote15sym" 15 in ecclesia. Et sicut ei sua est coniuncta sponsa, id est ecclesia, sic episcopis HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote16sym#sdfootnote16sym" 16 iunguntur ecclesiae, unicuique pro portione sua HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote17sym#sdfootnote17sym" 17. Et sicut <V630, f. 26rb> vir <SG670, p. 76b> non debet neglegere HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote18sym#sdfootnote18sym" 18 uxorem suam, sed diligere et caste custodire HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote19sym#sdfootnote19sym" 19, sic HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote20sym#sdfootnote20sym" 20  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote21sym#sdfootnote21sym" 21 episcopus et HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote22sym#sdfootnote22sym" 22 multotiens custodire et amare atque prudenter regere HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote23sym#sdfootnote23sym" 23 debet ecclesiam suam HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote24sym#sdfootnote24sym" 24. Et HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote25sym#sdfootnote25sym" 25 velut uxor, quae sub manu est viri, oboedire debet HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote26sym#sdfootnote26sym" 26 viro suo eumque amare HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote27sym#sdfootnote27sym" 27 et diligere, potius HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote28sym#sdfootnote28sym" 28 etiam ecclesia HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote29sym#sdfootnote29sym" 29 episcopo suo in omnibus oboedire eum<I83, f. 51va>que diligere HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote30sym#sdfootnote30sym" 30 et amare ut animam suam debet, quia illud fit carnaliter, istud spiritaliter. Et sicut <VD38, f. 47rb> vir non debet adulterare uxorem suam, ita nec episcopus ecclesiam HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote31sym#sdfootnote31sym" 31 suam, id est, ut illam dimittat, ad quam sacratus est, absque inevitabili HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote32sym#sdfootnote32sym" 32  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote33sym#sdfootnote33sym" 33 necessitate aut HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote34sym#sdfootnote34sym" 34 apostolica vel regulari mutatione, et alteri se HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote35sym#sdfootnote35sym" 35 ambitus HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote36sym#sdfootnote36sym" 36 causa coniungat. Ut HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote37sym#sdfootnote37sym" 37 uxor viro suo reconciliet, et sicut uxori non licet dimittere virum suum, ut HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote38sym#sdfootnote38sym" 38 alteri se vivente eo matrimonio societ aut eum adulteret, licet fornicatus sit vir eius, sed iuxta apostolum aut viro suo debet HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote39sym#sdfootnote39sym" 39 reconciliari aut manere innupta, ita ecclesia HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote40sym#sdfootnote40sym" 40 non licet dimittere aut HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote41sym#sdfootnote41sym" 41  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote42sym#sdfootnote42sym" 42 ab eo HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote43sym#sdfootnote43sym" 43 se HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote44sym#sdfootnote44sym" 44 segregare HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote45sym#sdfootnote45sym" 45 <SG670, p. 77a> episcopum suum, ut alterum vivente eo accipiat, sed aut ipsum habeat aut innupta maneat, id est, ne alterum episcopum suo vivente accipiat, ut fornicationis aut adulterii HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote46sym#sdfootnote46sym" 46 crimen incurrat. Nam si adulterata fuerit, id est, si se alteri HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote47sym#sdfootnote47sym" 47 episcopo iunxerit aut super se alterum episcopum adduxerit aut esse fecerit vel desideraverit, per acerrimam HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote48sym#sdfootnote48sym" 48 poenitentiam aut suo reconcilietur episcopo aut innupta permaneat. Unde HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote49sym#sdfootnote49sym" 49 et dominus in evangelio loquitur <I83, f. 51vb> dicens: Si quis viderit mulierem ad concupiscendum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote50sym#sdfootnote50sym" 50, iam moechatus est eam in corde suo. Episcopum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote51sym#sdfootnote51sym" 51 vero oportet opportune HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote52sym#sdfootnote52sym" 52 <VD38, f. 47va> et importune HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote53sym#sdfootnote53sym" 53  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote54sym#sdfootnote54sym" 54  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote55sym#sdfootnote55sym" 55 atque sine intermissione ecclesiam suam docere eamque prudenter regere et amare, ut a vitiis se abstineat et salutem consequi possit aeternam. Et illa cum tanta HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote56sym#sdfootnote56sym" 56 reverentia eius doctrinam debet suscipere eumque amare et diligere ut legatum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote57sym#sdfootnote57sym" 57 dei et praeconem veritatis, quia testante HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote58sym#sdfootnote58sym" 58 veritate: Quaecumque HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote59sym#sdfootnote59sym" 59 ligaverit HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote60sym#sdfootnote60sym" 60 super terram, erit ligatum <SG670, p. 77b> et <N442, f. 26ra> in caelo, et quaecumque HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote61sym#sdfootnote61sym" 61 solverit HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote62sym#sdfootnote62sym" 62 super terram, erit solutum et in caelis. Nimis HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote63sym#sdfootnote63sym" 63 timenda est, fratres, <O93, f. 8va> haec sententia, et praevidendum vobis, ne HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote64sym#sdfootnote64sym" 64 offendatis eos, qui tantam a domino habent potestatem. Et ideo potius oboediendi HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote65sym#sdfootnote65sym" 65, diligendi et summopere sunt venerandi, non detrahendi HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote66sym#sdfootnote66sym" 66 vel lacerandi aut eiciendi, sed portandi HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote67sym#sdfootnote67sym" 67 et amandi ipso dicente domino: Qui vos audit, me audit, et qui vos spernit, me spernit. Ideo haec HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote68sym#sdfootnote68sym" 68 vobis et omnibus fidelibus scribimus, fratres, ut ab his vos caveatis et poste<I83, f. 52ra>ris vestris <V630, f. 26va> non malum, sed bonum exemplum relinquatis, quoniam iniuria episcoporum ad Christum pertinet, cuius vice funguntur.
-Audivimus HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote69sym#sdfootnote69sym" 69 enim quosdam a vobis infamatos et dilaceratos HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote70sym#sdfootnote70sym" 70 episcopos a civitatibus propriis HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote71sym#sdfootnote71sym" 71 pulsos, quia HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote72sym#sdfootnote72sym" 72 alibi HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote73sym#sdfootnote73sym" 73 episcopi constitui non possunt nisi in civitatibus non minimis, et alios in eis ipsis viventibus constitutos. <VD38, f. 47vb> Ideo haec vobis scribimus, ut sciatis hoc <Bcan4, f. 50r> fieri non licere, sed proprios revocari et integerrime HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote74sym#sdfootnote74sym" 74 <SG670, p. 78a> restitui debere, illos vero, qui adulterina feditate HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote75sym#sdfootnote75sym" 75 suas sponsas, quas et uxores eorum praefixo tenore HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote76sym#sdfootnote76sym" 76 esse HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote77sym#sdfootnote77sym" 77 intellegimus, tenent, eici et HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote78sym#sdfootnote78sym" 78 adulteros atque infames fieri eosque ab ecclesiasticis honoribus arceri HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote79sym#sdfootnote79sym" 79 iubemus. Si autem adversus eos HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote80sym#sdfootnote80sym" 80 aliquam HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote81sym#sdfootnote81sym" 81 querelam HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote82sym#sdfootnote82sym" 82 habueritis, his peractis inquirendum erit et auctoritate huius sanctae sedis terminandum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote83sym#sdfootnote83sym" 83. Et HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote84sym#sdfootnote84sym" 84, ne omnia nunc singillatim HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote85sym#sdfootnote85sym" 85  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote86sym#sdfootnote86sym" 86 dicam HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote87sym#sdfootnote87sym" 87, omne HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote88sym#sdfootnote88sym" 88 bonum, si ipsa per se in vobis fuerit caritas, facere vos docebit, sicut econtrario eos, qui a salute alieni sunt, omne malum facere odium docet. <I83, f. 52rb> Unde et vos, qui veri dei estis discipuli, abicite a cordibus vestris ante omnia discordias et animorum dissensiones HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote89sym#sdfootnote89sym" 89, ex quibus omne opus malum procedit, et benignitatem ac simplicitatem tota mente servate. Verumtamen scitote cuncti, quod HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote90sym#sdfootnote90sym" 90 supra omnes vos laboret HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote91sym#sdfootnote91sym" 91 episcopus HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote92sym#sdfootnote92sym" 92, quia unusquisque HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote93sym#sdfootnote93sym" 93 vestrum suum proprium HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote94sym#sdfootnote94sym" 94 fert HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote95sym#sdfootnote95sym" 95 laborem, ille vero HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote96sym#sdfootnote96sym" 96 <SG670, p. 78b> et HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote97sym#sdfootnote97sym" 97 suum et HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote98sym#sdfootnote98sym" 98 singulorum. Et ideo, sicut ille pro vobis omnibus, ita et vos omnes pro HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote99sym#sdfootnote99sym" 99 eo summopere laborare debetis in tantum, ut, si etiam necesse fuerit, animas HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote100sym#sdfootnote100sym" 100 vestras pro eo ponatis, sicut et HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote101sym#sdfootnote101sym" 101 ipse animam suam pro vobis, <VD38, f. 48ra> si necesse fuerit, ponere debet HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote102sym#sdfootnote102sym" 102 ipso dicente salvatore: Bonus pastor animam suam dat pro ovibus suis. Vos vero HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote103sym#sdfootnote103sym" 103 oboedite eis et vigilate pro eis, quia HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote104sym#sdfootnote104sym" 104 ipsi pervigilant HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote105sym#sdfootnote105sym" 105, quasi rationem pro animabus vestris reddituri, ut cum gaudio hoc faciant et HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote106sym#sdfootnote106sym" 106 non gementes.
-Non HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote107sym#sdfootnote107sym" 107 est itaque a plebe aut vulgaribus hominibus arguendus HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote108sym#sdfootnote108sym" 108 vel accusandus episcopus, licet sit HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote109sym#sdfootnote109sym" 109 inordinatus HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote110sym#sdfootnote110sym" 110  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote111sym#sdfootnote111sym" 111, quia pro meritis subditorum dis<I83, f. 52va>ponitur a deo vita rectorum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote112sym#sdfootnote112sym" 112, exemplo David peccanti HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote113sym#sdfootnote113sym" 113 ad HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote114sym#sdfootnote114sym" 114 comparationem principum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote115sym#sdfootnote115sym" 115, qui ex me<N442, f. 26rb>rito plebis praevaricantur. Sacerdotes enim exquirere debent peccata populorum, et sagaci HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote116sym#sdfootnote116sym" 116 sollicitudine unumquemque probare HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote117sym#sdfootnote117sym" 117 iuxta HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote118sym#sdfootnote118sym" 118 testimonium domini ad Hieremiam dicentis: Probatorem, inquit, dedi HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote119sym#sdfootnote119sym" 119 te populo meo <SG670, p. 79a> robustum, ut scias et probabis viam HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote120sym#sdfootnote120sym" 120  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote121sym#sdfootnote121sym" 121 eorum. Ideo ista HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote122sym#sdfootnote122sym" 122 dico, quia insidiator HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote123sym#sdfootnote123sym" 123 bona HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote124sym#sdfootnote124sym" 124 saepissime solet convertere in malum <V630, f. 26vb> et in electis ponit maculam. Unde HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote125sym#sdfootnote125sym" 125, si qui HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote126sym#sdfootnote126sym" 126 sunt vituperatores HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote127sym#sdfootnote127sym" 127 aut accusatores episcoporum vel reliquorum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote128sym#sdfootnote128sym" 128 sacerdotum, non oportet HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote129sym#sdfootnote129sym" 129 eos a iudicibus ecclesiae audiri, antequam eorum discutiatur HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote130sym#sdfootnote130sym" 130 aestimationis suspicio vel opinio HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote131sym#sdfootnote131sym" 131, qua HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote132sym#sdfootnote132sym" 132 intentione, <VD38, f. 48rb> qua fide, qua temeritate HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote133sym#sdfootnote133sym" 133, qua HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote134sym#sdfootnote134sym" 134 vita, qua conscientia quove HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote135sym#sdfootnote135sym" 135 merito, si pro deo aut pro vana gloria aut inimicitia vel odio aut cupiditate ista sumpserint HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote136sym#sdfootnote136sym" 136 necne HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote137sym#sdfootnote137sym" 137. Haec omnia fideliter sunt perscrutanda et diligenter pertractanda. Nam sunt nonnulli, qui praepositos suos perverse repraehendunt, si vel parum ipsi HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote138sym#sdfootnote138sym" 138 molesti HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote139sym#sdfootnote139sym" 139 exstiterint. <I83, f. 52vb> Idcirco recto oculo primates ecclesiarum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote140sym#sdfootnote140sym" 140 utiliter praevidendum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote141sym#sdfootnote141sym" 141  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote142sym#sdfootnote142sym" 142 est, debent, ne quisquam eorum innocens vexetur aut scandalizetur HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote143sym#sdfootnote143sym" 143 intendentes sententiae HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote144sym#sdfootnote144sym" 144 domini, quae HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote145sym#sdfootnote145sym" 145 ait: Si quis scan<SG670, p. 79b>dalizaverit unum de pusillis istis, melius est illi, ut suspendatur mola asinaria in collo eius et demergatur in profundum maris, et reliqua.
-Deus HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote146sym#sdfootnote146sym" 146 omnipotens, ut nos a praecipitante HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote147sym#sdfootnote147sym" 147 sententiae prolatione HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote148sym#sdfootnote148sym" 148 compesceret HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote149sym#sdfootnote149sym" 149  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote150sym#sdfootnote150sym" 150, cum omnia <O93, f. 8va> nuda et aperta sint oculis eius, mala tamen Sodomae noluit audita iudicare, priusquam manifeste agnosceret, quae dicebantur, unde ipse HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote151sym#sdfootnote151sym" 151 ait: Descendam HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote152sym#sdfootnote152sym" 152 et videbo, utrum clamorem, qui venit ad me, opere HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote153sym#sdfootnote153sym" 153 compleverint, an non est ita, ut sciam. Deus omnipotens, cui nil HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote154sym#sdfootnote154sym" 154 <Bcan4, f. 50v> absconditum est, sed omnia ei HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote155sym#sdfootnote155sym" 155 manifesta sunt, etiam antequam fiant, non ob aliud haec et alia multa, quae hic prolixitatem HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote156sym#sdfootnote156sym" 156 vitantes non inseruimus, per se <VD38, f. 48va> inquirere dignatus est, nisi ut nobis exemplum daret, ne praecipites HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote157sym#sdfootnote157sym" 157 in discutiendis et iudicandis negotiis essemus, et ne mala quorumquam HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote158sym#sdfootnote158sym" 158  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote159sym#sdfootnote159sym" 159 prius quisquam HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote160sym#sdfootnote160sym" 160  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote161sym#sdfootnote161sym" 161 praesumat HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote162sym#sdfootnote162sym" 162 credere quam <I83, f. 53ra> probare HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote163sym#sdfootnote163sym" 163. Cuius exemplo monemur, ne ad proferendam sententiam umquam <SG670, p. 80a> praecipites simus, aut temere HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote164sym#sdfootnote164sym" 164 indiligenterque indiscussa HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote165sym#sdfootnote165sym" 165 quaeque quomodo HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote166sym#sdfootnote166sym" 166  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote167sym#sdfootnote167sym" 167 iudicemus dicente veritatis voce: Nolite iudicare, ut HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote168sym#sdfootnote168sym" 168 non iudicemini, in quo enim iudicio iudicaveritis, iudicabimini, et reliqua. Nam mala audita nullum moveant HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote169sym#sdfootnote169sym" 169, nec HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote170sym#sdfootnote170sym" 170 passim dicta absque certa HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote171sym#sdfootnote171sym" 171 probatione quisquam HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote172sym#sdfootnote172sym" 172 umquam credat, sed ante audita diligenter inquirat nec HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote173sym#sdfootnote173sym" 173 praecipitando HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote174sym#sdfootnote174sym" 174 quiddam HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote175sym#sdfootnote175sym" 175  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote176sym#sdfootnote176sym" 176 aliquis agat. Si enim dominus omnium HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote177sym#sdfootnote177sym" 177 Sodomorum mala HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote178sym#sdfootnote178sym" 178, quorum clamor ad caelum usque pervenerat, omnia sciens prius HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote179sym#sdfootnote179sym" 179 credere nec iudicare voluit HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote180sym#sdfootnote180sym" 180 quam ipse ea cum fidelibus testibus diligenter investigans HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote181sym#sdfootnote181sym" 181, quae audierat et HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote182sym#sdfootnote182sym" 182 opere veraciter cognosceret, multo magis nos, humani et peccatores homines, quibus incognita HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote183sym#sdfootnote183sym" 183 sunt occulta iudicia dei, haec praecavere et nullum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote184sym#sdfootnote184sym" 184 ante veram iustamque HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote185sym#sdfootnote185sym" 185 probationem iudicare aut dam<V630, f. 27ra>nare debemus manifeste apostolo <I83, f. 53rb> dicente Paulo, qui ait: Tu HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote186sym#sdfootnote186sym" 186, quis es, qui iudicas alienum servum? Suo enim <SG670, p. 80b> domino stabit aut <VD38, f. 48vb> cadit HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote187sym#sdfootnote187sym" 187. Unde et HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote188sym#sdfootnote188sym" 188 per HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote189sym#sdfootnote189sym" 189 prophetam David dominus loquitur dicens: Nolite exaltare in excelsum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote190sym#sdfootnote190sym" 190 cornu vestrum loquentes in cervice veteri, quia neque ab oriente neque ab occidente neque a HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote191sym#sdfootnote191sym" 191 solitudine HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote192sym#sdfootnote192sym" 192 montium, sed deus iudex hunc humiliabit et hunc exaltabit HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote193sym#sdfootnote193sym" 193, quia calix in manu domini ex HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote194sym#sdfootnote194sym" 194 vino merato HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote195sym#sdfootnote195sym" 195  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote196sym#sdfootnote196sym" 196 ad plenum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote197sym#sdfootnote197sym" 197 mixtus HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote198sym#sdfootnote198sym" 198 et propinabit HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote199sym#sdfootnote199sym" 199 ex eo, verumtamen feces HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote200sym#sdfootnote200sym" 200 eius potabunt bibentes HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote201sym#sdfootnote201sym" 201 omnes impii terrae. Ego autem annuntiabo in sempiternum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote202sym#sdfootnote202sym" 202, psallam deo Iacob. Et alibi idem ait HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote203sym#sdfootnote203sym" 203 propheta: Ab increpatione tua, deus HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote204sym#sdfootnote204sym" 204, consopitus HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote205sym#sdfootnote205sym" 205 est HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote206sym#sdfootnote206sym" 206 et currus et equus HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote207sym#sdfootnote207sym" 207. Tu terribilis es, et quis stabit adversum te? Ex HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote208sym#sdfootnote208sym" 208 tunc ira tua, de caelo auditum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote209sym#sdfootnote209sym" 209 fecisti iudicium, terra timens HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote210sym#sdfootnote210sym" 210 et tacebit, cum surrexit HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote211sym#sdfootnote211sym" 211 ad iudicandum deus, ut salvos faciat HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote212sym#sdfootnote212sym" 212 omnes mites HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote213sym#sdfootnote213sym" 213  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote214sym#sdfootnote214sym" 214 terrae. Et apostolus ait: Mihi HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote215sym#sdfootnote215sym" 215 vindictam, ego retribuam. Et alibi idem HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote216sym#sdfootnote216sym" 216 inquit apostolus: Sufficit unicuique <SG670, p. 81> obiurgatio HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote217sym#sdfootnote217sym" 217, quae fit a plurimis, ita ut magis donetis et consolemini, ne forte abundantior HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote218sym#sdfootnote218sym" 218 <I83, f. 53va> de HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote219sym#sdfootnote219sym" 219 tristitia absorbeatur, qui HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote220sym#sdfootnote220sym" 220 in angustia est. Propter quod obsecro vos, ut confirmetis in illo caritatem. Et dominus in evangelio ait: Diliges HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote221sym#sdfootnote221sym" 221 dominum deum tuum ex toto corde tuo et ex tota anima tua et ex omnibus viribus <VD38, f. 49ra> tuis et proximum tuum sicut teipsum. Dilectio enim proximi malum non operatur. Propter quod iuxta HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote222sym#sdfootnote222sym" 222 apostolum inexcusabilis es homo HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote223sym#sdfootnote223sym" 223 omnis, qui iudicas, in quo enim iudicas alterum, teipsum condemnas eadem enim HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote224sym#sdfootnote224sym" 224 agens HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote225sym#sdfootnote225sym" 225, quae iudicas. Scimus enim, quoniam iudicium HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote226sym#sdfootnote226sym" 226 dei est secundum veritatem in eos, qui talia agunt. Existimas HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote227sym#sdfootnote227sym" 227  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote228sym#sdfootnote228sym" 228 autem HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote229sym#sdfootnote229sym" 229 hoc, o homo omnis, qui iudicas eos, qui talia agunt, et facis ea, quia tu effugies iudicium dei? An divitias bonitatis eius et patientiae et longanimitatis contemnis? Ignorans HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote230sym#sdfootnote230sym" 230, quoniam benignitas dei ad poeni<N442, f. 26vb>tentiam te adducit, secundum duritiam HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote231sym#sdfootnote231sym" 231 autem tuam et impoenitens cor <SG670, p. 81b> thesaurizas HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote232sym#sdfootnote232sym" 232 tibi iram in die irae HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote233sym#sdfootnote233sym" 233 et revelationis HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote234sym#sdfootnote234sym" 234 iusti iudicii dei, qui reddet unicuique secundum opera eius: his quidem HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote235sym#sdfootnote235sym" 235 secundum patientiam HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote236sym#sdfootnote236sym" 236 boni HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote237sym#sdfootnote237sym" 237 operis gloriam et <I83, f. 53vb> hono<Bcan4, f. 51r>rem et incorruptionem quaerentibus vitam aeternam, his autem, qui ex contentione et qui non acquiescunt veritati, credunt autem iniquitati, ira et indignatio, tribulatio et angustia <O93, f. 9ra> in omnem animam hominis operantis malum, Iudaei primum et Graeci, gloria autem et honor et pax omni operanti bonum. Et alibi idem apostolus ait: Causati HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote238sym#sdfootnote238sym" 238 enim sumus omnes sub peccato esse, sicut scriptum est: Quia non est <V630, f. 27rb> iustus quisquam HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote239sym#sdfootnote239sym" 239, non HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote240sym#sdfootnote240sym" 240 est intellegens, non est requirens deum, omnes de<VD38, f. 49rb>clinaverunt, simul inutiles facti sunt, non est, qui faciat bonum, non est usque ad unum. Sepulchrum patens est guttur eorum, linguis suis dolose agebant, venenum aspidum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote241sym#sdfootnote241sym" 241 sub labiis eorum, quorum os maledictione et amaritudine plenum est, veloces pedes <SG670, p. 82a> eorum ad effundendum sanguinem, contritio et infelicitas in viis eorum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote242sym#sdfootnote242sym" 242, et HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote243sym#sdfootnote243sym" 243 viam pacis non cognoverunt, non est timor dei ante oculos eorum. Scimus autem HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote244sym#sdfootnote244sym" 244  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote245sym#sdfootnote245sym" 245, quoniam, quaecumque lex loquitur his, qui in lege sunt, <I83, f. 54ra> loquitur, ut omne os obstruatur HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote246sym#sdfootnote246sym" 246 et subditus fiat omnis mundus deo, quia ex operibus legis non iustificabitur omnis caro HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote247sym#sdfootnote247sym" 247 coram illo, per legem enim cognitio peccati. Nunc autem sine lege iustitia dei manifestata HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote248sym#sdfootnote248sym" 248 est, testificata HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote249sym#sdfootnote249sym" 249 a lege et prophetis HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote250sym#sdfootnote250sym" 250. Iustitia autem dei per fidem Iesu Christi super omnes, qui credunt. Non enim HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote251sym#sdfootnote251sym" 251 est distinctio. Omnes enim peccaverunt et egent gloria HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote252sym#sdfootnote252sym" 252 dei, iustificati gratis per gratiam HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote253sym#sdfootnote253sym" 253 ipsius, per redemptionem, quae est in Christo Iesu, quem proposuit deus propitiatorem per fidem in sanguine ipsius, ad ostensionem iustitiae suae HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote254sym#sdfootnote254sym" 254, propter remissionem praecedentium delictorum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote255sym#sdfootnote255sym" 255, in sustentatione HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote256sym#sdfootnote256sym" 256 dei, ad ostensionem iustitiae eius in hoc tempore, ut sit ipse iustus et iustificans eum, qui ex fide est Iesu Christi. Item idem: Quis accusabit adversus HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote257sym#sdfootnote257sym" 257 electos dei? Deus, qui iustificat. Quis HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote258sym#sdfootnote258sym" 258 est, qui condemnet? Christus Iesus, qui mortuus est, <VD38, f. 49va> <SG670, p. 82b> immo qui et resurrexit, qui est ad dexteram dei, qui etiam interpellat pro nobis. Quis ergo nos separabit HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote259sym#sdfootnote259sym" 259 a caritate Christi? Tribulatio, an angustia, an persecutio, an fames, an nuditas, an periculum, an gladius? Sicut scriptum <I83, f. 54rb> est: Quia propter te mortificamur tota die, aestimati HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote260sym#sdfootnote260sym" 260 sumus HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote261sym#sdfootnote261sym" 261 ut ovis HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote262sym#sdfootnote262sym" 262 occisionis, sed in his omnibus superamus propter eum, qui dilexit nos. Certus sum enim, quia neque mors, neque vita, neque angeli, neque principatus, neque <N442, f. 27ra> virtutes, neque instantia, neque futura, neque fortitudo, neque altitudo, neque profundum, neque creatura alia HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote263sym#sdfootnote263sym" 263 poterit nos separare a caritate dei, quae est HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote264sym#sdfootnote264sym" 264 in Christo Iesu domino nostro. Debemus autem nos, ut idem HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote265sym#sdfootnote265sym" 265 ait apostolus, firmiores HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote266sym#sdfootnote266sym" 266 imbecillitates HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote267sym#sdfootnote267sym" 267 infirmorum sustinere et non nobis placere, unusquisque HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote268sym#sdfootnote268sym" 268 vestrum proximo suo placeat in bono ad aedificationem. Etenim Christus non sibi placuit, sed sicut scriptum est: Improperia improperantium tibi ceciderunt super me.
-Benedictus HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote269sym#sdfootnote269sym" 269 deus et pater domini nostri Iesu Christi, pater <SG670, p. 83a> misericordiarum et deus totius consolationis, qui consolatur nos HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote270sym#sdfootnote270sym" 270 in omni HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote271sym#sdfootnote271sym" 271 tribulatione HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote272sym#sdfootnote272sym" 272 nostra, <V630, f. 27va> ut possimus et ipsi consolari eos, qui in omni pressura HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote273sym#sdfootnote273sym" 273 sunt, per exhortationem HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote274sym#sdfootnote274sym" 274, qua ex<I83, f. 54va>hortamur HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote275sym#sdfootnote275sym" 275 ipsi HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote276sym#sdfootnote276sym" 276 a deo, quoniam, sicut abundant passiones Christi in nobis, ita et per Christum abundat HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote277sym#sdfootnote277sym" 277 consolatio nostra HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote278sym#sdfootnote278sym" 278, sive HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote279sym#sdfootnote279sym" 279 autem tribulamur <VD38, f. 49vb> pro vestra exhortatione HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote280sym#sdfootnote280sym" 280 et salute HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote281sym#sdfootnote281sym" 281, sive exhortamur pro vestra exhortatione, qua HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote282sym#sdfootnote282sym" 282 operatur HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote283sym#sdfootnote283sym" 283 in tolerantiam HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote284sym#sdfootnote284sym" 284 earundem passionum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote285sym#sdfootnote285sym" 285, quas et nos patimur, et spes nostra firma est pro vobis scientes, quoniam, sicut socii passionum estis, sic eritis et consolationis. Fidelis autem deus, qui non patietur vos temptari super id, quod potestis, sed faciat HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote286sym#sdfootnote286sym" 286 cum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote287sym#sdfootnote287sym" 287  HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote288sym#sdfootnote288sym" 288 temptatione etiam proventum HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote289sym#sdfootnote289sym" 289, <Bcan4, f. 51v> ut possitis sustinere.
-Propter quod, carissimi, sectamini semper HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote290sym#sdfootnote290sym" 290 caritatem et aemulamini HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote291sym#sdfootnote291sym" 291 meliora <SG670, p. 82b> et spiritalia, et adiuvate vos invicem, ut deo semper in omnibus placere valeatis. Deus autem pacis sit cum omnibus vobis. Amen.
+Evaristus 3 urbis Romae episcopus omnibus per Aegyptum domino conglutinatis 4 fratribus in domino salutem.
+Unum 5 nos, fratres, sentire oportet et agere, ut, sicut legimus, in nobis unum cor et una 6 anima esse probetur. Scimus namque, sicut 7 et 8 a 9 patribus accepimus, Christum esse 10 caput, cuius et membra sumus. Ipse enim est 11 sponsus, et 12 ecclesia sponsa, cuius filii nos 13 sumus. Et ideo unum patrem habemus deum in caelis.
+Sacerdotes 14 vero vice Christi legatione funguntur 15 in ecclesia. Et sicut ei sua est coniuncta sponsa, id est ecclesia, sic episcopis 16 iunguntur ecclesiae, unicuique pro portione sua 17. Et sicut <V630, f. 26rb> vir <SG670, p. 76b> non debet neglegere 18 uxorem suam, sed diligere et caste custodire 19, sic 20  21 episcopus et 22 multotiens custodire et amare atque prudenter regere 23 debet ecclesiam suam 24. Et 25 velut uxor, quae sub manu est viri, oboedire debet 26 viro suo eumque amare 27 et diligere, potius 28 etiam ecclesia 29 episcopo suo in omnibus oboedire eum<I83, f. 51va>que diligere 30 et amare ut animam suam debet, quia illud fit carnaliter, istud spiritaliter. Et sicut <VD38, f. 47rb> vir non debet adulterare uxorem suam, ita nec episcopus ecclesiam 31 suam, id est, ut illam dimittat, ad quam sacratus est, absque inevitabili 32  33 necessitate aut 34 apostolica vel regulari mutatione, et alteri se 35 ambitus 36 causa coniungat. Ut 37 uxor viro suo reconciliet, et sicut uxori non licet dimittere virum suum, ut 38 alteri se vivente eo matrimonio societ aut eum adulteret, licet fornicatus sit vir eius, sed iuxta apostolum aut viro suo debet 39 reconciliari aut manere innupta, ita ecclesia 40 non licet dimittere aut 41  42 ab eo 43 se 44 segregare 45 <SG670, p. 77a> episcopum suum, ut alterum vivente eo accipiat, sed aut ipsum habeat aut innupta maneat, id est, ne alterum episcopum suo vivente accipiat, ut fornicationis aut adulterii 46 crimen incurrat. Nam si adulterata fuerit, id est, si se alteri 47 episcopo iunxerit aut super se alterum episcopum adduxerit aut esse fecerit vel desideraverit, per acerrimam 48 poenitentiam aut suo reconcilietur episcopo aut innupta permaneat. Unde 49 et dominus in evangelio loquitur <I83, f. 51vb> dicens: Si quis viderit mulierem ad concupiscendum 50, iam moechatus est eam in corde suo. Episcopum 51 vero oportet opportune 52 <VD38, f. 47va> et importune 53  54  55 atque sine intermissione ecclesiam suam docere eamque prudenter regere et amare, ut a vitiis se abstineat et salutem consequi possit aeternam. Et illa cum tanta 56 reverentia eius doctrinam debet suscipere eumque amare et diligere ut legatum 57 dei et praeconem veritatis, quia testante 58 veritate: Quaecumque 59 ligaverit 60 super terram, erit ligatum <SG670, p. 77b> et <N442, f. 26ra> in caelo, et quaecumque 61 solverit 62 super terram, erit solutum et in caelis. Nimis 63 timenda est, fratres, <O93, f. 8va> haec sententia, et praevidendum vobis, ne 64 offendatis eos, qui tantam a domino habent potestatem. Et ideo potius oboediendi 65, diligendi et summopere sunt venerandi, non detrahendi 66 vel lacerandi aut eiciendi, sed portandi 67 et amandi ipso dicente domino: Qui vos audit, me audit, et qui vos spernit, me spernit. Ideo haec 68 vobis et omnibus fidelibus scribimus, fratres, ut ab his vos caveatis et poste<I83, f. 52ra>ris vestris <V630, f. 26va> non malum, sed bonum exemplum relinquatis, quoniam iniuria episcoporum ad Christum pertinet, cuius vice funguntur.
+Audivimus 69 enim quosdam a vobis infamatos et dilaceratos 70 episcopos a civitatibus propriis 71 pulsos, quia 72 alibi 73 episcopi constitui non possunt nisi in civitatibus non minimis, et alios in eis ipsis viventibus constitutos. <VD38, f. 47vb> Ideo haec vobis scribimus, ut sciatis hoc <Bcan4, f. 50r> fieri non licere, sed proprios revocari et integerrime 74 <SG670, p. 78a> restitui debere, illos vero, qui adulterina feditate 75 suas sponsas, quas et uxores eorum praefixo tenore 76 esse 77 intellegimus, tenent, eici et 78 adulteros atque infames fieri eosque ab ecclesiasticis honoribus arceri 79 iubemus. Si autem adversus eos 80 aliquam 81 querelam 82 habueritis, his peractis inquirendum erit et auctoritate huius sanctae sedis terminandum 83. Et 84, ne omnia nunc singillatim 85  86 dicam 87, omne 88 bonum, si ipsa per se in vobis fuerit caritas, facere vos docebit, sicut econtrario eos, qui a salute alieni sunt, omne malum facere odium docet. <I83, f. 52rb> Unde et vos, qui veri dei estis discipuli, abicite a cordibus vestris ante omnia discordias et animorum dissensiones 89, ex quibus omne opus malum procedit, et benignitatem ac simplicitatem tota mente servate. Verumtamen scitote cuncti, quod 90 supra omnes vos laboret 91 episcopus 92, quia unusquisque 93 vestrum suum proprium 94 fert 95 laborem, ille vero 96 <SG670, p. 78b> et 97 suum et 98 singulorum. Et ideo, sicut ille pro vobis omnibus, ita et vos omnes pro 99 eo summopere laborare debetis in tantum, ut, si etiam necesse fuerit, animas 100 vestras pro eo ponatis, sicut et 101 ipse animam suam pro vobis, <VD38, f. 48ra> si necesse fuerit, ponere debet 102 ipso dicente salvatore: Bonus pastor animam suam dat pro ovibus suis. Vos vero 103 oboedite eis et vigilate pro eis, quia 104 ipsi pervigilant 105, quasi rationem pro animabus vestris reddituri, ut cum gaudio hoc faciant et 106 non gementes.
+Non 107 est itaque a plebe aut vulgaribus hominibus arguendus 108 vel accusandus episcopus, licet sit 109 inordinatus 110  111, quia pro meritis subditorum dis<I83, f. 52va>ponitur a deo vita rectorum 112, exemplo David peccanti 113 ad 114 comparationem principum 115, qui ex me<N442, f. 26rb>rito plebis praevaricantur. Sacerdotes enim exquirere debent peccata populorum, et sagaci 116 sollicitudine unumquemque probare 117 iuxta 118 testimonium domini ad Hieremiam dicentis: Probatorem, inquit, dedi 119 te populo meo <SG670, p. 79a> robustum, ut scias et probabis viam 120  121 eorum. Ideo ista 122 dico, quia insidiator 123 bona 124 saepissime solet convertere in malum <V630, f. 26vb> et in electis ponit maculam. Unde 125, si qui 126 sunt vituperatores 127 aut accusatores episcoporum vel reliquorum 128 sacerdotum, non oportet 129 eos a iudicibus ecclesiae audiri, antequam eorum discutiatur 130 aestimationis suspicio vel opinio 131, qua 132 intentione, <VD38, f. 48rb> qua fide, qua temeritate 133, qua 134 vita, qua conscientia quove 135 merito, si pro deo aut pro vana gloria aut inimicitia vel odio aut cupiditate ista sumpserint 136 necne 137. Haec omnia fideliter sunt perscrutanda et diligenter pertractanda. Nam sunt nonnulli, qui praepositos suos perverse repraehendunt, si vel parum ipsi 138 molesti 139 exstiterint. <I83, f. 52vb> Idcirco recto oculo primates ecclesiarum 140 utiliter praevidendum 141  142 est, debent, ne quisquam eorum innocens vexetur aut scandalizetur 143 intendentes sententiae 144 domini, quae 145 ait: Si quis scan<SG670, p. 79b>dalizaverit unum de pusillis istis, melius est illi, ut suspendatur mola asinaria in collo eius et demergatur in profundum maris, et reliqua.
+Deus 146 omnipotens, ut nos a praecipitante 147 sententiae prolatione 148 compesceret 149  150, cum omnia <O93, f. 8va> nuda et aperta sint oculis eius, mala tamen Sodomae noluit audita iudicare, priusquam manifeste agnosceret, quae dicebantur, unde ipse 151 ait: Descendam 152 et videbo, utrum clamorem, qui venit ad me, opere 153 compleverint, an non est ita, ut sciam. Deus omnipotens, cui nil 154 <Bcan4, f. 50v> absconditum est, sed omnia ei 155 manifesta sunt, etiam antequam fiant, non ob aliud haec et alia multa, quae hic prolixitatem 156 vitantes non inseruimus, per se <VD38, f. 48va> inquirere dignatus est, nisi ut nobis exemplum daret, ne praecipites 157 in discutiendis et iudicandis negotiis essemus, et ne mala quorumquam 158  159 prius quisquam 160  161 praesumat 162 credere quam <I83, f. 53ra> probare 163. Cuius exemplo monemur, ne ad proferendam sententiam umquam <SG670, p. 80a> praecipites simus, aut temere 164 indiligenterque indiscussa 165 quaeque quomodo 166  167 iudicemus dicente veritatis voce: Nolite iudicare, ut 168 non iudicemini, in quo enim iudicio iudicaveritis, iudicabimini, et reliqua. Nam mala audita nullum moveant 169, nec 170 passim dicta absque certa 171 probatione quisquam 172 umquam credat, sed ante audita diligenter inquirat nec 173 praecipitando 174 quiddam 175  176 aliquis agat. Si enim dominus omnium 177 Sodomorum mala 178, quorum clamor ad caelum usque pervenerat, omnia sciens prius 179 credere nec iudicare voluit 180 quam ipse ea cum fidelibus testibus diligenter investigans 181, quae audierat et 182 opere veraciter cognosceret, multo magis nos, humani et peccatores homines, quibus incognita 183 sunt occulta iudicia dei, haec praecavere et nullum 184 ante veram iustamque 185 probationem iudicare aut dam<V630, f. 27ra>nare debemus manifeste apostolo <I83, f. 53rb> dicente Paulo, qui ait: Tu 186, quis es, qui iudicas alienum servum? Suo enim <SG670, p. 80b> domino stabit aut <VD38, f. 48vb> cadit 187. Unde et 188 per 189 prophetam David dominus loquitur dicens: Nolite exaltare in excelsum 190 cornu vestrum loquentes in cervice veteri, quia neque ab oriente neque ab occidente neque a 191 solitudine 192 montium, sed deus iudex hunc humiliabit et hunc exaltabit 193, quia calix in manu domini ex 194 vino merato 195  196 ad plenum 197 mixtus 198 et propinabit 199 ex eo, verumtamen feces 200 eius potabunt bibentes 201 omnes impii terrae. Ego autem annuntiabo in sempiternum 202, psallam deo Iacob. Et alibi idem ait 203 propheta: Ab increpatione tua, deus 204, consopitus 205 est 206 et currus et equus 207. Tu terribilis es, et quis stabit adversum te? Ex 208 tunc ira tua, de caelo auditum 209 fecisti iudicium, terra timens 210 et tacebit, cum surrexit 211 ad iudicandum deus, ut salvos faciat 212 omnes mites 213  214 terrae. Et apostolus ait: Mihi 215 vindictam, ego retribuam. Et alibi idem 216 inquit apostolus: Sufficit unicuique <SG670, p. 81> obiurgatio 217, quae fit a plurimis, ita ut magis donetis et consolemini, ne forte abundantior 218 <I83, f. 53va> de 219 tristitia absorbeatur, qui 220 in angustia est. Propter quod obsecro vos, ut confirmetis in illo caritatem. Et dominus in evangelio ait: Diliges 221 dominum deum tuum ex toto corde tuo et ex tota anima tua et ex omnibus viribus <VD38, f. 49ra> tuis et proximum tuum sicut teipsum. Dilectio enim proximi malum non operatur. Propter quod iuxta 222 apostolum inexcusabilis es homo 223 omnis, qui iudicas, in quo enim iudicas alterum, teipsum condemnas eadem enim 224 agens 225, quae iudicas. Scimus enim, quoniam iudicium 226 dei est secundum veritatem in eos, qui talia agunt. Existimas 227  228 autem 229 hoc, o homo omnis, qui iudicas eos, qui talia agunt, et facis ea, quia tu effugies iudicium dei? An divitias bonitatis eius et patientiae et longanimitatis contemnis? Ignorans 230, quoniam benignitas dei ad poeni<N442, f. 26vb>tentiam te adducit, secundum duritiam 231 autem tuam et impoenitens cor <SG670, p. 81b> thesaurizas 232 tibi iram in die irae 233 et revelationis 234 iusti iudicii dei, qui reddet unicuique secundum opera eius: his quidem 235 secundum patientiam 236 boni 237 operis gloriam et <I83, f. 53vb> hono<Bcan4, f. 51r>rem et incorruptionem quaerentibus vitam aeternam, his autem, qui ex contentione et qui non acquiescunt veritati, credunt autem iniquitati, ira et indignatio, tribulatio et angustia <O93, f. 9ra> in omnem animam hominis operantis malum, Iudaei primum et Graeci, gloria autem et honor et pax omni operanti bonum. Et alibi idem apostolus ait: Causati 238 enim sumus omnes sub peccato esse, sicut scriptum est: Quia non est <V630, f. 27rb> iustus quisquam 239, non 240 est intellegens, non est requirens deum, omnes de<VD38, f. 49rb>clinaverunt, simul inutiles facti sunt, non est, qui faciat bonum, non est usque ad unum. Sepulchrum patens est guttur eorum, linguis suis dolose agebant, venenum aspidum 241 sub labiis eorum, quorum os maledictione et amaritudine plenum est, veloces pedes <SG670, p. 82a> eorum ad effundendum sanguinem, contritio et infelicitas in viis eorum 242, et 243 viam pacis non cognoverunt, non est timor dei ante oculos eorum. Scimus autem 244  245, quoniam, quaecumque lex loquitur his, qui in lege sunt, <I83, f. 54ra> loquitur, ut omne os obstruatur 246 et subditus fiat omnis mundus deo, quia ex operibus legis non iustificabitur omnis caro 247 coram illo, per legem enim cognitio peccati. Nunc autem sine lege iustitia dei manifestata 248 est, testificata 249 a lege et prophetis 250. Iustitia autem dei per fidem Iesu Christi super omnes, qui credunt. Non enim 251 est distinctio. Omnes enim peccaverunt et egent gloria 252 dei, iustificati gratis per gratiam 253 ipsius, per redemptionem, quae est in Christo Iesu, quem proposuit deus propitiatorem per fidem in sanguine ipsius, ad ostensionem iustitiae suae 254, propter remissionem praecedentium delictorum 255, in sustentatione 256 dei, ad ostensionem iustitiae eius in hoc tempore, ut sit ipse iustus et iustificans eum, qui ex fide est Iesu Christi. Item idem: Quis accusabit adversus 257 electos dei? Deus, qui iustificat. Quis 258 est, qui condemnet? Christus Iesus, qui mortuus est, <VD38, f. 49va> <SG670, p. 82b> immo qui et resurrexit, qui est ad dexteram dei, qui etiam interpellat pro nobis. Quis ergo nos separabit 259 a caritate Christi? Tribulatio, an angustia, an persecutio, an fames, an nuditas, an periculum, an gladius? Sicut scriptum <I83, f. 54rb> est: Quia propter te mortificamur tota die, aestimati 260 sumus 261 ut ovis 262 occisionis, sed in his omnibus superamus propter eum, qui dilexit nos. Certus sum enim, quia neque mors, neque vita, neque angeli, neque principatus, neque <N442, f. 27ra> virtutes, neque instantia, neque futura, neque fortitudo, neque altitudo, neque profundum, neque creatura alia 263 poterit nos separare a caritate dei, quae est 264 in Christo Iesu domino nostro. Debemus autem nos, ut idem 265 ait apostolus, firmiores 266 imbecillitates 267 infirmorum sustinere et non nobis placere, unusquisque 268 vestrum proximo suo placeat in bono ad aedificationem. Etenim Christus non sibi placuit, sed sicut scriptum est: Improperia improperantium tibi ceciderunt super me.
+Benedictus 269 deus et pater domini nostri Iesu Christi, pater <SG670, p. 83a> misericordiarum et deus totius consolationis, qui consolatur nos 270 in omni 271 tribulatione 272 nostra, <V630, f. 27va> ut possimus et ipsi consolari eos, qui in omni pressura 273 sunt, per exhortationem 274, qua ex<I83, f. 54va>hortamur 275 ipsi 276 a deo, quoniam, sicut abundant passiones Christi in nobis, ita et per Christum abundat 277 consolatio nostra 278, sive 279 autem tribulamur <VD38, f. 49vb> pro vestra exhortatione 280 et salute 281, sive exhortamur pro vestra exhortatione, qua 282 operatur 283 in tolerantiam 284 earundem passionum 285, quas et nos patimur, et spes nostra firma est pro vobis scientes, quoniam, sicut socii passionum estis, sic eritis et consolationis. Fidelis autem deus, qui non patietur vos temptari super id, quod potestis, sed faciat 286 cum 287  288 temptatione etiam proventum 289, <Bcan4, f. 51v> ut possitis sustinere.
+Propter quod, carissimi, sectamini semper 290 caritatem et aemulamini 291 meliora <SG670, p. 82b> et spiritalia, et adiuvate vos invicem, ut deo semper in omnibus placere valeatis. Deus autem pacis sit cum omnibus vobis. Amen.
 
-Data Kal. Nov. Gallo et Bradua vv. cc HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote292sym#sdfootnote292sym" 292. conss. 
-EXPLICIT HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote293sym#sdfootnote293sym" 293.
+Data Kal. Nov. Gallo et Bradua vv. cc 292. conss. 
+EXPLICIT 293.
 
 O93, f. 9ra; N442, f. 27ra; V630, f. 27va, I83, f. 54va; VD38, f. 49vb; SG670, p. 83b; Bcan4, f. 51v
 
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote1anc#sdfootnote1anc" 1 Überschrift] EPISTOLA EVARISTI (EVARISTI korr. aus EVRARISTI SG670) PAPAE NE EPISCOPI DE ALIIS AD ALIA LOCA TRANSMIGRENT (korr. aus TRANSMIGENT SG670) VEL ABSQUE (ABSQUE korr. aus ASQUE SG670) AUCTORITATE APOSTOLICA DEGRADENTUR SIVE DEPELLANTUR SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote2anc#sdfootnote2anc" 2 DILIGERE] DILIGERE DECRETA EVARISTI V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote3anc#sdfootnote3anc" 3 am Rande IIII Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote4anc#sdfootnote4anc" 4 am Rande coniunctis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote5anc#sdfootnote5anc" 5 am RandeUt sacerdos propriam ecclesiam non relinquat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote6anc#sdfootnote6anc" 6 una anima] anima una SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote7anc#sdfootnote7anc" 7 sicut et a patribus accepimus, Christum] dominum iesum christum sicut et a patribus accepimus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote8anc#sdfootnote8anc" 8 et fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote9anc#sdfootnote9anc" 9 a fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote10anc#sdfootnote10anc" 10 esse caput cuius et membra sumus fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote11anc#sdfootnote11anc" 11 est fehlt I83; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote12anc#sdfootnote12anc" 12 et fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote13anc#sdfootnote13anc" 13 nos sumus] sumus nos I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote14anc#sdfootnote14anc" 14 am Rande Ut sacerdos propriam ecclesiam non relinquat N442; O93 (Ut sacerd[os propriam ecc]lesiam non relinqu[at])
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote15anc#sdfootnote15anc" 15 am Rande impleant VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote16anc#sdfootnote16anc" 16 episcopi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote17anc#sdfootnote17anc" 17 suae VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote18anc#sdfootnote18anc" 18 neglegere korr. aus neglege N442
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote19anc#sdfootnote19anc" 19 custodire] custodire et amare VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote20anc#sdfootnote20anc" 20 sic episcopus et multotiens custodire fehlt Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote21anc#sdfootnote21anc" 21 sic episcopus et multotiens custodire et amare atque prudenter regere] ita et sacerdos I83; ita et episcopus korr. aus ita episcopus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote22anc#sdfootnote22anc" 22 et multotiens] diligere et caste VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote23anc#sdfootnote23anc" 23 regere] regere ita et sacerdos I83; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote24anc#sdfootnote24anc" 24 suam fehlt V630; suam] suam episcopus diligere et caste custodire et amare atque prudenter regere Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote25anc#sdfootnote25anc" 25 am Rande Item de eadem re evaristus in secunda epistola ita ait VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote26anc#sdfootnote26anc" 26 debet fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote27anc#sdfootnote27anc" 27 diligere et amare] amare et diligere SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote28anc#sdfootnote28anc" 28 potius etiam korr. aus potius N442
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote29anc#sdfootnote29anc" 29 ęcclesiam Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote30anc#sdfootnote30anc" 30 diligere et amare] amare et diligere Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote31anc#sdfootnote31anc" 31 ecclesia O93
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote32anc#sdfootnote32anc" 32 am Rande quam vitare non posit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote33anc#sdfootnote33anc" 33 inevitabili korr. aus invitabili I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote34anc#sdfootnote34anc" 34 ab I83; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote35anc#sdfootnote35anc" 35 se ambitus causa] se korr. aus se habitum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote36anc#sdfootnote36anc" 36 am Rande cupiditatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote37anc#sdfootnote37anc" 37 Ut uxor viro suo reconciliet fehlt VD38, dort aber als Rubrik am Rande Ut uxor viro suo reconcilietur; am Rande Vivente suo episcopo altero episcopo non debere I83; Ut uxor viro suo reconciliet fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote38anc#sdfootnote38anc" 38 aut I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote39anc#sdfootnote39anc" 39 debet reconciliari] reconciliari debet V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote40anc#sdfootnote40anc" 40 ecclesię VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote41anc#sdfootnote41anc" 41 ut Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote42anc#sdfootnote42anc" 42 aut a se segregare episcopum suum] episcopum suum aut ab eo se segregare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote43anc#sdfootnote43anc" 43 eo] fehlt N442; ea SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote44anc#sdfootnote44anc" 44 se] fehlt V630; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote45anc#sdfootnote45anc" 45 segregare korr. aus segrere O93
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote46anc#sdfootnote46anc" 46 adulterii] altero O93; adulterii sui V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote47anc#sdfootnote47anc" 47 alteri korr. aus altero V630; altero I83; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote48anc#sdfootnote48anc" 48 am Rande gravissimam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote49anc#sdfootnote49anc" 49 am Rande Quod episcopus sine intermissione praedicare et docere debeat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote50anc#sdfootnote50anc" 50 concupiscentiam I83; SG670; Bcan4; concupiscendum] concupiscendum eam VD38 
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote51anc#sdfootnote51anc" 51 am Rande V Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote52anc#sdfootnote52anc" 52 am Rande necessario cum libenter audit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote53anc#sdfootnote53anc" 53 am Rande quando populus non audit libenter VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote54anc#sdfootnote54anc" 54 inoportune VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote55anc#sdfootnote55anc" 55 importune atque sine intermissione korr. aus importune SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote56anc#sdfootnote56anc" 56 tota V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote57anc#sdfootnote57anc" 57 am Rande missum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote58anc#sdfootnote58anc" 58 attestante SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote59anc#sdfootnote59anc" 59 Quodcumque I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote60anc#sdfootnote60anc" 60 ligaveris O93; alligaverit V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote61anc#sdfootnote61anc" 61 quodcumque I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote62anc#sdfootnote62anc" 62 solveris Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote63anc#sdfootnote63anc" 63 am Rande VI Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote64anc#sdfootnote64anc" 64 am Rande nec peccetis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote65anc#sdfootnote65anc" 65 obodiendi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote66anc#sdfootnote66anc" 66 detrahendi korr. aus detrahen O93
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote67anc#sdfootnote67anc" 67 portandi et fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote68anc#sdfootnote68anc" 68 haec vobis et] et vobis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote69anc#sdfootnote69anc" 69 am Rande VII Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote70anc#sdfootnote70anc" 70 delaceratos Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote71anc#sdfootnote71anc" 71 propriis pulsos] propulsos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote72anc#sdfootnote72anc" 72 qui VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote73anc#sdfootnote73anc" 73 aliubi I83; alibi korr. aus aliubi Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote74anc#sdfootnote74anc" 74 am Rande plenissime VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote75anc#sdfootnote75anc" 75 am Rande turpitudine VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote76anc#sdfootnote76anc" 76 am Rande ordine VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote77anc#sdfootnote77anc" 77 ee O93
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote78anc#sdfootnote78anc" 78 ut SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote79anc#sdfootnote79anc" 79 am Rande prohiberi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote80anc#sdfootnote80anc" 80 interlinear eiectos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote81anc#sdfootnote81anc" 81 aliquem Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote82anc#sdfootnote82anc" 82 am Rande aclamatione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote83anc#sdfootnote83anc" 83 am Rande usque hic VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote84anc#sdfootnote84anc" 84 am Rande VIII Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote85anc#sdfootnote85anc" 85 am Rande separatim distincte VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote86anc#sdfootnote86anc" 86 singulatim SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote87anc#sdfootnote87anc" 87 dicamus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote88anc#sdfootnote88anc" 88 am Rande Quod caritas omne bonum odium docet omne malum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote89anc#sdfootnote89anc" 89 discensiones I83; dissensiones korr. aus disscensiones Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote90anc#sdfootnote90anc" 90 quia SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote91anc#sdfootnote91anc" 91 laborat korr. aus laboret SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote92anc#sdfootnote92anc" 92 episcopus] episcopus et korr. aus episcopus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote93anc#sdfootnote93anc" 93 unusquisque vestrum suum korr. aus unusquisque Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote94anc#sdfootnote94anc" 94 proprium korr. aus proprium suum Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote95anc#sdfootnote95anc" 95 am Rande sustinet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote96anc#sdfootnote96anc" 96 vero et korr. aus vero O93
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote97anc#sdfootnote97anc" 97 et fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote98anc#sdfootnote98anc" 98 et fehlt Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote99anc#sdfootnote99anc" 99 pro eo fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote100anc#sdfootnote100anc" 100 animas vestras pro eo ponatis, sicut et ipse animam suam pro vobis, si necesse fuerit fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote101anc#sdfootnote101anc" 101 et fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote102anc#sdfootnote102anc" 102 debet] debeat animam suam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote103anc#sdfootnote103anc" 103 ergo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote104anc#sdfootnote104anc" 104 qui I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote105anc#sdfootnote105anc" 105 pervigilant] pro vobis vigilant V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote106anc#sdfootnote106anc" 106 et fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote107anc#sdfootnote107anc" 107 am Rande Quod non est accusandus a vulgo I83; Vor Non Rubrik Quod episcopus non est accusandus a vulgo VIIII Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote108anc#sdfootnote108anc" 108 am Rande repraehendendus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote109anc#sdfootnote109anc" 109 sit korr. aus is SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote110anc#sdfootnote110anc" 110 am Rande domino positus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote111anc#sdfootnote111anc" 111 inordinatus korr. aus inordinatis Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote112anc#sdfootnote112anc" 112 doctorum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote113anc#sdfootnote113anc" 113 peccantis I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote114anc#sdfootnote114anc" 114 interlinear et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote115anc#sdfootnote115anc" 115 principium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote116anc#sdfootnote116anc" 116 am Rande prudenti VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote117anc#sdfootnote117anc" 117 probare fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote118anc#sdfootnote118anc" 118 iusta Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote119anc#sdfootnote119anc" 119 dedi korr. aus dedit Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote120anc#sdfootnote120anc" 120 am Rande actionem eorum sationem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote121anc#sdfootnote121anc" 121 vias I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote122anc#sdfootnote122anc" 122 ista korr. aus iusta Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote123anc#sdfootnote123anc" 123 insidiator] insidiator se korr. aus insidiator SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote124anc#sdfootnote124anc" 124 bona fehlt I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote125anc#sdfootnote125anc" 125 am Rande De accusatoribus episcoporum vel reliquorum sacerdotum N442; am Rande De accusatoribus inquirendis I83; am Rande De causatoribus episcoporum sive sacerdotum VD38; Vor Unde Rubrik De accusatoribus inquirendum X Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote126anc#sdfootnote126anc" 126 qui sunt]quis I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote127anc#sdfootnote127anc" 127 vituperatores korr. aus vituperatos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote128anc#sdfootnote128anc" 128 relicorum I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote129anc#sdfootnote129anc" 129 optet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote130anc#sdfootnote130anc" 130 discutiatur korr. aus discutiantur O93
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote131anc#sdfootnote131anc" 131 opinio] opinio id est korr. aus opinio SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote132anc#sdfootnote132anc" 132 qua korr. aus quia V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote133anc#sdfootnote133anc" 133 am Rande praesumptione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote134anc#sdfootnote134anc" 134 qua vita fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote135anc#sdfootnote135anc" 135 quave korr. aus quae O93
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote136anc#sdfootnote136anc" 136 praesumpserint korr. aus sumpserint SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote137anc#sdfootnote137anc" 137 am Rande aut non VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote138anc#sdfootnote138anc" 138 illis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote139anc#sdfootnote139anc" 139 am Rande contrarii VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote140anc#sdfootnote140anc" 140 ecclesiaesiarum I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote141anc#sdfootnote141anc" 141 praevidendum est] praevidere debent N442; praevideant I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote142anc#sdfootnote142anc" 142 praevidendum est debent] praevideant SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote143anc#sdfootnote143anc" 143 scandalizet V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote144anc#sdfootnote144anc" 144 sententię korr. aus scientię SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote145anc#sdfootnote145anc" 145 qui VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote146anc#sdfootnote146anc" 146 am Rande XI Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote147anc#sdfootnote147anc" 147 pręcipitantis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote148anc#sdfootnote148anc" 148 am Rande pronunciatione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote149anc#sdfootnote149anc" 149 am Rande proibere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote150anc#sdfootnote150anc" 150 compesceret korr. aus compesceret et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote151anc#sdfootnote151anc" 151 ipse korr. aus ips SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote152anc#sdfootnote152anc" 152 Descendam korr. aus Discendam Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote153anc#sdfootnote153anc" 153 opere fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote154anc#sdfootnote154anc" 154 nihil V630; I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote155anc#sdfootnote155anc" 155 ei fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote156anc#sdfootnote156anc" 156 am Rande longitudinem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote157anc#sdfootnote157anc" 157 am Rande citati VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote158anc#sdfootnote158anc" 158 am Rande aliquorum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote159anc#sdfootnote159anc" 159 quorundam V630; quoquam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote160anc#sdfootnote160anc" 160 quis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote161anc#sdfootnote161anc" 161 quisquam praesumat] praesumamus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote162anc#sdfootnote162anc" 162 am Rande praeoccupet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote163anc#sdfootnote163anc" 163 brobare O93
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote164anc#sdfootnote164anc" 164 am Rande sine ratione praesumptione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote165anc#sdfootnote165anc" 165 am Rande non inquisita VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote166anc#sdfootnote166anc" 166 am Rande aliquo modo
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote167anc#sdfootnote167anc" 167 quomodo] quoquo modo VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote168anc#sdfootnote168anc" 168 ut korr. aus et V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote169anc#sdfootnote169anc" 169 am Rande perturbent VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote170anc#sdfootnote170anc" 170 am Rande leviter VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote171anc#sdfootnote171anc" 171 certa korr. aus certe O93
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote172anc#sdfootnote172anc" 172 quis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote173anc#sdfootnote173anc" 173 ne O93; I83; VD38; SG670; Bcan4; nec korr. aus ne V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote174anc#sdfootnote174anc" 174 am Rande repente et cum furoere agendo citius iudicando
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote175anc#sdfootnote175anc" 175 interlinear aliquit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote176anc#sdfootnote176anc" 176 quidem Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote177anc#sdfootnote177anc" 177 omnium] omnium cum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote178anc#sdfootnote178anc" 178 mala quorum fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote179anc#sdfootnote179anc" 179 prius] prius nec SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote180anc#sdfootnote180anc" 180 noluit O93; N442; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote181anc#sdfootnote181anc" 181 am Rande inquirens VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote182anc#sdfootnote182anc" 182 et fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote183anc#sdfootnote183anc" 183 incognita korr. aus cognita V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote184anc#sdfootnote184anc" 184 nullam N442
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote185anc#sdfootnote185anc" 185 iustaque korr. aus iustitiaque O93
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote186anc#sdfootnote186anc" 186 Tu korr. aus Tu e I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote187anc#sdfootnote187anc" 187 cadet V630; I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote188anc#sdfootnote188anc" 188 et per korr. aus et N442
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote189anc#sdfootnote189anc" 189 per prophetam David dominus] propheta David SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote190anc#sdfootnote190anc" 190 excelsu I83; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote191anc#sdfootnote191anc" 191 am Rande a desero VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote192anc#sdfootnote192anc" 192 solitudinem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote193anc#sdfootnote193anc" 193 exaltabitur O93
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote194anc#sdfootnote194anc" 194 et Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote195anc#sdfootnote195anc" 195 interlinear purgato VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote196anc#sdfootnote196anc" 196 meraco SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote197anc#sdfootnote197anc" 197 plenum korr. aus plenus Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote198anc#sdfootnote198anc" 198 mixtum I83; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote199anc#sdfootnote199anc" 199 am Rande potum dabit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote200anc#sdfootnote200anc" 200 faeces korr. aus faces V630; fes Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote201anc#sdfootnote201anc" 201 viventes I83; VD38; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote202anc#sdfootnote202anc" 202 saeculum I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote203anc#sdfootnote203anc" 203 ait propheta] propheta ait VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote204anc#sdfootnote204anc" 204 deus] deus iacob I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote205anc#sdfootnote205anc" 205 am Rande compresssus et somno gravatus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote206anc#sdfootnote206anc" 206 est korr. aus es V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote207anc#sdfootnote207anc" 207 aequus O93; N442; I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote208anc#sdfootnote208anc" 208 Ex tunc ira tua fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote209anc#sdfootnote209anc" 209 autum O93; autem V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote210anc#sdfootnote210anc" 210 tumens V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote211anc#sdfootnote211anc" 211 surrexerit V630; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote212anc#sdfootnote212anc" 212 faciet V630; VD38; faceret I83; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote213anc#sdfootnote213anc" 213 am Rande mansuetos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote214anc#sdfootnote214anc" 214 mitens I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote215anc#sdfootnote215anc" 215 am Rande subauditur relinquitur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote216anc#sdfootnote216anc" 216 idem inquit] inquit idem V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote217anc#sdfootnote217anc" 217 am Rande increpatio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote218anc#sdfootnote218anc" 218 abundatior de] habundantiori V630; habundantiore I83; abundantiori VD38; SG670; abundantiore Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote219anc#sdfootnote219anc" 219 de fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote220anc#sdfootnote220anc" 220 qui korr. aus quia V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote221anc#sdfootnote221anc" 221 Dilige SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote222anc#sdfootnote222anc" 222 iuxta korr. aus iusta O93
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote223anc#sdfootnote223anc" 223 homo] o homo V630; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote224anc#sdfootnote224anc" 224 enim fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote225anc#sdfootnote225anc" 225 agis SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote226anc#sdfootnote226anc" 226 am Rande condempnatio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote227anc#sdfootnote227anc" 227 am Rande putas VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote228anc#sdfootnote228anc" 228 Existimantes I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote229anc#sdfootnote229anc" 229 autem hoc korr. aus autem O93
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote230anc#sdfootnote230anc" 230 Ignorans korr. aus Ignoras VD38; Ignoras Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote231anc#sdfootnote231anc" 231 duritiam autem] autem duritiam V630; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote232anc#sdfootnote232anc" 232 thesaurizans I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote233anc#sdfootnote233anc" 233 am Rande vindicte VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote234anc#sdfootnote234anc" 234 revelationis korr. aus revelationes Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote235anc#sdfootnote235anc" 235 quidem secundum] quidem qui secundum korr. aus qui secundum quidem V630; quidem qui VD38; quidem qui secundum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote236anc#sdfootnote236anc" 236 poenitentiam, interlinear vel patientiam V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote237anc#sdfootnote237anc" 237 am Rande subaudiendum est vivunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote238anc#sdfootnote238anc" 238 am Rande manifestavimus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote239anc#sdfootnote239anc" 239 quicquam VD38; quicquam, interlinear s SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote240anc#sdfootnote240anc" 240 non est korr. aus non V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote241anc#sdfootnote241anc" 241 aspidum fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote242anc#sdfootnote242anc" 242 eorum] eorum et V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote243anc#sdfootnote243anc" 243 et viam pacis non cognoverunt fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote244anc#sdfootnote244anc" 244 autem fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote245anc#sdfootnote245anc" 245 autem quoniam korr. aus autem O93
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote246anc#sdfootnote246anc" 246 am Rande claudatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote247anc#sdfootnote247anc" 247 am Rande homo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote248anc#sdfootnote248anc" 248 manifesta Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote249anc#sdfootnote249anc" 249 am Rande a propheta confirmata VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote250anc#sdfootnote250anc" 250 propetis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote251anc#sdfootnote251anc" 251 enim fehlt Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote252anc#sdfootnote252anc" 252 gloriam V630; I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote253anc#sdfootnote253anc" 253 gratia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote254anc#sdfootnote254anc" 254 suae propter remissionem praecedentium delictorum, in sustentatione dei, ad ostensionem iustitiae fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote255anc#sdfootnote255anc" 255 am Rande peccatorum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote256anc#sdfootnote256anc" 256 sustentationem V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote257anc#sdfootnote257anc" 257 adversos Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote258anc#sdfootnote258anc" 258 Quis korr. aus Qus O93
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote259anc#sdfootnote259anc" 259 separavit I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote260anc#sdfootnote260anc" 260 aestimati korr. aus aestimatus V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote261anc#sdfootnote261anc" 261 sumus korr. aus su V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote262anc#sdfootnote262anc" 262 oves V630; I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote263anc#sdfootnote263anc" 263 aliqua SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote264anc#sdfootnote264anc" 264 est fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote265anc#sdfootnote265anc" 265 idem ait korr. aus idem V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote266anc#sdfootnote266anc" 266 firmiores] firmiores et I83; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote267anc#sdfootnote267anc" 267 am Rande debilitores VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote268anc#sdfootnote268anc" 268 unusquisque vestrum korr. aus unusquisque VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote269anc#sdfootnote269anc" 269 Benedictus korr. aus Benictus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote270anc#sdfootnote270anc" 270 nos fehlt Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote271anc#sdfootnote271anc" 271 omne I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote272anc#sdfootnote272anc" 272 consolatione V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote273anc#sdfootnote273anc" 273 am Rande afflictiones VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote274anc#sdfootnote274anc" 274 interlinear consolationem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote275anc#sdfootnote275anc" 275 am Rande consolamur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote276anc#sdfootnote276anc" 276 ipsi a korr. aus ipsi V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote277anc#sdfootnote277anc" 277 abundat consolatio nostra] abundant consolationes I83; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote278anc#sdfootnote278anc" 278 nostra korr. aus vestra VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote279anc#sdfootnote279anc" 279 sive korr. aus si N442
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote280anc#sdfootnote280anc" 280 exhortationem I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote281anc#sdfootnote281anc" 281 salutem I83
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote282anc#sdfootnote282anc" 282 quae korr. aus qua V630; que VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote283anc#sdfootnote283anc" 283 operantur Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote284anc#sdfootnote284anc" 284 tolerantia VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote285anc#sdfootnote285anc" 285 passionem V630; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote286anc#sdfootnote286anc" 286 faciet korr. aus faciat V630; faciet N442; I83; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote287anc#sdfootnote287anc" 287 cum korr. aus cor O93
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote288anc#sdfootnote288anc" 288 cum temptatione korr. aus contemptatione V630
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote289anc#sdfootnote289anc" 289 am Rande exitum sive adiutorium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote290anc#sdfootnote290anc" 290 semper caritatem korr. aus caritatem semper SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote291anc#sdfootnote291anc" 291 am Rande sequimini VD38
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote292anc#sdfootnote292anc" 292 cc] claris SG670
-HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \l "sdfootnote293anc#sdfootnote293anc" 293 EXPLICIT fehlt V630; SG670
+1 Überschrift] EPISTOLA EVARISTI (EVARISTI korr. aus EVRARISTI SG670) PAPAE NE EPISCOPI DE ALIIS AD ALIA LOCA TRANSMIGRENT (korr. aus TRANSMIGENT SG670) VEL ABSQUE (ABSQUE korr. aus ASQUE SG670) AUCTORITATE APOSTOLICA DEGRADENTUR SIVE DEPELLANTUR SG670
+2 DILIGERE] DILIGERE DECRETA EVARISTI V630
+3 am Rande IIII Bcan4
+4 am Rande coniunctis VD38
+5 am RandeUt sacerdos propriam ecclesiam non relinquat VD38
+6 una anima] anima una SG670
+7 sicut et a patribus accepimus, Christum] dominum iesum christum sicut et a patribus accepimus SG670
+8 et fehlt V630
+9 a fehlt VD38
+10 esse caput cuius et membra sumus fehlt SG670
+11 est fehlt I83; Bcan4
+12 et fehlt VD38
+13 nos sumus] sumus nos I83
+14 am Rande Ut sacerdos propriam ecclesiam non relinquat N442; O93 (Ut sacerd[os propriam ecc]lesiam non relinqu[at])
+15 am Rande impleant VD38
+16 episcopi SG670
+17 suae VD38
+18 neglegere korr. aus neglege N442
+19 custodire] custodire et amare VD38; SG670
+20 sic episcopus et multotiens custodire fehlt Bcan4
+21 sic episcopus et multotiens custodire et amare atque prudenter regere] ita et sacerdos I83; ita et episcopus korr. aus ita episcopus SG670
+22 et multotiens] diligere et caste VD38
+23 regere] regere ita et sacerdos I83; Bcan4
+24 suam fehlt V630; suam] suam episcopus diligere et caste custodire et amare atque prudenter regere Bcan4
+25 am Rande Item de eadem re evaristus in secunda epistola ita ait VD38
+26 debet fehlt V630
+27 diligere et amare] amare et diligere SG670
+28 potius etiam korr. aus potius N442
+29 ęcclesiam Bcan4
+30 diligere et amare] amare et diligere Bcan4
+31 ecclesia O93
+32 am Rande quam vitare non posit VD38
+33 inevitabili korr. aus invitabili I83
+34 ab I83; Bcan4
+35 se ambitus causa] se korr. aus se habitum SG670
+36 am Rande cupiditatis VD38
+37 Ut uxor viro suo reconciliet fehlt VD38, dort aber als Rubrik am Rande Ut uxor viro suo reconcilietur; am Rande Vivente suo episcopo altero episcopo non debere I83; Ut uxor viro suo reconciliet fehlt SG670
+38 aut I83
+39 debet reconciliari] reconciliari debet V630
+40 ecclesię VD38; SG670
+41 ut Bcan4
+42 aut a se segregare episcopum suum] episcopum suum aut ab eo se segregare VD38
+43 eo] fehlt N442; ea SG670
+44 se] fehlt V630; SG670; Bcan4
+45 segregare korr. aus segrere O93
+46 adulterii] altero O93; adulterii sui V630
+47 alteri korr. aus altero V630; altero I83; Bcan4
+48 am Rande gravissimam VD38
+49 am Rande Quod episcopus sine intermissione praedicare et docere debeat VD38
+50 concupiscentiam I83; SG670; Bcan4; concupiscendum] concupiscendum eam VD38 
+51 am Rande V Bcan4
+52 am Rande necessario cum libenter audit VD38
+53 am Rande quando populus non audit libenter VD38
+54 inoportune VD38
+55 importune atque sine intermissione korr. aus importune SG670
+56 tota V630
+57 am Rande missum VD38
+58 attestante SG670
+59 Quodcumque I83; VD38; SG670; Bcan4
+60 ligaveris O93; alligaverit V630
+61 quodcumque I83; VD38; SG670; Bcan4
+62 solveris Bcan4
+63 am Rande VI Bcan4
+64 am Rande nec peccetis VD38
+65 obodiendi SG670
+66 detrahendi korr. aus detrahen O93
+67 portandi et fehlt SG670
+68 haec vobis et] et vobis SG670
+69 am Rande VII Bcan4
+70 delaceratos Bcan4
+71 propriis pulsos] propulsos SG670
+72 qui VD38
+73 aliubi I83; alibi korr. aus aliubi Bcan4
+74 am Rande plenissime VD38
+75 am Rande turpitudine VD38
+76 am Rande ordine VD38
+77 ee O93
+78 ut SG670
+79 am Rande prohiberi VD38
+80 interlinear eiectos SG670
+81 aliquem Bcan4
+82 am Rande aclamatione VD38
+83 am Rande usque hic VD38
+84 am Rande VIII Bcan4
+85 am Rande separatim distincte VD38
+86 singulatim SG670
+87 dicamus SG670
+88 am Rande Quod caritas omne bonum odium docet omne malum VD38
+89 discensiones I83; dissensiones korr. aus disscensiones Bcan4
+90 quia SG670
+91 laborat korr. aus laboret SG670
+92 episcopus] episcopus et korr. aus episcopus SG670
+93 unusquisque vestrum suum korr. aus unusquisque Bcan4
+94 proprium korr. aus proprium suum Bcan4
+95 am Rande sustinet VD38
+96 vero et korr. aus vero O93
+97 et fehlt V630
+98 et fehlt Bcan4
+99 pro eo fehlt V630
+100 animas vestras pro eo ponatis, sicut et ipse animam suam pro vobis, si necesse fuerit fehlt SG670
+101 et fehlt VD38
+102 debet] debeat animam suam SG670
+103 ergo VD38
+104 qui I83
+105 pervigilant] pro vobis vigilant V630
+106 et fehlt SG670
+107 am Rande Quod non est accusandus a vulgo I83; Vor Non Rubrik Quod episcopus non est accusandus a vulgo VIIII Bcan4
+108 am Rande repraehendendus VD38
+109 sit korr. aus is SG670
+110 am Rande domino positus VD38
+111 inordinatus korr. aus inordinatis Bcan4
+112 doctorum SG670
+113 peccantis I83; VD38; SG670; Bcan4
+114 interlinear et SG670
+115 principium VD38
+116 am Rande prudenti VD38
+117 probare fehlt VD38
+118 iusta Bcan4
+119 dedi korr. aus dedit Bcan4
+120 am Rande actionem eorum sationem VD38
+121 vias I83
+122 ista korr. aus iusta Bcan4
+123 insidiator] insidiator se korr. aus insidiator SG670
+124 bona fehlt I83; VD38; SG670; Bcan4
+125 am Rande De accusatoribus episcoporum vel reliquorum sacerdotum N442; am Rande De accusatoribus inquirendis I83; am Rande De causatoribus episcoporum sive sacerdotum VD38; Vor Unde Rubrik De accusatoribus inquirendum X Bcan4
+126 qui sunt]quis I83
+127 vituperatores korr. aus vituperatos VD38
+128 relicorum I83
+129 optet VD38
+130 discutiatur korr. aus discutiantur O93
+131 opinio] opinio id est korr. aus opinio SG670
+132 qua korr. aus quia V630
+133 am Rande praesumptione VD38
+134 qua vita fehlt SG670
+135 quave korr. aus quae O93
+136 praesumpserint korr. aus sumpserint SG670
+137 am Rande aut non VD38
+138 illis SG670
+139 am Rande contrarii VD38
+140 ecclesiaesiarum I83
+141 praevidendum est] praevidere debent N442; praevideant I83
+142 praevidendum est debent] praevideant SG670; Bcan4
+143 scandalizet V630
+144 sententię korr. aus scientię SG670
+145 qui VD38
+146 am Rande XI Bcan4
+147 pręcipitantis SG670
+148 am Rande pronunciatione VD38
+149 am Rande proibere VD38
+150 compesceret korr. aus compesceret et SG670
+151 ipse korr. aus ips SG670
+152 Descendam korr. aus Discendam Bcan4
+153 opere fehlt SG670
+154 nihil V630; I83; VD38; SG670; Bcan4
+155 ei fehlt VD38
+156 am Rande longitudinem VD38
+157 am Rande citati VD38
+158 am Rande aliquorum VD38
+159 quorundam V630; quoquam VD38
+160 quis VD38
+161 quisquam praesumat] praesumamus SG670
+162 am Rande praeoccupet VD38
+163 brobare O93
+164 am Rande sine ratione praesumptione VD38
+165 am Rande non inquisita VD38
+166 am Rande aliquo modo
+167 quomodo] quoquo modo VD38; SG670
+168 ut korr. aus et V630
+169 am Rande perturbent VD38
+170 am Rande leviter VD38
+171 certa korr. aus certe O93
+172 quis VD38
+173 ne O93; I83; VD38; SG670; Bcan4; nec korr. aus ne V630
+174 am Rande repente et cum furoere agendo citius iudicando
+175 interlinear aliquit VD38
+176 quidem Bcan4
+177 omnium] omnium cum SG670
+178 mala quorum fehlt SG670
+179 prius] prius nec SG670
+180 noluit O93; N442; VD38
+181 am Rande inquirens VD38
+182 et fehlt SG670
+183 incognita korr. aus cognita V630
+184 nullam N442
+185 iustaque korr. aus iustitiaque O93
+186 Tu korr. aus Tu e I83
+187 cadet V630; I83; VD38; SG670; Bcan4
+188 et per korr. aus et N442
+189 per prophetam David dominus] propheta David SG670
+190 excelsu I83; Bcan4
+191 am Rande a desero VD38
+192 solitudinem VD38
+193 exaltabitur O93
+194 et Bcan4
+195 interlinear purgato VD38
+196 meraco SG670
+197 plenum korr. aus plenus Bcan4
+198 mixtum I83; SG670; Bcan4
+199 am Rande potum dabit VD38
+200 faeces korr. aus faces V630; fes Bcan4
+201 viventes I83; VD38; Bcan4
+202 saeculum I83
+203 ait propheta] propheta ait VD38
+204 deus] deus iacob I83; VD38; SG670
+205 am Rande compresssus et somno gravatus VD38
+206 est korr. aus es V630
+207 aequus O93; N442; I83
+208 Ex tunc ira tua fehlt V630
+209 autum O93; autem V630
+210 tumens V630
+211 surrexerit V630; VD38; SG670; Bcan4
+212 faciet V630; VD38; faceret I83; Bcan4
+213 am Rande mansuetos VD38
+214 mitens I83
+215 am Rande subauditur relinquitur VD38
+216 idem inquit] inquit idem V630
+217 am Rande increpatio VD38
+218 abundatior de] habundantiori V630; habundantiore I83; abundantiori VD38; SG670; abundantiore Bcan4
+219 de fehlt VD38
+220 qui korr. aus quia V630
+221 Dilige SG670
+222 iuxta korr. aus iusta O93
+223 homo] o homo V630; VD38; SG670
+224 enim fehlt V630
+225 agis SG670; Bcan4
+226 am Rande condempnatio VD38
+227 am Rande putas VD38
+228 Existimantes I83
+229 autem hoc korr. aus autem O93
+230 Ignorans korr. aus Ignoras VD38; Ignoras Bcan4
+231 duritiam autem] autem duritiam V630; Bcan4
+232 thesaurizans I83
+233 am Rande vindicte VD38
+234 revelationis korr. aus revelationes Bcan4
+235 quidem secundum] quidem qui secundum korr. aus qui secundum quidem V630; quidem qui VD38; quidem qui secundum SG670
+236 poenitentiam, interlinear vel patientiam V630
+237 am Rande subaudiendum est vivunt VD38
+238 am Rande manifestavimus VD38
+239 quicquam VD38; quicquam, interlinear s SG670
+240 non est korr. aus non V630
+241 aspidum fehlt V630
+242 eorum] eorum et V630
+243 et viam pacis non cognoverunt fehlt SG670
+244 autem fehlt SG670
+245 autem quoniam korr. aus autem O93
+246 am Rande claudatur VD38
+247 am Rande homo VD38
+248 manifesta Bcan4
+249 am Rande a propheta confirmata VD38
+250 propetis SG670
+251 enim fehlt Bcan4
+252 gloriam V630; I83
+253 gratia VD38
+254 suae propter remissionem praecedentium delictorum, in sustentatione dei, ad ostensionem iustitiae fehlt I83
+255 am Rande peccatorum VD38
+256 sustentationem V630
+257 adversos Bcan4
+258 Quis korr. aus Qus O93
+259 separavit I83
+260 aestimati korr. aus aestimatus V630
+261 sumus korr. aus su V630
+262 oves V630; I83; VD38; SG670; Bcan4
+263 aliqua SG670
+264 est fehlt VD38
+265 idem ait korr. aus idem V630
+266 firmiores] firmiores et I83; Bcan4
+267 am Rande debilitores VD38
+268 unusquisque vestrum korr. aus unusquisque VD38
+269 Benedictus korr. aus Benictus SG670
+270 nos fehlt Bcan4
+271 omne I83
+272 consolatione V630
+273 am Rande afflictiones VD38
+274 interlinear consolationem VD38
+275 am Rande consolamur VD38
+276 ipsi a korr. aus ipsi V630
+277 abundat consolatio nostra] abundant consolationes I83; SG670; Bcan4
+278 nostra korr. aus vestra VD38
+279 sive korr. aus si N442
+280 exhortationem I83
+281 salutem I83
+282 quae korr. aus qua V630; que VD38; SG670
+283 operantur Bcan4
+284 tolerantia VD38; SG670
+285 passionem V630; Bcan4
+286 faciet korr. aus faciat V630; faciet N442; I83; SG670; Bcan4
+287 cum korr. aus cor O93
+288 cum temptatione korr. aus contemptatione V630
+289 am Rande exitum sive adiutorium VD38
+290 semper caritatem korr. aus caritatem semper SG670
+291 am Rande sequimini VD38
+292 cc] claris SG670
+293 EXPLICIT fehlt V630; SG670
 
 
 
@@ -334,4 +334,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/016_evaristus_unum_nos_fratres.htm" \
 
 
 
-PAGE  1

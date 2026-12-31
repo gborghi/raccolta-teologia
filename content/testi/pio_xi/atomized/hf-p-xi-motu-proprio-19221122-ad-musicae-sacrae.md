@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ad Musicae Sacrae, Motu Proprio, De Urbana Musicae Sacrae altiore Schola Pontificia constabilienda, d. 22 m. Novembris a. 1922, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/hf-p-xi-motu-proprio-19221122-ad-musicae-sacrae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/hf-p-xi-motu-proprio-19221122-ad-musicae-sacrae" data-author="Pio XI" data-workhref="works/pio_xi/hf-p-xi-motu-proprio-19221122-ad-musicae-sacrae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ad Musicae Sacrae, Motu Proprio, De Urbana Musicae Sacrae altiore Schola Pontificia constabilienda, d. 22 m. Novembris a. 1922, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. XI

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Litterae Encyclicae Dilexit nos de humano et divino amore Iesu Christi cordis (die XXIV mensis Octobris, anno MMXXIV)"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/20241024-enciclica-dilexit-nos"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/20241024-enciclica-dilexit-nos" data-author="Francesco" data-workhref="works/francesco/20241024-enciclica-dilexit-nos"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Litterae Encyclicae Dilexit nos de humano et divino amore Iesu Christi cordis (die XXIV mensis Octobris, anno MMXXIV)" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, enciclica, data non letta nell'url.

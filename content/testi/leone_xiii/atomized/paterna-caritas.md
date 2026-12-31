@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Paterna caritas (die 25 Iulii 1888)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/paterna-caritas"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/paterna-caritas" data-author="Leone XIII" data-workhref="works/leone_xiii/paterna-caritas"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Paterna caritas (die 25 Iulii 1888)" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA ENCYCLICA

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Selecta e Concilio Remensi [AD 0993]"
 author: "Silvester II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/silvester_ii/atomized/selecta-e-concilio-remensi" data-author="Silvester II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Selecta e Concilio Remensi [AD 0993]" data-chapter="" data-kind="intro"></span>
 
 
 0999-1003- Silvester II - Selecta e Concilio Remensi
@@ -37,4 +37,3 @@ Gerbertus gratia Dei Remorum episcopus, Guido Suessionicus, Adalbero Laudunensis
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sessio I Documenta"
 author: "Concilium Tridentinum"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_tridentinum/atomized/sessio-i-documenta" data-author="Concilium Tridentinum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sessio I Documenta" data-chapter="" data-kind="intro"></span>
 
 
 1545-1563- Concilium Tridentinum  - Documenta
@@ -2300,4 +2300,3 @@ Illustrissimi domini reverendissimi que patres placet ne vobis ut ad laudem dei 
 
 
 
-PAGE  1

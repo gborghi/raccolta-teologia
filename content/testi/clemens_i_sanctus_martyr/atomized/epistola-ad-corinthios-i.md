@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola ad Corinthios I"
 author: "Clemens I Sanctus Martyr"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_i_sanctus_martyr/atomized/epistola-ad-corinthios-i" data-author="Clemens I Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola ad Corinthios I" data-chapter="" data-kind="intro"></span>
 
 
 Clemens I Sanctus Martyr, Epistola ad Corinthios I. Lingua sul sito: GR. Il file è una scansione, senza strato di testo.

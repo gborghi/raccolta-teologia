@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Basiliense Basilea- Ferrara- Firenze- Roma — Documenta"
 author: "Concilium Basiliense Basilea- Ferrara- Firenze- Roma"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_basiliense_basilea-_ferrara-_firenze-_roma/atomized/documenta" data-author="Concilium Basiliense Basilea- Ferrara- Firenze- Roma"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Basiliense Basilea- Ferrara- Firenze- Roma — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 1431-1445- Concilium Basiliense [Basilea - Ferrara - Firenze - Roma] - Documenta
@@ -950,4 +950,3 @@ Si quis autem ....
 
 
 
-PAGE  1

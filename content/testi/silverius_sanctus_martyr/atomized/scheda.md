@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Silverius Sanctus Martyr"
 author: "Silverius Sanctus Martyr"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/silverius_sanctus_martyr/atomized/scheda" data-author="Silverius Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Silverius Sanctus Martyr" data-chapter="" data-kind="intro"></span>
 
 
 Silverius Sanctus Martyr. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

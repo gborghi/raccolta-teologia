@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Augustissimae Virginis Mariae (12 Septembris 1897)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/augustissimae-virginis-mariae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/augustissimae-virginis-mariae" data-author="Leone XIII" data-workhref="works/leone_xiii/augustissimae-virginis-mariae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Augustissimae Virginis Mariae (12 Septembris 1897)" data-chapter="" data-kind="intro"></span>
 
 
 SANCTISSIMI DOMINI NOSTRI

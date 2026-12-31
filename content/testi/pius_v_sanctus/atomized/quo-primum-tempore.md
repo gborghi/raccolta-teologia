@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quo Primum Tempore"
 author: "Pius V Sanctus"
 unitType: work
 tags:
@@ -10,12 +10,12 @@ tags:
 <div class="atom-reader" data-work="testi/pius_v_sanctus/atomized/quo-primum-tempore" data-author="Pius V Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quo Primum Tempore" data-chapter="" data-kind="intro"></span>
 
 
 1570-07-15- SS Pius V - Quo primum tempore
 
-INCLUDEPICTURE "http://custodi.club.fr/Tiara_papale.gif" \* MERGEFORMATINET  PIUS EPISCOPUS SERVUS SERVORUM DEI AD PERPETUAM REI MEMORIAM
+PIUS EPISCOPUS SERVUS SERVORUM DEI AD PERPETUAM REI MEMORIAM
  QUO PRIMUM tempore ad Apostolatus apicem assumpti fuimus, ad ea libenter animum, viresque nostras intendimus, et cogitationes omnes direximus, quæ ad Ecclesiasticum purum retinendum cultum pertinerent, eaque parare, et Deo ipso adjuvante, omni adhibito studio efficere contendimus. 
 Cumque inter alia sacri Tridentini Concilii decreta, Nobis statuendum esset de sacris libris, Catechismo, Missali et Breviario edendis atque emendandis: edito jam, Deo ipso annuente, ad populi eruditionem Catechismo, et ad debitas Deo persolvendas laudes Breviario castigato, omnino, ut Breviario Missale responderet, ut congruum est et conveniens (cum unum in Ecclesia Dei psallendi modum, unum Missæ celebrandæ ritum esse maxime deceat), necesse jam videbatur, ut, quod reliquum in hac parte esset, de ipso nempe Missali edendo, quam primum cogitaremus. 
 Quare eruditis delectis viris onus hoc demandandum duximus: qui quidem, diligenter collatis omnibus cum vetustis Nostræ Vaticanæ Bibliothecæ, aliisque undique conquisitis, emendatis atque incorruptis codicibus; necnon veterum consultis ac probatorum auctorum scriptis, qui de sacro eorumdem rituum instituto monumenta Nobis reliquerunt, ad pristinam Missale ipsum sanctorum Patrum normam ac ritum restituerunt. 
@@ -49,4 +49,3 @@ Scipio de Octavianis, Magister Cursorum.
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Spalense II — Documenta Omnia"
 author: "Concilium Spalense II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_spalense_ii/atomized/documenta-omnia" data-author="Concilium Spalense II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Spalense II — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0619-0619- Concilium Spalense II - Documenta Omnia
@@ -874,4 +874,3 @@ O93, f. 101va; V630, f. 182vb; W411, f. 202v; 1341, f. 116va; E97, f. 364ra
 
 
 
-PAGE  21

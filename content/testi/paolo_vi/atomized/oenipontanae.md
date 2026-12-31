@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Oenipontanae, Constitutio Apostolica, Administratio apostolica Oenipontana ad gradum dioecesis attollitur, d. 6 m. Augusti a. 1964, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/oenipontanae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/oenipontanae" data-author="Paolo VI" data-workhref="works/paolo_vi/oenipontanae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Oenipontanae, Constitutio Apostolica, Administratio apostolica Oenipontana ad gradum dioecesis attollitur, d. 6 m. Augusti a. 1964, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1964-08-06.

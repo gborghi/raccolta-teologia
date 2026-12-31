@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Ex Apostolatus Officio"
 author: "Paulus IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/paulus_iv/atomized/cum-ex-apostolatus-officio" data-author="Paulus IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Ex Apostolatus Officio" data-chapter="" data-kind="intro"></span>
 
 
 Paulus IV, Cum Ex Apostolatus Officio. Sul sito questa opera è segnata in ES.

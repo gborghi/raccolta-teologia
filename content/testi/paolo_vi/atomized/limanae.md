@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Limanae-Truxillensis, Constitutio Apostolica, Huarazensis dioecesis atque praelatura Huariensis a provincia ecclesiastica Limana distrahuntur et ad Truxillensem ascribuntur, d. 30 m. Iunii a. 1966, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/limanae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/limanae" data-author="Paolo VI" data-workhref="works/paolo_vi/limanae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Limanae-Truxillensis, Constitutio Apostolica, Huarazensis dioecesis atque praelatura Huariensis a provincia ecclesiastica Limana distrahuntur et ad Truxillensem ascribuntur, d. 30 m. Iunii a. 1966, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1966-06-30.

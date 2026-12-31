@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Inter Omnigenas"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/inter-omnigenas" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Inter Omnigenas" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Inter omnigenas
@@ -46,4 +46,3 @@ Tuttavia, se cercheranno, per quanto potranno, di scansare quelle adunanze di in
 27.	Perciò, Venerabili Fratelli, Diletti Figli, meditate ancora, e ancora guardate che, per il vizio di un animo ingrato, non si inaridisca il flusso della divina pietà verso di voi e sia tolto a voi il Regno di Dio, dal momento che avrete sdegnato di ottemperare alle sue leggi e di conservare i costumi rettamente stabiliti.
 28.	Se poi i sopraesposti decreti, ai quali amiamo richiamare il vostro modo di fare per la purezza delle santissime leggi della Chiesa, e che con Apostolica autorità con questa nostra Lettera vi dichiariamo che devono essere in tutto eseguiti da voi, vi sembreranno pesanti e impossibili da portarsi, badate di non attribuire per vostra opinione al leggero peso di Cristo e al giogo soave della sua legge quella pesantezza e molestia che traggono principio o dalla eccessiva sollecitudine di conservare i beni temporali, o dalla cupidigia di acquistarli. Se rigetterete queste cose e riterrete che non si può conciliare la servitù del mondo con quella che avete dichiarato a Cristo, tutto vi sembrerà davvero leggero e spedito nell’osservanza della legge cristiana. E poi Dio è fedele e non permetterà che voi siate perseguitati dagli infedeli né che siate tentati oltre le vostre forze, ma anzi dalla tentazione ricaverà un guadagno e ripagherà abbondantemente i pochi momenti delle vostre tribolazioni con un eterno cumulo di gloria. La qual cosa augurandovi di cuore dallo stesso Padre delle misericordie e Dio di ogni consolazione, impartiamo a voi tutti affettuosamente la Benedizione Apostolica.
 Dato a Roma, presso Santa Maria Maggiore, il 2 febbraio 1744, quarto anno del Nostro Pontificato.
-PAGE  5

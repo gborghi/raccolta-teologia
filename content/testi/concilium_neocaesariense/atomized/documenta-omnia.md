@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Neocaesariense — Documenta Omnia"
 author: "Concilium Neocaesariense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_neocaesariense/atomized/documenta-omnia" data-author="Concilium Neocaesariense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Neocaesariense — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0323- Concilium Neocaesariense - Documenta Omnia
@@ -236,4 +236,3 @@ O93, f. 38vb; V630, f. 81va; W411, f. 12v; V1341, f. 13ra; E97, f. 250rb
 
 
 
-PAGE  1

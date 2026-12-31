@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decretum ad Galliarum Episcopos de Conspirationibus et Illicitis Causis"
 author: "Callixtus I Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/callixtus_i_sanctus/atomized/decretum-ad-galliarum-episcopos-de-conspirationibus-et-illicitis-causis" data-author="Callixtus I Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decretum ad Galliarum Episcopos de Conspirationibus et Illicitis Causis" data-chapter="" data-kind="intro"></span>
 
 
 0217-0222- SS Callixtus I – Decretum ad Galliarum Episcopos de Conspirationibus et Illicitis Causis
@@ -18,441 +18,441 @@ tags:
 
 O93; f. 15va; N442, f. 38va; V630, f. 39vb; I83, f. 82rb; VD38, f. 74va; SG670, p. 149b; P9629, f. 14r
 
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote1sym#sdfootnote1sym" 1CUIUS HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote2sym#sdfootnote2sym" 2 SUPRA AD OMNES GALLIARUM URBIUM EPISCOPOS DE CONSPIRATIONIBUS HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote3sym#sdfootnote3sym" 3 ET RELIQUIS HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote4sym#sdfootnote4sym" 4 ILLICITIS CAUSIS, NE FIANT.
+1 CUIUS 2 SUPRA AD OMNES GALLIARUM URBIUM EPISCOPOS DE CONSPIRATIONIBUS 3 ET RELIQUIS 4 ILLICITIS CAUSIS, NE FIANT.
 
-Dilectissimis fratribus per Galliam constitutis universis episcopis Calistus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote5sym#sdfootnote5sym" 5.
+Dilectissimis fratribus per Galliam constitutis universis episcopis Calistus 5.
 
-Plurimorum relatu HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote6sym#sdfootnote6sym" 6  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote7sym#sdfootnote7sym" 7 comperimus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote8sym#sdfootnote8sym" 8 dilectionem vestram fervore HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote9sym#sdfootnote9sym" 9 spiritus sancti ita ecclesiae gubernacula firmiter contra impetus tenere et regere, ut naufragia HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote10sym#sdfootnote10sym" 10 detrimenta HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote11sym#sdfootnote11sym" 11 deo auctore HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote12sym#sdfootnote12sym" 12 non sentiat HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote13sym#sdfootnote13sym" 13.
-Talibus igitur gloriantes in<SG670, p. 150a>diciis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote14sym#sdfootnote14sym" 14 rogamus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote15sym#sdfootnote15sym" 15, ne illis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote16sym#sdfootnote16sym" 16 in partibus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote17sym#sdfootnote17sym" 17 contra statuta HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote18sym#sdfootnote18sym" 18 apostolica quicquam fieri sinatis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote19sym#sdfootnote19sym" 19, sed nostra fulti HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote20sym#sdfootnote20sym" 20 auctoritate nociva compescite HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote21sym#sdfootnote21sym" 21, illicita prohibete HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote22sym#sdfootnote22sym" 22.
-Conspirationum HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote23sym#sdfootnote23sym" 23  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote24sym#sdfootnote24sym" 24 vero crimina vestris in partibus vigere HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote25sym#sdfootnote25sym" 25 audivimus, et plebes contra episcopos suos conspirare HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote26sym#sdfootnote26sym" 26 nobis mandatum HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote27sym#sdfootnote27sym" 27 est. Cuius criminis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote28sym#sdfootnote28sym" 28 astutia non solum inter christianos abominabilis est, sed etiam inter ethnicos HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote29sym#sdfootnote29sym" 29 et ab exteris HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote30sym#sdfootnote30sym" 30 legibus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote31sym#sdfootnote31sym" 31 prohibita. Et idcirco huius criminis reos non solum ecclesiasticae, sed etiam saeculi damnant HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote32sym#sdfootnote32sym" 32 leges, et non solum conspiran<I83, f. 82va>tes HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote33sym#sdfootnote33sym" 33, sed et HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote34sym#sdfootnote34sym" 34 <VD38, f. 74vb> consentientes eis. Antecessores vero nostri cum HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote35sym#sdfootnote35sym" 35 plurima turba episcoporum, quicumque eorum in sacerdotali honore sunt positi aut exsistunt <O93, f. 15vb> clerici HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote36sym#sdfootnote36sym" 36, honore, quo HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote37sym#sdfootnote37sym" 37 utuntur, cadere HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote38sym#sdfootnote38sym" 38 praeceperunt, ceteros vero communione HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote39sym#sdfootnote39sym" 39 privari HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote40sym#sdfootnote40sym" 40 et ab ecclesia extorres HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote41sym#sdfootnote41sym" 41 fieri iusserunt, omnesque HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote42sym#sdfootnote42sym" 42 simul utriusque ordinis viros infames HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote43sym#sdfootnote43sym" 43 esse censuerunt HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote44sym#sdfootnote44sym" 44  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote45sym#sdfootnote45sym" 45, et non solum faci<SG670, p. 150b>entes, sed et HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote46sym#sdfootnote46sym" 46 eis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote47sym#sdfootnote47sym" 47 consentientes. Iustum est enim, ut, qui divina contemnunt mandata et HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote48sym#sdfootnote48sym" 48 inoboedientes HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote49sym#sdfootnote49sym" 49 patrum exsistunt iussionibus, severioribus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote50sym#sdfootnote50sym" 50 corrigantur vindictis, quatenus ceteri timorem habeant talia HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote51sym#sdfootnote51sym" 51 committere HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote52sym#sdfootnote52sym" 52, et deus gaudeat fraternitate ac concordia, et cuncti sumant HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote53sym#sdfootnote53sym" 53 severitatis atque bonitatis exemplum. Nam HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote54sym#sdfootnote54sym" 54 si, quod absit, ecclesiasticam sollicitudinem HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote55sym#sdfootnote55sym" 55 vigoremque neglegimus, perdit desidia HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote56sym#sdfootnote56sym" 56 disciplinam HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote57sym#sdfootnote57sym" 57 et animabus fidelium profecto HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote58sym#sdfootnote58sym" 58 nocebitur. Hi vero in nullius accusatione HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote59sym#sdfootnote59sym" 59 sunt recipiendi nec eorum vel anathe<N442, f. 38vb>matum HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote60sym#sdfootnote60sym" 60 vox ullum HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote61sym#sdfootnote61sym" 61 nocere HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote62sym#sdfootnote62sym" 62 aut accusare potest.
-Excommunicatos HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote63sym#sdfootnote63sym" 63 quoque HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote64sym#sdfootnote64sym" 64 a sacerdotibus nullus recipiat ante utriusque partis examina<I83, f. 82vb>tionem HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote65sym#sdfootnote65sym" 65 iustam, nec cum eis in oratione aut cibo vel potu aut <VD38, f. 75ra> osculo communicet HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote66sym#sdfootnote66sym" 66, nec ave HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote67sym#sdfootnote67sym" 67 eis dicat. Quia qui<SG670, p. 151a>cumque in <V630, f. 40ra> his vel aliis prohibitis scienter excommunicatis communicaverit, iuxta HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote68sym#sdfootnote68sym" 68 apostolorum HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote69sym#sdfootnote69sym" 69 institutionem et ipse HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote70sym#sdfootnote70sym" 70  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote71sym#sdfootnote71sym" 71 simili excommunicationi HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote72sym#sdfootnote72sym" 72 subiaceat HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote73sym#sdfootnote73sym" 73. Ab his ergo HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote74sym#sdfootnote74sym" 74 et HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote75sym#sdfootnote75sym" 75 clerici et laici se abstineant HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote76sym#sdfootnote76sym" 76, qui eadem pati HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote77sym#sdfootnote77sym" 77 noluerint HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote78sym#sdfootnote78sym" 78. Infidelibus quoque HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote79sym#sdfootnote79sym" 79 nolite coniungere HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote80sym#sdfootnote80sym" 80 nec cum eis ullam participationem HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote81sym#sdfootnote81sym" 81 habere. Talia vero agentes non fideles HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote82sym#sdfootnote82sym" 82, sed infideles iudicantur. Unde ait apostolus: Quae HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote83sym#sdfootnote83sym" 83 pars fideli cum infidele HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote84sym#sdfootnote84sym" 84, aut quae participatio iustitiae cum iniquitate?
-Nemo HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote85sym#sdfootnote85sym" 85  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote86sym#sdfootnote86sym" 86 quoque alterius HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote87sym#sdfootnote87sym" 87 terminos usurpet HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote88sym#sdfootnote88sym" 88  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote89sym#sdfootnote89sym" 89 nec HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote90sym#sdfootnote90sym" 90 alterius parrochianum HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote91sym#sdfootnote91sym" 91 iudicare aut excommunicare praesumat HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote92sym#sdfootnote92sym" 92, quia talis diiudicatio HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote93sym#sdfootnote93sym" 93 aut excommunicatio vel HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote94sym#sdfootnote94sym" 94 damnatio nec rata HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote95sym#sdfootnote95sym" 95  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote96sym#sdfootnote96sym" 96 erit nec vires ullas habebit, quoniam nullus alterius iudicis nisi sui sententia tenebitur aut damnabitur. Unde et dominus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote97sym#sdfootnote97sym" 97 <SG670, p. 151b> loquitur dicens: Ne transgrediaris terminos antiquos, quos posuerunt patres tui.
-Nullus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote98sym#sdfootnote98sym" 98 autem primas HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote99sym#sdfootnote99sym" 99 vel metropolitanus diocesiani HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote100sym#sdfootnote100sym" 100 <P9629, f. 14v> ecclesiam vel [parrochianum HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote101sym#sdfootnote101sym" 101 aut aliquid HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote102sym#sdfootnote102sym" 102 eius parrochiae HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote103sym#sdfootnote103sym" 103 praesumat <I83, f. 83ra> excommunicare vel iudicare HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote104sym#sdfootnote104sym" 104 aliquidve HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote105sym#sdfootnote105sym" 105 agere] absque eius consilio vel iudicio, sed hoc HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote106sym#sdfootnote106sym" 106 observet, [quod ab apostolis ac patribus et praedecessoribus nostris est statutum HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote107sym#sdfootnote107sym" 107 et a nobis] confirmatum, id est, si HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote108sym#sdfootnote108sym" 108 quis metropolitanus epis[copus, nisi quod ad suam solummodo propriam pertinet parrochiam, sine] consilio HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote109sym#sdfootnote109sym" 109 et voluntate omnium comprovincialium episcop[orum extra aliquid agere HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote110sym#sdfootnote110sym" 110 temptaverit, gradus sui peri]culo subiacebit, et quod egerit, irritum HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote111sym#sdfootnote111sym" 111 habeatur et vacuum. Sed quicq[uid de provincialium coepisco]porum HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote112sym#sdfootnote112sym" 112 causis eorumque ecclesiarum et clericorum atque saecularium necessitatibus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote113sym#sdfootnote113sym" 113 agere aut disponere necesse <SG670, p. 152a> fuerit, hoc cum omnium consensu provincialium HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote114sym#sdfootnote114sym" 114 agatur pontificum, non aliquo dominationis fastu HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote115sym#sdfootnote115sym" 115  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote116sym#sdfootnote116sym" 116, sed humillima et concordi administratione HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote117sym#sdfootnote117sym" 117, sicut dominus ait: Non veni ministrari, sed ministrare. Et alibi: Qui maior est vestrum HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote118sym#sdfootnote118sym" 118, erit minister vester, et reliqua. Similiter et ipsi HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote119sym#sdfootnote119sym" 119 comprovinciales episcopi cum eius HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote120sym#sdfootnote120sym" 120 consilio, nisi quantum ad proprias pertinet HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote121sym#sdfootnote121sym" 121 parrochias, agant iuxta sanctorum constituta patrum, ut uno animo, uno ore concorditer HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote122sym#sdfootnote122sym" 122 sancta glori<VD38, f. 75va>ficetur trinitas in saecula. Nullus primas, <I83, f. 83rb> nullus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote123sym#sdfootnote123sym" 123 metropolitanus nullusque reliquorum HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote124sym#sdfootnote124sym" 124 episcoporum alterius adeat civitatem aut ad possessionem accedat, quae ad eum non HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote125sym#sdfootnote125sym" 125 pertinet et alterius episcopi HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote126sym#sdfootnote126sym" 126 est parrochiae HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote127sym#sdfootnote127sym" 127 super cuiusquam HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote128sym#sdfootnote128sym" 128  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote129sym#sdfootnote129sym" 129 dispositione nisi vocatus <V630, f. 40rb> ab eo, cuius iuris HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote130sym#sdfootnote130sym" 130 esse HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote131sym#sdfootnote131sym" 131 dinoscitur, ut HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote132sym#sdfootnote132sym" 132 quiddam HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote133sym#sdfootnote133sym" 133 ibi HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote134sym#sdfootnote134sym" 134 disponat vel ordinet aut iudicet, si sui gradus honore potiri HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote135sym#sdfootnote135sym" 135 volue<SG670, p. 152b>rit. Sin aliter praesumpserit, damnabitur, et non solum ille, sed cooperantes HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote136sym#sdfootnote136sym" 136 eique consentientes, <N442, f. 39ra> quia sicut ordinatio, ita eis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote137sym#sdfootnote137sym" 137 et iudicatio et aliarum rerum dispositio prohibetur. Nam qui ordinare non poterit HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote138sym#sdfootnote138sym" 138, qualiter iudicabit HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote139sym#sdfootnote139sym" 139? Nullatenus procul dubio iudicabit aut iudicare poterit, quoniam, sicut alterius uxor nec HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote140sym#sdfootnote140sym" 140 adulterari ab aliquo vel iudicari aut disponi nisi a proprio viro eo vivente permittitur, sic nec uxor HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote141sym#sdfootnote141sym" 141 episcopi HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote142sym#sdfootnote142sym" 142, qui HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote143sym#sdfootnote143sym" 143 eius ecclesia vel HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote144sym#sdfootnote144sym" 144 parrochia indubitanter intellegitur, eo vivente absque HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote145sym#sdfootnote145sym" 145 eius iudicio et voluntate alteri HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote146sym#sdfootnote146sym" 146 iudicare vel disponere aut eius concubitu HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote147sym#sdfootnote147sym" 147 frui, id est ordinatione, ullatenus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote148sym#sdfootnote148sym" 148 conceditur HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote149sym#sdfootnote149sym" 149. Unde ait apostolus: Alligata est uxor le<I83, f. 83va>gi, quamdiu vir eius vivit, eo vero defuncto soluta HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote150sym#sdfootnote150sym" 150 est a lege viri. <VD38, f. 75vb> Similiter et HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote151sym#sdfootnote151sym" 151 sponsa episcopi, quia HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote152sym#sdfootnote152sym" 152 sponsa uxor HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote153sym#sdfootnote153sym" 153 est HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote154sym#sdfootnote154sym" 154, quae eius dicitur HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote155sym#sdfootnote155sym" 155 ecclesia, illo vivente ei HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote156sym#sdfootnote156sym" 156 est <SG670, p. 153a> alligata. Eo vero defuncto soluta est, cui voluerit, nubat, tantum in domino, id est regulariter. Si HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote157sym#sdfootnote157sym" 157 enim eo vivente alteri nupserit, adultera iudicabitur HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote158sym#sdfootnote158sym" 158. Similiter et ille, si adulteram HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote159sym#sdfootnote159sym" 159 sponte HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote160sym#sdfootnote160sym" 160 duxerit HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote161sym#sdfootnote161sym" 161, adulter aestimabitur et communione privabitur HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote162sym#sdfootnote162sym" 162. Si HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote163sym#sdfootnote163sym" 163 autem persecutus fuerit HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote164sym#sdfootnote164sym" 164 in sua ecclesia, fugiendum illi est ad alteram eique sociandum dicente domino: Si persecuti vos HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote165sym#sdfootnote165sym" 165 fuerint HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote166sym#sdfootnote166sym" 166 in unam HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote167sym#sdfootnote167sym" 167 civitatem, fugite in aliam. <O93, f. 16ra> Si autem utilitatis causa fuerit mutandus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote168sym#sdfootnote168sym" 168, non per HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote169sym#sdfootnote169sym" 169 se hoc agat, sed fratribus invitantibus et auctoritate huius sanctae sedis faciat, non ambitus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote170sym#sdfootnote170sym" 170 causa HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote171sym#sdfootnote171sym" 171, sed utilitatis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote172sym#sdfootnote172sym" 172.
-Coniunctiones HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote173sym#sdfootnote173sym" 173 autem consanguineorum fieri prohibete HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote174sym#sdfootnote174sym" 174, quod HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote175sym#sdfootnote175sym" 175 eas HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote176sym#sdfootnote176sym" 176 et divinae et saeculi HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote177sym#sdfootnote177sym" 177 prohibent leges. Leges ergo divinae haec agentes et eos, qui ex HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote178sym#sdfootnote178sym" 178 eis prodeunt HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote179sym#sdfootnote179sym" 179, non solum eiciunt HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote180sym#sdfootnote180sym" 180, sed et maledictos appellant. Leges vero HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote181sym#sdfootnote181sym" 181 saeculi infames HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote182sym#sdfootnote182sym" 182 tales vocant et <I83, f. 83vb> ab hereditate re<SG670, p. 153b>pellunt. Nos HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote183sym#sdfootnote183sym" 183 vero sequentes patres nostros infamia HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote184sym#sdfootnote184sym" 184 eos HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote185sym#sdfootnote185sym" 185 notamus et infames esse censemus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote186sym#sdfootnote186sym" 186, quia infamiae HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote187sym#sdfootnote187sym" 187 maculis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote188sym#sdfootnote188sym" 188 sunt aspersi.
-Nec HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote189sym#sdfootnote189sym" 189 eos viros HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote190sym#sdfootnote190sym" 190 vel HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote191sym#sdfootnote191sym" 191 accusationes HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote192sym#sdfootnote192sym" 192, <VD38, f. 76ra> quas HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote193sym#sdfootnote193sym" 193 leges saeculi reiciunt HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote194sym#sdfootnote194sym" 194, suscipere debemus. Eos autem consanguineos dicimus, quos divinae et imperatorum HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote195sym#sdfootnote195sym" 195 ac HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote196sym#sdfootnote196sym" 196  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote197sym#sdfootnote197sym" 197 Romanorum atque Graecorum leges consanguineos appellant et in HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote198sym#sdfootnote198sym" 198 hereditate HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote199sym#sdfootnote199sym" 199 suscipiunt nec repellere possunt. Talium HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote200sym#sdfootnote200sym" 200 enim HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote201sym#sdfootnote201sym" 201 coniunctiones HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote202sym#sdfootnote202sym" 202 nec legitimae HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote203sym#sdfootnote203sym" 203 sunt nec manere possunt, sed sunt repellendae. Quisquis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote204sym#sdfootnote204sym" 204 ergo non est legitime coniunctus vel absque dotali titulo HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote205sym#sdfootnote205sym" 205 ac be<V630, f. 40va>nedictione HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote206sym#sdfootnote206sym" 206 sacerdotis constat copulatus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote207sym#sdfootnote207sym" 207, sacerdotes vel HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote208sym#sdfootnote208sym" 208 legitime coniunctos criminari vel in eos testificari minime HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote209sym#sdfootnote209sym" 209 potest, quoniam omnis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote210sym#sdfootnote210sym" 210 incesti HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote211sym#sdfootnote211sym" 211 macula HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote212sym#sdfootnote212sym" 212 pollutus infamis est et accusare supradictos non permittitur. Non HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote213sym#sdfootnote213sym" 213 solum HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote214sym#sdfootnote214sym" 214 ergo hi reiciendi sunt et infames efficiuntur HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote215sym#sdfootnote215sym" 215, sed etiam HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote216sym#sdfootnote216sym" 216 omnes eis consentientes.
-Similiter HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote217sym#sdfootnote217sym" 217 <SG670, p. 154a> de raptoribus vel eis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote218sym#sdfootnote218sym" 218, qui seniores HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote219sym#sdfootnote219sym" 219 impetunt HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote220sym#sdfootnote220sym" 220, fieri censemus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote221sym#sdfootnote221sym" 221  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote222sym#sdfootnote222sym" 222. Hos vero HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote223sym#sdfootnote223sym" 223 saeculi leges interficiunt, sed nos misericor<I83, f. 84ra>dia praeeunte HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote224sym#sdfootnote224sym" 224 sub infamiae nota ad poenitentiam recipimus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote225sym#sdfootnote225sym" 225, ipsam HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote226sym#sdfootnote226sym" 226 quoque infamiam HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote227sym#sdfootnote227sym" 227, <N442, f. 39rb> qua HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote228sym#sdfootnote228sym" 228 sunt HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote229sym#sdfootnote229sym" 229  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote230sym#sdfootnote230sym" 230 aspersi HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote231sym#sdfootnote231sym" 231, delere non possumus, sed animas eorum per poenitentiam publicam et ecclesiae HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote232sym#sdfootnote232sym" 232 satisfactionem HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote233sym#sdfootnote233sym" 233 sanare cupimus, quia manifesta peccata non sunt occulta correctione HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote234sym#sdfootnote234sym" 234 purganda. <P9629, f. 15r> Omnes HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote235sym#sdfootnote235sym" 235 ergo, qui in [recta fide suspecti sunt, in accusatione HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote236sym#sdfootnote236sym" 236 sacerdotum et eorum, super quorum fide non] hesitatur HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote237sym#sdfootnote237sym" 237, minime recipi[antur HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote238sym#sdfootnote238sym" 238 et in testimonio humano dubii habeantur. Infirmari ergo oportet eorum vocem HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote239sym#sdfootnote239sym" 239,] de quorum fide dubitatur HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote240sym#sdfootnote240sym" 240, nec eis omn[ino <VD38, f. 76rb> esse HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote241sym#sdfootnote241sym" 241 credendum, qui rectam fidem ignorant. Quaerendum est ergo] in iudicio, cuius sit conversationis et HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote242sym#sdfootnote242sym" 242 fidei is HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote243sym#sdfootnote243sym" 243  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote244sym#sdfootnote244sym" 244, qui accusat, [et is, qui accusatur, quoniam hi, qui non sunt rectae HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote245sym#sdfootnote245sym" 245] conversationis ac fidei, et quorum vita <SG670, p. 154b> est accusabilis, non permittuntur maiores [natu accusare, nec quorum fides HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote246sym#sdfootnote246sym" 246, vita] et libertas nescitur, neque viles personae in eorum recipiantur accusationem. Rimandae HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote247sym#sdfootnote247sym" 247 vero sunt accusatorum enucleatim HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote248sym#sdfootnote248sym" 248 personae, qui sine scripto difficile, per scriptum autem numquam recipiantur HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote249sym#sdfootnote249sym" 249, quia HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote250sym#sdfootnote250sym" 250 per scripturam nullus <I83, f. 84rb> accusari HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote251sym#sdfootnote251sym" 251 potest, sed propria voce et praesente eo, quem accusare voluerit, suam HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote252sym#sdfootnote252sym" 252 quisquis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote253sym#sdfootnote253sym" 253 agat accusationem HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote254sym#sdfootnote254sym" 254, nec absente eo, quem HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote255sym#sdfootnote255sym" 255 accusare HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote256sym#sdfootnote256sym" 256 voluerit, quicumque accusator credatur HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote257sym#sdfootnote257sym" 257  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote258sym#sdfootnote258sym" 258. Similiter testes per quamcumque HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote259sym#sdfootnote259sym" 259 scripturam testimonium HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote260sym#sdfootnote260sym" 260 non HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote261sym#sdfootnote261sym" 261 proferant, sed praesentes, quae HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote262sym#sdfootnote262sym" 262 viderunt et noverunt, veraciter testimonium dicant HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote263sym#sdfootnote263sym" 263. Nec de aliis causis vel negotiis testimonium dicant, nisi de his, quae sub praesentia eorum acta HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote264sym#sdfootnote264sym" 264 esse noscuntur.
-Accusatores HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote265sym#sdfootnote265sym" 265  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote266sym#sdfootnote266sym" 266 vero consanguinei adversus extraneos testimonium non dicant, nec familiares vel de HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote267sym#sdfootnote267sym" 267 domo prodeuntes, sed si voluerint et invicem consenserint HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote268sym#sdfootnote268sym" 268, inter HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote269sym#sdfootnote269sym" 269  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote270sym#sdfootnote270sym" 270 se parentes tantummodo testificentur, et non in alios. Nec accusatores vel testes suspecti recipiantur, quia propinquitatis et familiaritatis ac domi<SG670, p. 155a>nationis affectio HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote271sym#sdfootnote271sym" 271 veritatem HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote272sym#sdfootnote272sym" 272 impedire HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote273sym#sdfootnote273sym" 273 solet. Amor carnalis et timor atque avaritia plerumque sensus <V630, f. 40rb> hebetant HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote274sym#sdfootnote274sym" 274 humanos et pervertunt opiniones, ut quaestum HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote275sym#sdfootnote275sym" 275 pietatem putent et pecuniam quasi mercedem prudentiae.
-Nemo enim in dolo loquatur ad proximum <VD38, f. 76vb> suum, fovea alta est os malivoli, innocens dum credit HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote276sym#sdfootnote276sym" 276 facile, cito labitur HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote277sym#sdfootnote277sym" 277. Sed iste lapsus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote278sym#sdfootnote278sym" 278 resurgit HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote279sym#sdfootnote279sym" 279, <I83, f. 84va> et HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote280sym#sdfootnote280sym" 280 tergiversator HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote281sym#sdfootnote281sym" 281 suis artibus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote282sym#sdfootnote282sym" 282 praecipitatur HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote283sym#sdfootnote283sym" 283  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote284sym#sdfootnote284sym" 284, unde numquam exiliat HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote285sym#sdfootnote285sym" 285 atque evadat. Ponderet HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote286sym#sdfootnote286sym" 286  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote287sym#sdfootnote287sym" 287 ergo unusquisque sermones suos, et quod sibi loqui non vult, alteri non loquatur, unde bene sacra ait HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote288sym#sdfootnote288sym" 288 scriptura: <N442, f. 39va> Quod tibi non vis fieri, alteri HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote289sym#sdfootnote289sym" 289 ne facias. Nos HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote290sym#sdfootnote290sym" 290 enim tempore indigemus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote291sym#sdfootnote291sym" 291, ut aliquid maturius HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote292sym#sdfootnote292sym" 292 agamus, nec praecipitemus consilia et opera nostra neque ordinem HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote293sym#sdfootnote293sym" 293 corrumpamus. Sed si aliquis lapsus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote294sym#sdfootnote294sym" 294 quoquo HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote295sym#sdfootnote295sym" 295 modo HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote296sym#sdfootnote296sym" 296 fuerit, portemus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote297sym#sdfootnote297sym" 297 eum et HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote298sym#sdfootnote298sym" 298 fraterno corripiamus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote299sym#sdfootnote299sym" 299 affectu HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote300sym#sdfootnote300sym" 300, sicut ait beatus apostolus: Si HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote301sym#sdfootnote301sym" 301 praeoccupatus fuerit homo in aliquo HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote302sym#sdfootnote302sym" 302 delicto, vos, qui spiritales estis, <SG670, p. 155b> instruite HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote303sym#sdfootnote303sym" 303 huiusmodi in spiritu lenitatis considerans teipsum, ne et tu tempteris. Alter alterius onera portate, et sic adimplebitis legem Christi.
-Porro HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote304sym#sdfootnote304sym" 304 sanctus David de criminibus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote305sym#sdfootnote305sym" 305 mortiferis egit poenitentiam et tamen in honore <O93, f. 16rb> permansit. Beatus quoque Petrus amarissimas lacrimas fudit, quando dominum negasse poenituit, sed tamen apostolus permansit HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote306sym#sdfootnote306sym" 306. Et dominus per HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote307sym#sdfootnote307sym" 307 prophetam peccantibus pollicetur HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote308sym#sdfootnote308sym" 308 dicens: <VD38, f. 76vb> Peccator in quacumque <I83, f. 84vb> die conversus ingemuerit, omnium iniquitatum illius amplius non recordabor.
-Errant HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote309sym#sdfootnote309sym" 309  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote310sym#sdfootnote310sym" 310 enim, qui putant sacerdotes post lapsum, si condignam HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote311sym#sdfootnote311sym" 311 egerint HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote312sym#sdfootnote312sym" 312 poenitentiam, domino ministrare non posse et suis honoribus frui, si bonam HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote313sym#sdfootnote313sym" 313 deinceps vitam duxerint HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote314sym#sdfootnote314sym" 314 et suum sacerdotium condigne HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote315sym#sdfootnote315sym" 315  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote316sym#sdfootnote316sym" 316 custodierint. Et ipsi, qui hoc putant, non solum errant HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote317sym#sdfootnote317sym" 317, sed etiam HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote318sym#sdfootnote318sym" 318 traditas ecclesiae claves disputare HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote319sym#sdfootnote319sym" 319 et agere HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote320sym#sdfootnote320sym" 320 videntur, de quibus dictum est: <SG670, p. 156a> Quaecumque solveritis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote321sym#sdfootnote321sym" 321 in HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote322sym#sdfootnote322sym" 322 terra, erunt soluta et in caelo, alioquin haec sententia aut domini non est aut vera HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote323sym#sdfootnote323sym" 323. Nos vero indubitanter tam domini sacerdotes quam reliquos fideles post dignam satisfactionem posse HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote324sym#sdfootnote324sym" 324 redire HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote325sym#sdfootnote325sym" 325 ad honores credimus testante domino per prophetam: Numquid qui cadit HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote326sym#sdfootnote326sym" 326 non adiciat HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote327sym#sdfootnote327sym" 327, ut resurgat, et qui aversus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote328sym#sdfootnote328sym" 328 est, non revertetur? Et alibi: Nolo, inquit dominus, mortem peccatoris, sed ut convertatur et vivat. Et propheta David poenitentiam HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote329sym#sdfootnote329sym" 329 agens dixit: Redde mihi laetitiam salutaris tui et spiritu principali confirma HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote330sym#sdfootnote330sym" 330 me. <V630, f. 41ra> Ipse namque post HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote331sym#sdfootnote331sym" 331 poenitentiam et alios docuit et HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote332sym#sdfootnote332sym" 332 sacrificium deo obtulit dans exemplum <VD38, f. 77ra> doctoribus sanctae ecclesiae, si lapsi HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote333sym#sdfootnote333sym" 333 fue<I83, f. 85ra>rint et HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote334sym#sdfootnote334sym" 334 condignam HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote335sym#sdfootnote335sym" 335 poenitentiam HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote336sym#sdfootnote336sym" 336 deo gesserint HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote337sym#sdfootnote337sym" 337, utrumque facere posse. Docuit enim, quando dixit: Doceam iniquos vias tuas, et impii HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote338sym#sdfootnote338sym" 338 <SG670, p. 156b> ad te convertentur. Et sacrificium deo pro HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote339sym#sdfootnote339sym" 339 se obtulit, dum dicebat: Sacrificium deo spiritus contribulatus. Videns enim HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote340sym#sdfootnote340sym" 340 propheta HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote341sym#sdfootnote341sym" 341 scelera sua mundata per poenitentiam <P9629, f. 15v> non dubitavit [praedicando et domino libando HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote342sym#sdfootnote342sym" 342 curare aliena. Lacrimarum ergo effusio movet HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote343sym#sdfootnote343sym" 343 animi passionem.] Satisfactione HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote344sym#sdfootnote344sym" 344  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote345sym#sdfootnote345sym" 345 autem impleta avertitur HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote346sym#sdfootnote346sym" 346 [animus ab ira. Qui enim non HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote347sym#sdfootnote347sym" 347 ignoscit HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote348sym#sdfootnote348sym" 348 alteri, quomodo sibi HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote349sym#sdfootnote349sym" 349 putat] subvenire HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote350sym#sdfootnote350sym" 350? Superabundant HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote351sym#sdfootnote351sym" 351 ergo peccata, s[uperabundet HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote352sym#sdfootnote352sym" 352 et misericordia, quoniam apud dominum mi]sericordia et copiosa HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote353sym#sdfootnote353sym" 353 apud eum redemptio. Penes HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote354sym#sdfootnote354sym" 354 dominum enim [omnium abundantia est, quia dominus virtu]tum ipse est rex gloriae. Ait enim apostolus: Omnes peccav[erunt et egent gloria HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote355sym#sdfootnote355sym" 355 dei, iustifica]ti gratis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote356sym#sdfootnote356sym" 356  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote357sym#sdfootnote357sym" 357 per gratiam ipsius, per redemptionem, quae est in Christo Iesu, quem pr[oposu]it deus propitiatorem HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote358sym#sdfootnote358sym" 358 per fidem <VD38, f. 77rb> in sanguine ipsius ad ostensionem iustitiae <SG670, p. 157a> suae HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote359sym#sdfootnote359sym" 359 propter remissionem praecedentium delictorum, in sustentatione HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote360sym#sdfootnote360sym" 360 dei, ad ostensionem iustitiae HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote361sym#sdfootnote361sym" 361 <I83, f. 85rb> eius in hoc tempore, ut sit ipse ius<N442, f. 39vb>tus et iustificans eum, qui ex fide est Iesu HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote362sym#sdfootnote362sym" 362 Christi. David HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote363sym#sdfootnote363sym" 363 enim dicit: Beati, quorum remissae sunt iniquitates et quorum tecta sunt peccata. Beatus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote364sym#sdfootnote364sym" 364  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote365sym#sdfootnote365sym" 365, cui non imputavit HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote366sym#sdfootnote366sym" 366 dominus peccatum. Mundatur HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote367sym#sdfootnote367sym" 367 ergo homo a peccato et resurgit gratia dei a HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote368sym#sdfootnote368sym" 368 lapsu HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote369sym#sdfootnote369sym" 369 et in pristino manet officio iuxta praedictas auctoritates, videat HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote370sym#sdfootnote370sym" 370, ne amplius peccet, ut HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote371sym#sdfootnote371sym" 371 sententia HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote372sym#sdfootnote372sym" 372 evangelica HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote373sym#sdfootnote373sym" 373 maneat HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote374sym#sdfootnote374sym" 374 in eo, quae HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote375sym#sdfootnote375sym" 375 ait: Vade et amplius noli peccare. Unde ait apostolus: Non ergo regnet peccatum in vestro mortali corpore, ut oboediatis concupiscentiis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote376sym#sdfootnote376sym" 376 eius, sed neque HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote377sym#sdfootnote377sym" 377 exhibeatis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote378sym#sdfootnote378sym" 378 membra vestra arma iniquitatis peccato, sed exhibete vos tamquam HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote379sym#sdfootnote379sym" 379 ex mortuis viventes et membra vestra arma iustitiae <SG670, p. 157b> deo. Peccatum enim vobis non dominabitur, non enim sub lege estis, sed sub gratia. Quid HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote380sym#sdfootnote380sym" 380 ergo? Peccavimus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote381sym#sdfootnote381sym" 381, quoniam non HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote382sym#sdfootnote382sym" 382 sumus sub lege, sed sub gratia HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote383sym#sdfootnote383sym" 383? Absit. <VD38, f. 77va> Nescitis, quoniam HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote384sym#sdfootnote384sym" 384, cui exhibetis vos servos ad oboediendum, servi estis eius, cui oboeditis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote385sym#sdfootnote385sym" 385, sive peccati ad mortem, sive oboeditionis ad iustitiam? Gratias autem <I83, f. 85va> deo, quod fuistis servi peccati, oboedistis autem ex corde in eam formam doctrinae HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote386sym#sdfootnote386sym" 386, in qua HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote387sym#sdfootnote387sym" 387 traditi estis. Liberati autem a peccato servi HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote388sym#sdfootnote388sym" 388  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote389sym#sdfootnote389sym" 389 facti estis iustitiae, humanum HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote390sym#sdfootnote390sym" 390 <V630, f. 41rb> dico. Maius enim HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote391sym#sdfootnote391sym" 391 peccatum est iudicantis quam eius, qui iudicatur. Existimas HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote392sym#sdfootnote392sym" 392 autem hoc HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote393sym#sdfootnote393sym" 393, inquit HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote394sym#sdfootnote394sym" 394 apostolus, o homo omnis, qui iudicas HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote395sym#sdfootnote395sym" 395 eos, qui talia agunt et facis ea, quia tu effugies iudicium dei? An divitias bonitatis eius et patientiae et longanimitatis contemnis? Ignoras HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote396sym#sdfootnote396sym" 396, quoniam benignitas dei ad poenitentiam te adducit? Secundum duritiam <SG670, p. 158a> autem tuam et impoenitens cor thesaurizas tibi iram in die irae et revelationis iusti iudicii dei, qui reddet unicuique secundum opera eius: his quidem, qui secundum patientiam boni operis gloriam et honorem et incorruptionem quaerentibus vitam aeternam, his autem, qui ex contentione et, qui non acquiescunt veritati, credunt autem iniquitati, ira et indignatio, tri<VD38, f. 77vb>bulatio et angustia in omnem animam hominis operantis malum, Iudaei primum et Graeci, <O93, f. 16va> gloria autem et honor et pax <I83, f. 85vb> omni operanti bonum. Sententiam HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote397sym#sdfootnote397sym" 397, fratres, quae misericordiam vetat HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote398sym#sdfootnote398sym" 398, non solum tenere, sed et HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote399sym#sdfootnote399sym" 399 audire refugite HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote400sym#sdfootnote400sym" 400, quia potior HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote401sym#sdfootnote401sym" 401 est misericordia omnibus holocaustomatibus HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote402sym#sdfootnote402sym" 402 et sacrificiis.
-Consultis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote403sym#sdfootnote403sym" 403 vestris breviter respondimus, quia HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote404sym#sdfootnote404sym" 404 oppressos HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote405sym#sdfootnote405sym" 405 nimis et aliis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote406sym#sdfootnote406sym" 406 praeoccupatos HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote407sym#sdfootnote407sym" 407 iudiciis HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote408sym#sdfootnote408sym" 408 litterae nos invenere HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote409sym#sdfootnote409sym" 409  HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote410sym#sdfootnote410sym" 410 vestrae.
+Plurimorum relatu 6  7 comperimus 8 dilectionem vestram fervore 9 spiritus sancti ita ecclesiae gubernacula firmiter contra impetus tenere et regere, ut naufragia 10 detrimenta 11 deo auctore 12 non sentiat 13.
+Talibus igitur gloriantes in<SG670, p. 150a>diciis 14 rogamus 15, ne illis 16 in partibus 17 contra statuta 18 apostolica quicquam fieri sinatis 19, sed nostra fulti 20 auctoritate nociva compescite 21, illicita prohibete 22.
+Conspirationum 23  24 vero crimina vestris in partibus vigere 25 audivimus, et plebes contra episcopos suos conspirare 26 nobis mandatum 27 est. Cuius criminis 28 astutia non solum inter christianos abominabilis est, sed etiam inter ethnicos 29 et ab exteris 30 legibus 31 prohibita. Et idcirco huius criminis reos non solum ecclesiasticae, sed etiam saeculi damnant 32 leges, et non solum conspiran<I83, f. 82va>tes 33, sed et 34 <VD38, f. 74vb> consentientes eis. Antecessores vero nostri cum 35 plurima turba episcoporum, quicumque eorum in sacerdotali honore sunt positi aut exsistunt <O93, f. 15vb> clerici 36, honore, quo 37 utuntur, cadere 38 praeceperunt, ceteros vero communione 39 privari 40 et ab ecclesia extorres 41 fieri iusserunt, omnesque 42 simul utriusque ordinis viros infames 43 esse censuerunt 44  45, et non solum faci<SG670, p. 150b>entes, sed et 46 eis 47 consentientes. Iustum est enim, ut, qui divina contemnunt mandata et 48 inoboedientes 49 patrum exsistunt iussionibus, severioribus 50 corrigantur vindictis, quatenus ceteri timorem habeant talia 51 committere 52, et deus gaudeat fraternitate ac concordia, et cuncti sumant 53 severitatis atque bonitatis exemplum. Nam 54 si, quod absit, ecclesiasticam sollicitudinem 55 vigoremque neglegimus, perdit desidia 56 disciplinam 57 et animabus fidelium profecto 58 nocebitur. Hi vero in nullius accusatione 59 sunt recipiendi nec eorum vel anathe<N442, f. 38vb>matum 60 vox ullum 61 nocere 62 aut accusare potest.
+Excommunicatos 63 quoque 64 a sacerdotibus nullus recipiat ante utriusque partis examina<I83, f. 82vb>tionem 65 iustam, nec cum eis in oratione aut cibo vel potu aut <VD38, f. 75ra> osculo communicet 66, nec ave 67 eis dicat. Quia qui<SG670, p. 151a>cumque in <V630, f. 40ra> his vel aliis prohibitis scienter excommunicatis communicaverit, iuxta 68 apostolorum 69 institutionem et ipse 70  71 simili excommunicationi 72 subiaceat 73. Ab his ergo 74 et 75 clerici et laici se abstineant 76, qui eadem pati 77 noluerint 78. Infidelibus quoque 79 nolite coniungere 80 nec cum eis ullam participationem 81 habere. Talia vero agentes non fideles 82, sed infideles iudicantur. Unde ait apostolus: Quae 83 pars fideli cum infidele 84, aut quae participatio iustitiae cum iniquitate?
+Nemo 85  86 quoque alterius 87 terminos usurpet 88  89 nec 90 alterius parrochianum 91 iudicare aut excommunicare praesumat 92, quia talis diiudicatio 93 aut excommunicatio vel 94 damnatio nec rata 95  96 erit nec vires ullas habebit, quoniam nullus alterius iudicis nisi sui sententia tenebitur aut damnabitur. Unde et dominus 97 <SG670, p. 151b> loquitur dicens: Ne transgrediaris terminos antiquos, quos posuerunt patres tui.
+Nullus 98 autem primas 99 vel metropolitanus diocesiani 100 <P9629, f. 14v> ecclesiam vel [parrochianum 101 aut aliquid 102 eius parrochiae 103 praesumat <I83, f. 83ra> excommunicare vel iudicare 104 aliquidve 105 agere] absque eius consilio vel iudicio, sed hoc 106 observet, [quod ab apostolis ac patribus et praedecessoribus nostris est statutum 107 et a nobis] confirmatum, id est, si 108 quis metropolitanus epis[copus, nisi quod ad suam solummodo propriam pertinet parrochiam, sine] consilio 109 et voluntate omnium comprovincialium episcop[orum extra aliquid agere 110 temptaverit, gradus sui peri]culo subiacebit, et quod egerit, irritum 111 habeatur et vacuum. Sed quicq[uid de provincialium coepisco]porum 112 causis eorumque ecclesiarum et clericorum atque saecularium necessitatibus 113 agere aut disponere necesse <SG670, p. 152a> fuerit, hoc cum omnium consensu provincialium 114 agatur pontificum, non aliquo dominationis fastu 115  116, sed humillima et concordi administratione 117, sicut dominus ait: Non veni ministrari, sed ministrare. Et alibi: Qui maior est vestrum 118, erit minister vester, et reliqua. Similiter et ipsi 119 comprovinciales episcopi cum eius 120 consilio, nisi quantum ad proprias pertinet 121 parrochias, agant iuxta sanctorum constituta patrum, ut uno animo, uno ore concorditer 122 sancta glori<VD38, f. 75va>ficetur trinitas in saecula. Nullus primas, <I83, f. 83rb> nullus 123 metropolitanus nullusque reliquorum 124 episcoporum alterius adeat civitatem aut ad possessionem accedat, quae ad eum non 125 pertinet et alterius episcopi 126 est parrochiae 127 super cuiusquam 128  129 dispositione nisi vocatus <V630, f. 40rb> ab eo, cuius iuris 130 esse 131 dinoscitur, ut 132 quiddam 133 ibi 134 disponat vel ordinet aut iudicet, si sui gradus honore potiri 135 volue<SG670, p. 152b>rit. Sin aliter praesumpserit, damnabitur, et non solum ille, sed cooperantes 136 eique consentientes, <N442, f. 39ra> quia sicut ordinatio, ita eis 137 et iudicatio et aliarum rerum dispositio prohibetur. Nam qui ordinare non poterit 138, qualiter iudicabit 139? Nullatenus procul dubio iudicabit aut iudicare poterit, quoniam, sicut alterius uxor nec 140 adulterari ab aliquo vel iudicari aut disponi nisi a proprio viro eo vivente permittitur, sic nec uxor 141 episcopi 142, qui 143 eius ecclesia vel 144 parrochia indubitanter intellegitur, eo vivente absque 145 eius iudicio et voluntate alteri 146 iudicare vel disponere aut eius concubitu 147 frui, id est ordinatione, ullatenus 148 conceditur 149. Unde ait apostolus: Alligata est uxor le<I83, f. 83va>gi, quamdiu vir eius vivit, eo vero defuncto soluta 150 est a lege viri. <VD38, f. 75vb> Similiter et 151 sponsa episcopi, quia 152 sponsa uxor 153 est 154, quae eius dicitur 155 ecclesia, illo vivente ei 156 est <SG670, p. 153a> alligata. Eo vero defuncto soluta est, cui voluerit, nubat, tantum in domino, id est regulariter. Si 157 enim eo vivente alteri nupserit, adultera iudicabitur 158. Similiter et ille, si adulteram 159 sponte 160 duxerit 161, adulter aestimabitur et communione privabitur 162. Si 163 autem persecutus fuerit 164 in sua ecclesia, fugiendum illi est ad alteram eique sociandum dicente domino: Si persecuti vos 165 fuerint 166 in unam 167 civitatem, fugite in aliam. <O93, f. 16ra> Si autem utilitatis causa fuerit mutandus 168, non per 169 se hoc agat, sed fratribus invitantibus et auctoritate huius sanctae sedis faciat, non ambitus 170 causa 171, sed utilitatis 172.
+Coniunctiones 173 autem consanguineorum fieri prohibete 174, quod 175 eas 176 et divinae et saeculi 177 prohibent leges. Leges ergo divinae haec agentes et eos, qui ex 178 eis prodeunt 179, non solum eiciunt 180, sed et maledictos appellant. Leges vero 181 saeculi infames 182 tales vocant et <I83, f. 83vb> ab hereditate re<SG670, p. 153b>pellunt. Nos 183 vero sequentes patres nostros infamia 184 eos 185 notamus et infames esse censemus 186, quia infamiae 187 maculis 188 sunt aspersi.
+Nec 189 eos viros 190 vel 191 accusationes 192, <VD38, f. 76ra> quas 193 leges saeculi reiciunt 194, suscipere debemus. Eos autem consanguineos dicimus, quos divinae et imperatorum 195 ac 196  197 Romanorum atque Graecorum leges consanguineos appellant et in 198 hereditate 199 suscipiunt nec repellere possunt. Talium 200 enim 201 coniunctiones 202 nec legitimae 203 sunt nec manere possunt, sed sunt repellendae. Quisquis 204 ergo non est legitime coniunctus vel absque dotali titulo 205 ac be<V630, f. 40va>nedictione 206 sacerdotis constat copulatus 207, sacerdotes vel 208 legitime coniunctos criminari vel in eos testificari minime 209 potest, quoniam omnis 210 incesti 211 macula 212 pollutus infamis est et accusare supradictos non permittitur. Non 213 solum 214 ergo hi reiciendi sunt et infames efficiuntur 215, sed etiam 216 omnes eis consentientes.
+Similiter 217 <SG670, p. 154a> de raptoribus vel eis 218, qui seniores 219 impetunt 220, fieri censemus 221  222. Hos vero 223 saeculi leges interficiunt, sed nos misericor<I83, f. 84ra>dia praeeunte 224 sub infamiae nota ad poenitentiam recipimus 225, ipsam 226 quoque infamiam 227, <N442, f. 39rb> qua 228 sunt 229  230 aspersi 231, delere non possumus, sed animas eorum per poenitentiam publicam et ecclesiae 232 satisfactionem 233 sanare cupimus, quia manifesta peccata non sunt occulta correctione 234 purganda. <P9629, f. 15r> Omnes 235 ergo, qui in [recta fide suspecti sunt, in accusatione 236 sacerdotum et eorum, super quorum fide non] hesitatur 237, minime recipi[antur 238 et in testimonio humano dubii habeantur. Infirmari ergo oportet eorum vocem 239,] de quorum fide dubitatur 240, nec eis omn[ino <VD38, f. 76rb> esse 241 credendum, qui rectam fidem ignorant. Quaerendum est ergo] in iudicio, cuius sit conversationis et 242 fidei is 243  244, qui accusat, [et is, qui accusatur, quoniam hi, qui non sunt rectae 245] conversationis ac fidei, et quorum vita <SG670, p. 154b> est accusabilis, non permittuntur maiores [natu accusare, nec quorum fides 246, vita] et libertas nescitur, neque viles personae in eorum recipiantur accusationem. Rimandae 247 vero sunt accusatorum enucleatim 248 personae, qui sine scripto difficile, per scriptum autem numquam recipiantur 249, quia 250 per scripturam nullus <I83, f. 84rb> accusari 251 potest, sed propria voce et praesente eo, quem accusare voluerit, suam 252 quisquis 253 agat accusationem 254, nec absente eo, quem 255 accusare 256 voluerit, quicumque accusator credatur 257  258. Similiter testes per quamcumque 259 scripturam testimonium 260 non 261 proferant, sed praesentes, quae 262 viderunt et noverunt, veraciter testimonium dicant 263. Nec de aliis causis vel negotiis testimonium dicant, nisi de his, quae sub praesentia eorum acta 264 esse noscuntur.
+Accusatores 265  266 vero consanguinei adversus extraneos testimonium non dicant, nec familiares vel de 267 domo prodeuntes, sed si voluerint et invicem consenserint 268, inter 269  270 se parentes tantummodo testificentur, et non in alios. Nec accusatores vel testes suspecti recipiantur, quia propinquitatis et familiaritatis ac domi<SG670, p. 155a>nationis affectio 271 veritatem 272 impedire 273 solet. Amor carnalis et timor atque avaritia plerumque sensus <V630, f. 40rb> hebetant 274 humanos et pervertunt opiniones, ut quaestum 275 pietatem putent et pecuniam quasi mercedem prudentiae.
+Nemo enim in dolo loquatur ad proximum <VD38, f. 76vb> suum, fovea alta est os malivoli, innocens dum credit 276 facile, cito labitur 277. Sed iste lapsus 278 resurgit 279, <I83, f. 84va> et 280 tergiversator 281 suis artibus 282 praecipitatur 283  284, unde numquam exiliat 285 atque evadat. Ponderet 286  287 ergo unusquisque sermones suos, et quod sibi loqui non vult, alteri non loquatur, unde bene sacra ait 288 scriptura: <N442, f. 39va> Quod tibi non vis fieri, alteri 289 ne facias. Nos 290 enim tempore indigemus 291, ut aliquid maturius 292 agamus, nec praecipitemus consilia et opera nostra neque ordinem 293 corrumpamus. Sed si aliquis lapsus 294 quoquo 295 modo 296 fuerit, portemus 297 eum et 298 fraterno corripiamus 299 affectu 300, sicut ait beatus apostolus: Si 301 praeoccupatus fuerit homo in aliquo 302 delicto, vos, qui spiritales estis, <SG670, p. 155b> instruite 303 huiusmodi in spiritu lenitatis considerans teipsum, ne et tu tempteris. Alter alterius onera portate, et sic adimplebitis legem Christi.
+Porro 304 sanctus David de criminibus 305 mortiferis egit poenitentiam et tamen in honore <O93, f. 16rb> permansit. Beatus quoque Petrus amarissimas lacrimas fudit, quando dominum negasse poenituit, sed tamen apostolus permansit 306. Et dominus per 307 prophetam peccantibus pollicetur 308 dicens: <VD38, f. 76vb> Peccator in quacumque <I83, f. 84vb> die conversus ingemuerit, omnium iniquitatum illius amplius non recordabor.
+Errant 309  310 enim, qui putant sacerdotes post lapsum, si condignam 311 egerint 312 poenitentiam, domino ministrare non posse et suis honoribus frui, si bonam 313 deinceps vitam duxerint 314 et suum sacerdotium condigne 315  316 custodierint. Et ipsi, qui hoc putant, non solum errant 317, sed etiam 318 traditas ecclesiae claves disputare 319 et agere 320 videntur, de quibus dictum est: <SG670, p. 156a> Quaecumque solveritis 321 in 322 terra, erunt soluta et in caelo, alioquin haec sententia aut domini non est aut vera 323. Nos vero indubitanter tam domini sacerdotes quam reliquos fideles post dignam satisfactionem posse 324 redire 325 ad honores credimus testante domino per prophetam: Numquid qui cadit 326 non adiciat 327, ut resurgat, et qui aversus 328 est, non revertetur? Et alibi: Nolo, inquit dominus, mortem peccatoris, sed ut convertatur et vivat. Et propheta David poenitentiam 329 agens dixit: Redde mihi laetitiam salutaris tui et spiritu principali confirma 330 me. <V630, f. 41ra> Ipse namque post 331 poenitentiam et alios docuit et 332 sacrificium deo obtulit dans exemplum <VD38, f. 77ra> doctoribus sanctae ecclesiae, si lapsi 333 fue<I83, f. 85ra>rint et 334 condignam 335 poenitentiam 336 deo gesserint 337, utrumque facere posse. Docuit enim, quando dixit: Doceam iniquos vias tuas, et impii 338 <SG670, p. 156b> ad te convertentur. Et sacrificium deo pro 339 se obtulit, dum dicebat: Sacrificium deo spiritus contribulatus. Videns enim 340 propheta 341 scelera sua mundata per poenitentiam <P9629, f. 15v> non dubitavit [praedicando et domino libando 342 curare aliena. Lacrimarum ergo effusio movet 343 animi passionem.] Satisfactione 344  345 autem impleta avertitur 346 [animus ab ira. Qui enim non 347 ignoscit 348 alteri, quomodo sibi 349 putat] subvenire 350? Superabundant 351 ergo peccata, s[uperabundet 352 et misericordia, quoniam apud dominum mi]sericordia et copiosa 353 apud eum redemptio. Penes 354 dominum enim [omnium abundantia est, quia dominus virtu]tum ipse est rex gloriae. Ait enim apostolus: Omnes peccav[erunt et egent gloria 355 dei, iustifica]ti gratis 356  357 per gratiam ipsius, per redemptionem, quae est in Christo Iesu, quem pr[oposu]it deus propitiatorem 358 per fidem <VD38, f. 77rb> in sanguine ipsius ad ostensionem iustitiae <SG670, p. 157a> suae 359 propter remissionem praecedentium delictorum, in sustentatione 360 dei, ad ostensionem iustitiae 361 <I83, f. 85rb> eius in hoc tempore, ut sit ipse ius<N442, f. 39vb>tus et iustificans eum, qui ex fide est Iesu 362 Christi. David 363 enim dicit: Beati, quorum remissae sunt iniquitates et quorum tecta sunt peccata. Beatus 364  365, cui non imputavit 366 dominus peccatum. Mundatur 367 ergo homo a peccato et resurgit gratia dei a 368 lapsu 369 et in pristino manet officio iuxta praedictas auctoritates, videat 370, ne amplius peccet, ut 371 sententia 372 evangelica 373 maneat 374 in eo, quae 375 ait: Vade et amplius noli peccare. Unde ait apostolus: Non ergo regnet peccatum in vestro mortali corpore, ut oboediatis concupiscentiis 376 eius, sed neque 377 exhibeatis 378 membra vestra arma iniquitatis peccato, sed exhibete vos tamquam 379 ex mortuis viventes et membra vestra arma iustitiae <SG670, p. 157b> deo. Peccatum enim vobis non dominabitur, non enim sub lege estis, sed sub gratia. Quid 380 ergo? Peccavimus 381, quoniam non 382 sumus sub lege, sed sub gratia 383? Absit. <VD38, f. 77va> Nescitis, quoniam 384, cui exhibetis vos servos ad oboediendum, servi estis eius, cui oboeditis 385, sive peccati ad mortem, sive oboeditionis ad iustitiam? Gratias autem <I83, f. 85va> deo, quod fuistis servi peccati, oboedistis autem ex corde in eam formam doctrinae 386, in qua 387 traditi estis. Liberati autem a peccato servi 388  389 facti estis iustitiae, humanum 390 <V630, f. 41rb> dico. Maius enim 391 peccatum est iudicantis quam eius, qui iudicatur. Existimas 392 autem hoc 393, inquit 394 apostolus, o homo omnis, qui iudicas 395 eos, qui talia agunt et facis ea, quia tu effugies iudicium dei? An divitias bonitatis eius et patientiae et longanimitatis contemnis? Ignoras 396, quoniam benignitas dei ad poenitentiam te adducit? Secundum duritiam <SG670, p. 158a> autem tuam et impoenitens cor thesaurizas tibi iram in die irae et revelationis iusti iudicii dei, qui reddet unicuique secundum opera eius: his quidem, qui secundum patientiam boni operis gloriam et honorem et incorruptionem quaerentibus vitam aeternam, his autem, qui ex contentione et, qui non acquiescunt veritati, credunt autem iniquitati, ira et indignatio, tri<VD38, f. 77vb>bulatio et angustia in omnem animam hominis operantis malum, Iudaei primum et Graeci, <O93, f. 16va> gloria autem et honor et pax <I83, f. 85vb> omni operanti bonum. Sententiam 397, fratres, quae misericordiam vetat 398, non solum tenere, sed et 399 audire refugite 400, quia potior 401 est misericordia omnibus holocaustomatibus 402 et sacrificiis.
+Consultis 403 vestris breviter respondimus, quia 404 oppressos 405 nimis et aliis 406 praeoccupatos 407 iudiciis 408 litterae nos invenere 409  410 vestrae.
 
-Data VIII Idus Octob. Antonio HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote411sym#sdfootnote411sym" 411 et Alexandro cc. HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote412sym#sdfootnote412sym" 412 conss.
+Data VIII Idus Octob. Antonio 411 et Alexandro cc. 412 conss.
 
 O93, f. 16va; N442, f. 39vb; V630, f. 41 rb; I83, f. 85vb; VD38, f. 77vb; SG670, p. 158a; P9629, f. 15v
 
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote1anc#sdfootnote1anc" 1 In P9629 sind einige Passagen des Briefes wegen Beschädigung der Handschrift nicht lesbar; diese sind im Text durch [ ... ] gekennzeichnet
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote2anc#sdfootnote2anc" 2 Überschrift] EPISTOLA CALISTI PAPAE IN GALLIAM DIRECTA SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote3anc#sdfootnote3anc" 3 CONSPIRATIONIS I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote4anc#sdfootnote4anc" 4 RELIQUIS korr. aus LIQUIS VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote5anc#sdfootnote5anc" 5 calixtus V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote6anc#sdfootnote6anc" 6 am Rande Narratione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote7anc#sdfootnote7anc" 7 revelare P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote8anc#sdfootnote8anc" 8 am Rande cognovimus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote9anc#sdfootnote9anc" 9 interlinear ardore VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote10anc#sdfootnote10anc" 10 naufragii N442
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote11anc#sdfootnote11anc" 11 detrimenta fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote12anc#sdfootnote12anc" 12 auctoritate P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote13anc#sdfootnote13anc" 13 servat P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote14anc#sdfootnote14anc" 14 interlinear signis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote15anc#sdfootnote15anc" 15 am Rande De conspiratione contra episcopos P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote16anc#sdfootnote16anc" 16 illis korr. aus illi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote17anc#sdfootnote17anc" 17 partibus] partibus sed P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote18anc#sdfootnote18anc" 18 interlinear decreta VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote19anc#sdfootnote19anc" 19 am Rande dimittatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote20anc#sdfootnote20anc" 20 fulti korr. aus stulti SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote21anc#sdfootnote21anc" 21 conspescite P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote22anc#sdfootnote22anc" 22 prohibite O93; V630; prohibitae korr. aus prohibita P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote23anc#sdfootnote23anc" 23 am Rande De conspirationibus N442; V630; am Rande De conspiratione O93; I83; am Rande De prohibendis conspirationibus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote24anc#sdfootnote24anc" 24 Conspirationum korr. aus Conspirationem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote25anc#sdfootnote25anc" 25 urgere VD38; vigere korr. aus iugere SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote26anc#sdfootnote26anc" 26 am Rande insidias preparare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote27anc#sdfootnote27anc" 27 interlinear id est intimatum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote28anc#sdfootnote28anc" 28 criminis korr. aus crimines P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote29anc#sdfootnote29anc" 29 interlinear gentiles VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote30anc#sdfootnote30anc" 30 am Rande extraneis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote31anc#sdfootnote31anc" 31 lege I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote32anc#sdfootnote32anc" 32 damnant korr. aus damnat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote33anc#sdfootnote33anc" 33 interlinear insidiantes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote34anc#sdfootnote34anc" 34 etiam korr. aus etiam et V630; etiam N442; et] etiam et P9629; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote35anc#sdfootnote35anc" 35 cum korr. aus quam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote36anc#sdfootnote36anc" 36 clericos korr. aus clerici SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote37anc#sdfootnote37anc" 37 co I83; qui, interlinear o SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote38anc#sdfootnote38anc" 38 am Rande vel carere V630; carere P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote39anc#sdfootnote39anc" 39 communione korr. aus communiones P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote40anc#sdfootnote40anc" 40 interlinear segregari VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote41anc#sdfootnote41anc" 41 interlinear alieni VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote42anc#sdfootnote42anc" 42 omnesque simul utriusque ordinis viros infames esse censuerunt fehlt I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote43anc#sdfootnote43anc" 43 infames korr. aus inmes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote44anc#sdfootnote44anc" 44 am Rande statuerunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote45anc#sdfootnote45anc" 45 censuerunt korr. aus censerunt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote46anc#sdfootnote46anc" 46 et fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote47anc#sdfootnote47anc" 47 his VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote48anc#sdfootnote48anc" 48 et fehlt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote49anc#sdfootnote49anc" 49 inoboedientes patrum] oboedientes patrum non SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote50anc#sdfootnote50anc" 50 severioribus korr. aus serveriorebus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote51anc#sdfootnote51anc" 51 alia P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote52anc#sdfootnote52anc" 52 interlinear agere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote53anc#sdfootnote53anc" 53 interlinear accipiant VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote54anc#sdfootnote54anc" 54 am Rande De vigore et disciplina P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote55anc#sdfootnote55anc" 55 interlinear studium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote56anc#sdfootnote56anc" 56 am Rande pigritia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote57anc#sdfootnote57anc" 57 disciplinam korr. aus displinam N442
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote58anc#sdfootnote58anc" 58 perfecto P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote59anc#sdfootnote59anc" 59 accusationem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote60anc#sdfootnote60anc" 60 anathananatorum VD38; anathematis korr. aus anathemate SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote61anc#sdfootnote61anc" 61 illum I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote62anc#sdfootnote62anc" 62 nocere aut korr. aus nocere SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote63anc#sdfootnote63anc" 63 am Rande Excommunicatis non communicandum P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote64anc#sdfootnote64anc" 64 quoque a korr. aus quoque I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote65anc#sdfootnote65anc" 65 interlinear inquisitionem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote66anc#sdfootnote66anc" 66 am Rande societatem habeat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote67anc#sdfootnote67anc" 67 am Rande hoc est non eos salvet ave verbum est salutantis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote68anc#sdfootnote68anc" 68 am Rande Mentio canonum apostolorum N442
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote69anc#sdfootnote69anc" 69 apostolorum korr. aus apostorum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote70anc#sdfootnote70anc" 70 ipsi N442
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote71anc#sdfootnote71anc" 71 ipsi simili excommunicatione subiaceat] ipse simili excommunicatione subiacebit korr. aus ipse simili excommunicatione iacebis V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote72anc#sdfootnote72anc" 72 excommunicatione P9629; I83; excommunicationi korr. aus excommunicatione SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote73anc#sdfootnote73anc" 73 subiacebit korr. aus iacebis V630; subiacebit korr. aus subiaceat SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote74anc#sdfootnote74anc" 74 ergo fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote75anc#sdfootnote75anc" 75 et fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote76anc#sdfootnote76anc" 76 abstineant korr. aus astineant I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote77anc#sdfootnote77anc" 77 am Rande austinere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote78anc#sdfootnote78anc" 78 noluerint korr. aus noluerit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote79anc#sdfootnote79anc" 79 quoque] quoque vos korr. aus quoque P9629; quoque vos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote80anc#sdfootnote80anc" 80 coniungi korr. aus coniungere V630; coniungi I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote81anc#sdfootnote81anc" 81 am Rande societatem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote82anc#sdfootnote82anc" 82 fideles korr. aus fidelis V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote83anc#sdfootnote83anc" 83 Quaeve V630; Quae korr. aus Quaeve P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote84anc#sdfootnote84anc" 84 infideli VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote85anc#sdfootnote85anc" 85 am Rande Terminos non transgrediendos P9629; am Rande abhinc VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote86anc#sdfootnote86anc" 86 am Rande Quod nemo alieni parrochianum excommunicet I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote87anc#sdfootnote87anc" 87 alterius terminos usurpet nec fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote88anc#sdfootnote88anc" 88 interlinear invadat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote89anc#sdfootnote89anc" 89 usurpet korr. aus usupet P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote90anc#sdfootnote90anc" 90 ne I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote91anc#sdfootnote91anc" 91 paroechiam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote92anc#sdfootnote92anc" 92 praesumpserit V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote93anc#sdfootnote93anc" 93 iudicatio V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote94anc#sdfootnote94anc" 94 vel damnatio fehlt I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote95anc#sdfootnote95anc" 95 am Rande digna et iusta VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote96anc#sdfootnote96anc" 96 recta I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote97anc#sdfootnote97anc" 97 david SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote98anc#sdfootnote98anc" 98 am Rande Metropolitanus in co[episcopi] sui parochia nihil ag[at] P9629; De fastu primatum vel metropolitanorum N442
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote99anc#sdfootnote99anc" 99 primates O93; V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote100anc#sdfootnote100anc" 100 diocesiani] diocesi eam eius korr. aus diocesiani SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote101anc#sdfootnote101anc" 101 parroechiam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote102anc#sdfootnote102anc" 102 aliquid] aliquem de V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote103anc#sdfootnote103anc" 103 parrochia I83; parrochia korr. aus parroechiam V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote104anc#sdfootnote104anc" 104 diiudicare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote105anc#sdfootnote105anc" 105 aliquidve] aliquid vel I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote106anc#sdfootnote106anc" 106 hoc observet] ob hoc servet I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote107anc#sdfootnote107anc" 107 statutum korr. aus statum V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote108anc#sdfootnote108anc" 108 am Rande Quod metropolitanus gradus sui periculo subiacet si aliquid agit de causis comprovincialium episcoporum sine ipsorum consilio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote109anc#sdfootnote109anc" 109 concilio I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote110anc#sdfootnote110anc" 110 agere korr. aus legere SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote111anc#sdfootnote111anc" 111 am Rande vanum inutile VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote112anc#sdfootnote112anc" 112 episcoporum I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote113anc#sdfootnote113anc" 113 necessarium I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote114anc#sdfootnote114anc" 114 comprovincialium korr. aus provincialium N442
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote115anc#sdfootnote115anc" 115 am Rande superbia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote116anc#sdfootnote116anc" 116 fastu korr. aus fastum V630; fastu korr. aus factu SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote117anc#sdfootnote117anc" 117 am Rande servitio dispositione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote118anc#sdfootnote118anc" 118 vester VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote119anc#sdfootnote119anc" 119 ipsi fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote120anc#sdfootnote120anc" 120 eis V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote121anc#sdfootnote121anc" 121 pertinent V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote122anc#sdfootnote122anc" 122 am Rande communiter VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote123anc#sdfootnote123anc" 123 am Rande Valde utilia I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote124anc#sdfootnote124anc" 124 leliquorum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote125anc#sdfootnote125anc" 125 non fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote126anc#sdfootnote126anc" 126 episcopi est korr. aus episcopi O93
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote127anc#sdfootnote127anc" 127 parrochia N442; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote128anc#sdfootnote128anc" 128 am Rande alicuius VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote129anc#sdfootnote129anc" 129 cuiusquam] cuiusquam rei korr. aus cuiusquam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote130anc#sdfootnote130anc" 130 am Rande potestatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote131anc#sdfootnote131anc" 131 est V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote132anc#sdfootnote132anc" 132 am Rande Quod nihil episcopus in altera parrochia usurpet I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote133anc#sdfootnote133anc" 133 quicquam N442
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote134anc#sdfootnote134anc" 134 ibi fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote135anc#sdfootnote135anc" 135 am Rande frui habere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote136anc#sdfootnote136anc" 136 interlinear simul VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote137anc#sdfootnote137anc" 137 eius SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote138anc#sdfootnote138anc" 138 potuerit I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote139anc#sdfootnote139anc" 139 iudicabit korr. aus iudicabitur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote140anc#sdfootnote140anc" 140 nec adulterari korr. aus nedulterari VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote141anc#sdfootnote141anc" 141 uxorem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote142anc#sdfootnote142anc" 142 christi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote143anc#sdfootnote143anc" 143 quae P9629; quę korr. aus qui SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote144anc#sdfootnote144anc" 144 vel] vel ei I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote145anc#sdfootnote145anc" 145 ab I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote146anc#sdfootnote146anc" 146 alteri] alteri volunta alteri korr. aus alteri voluntate alteri V630; alteri korr. aus altere VD38; alter korr. aus aliter SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote147anc#sdfootnote147anc" 147 concubitu korr. aus concubitus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote148anc#sdfootnote148anc" 148 ullatenus korr. aus nullatenus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote149anc#sdfootnote149anc" 149 concedatur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote150anc#sdfootnote150anc" 150 am Rande liberata VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote151anc#sdfootnote151anc" 151 est VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote152anc#sdfootnote152anc" 152 quia] quia et P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote153anc#sdfootnote153anc" 153 uxor est quae] uxorque V630; SG670; uxoremque I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote154anc#sdfootnote154anc" 154 est fehlt P9629; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote155anc#sdfootnote155anc" 155 dicitur fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote156anc#sdfootnote156anc" 156 eius I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote157anc#sdfootnote157anc" 157 am Rande De mutatione episcopi de ecclesia ad ecclesia I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote158anc#sdfootnote158anc" 158 vocabitur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote159anc#sdfootnote159anc" 159 alteram P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote160anc#sdfootnote160anc" 160 am Rande voluntarie VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote161anc#sdfootnote161anc" 161 deduxerit I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote162anc#sdfootnote162anc" 162 privetur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote163anc#sdfootnote163anc" 163 am Rande De mutacione sedis P9629; am Rande Quod si episcopus in sua persecutus fuerit ecclesia fugiendum sit illi ad aliam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote164anc#sdfootnote164anc" 164 fuerit in sua] in sua fuerit V630; P9629; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote165anc#sdfootnote165anc" 165 vos korr. aus vo I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote166anc#sdfootnote166anc" 166 fuerint korr. aus fuerit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote167anc#sdfootnote167anc" 167 unam civitatem] una civitate N442; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote168anc#sdfootnote168anc" 168 mutandi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote169anc#sdfootnote169anc" 169 a I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote170anc#sdfootnote170anc" 170 am Rande cupiditatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote171anc#sdfootnote171anc" 171 causa sed korr. aus causa O93
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote172anc#sdfootnote172anc" 172 utilitatis] utilitatis De consanguineorum (am Rande propinquorum) coniunctione incesta (am Rande inmunda) VD38 
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote173anc#sdfootnote173anc" 173 am Rande De incestis O93; am Rande De coniunctione consanguineorum V630; am Rande De coniunctione P9629 (von späterer Hand, s. XII ?)
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote174anc#sdfootnote174anc" 174 prohibite korr. aus prohibete O93; prohibete korr. aus prohibite V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote175anc#sdfootnote175anc" 175 quod eas] quando has V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote176anc#sdfootnote176anc" 176 eas et] etiam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote177anc#sdfootnote177anc" 177 sanctae I83; SG670; sancti VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote178anc#sdfootnote178anc" 178 ex fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote179anc#sdfootnote179anc" 179 prodeant P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote180anc#sdfootnote180anc" 180 am Rande expellunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote181anc#sdfootnote181anc" 181 ergo V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote182anc#sdfootnote182anc" 182 interlinear turpes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote183anc#sdfootnote183anc" 183 am Rande De consanguineorum prohibenda coniunctione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote184anc#sdfootnote184anc" 184 infamia eos] infamias I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote185anc#sdfootnote185anc" 185 eos korr. aus eius V630; eos fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote186anc#sdfootnote186anc" 186 interlinear iudicamus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote187anc#sdfootnote187anc" 187 interlinear turpidinis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote188anc#sdfootnote188anc" 188 maculi I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote189anc#sdfootnote189anc" 189 Ne I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote190anc#sdfootnote190anc" 190 viro VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote191anc#sdfootnote191anc" 191 in korr. aus vel SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote192anc#sdfootnote192anc" 192 accusatores V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote193anc#sdfootnote193anc" 193 quas leges fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote194anc#sdfootnote194anc" 194 am Rande reppellunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote195anc#sdfootnote195anc" 195 imperatorum ac] imperatorum korr. aus imperatorum ac P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote196anc#sdfootnote196anc" 196 ac fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote197anc#sdfootnote197anc" 197 ac Romanorum fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote198anc#sdfootnote198anc" 198 in fehlt I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote199anc#sdfootnote199anc" 199 hereditatem VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote200anc#sdfootnote200anc" 200 am Rande De pellendis coniunctionibus consanguineorum I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote201anc#sdfootnote201anc" 201 enim fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote202anc#sdfootnote202anc" 202 coniunctiones korr. aus iunctiones O93
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote203anc#sdfootnote203anc" 203 legitimae sunt nec manere possunt, sed sunt repellendae. Quisquis ergo non est fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote204anc#sdfootnote204anc" 204 am Rande Legitime non iunti infames sunt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote205anc#sdfootnote205anc" 205 am Rande nobilitae decore VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote206anc#sdfootnote206anc" 206 benedictiones O93
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote207anc#sdfootnote207anc" 207 interlinear coniunctus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote208anc#sdfootnote208anc" 208 vel legitim coniunctos fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote209anc#sdfootnote209anc" 209 me VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote210anc#sdfootnote210anc" 210 omnis incesti] omni hic korr. aus omni hic est SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote211anc#sdfootnote211anc" 211 am Rande incestum dicitur propria fornicatio et corruptio quę fir in proximis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote212anc#sdfootnote212anc" 212 interlinear sorde VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote213anc#sdfootnote213anc" 213 am Rande De raptoribus reiciendis I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote214anc#sdfootnote214anc" 214 solum ergo korr. aus solum P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote215anc#sdfootnote215anc" 215 efficiunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote216anc#sdfootnote216anc" 216 etiam omnes korr. aus etiam V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote217anc#sdfootnote217anc" 217 am Rande De raptoribus V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote218anc#sdfootnote218anc" 218 eis korr. aus ei O93
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote219anc#sdfootnote219anc" 219 senioribus V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote220anc#sdfootnote220anc" 220 am Rande accusant criminantur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote221anc#sdfootnote221anc" 221 interlinear iudicamus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote222anc#sdfootnote222anc" 222 censemur I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote223anc#sdfootnote223anc" 223 vero] vero quos I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote224anc#sdfootnote224anc" 224 am Rande praecedente VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote225anc#sdfootnote225anc" 225 recipimur I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote226anc#sdfootnote226anc" 226 ipsam korr. aus ipsu V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote227anc#sdfootnote227anc" 227 infamiam korr. aus infamie V630; infamiem P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote228anc#sdfootnote228anc" 228 qua sunt] quas O93; P9629; I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote229anc#sdfootnote229anc" 229 sunt fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote230anc#sdfootnote230anc" 230 sunt aspersi] aspersi sunt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote231anc#sdfootnote231anc" 231 asperi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote232anc#sdfootnote232anc" 232 aecclaesiis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote233anc#sdfootnote233anc" 233 satisfactione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote234anc#sdfootnote234anc" 234 am Rande emendatione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote235anc#sdfootnote235anc" 235 am Rande in praesonis accusantium O93; am Rande De accusatoribus V630; Qui acusare nequeunt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote236anc#sdfootnote236anc" 236 accusationem O93; I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote237anc#sdfootnote237anc" 237 interlinear dubitatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote238anc#sdfootnote238anc" 238 recipiatur O93
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote239anc#sdfootnote239anc" 239 voce VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote240anc#sdfootnote240anc" 240 dubitabatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote241anc#sdfootnote241anc" 241 est SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote242anc#sdfootnote242anc" 242 ac I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote243anc#sdfootnote243anc" 243 is fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote244anc#sdfootnote244anc" 244 is, qui accusat, et is, qui accusatur, quoniam hi, qui non sunt rectae conversationis ac fidei fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote245anc#sdfootnote245anc" 245 rectae korr. aus recta V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote246anc#sdfootnote246anc" 246 fides vita korr. aus fides O93
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote247anc#sdfootnote247anc" 247 am Rande inquirende VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote248anc#sdfootnote248anc" 248 am Rande aperte sublimiter VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote249anc#sdfootnote249anc" 249 recipiantur korr. aus recipiatur I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote250anc#sdfootnote250anc" 250 quia per korr. aus quia V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote251anc#sdfootnote251anc" 251 accusare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote252anc#sdfootnote252anc" 252 suam quisquis agat accusationem, nec absente eo, quem accusare voluerit fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote253anc#sdfootnote253anc" 253 interlinear que SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote254anc#sdfootnote254anc" 254 accusatione I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote255anc#sdfootnote255anc" 255 quem accusare voluerit, quicumque accusator credatur. Similiter testes fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote256anc#sdfootnote256anc" 256 accusare voluerit, quicumque accusator credatur. Similiter testes per quamcumque scripturam testimonium non proferant, sed praesentes, quae viderunt et noverunt, veraciter fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote257anc#sdfootnote257anc" 257 am Rande ceditur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote258anc#sdfootnote258anc" 258 credat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote259anc#sdfootnote259anc" 259 quamcumque fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote260anc#sdfootnote260anc" 260 testimonium non proferant, sed praesentes, quae viderunt et noverunt, veraciter fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote261anc#sdfootnote261anc" 261 non proferant, sed praesentes, quae viderunt et noverunt, veraciter testimonium fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote262anc#sdfootnote262anc" 262 quam O93; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote263anc#sdfootnote263anc" 263 dicunt O93
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote264anc#sdfootnote264anc" 264 am Rande facta VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote265anc#sdfootnote265anc" 265 am Rande De consanguineis non recipiendis in testimonium V630; am Rande parentes adversus extran[eos] testimonium non proferant sed adv[...] P9629 (von Hand des 12. Jh.); am Rande Ut consanguinei accusatores adversus extraneos testimonium non dicant I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote266anc#sdfootnote266anc" 266 Accusatoris V630; N442; I83; Accusatoris korr. aus Accusatores P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote267anc#sdfootnote267anc" 267 de] de una korr. aus de SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote268anc#sdfootnote268anc" 268 consenserint korr. aus senserint O93
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote269anc#sdfootnote269anc" 269 er I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote270anc#sdfootnote270anc" 270 inter se korr. aus inter SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote271anc#sdfootnote271anc" 271 affectio korr. aus affitio P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote272anc#sdfootnote272anc" 272 veritatem korr. aus veritatis P9629; veritatis I83; veritati SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote273anc#sdfootnote273anc" 273 impediri P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote274anc#sdfootnote274anc" 274 habetant korr. aus habeant P9629; orbitant I83; habent VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote275anc#sdfootnote275anc" 275 interlinear lucrum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote276anc#sdfootnote276anc" 276 credit korr. aus crediti P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote277anc#sdfootnote277anc" 277 interlinear cadit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote278anc#sdfootnote278anc" 278 lapsus] lapsus non korr. aus lapsus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote279anc#sdfootnote279anc" 279 surgit V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote280anc#sdfootnote280anc" 280 et fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote281anc#sdfootnote281anc" 281 interlinear vel actibus P9629; interlinear astutus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote282anc#sdfootnote282anc" 282 actibus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote283anc#sdfootnote283anc" 283 interlinear mergitur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote284anc#sdfootnote284anc" 284 praecipitatur korr. aus praecipiatur O93; precipitatur korr. aus precipatur V630; praecipatatur I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote285anc#sdfootnote285anc" 285 interlinear surgat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote286anc#sdfootnote286anc" 286 am Rande mesuret tempora VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote287anc#sdfootnote287anc" 287 am Rande De remissione peccati post lapsum N442
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote288anc#sdfootnote288anc" 288 ait korr. aus agit N442
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote289anc#sdfootnote289anc" 289 alteri korr. aus ateri SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote290anc#sdfootnote290anc" 290 am Rande De personis acusantium P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote291anc#sdfootnote291anc" 291 am Rande Necessarium habemus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote292anc#sdfootnote292anc" 292 interlinear festinantius VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote293anc#sdfootnote293anc" 293 ordinem korr. aus ordanem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote294anc#sdfootnote294anc" 294 am Rande ceciderit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote295anc#sdfootnote295anc" 295 quoque P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote296anc#sdfootnote296anc" 296 modo fuerit korr. aus modo O93
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote297anc#sdfootnote297anc" 297 portemus] non perdamus korr. aus perdemus V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote298anc#sdfootnote298anc" 298 sed V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote299anc#sdfootnote299anc" 299 corripiamus korr. aus corrumpamus V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote300anc#sdfootnote300anc" 300 am Rande caritate benevolentia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote301anc#sdfootnote301anc" 301 am Rande Quod sacerdotes qui lapsi fuerint ad pristinum possint redire gradum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote302anc#sdfootnote302anc" 302 alico P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote303anc#sdfootnote303anc" 303 instruite huiusmodi korr. aus instruite N442
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote304anc#sdfootnote304anc" 304 am Rande De lapsu sacerdotis P9629; am Rande Salubria I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote305anc#sdfootnote305anc" 305 crimibus N442
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote306anc#sdfootnote306anc" 306 permansit korr. aus mansit O93
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote307anc#sdfootnote307anc" 307 pe P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote308anc#sdfootnote308anc" 308 interlinear promittit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote309anc#sdfootnote309anc" 309 am Rande De his qui putant sacerdotes post lapsum domino ministrare non posse si dignam egerint poenitentiam V630; am Rande Quot sacerdotes post lapsum ministrare possunt I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote310anc#sdfootnote310anc" 310 Errant korr. aus Erant V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote311anc#sdfootnote311anc" 311 dignam I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote312anc#sdfootnote312anc" 312 egerit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote313anc#sdfootnote313anc" 313 bona O93; I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote314anc#sdfootnote314anc" 314 duxerint et suum sacerdotium condigne custodierint kor. aus duxerint VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote315anc#sdfootnote315anc" 315 interlinear sicut decet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote316anc#sdfootnote316anc" 316 condigne korr. aus digne O93
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote317anc#sdfootnote317anc" 317 errant korr. aus erant O93
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote318anc#sdfootnote318anc" 318 etiam] etiam contra korr. aus etiam V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote319anc#sdfootnote319anc" 319 dissipare korr. aus disputare P9629; dissipare SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote320anc#sdfootnote320anc" 320 abigere SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote321anc#sdfootnote321anc" 321 solveris I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote322anc#sdfootnote322anc" 322 in terra] super terram P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote323anc#sdfootnote323anc" 323 vera] vera est N442
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote324anc#sdfootnote324anc" 324 posse redire] redire posse I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote325anc#sdfootnote325anc" 325 revocari SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote326anc#sdfootnote326anc" 326 dormit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote327anc#sdfootnote327anc" 327 adiciet N442; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote328anc#sdfootnote328anc" 328 aversus korr. aus adversus I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote329anc#sdfootnote329anc" 329 poenitentiam] penitentiam a VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote330anc#sdfootnote330anc" 330 confirma korr. aus confirmat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote331anc#sdfootnote331anc" 331 post korr. aus potest VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote332anc#sdfootnote332anc" 332 et fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote333anc#sdfootnote333anc" 333 am Rande peccaverint VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote334anc#sdfootnote334anc" 334 ut I83; et fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote335anc#sdfootnote335anc" 335 condigna N442; cum dignam I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote336anc#sdfootnote336anc" 336 paenitentia O93
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote337anc#sdfootnote337anc" 337 gesserint korr. aus gesserit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote338anc#sdfootnote338anc" 338 impi P9629; impii korr. aus impii ad SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote339anc#sdfootnote339anc" 339 pro se fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote340anc#sdfootnote340anc" 340 enim korr aus enim per VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote341anc#sdfootnote341anc" 341 prohetam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote342anc#sdfootnote342anc" 342 interlinear sacrificando VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote343anc#sdfootnote343anc" 343 movet korr. aus monet O93
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote344anc#sdfootnote344anc" 344 interlinear humiliatione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote345anc#sdfootnote345anc" 345 Satisfatione P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote346anc#sdfootnote346anc" 346 evertitur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote347anc#sdfootnote347anc" 347 non fehlt I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote348anc#sdfootnote348anc" 348 interlinear parcit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote349anc#sdfootnote349anc" 349 sibi] sibi non I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote350anc#sdfootnote350anc" 350 subveniri V630; P9629; subveniri korr. aus subvenire SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote351anc#sdfootnote351anc" 351 Superabundant korr. aus Superabundat SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote352anc#sdfootnote352anc" 352 superabundet fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote353anc#sdfootnote353anc" 353 interlinear plena VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote354anc#sdfootnote354anc" 354 interlinear apud VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote355anc#sdfootnote355anc" 355 gloriam I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote356anc#sdfootnote356anc" 356 am Rande sine merito VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote357anc#sdfootnote357anc" 357 gratias O93
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote358anc#sdfootnote358anc" 358 propitiationem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote359anc#sdfootnote359anc" 359 eius P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote360anc#sdfootnote360anc" 360 interlinear patientia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote361anc#sdfootnote361anc" 361 iustitiae fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote362anc#sdfootnote362anc" 362 Iesu Christi] in christo iesu P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote363anc#sdfootnote363anc" 363 Dađđ P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote364anc#sdfootnote364anc" 364 Beatus] Beatus vir P9629; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote365anc#sdfootnote365anc" 365 Beatus vir, cui non imputavit dominus peccatum fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote366anc#sdfootnote366anc" 366 imputabit P9629; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote367anc#sdfootnote367anc" 367 Mundatus N442; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote368anc#sdfootnote368anc" 368 a lapsu] lapsus korr. aus lapsu V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote369anc#sdfootnote369anc" 369 interlinear casu VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote370anc#sdfootnote370anc" 370 Videat] Videat autem korr. aus Videat SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote371anc#sdfootnote371anc" 371 et I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote372anc#sdfootnote372anc" 372 sententiae P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote373anc#sdfootnote373anc" 373 evangelii V630; P9629; N442
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote374anc#sdfootnote374anc" 374 maneat korr. aus manet V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote375anc#sdfootnote375anc" 375 quae ait fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote376anc#sdfootnote376anc" 376 concupicentiis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote377anc#sdfootnote377anc" 377 neque korr. aus eque VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote378anc#sdfootnote378anc" 378 exhibeatisti VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote379anc#sdfootnote379anc" 379 tamquam korr. aus tam P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote380anc#sdfootnote380anc" 380 Quid korr. aus Quod SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote381anc#sdfootnote381anc" 381 peccabimus V630; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote382anc#sdfootnote382anc" 382 non korr. aus no N442
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote383anc#sdfootnote383anc" 383 gratiam P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote384anc#sdfootnote384anc" 384 quoniam cui korr. aus quoniam O93
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote385anc#sdfootnote385anc" 385 oboedistis korr. aus oboeditis V630; oboedistis I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote386anc#sdfootnote386anc" 386 doctrinam O93; P9629; doctrinae korr. aus doctrina N442
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote387anc#sdfootnote387anc" 387 quam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote388anc#sdfootnote388anc" 388 servi] servi autem V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote389anc#sdfootnote389anc" 389 servi facti korr. aus servi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote390anc#sdfootnote390anc" 390 Hamanum I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote391anc#sdfootnote391anc" 391 enim korr. aus enim pecca VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote392anc#sdfootnote392anc" 392 Existimans I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote393anc#sdfootnote393anc" 393 hoc fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote394anc#sdfootnote394anc" 394 inquit] quod ait SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote395anc#sdfootnote395anc" 395 iudicas eos korr. aus iudicat vos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote396anc#sdfootnote396anc" 396 Ignorans N442; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote397anc#sdfootnote397anc" 397 Sententiam] Sententiam autem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote398anc#sdfootnote398anc" 398 vetat] non meruerit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote399anc#sdfootnote399anc" 399 et fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote400anc#sdfootnote400anc" 400 fugite SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote401anc#sdfootnote401anc" 401 am Rande maior et melior VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote402anc#sdfootnote402anc" 402 holocaustamatibus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote403anc#sdfootnote403anc" 403 interlinear interrogationibus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote404anc#sdfootnote404anc" 404 qui VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote405anc#sdfootnote405anc" 405 oppressus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote406anc#sdfootnote406anc" 406 alios I83
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote407anc#sdfootnote407anc" 407 praeoccupatis P9629; pręoccupatus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote408anc#sdfootnote408anc" 408 iudiciis korr. aus iudicii V630; iudicii P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote409anc#sdfootnote409anc" 409 interlinear hoc est invenerunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote410anc#sdfootnote410anc" 410 invenere korr. aus inenere P9629
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote411anc#sdfootnote411anc" 411 antonioo korr. aus antonico P9629; antimo SG670
-HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \l "sdfootnote412anc#sdfootnote412anc" 412 vv. korr. aus cc. vv. N442
+1 In P9629 sind einige Passagen des Briefes wegen Beschädigung der Handschrift nicht lesbar; diese sind im Text durch [ ... ] gekennzeichnet
+2 Überschrift] EPISTOLA CALISTI PAPAE IN GALLIAM DIRECTA SG670
+3 CONSPIRATIONIS I83
+4 RELIQUIS korr. aus LIQUIS VD38
+5 calixtus V630
+6 am Rande Narratione VD38
+7 revelare P9629
+8 am Rande cognovimus VD38
+9 interlinear ardore VD38
+10 naufragii N442
+11 detrimenta fehlt V630
+12 auctoritate P9629
+13 servat P9629
+14 interlinear signis VD38
+15 am Rande De conspiratione contra episcopos P9629
+16 illis korr. aus illi SG670
+17 partibus] partibus sed P9629
+18 interlinear decreta VD38
+19 am Rande dimittatis VD38
+20 fulti korr. aus stulti SG670
+21 conspescite P9629
+22 prohibite O93; V630; prohibitae korr. aus prohibita P9629
+23 am Rande De conspirationibus N442; V630; am Rande De conspiratione O93; I83; am Rande De prohibendis conspirationibus VD38
+24 Conspirationum korr. aus Conspirationem SG670
+25 urgere VD38; vigere korr. aus iugere SG670
+26 am Rande insidias preparare VD38
+27 interlinear id est intimatum SG670
+28 criminis korr. aus crimines P9629
+29 interlinear gentiles VD38
+30 am Rande extraneis VD38
+31 lege I83; SG670
+32 damnant korr. aus damnat VD38
+33 interlinear insidiantes VD38
+34 etiam korr. aus etiam et V630; etiam N442; et] etiam et P9629; VD38
+35 cum korr. aus quam SG670
+36 clericos korr. aus clerici SG670
+37 co I83; qui, interlinear o SG670
+38 am Rande vel carere V630; carere P9629
+39 communione korr. aus communiones P9629
+40 interlinear segregari VD38
+41 interlinear alieni VD38
+42 omnesque simul utriusque ordinis viros infames esse censuerunt fehlt I83; SG670
+43 infames korr. aus inmes VD38
+44 am Rande statuerunt VD38
+45 censuerunt korr. aus censerunt P9629
+46 et fehlt SG670
+47 his VD38
+48 et fehlt P9629
+49 inoboedientes patrum] oboedientes patrum non SG670
+50 severioribus korr. aus serveriorebus P9629
+51 alia P9629
+52 interlinear agere VD38
+53 interlinear accipiant VD38
+54 am Rande De vigore et disciplina P9629
+55 interlinear studium VD38
+56 am Rande pigritia VD38
+57 disciplinam korr. aus displinam N442
+58 perfecto P9629
+59 accusationem VD38
+60 anathananatorum VD38; anathematis korr. aus anathemate SG670
+61 illum I83
+62 nocere aut korr. aus nocere SG670
+63 am Rande Excommunicatis non communicandum P9629
+64 quoque a korr. aus quoque I83
+65 interlinear inquisitionem VD38
+66 am Rande societatem habeat VD38
+67 am Rande hoc est non eos salvet ave verbum est salutantis VD38
+68 am Rande Mentio canonum apostolorum N442
+69 apostolorum korr. aus apostorum VD38
+70 ipsi N442
+71 ipsi simili excommunicatione subiaceat] ipse simili excommunicatione subiacebit korr. aus ipse simili excommunicatione iacebis V630
+72 excommunicatione P9629; I83; excommunicationi korr. aus excommunicatione SG670
+73 subiacebit korr. aus iacebis V630; subiacebit korr. aus subiaceat SG670
+74 ergo fehlt VD38
+75 et fehlt V630
+76 abstineant korr. aus astineant I83
+77 am Rande austinere VD38
+78 noluerint korr. aus noluerit SG670
+79 quoque] quoque vos korr. aus quoque P9629; quoque vos SG670
+80 coniungi korr. aus coniungere V630; coniungi I83
+81 am Rande societatem VD38
+82 fideles korr. aus fidelis V630
+83 Quaeve V630; Quae korr. aus Quaeve P9629
+84 infideli VD38
+85 am Rande Terminos non transgrediendos P9629; am Rande abhinc VD38
+86 am Rande Quod nemo alieni parrochianum excommunicet I83
+87 alterius terminos usurpet nec fehlt V630
+88 interlinear invadat VD38
+89 usurpet korr. aus usupet P9629
+90 ne I83
+91 paroechiam VD38
+92 praesumpserit V630
+93 iudicatio V630; P9629
+94 vel damnatio fehlt I83; SG670
+95 am Rande digna et iusta VD38
+96 recta I83
+97 david SG670
+98 am Rande Metropolitanus in co[episcopi] sui parochia nihil ag[at] P9629; De fastu primatum vel metropolitanorum N442
+99 primates O93; V630; P9629
+100 diocesiani] diocesi eam eius korr. aus diocesiani SG670
+101 parroechiam SG670
+102 aliquid] aliquem de V630
+103 parrochia I83; parrochia korr. aus parroechiam V630
+104 diiudicare VD38
+105 aliquidve] aliquid vel I83; VD38; SG670
+106 hoc observet] ob hoc servet I83
+107 statutum korr. aus statum V630
+108 am Rande Quod metropolitanus gradus sui periculo subiacet si aliquid agit de causis comprovincialium episcoporum sine ipsorum consilio VD38
+109 concilio I83
+110 agere korr. aus legere SG670
+111 am Rande vanum inutile VD38
+112 episcoporum I83; SG670
+113 necessarium I83; VD38; SG670
+114 comprovincialium korr. aus provincialium N442
+115 am Rande superbia VD38
+116 fastu korr. aus fastum V630; fastu korr. aus factu SG670
+117 am Rande servitio dispositione VD38
+118 vester VD38
+119 ipsi fehlt VD38
+120 eis V630
+121 pertinent V630; P9629
+122 am Rande communiter VD38
+123 am Rande Valde utilia I83
+124 leliquorum VD38
+125 non fehlt I83
+126 episcopi est korr. aus episcopi O93
+127 parrochia N442; VD38
+128 am Rande alicuius VD38
+129 cuiusquam] cuiusquam rei korr. aus cuiusquam SG670
+130 am Rande potestatis VD38
+131 est V630
+132 am Rande Quod nihil episcopus in altera parrochia usurpet I83
+133 quicquam N442
+134 ibi fehlt V630
+135 am Rande frui habere VD38
+136 interlinear simul VD38
+137 eius SG670
+138 potuerit I83; VD38; SG670
+139 iudicabit korr. aus iudicabitur SG670
+140 nec adulterari korr. aus nedulterari VD38
+141 uxorem VD38
+142 christi SG670
+143 quae P9629; quę korr. aus qui SG670
+144 vel] vel ei I83
+145 ab I83
+146 alteri] alteri volunta alteri korr. aus alteri voluntate alteri V630; alteri korr. aus altere VD38; alter korr. aus aliter SG670
+147 concubitu korr. aus concubitus SG670
+148 ullatenus korr. aus nullatenus SG670
+149 concedatur SG670
+150 am Rande liberata VD38
+151 est VD38
+152 quia] quia et P9629
+153 uxor est quae] uxorque V630; SG670; uxoremque I83
+154 est fehlt P9629; VD38
+155 dicitur fehlt SG670
+156 eius I83
+157 am Rande De mutatione episcopi de ecclesia ad ecclesia I83
+158 vocabitur SG670
+159 alteram P9629; SG670
+160 am Rande voluntarie VD38
+161 deduxerit I83
+162 privetur SG670
+163 am Rande De mutacione sedis P9629; am Rande Quod si episcopus in sua persecutus fuerit ecclesia fugiendum sit illi ad aliam VD38
+164 fuerit in sua] in sua fuerit V630; P9629; I83; VD38; SG670
+165 vos korr. aus vo I83
+166 fuerint korr. aus fuerit SG670
+167 unam civitatem] una civitate N442; VD38; SG670
+168 mutandi SG670
+169 a I83; SG670
+170 am Rande cupiditatis VD38
+171 causa sed korr. aus causa O93
+172 utilitatis] utilitatis De consanguineorum (am Rande propinquorum) coniunctione incesta (am Rande inmunda) VD38 
+173 am Rande De incestis O93; am Rande De coniunctione consanguineorum V630; am Rande De coniunctione P9629 (von späterer Hand, s. XII ?)
+174 prohibite korr. aus prohibete O93; prohibete korr. aus prohibite V630
+175 quod eas] quando has V630; P9629
+176 eas et] etiam SG670
+177 sanctae I83; SG670; sancti VD38
+178 ex fehlt I83
+179 prodeant P9629
+180 am Rande expellunt VD38
+181 ergo V630; P9629
+182 interlinear turpes VD38
+183 am Rande De consanguineorum prohibenda coniunctione VD38
+184 infamia eos] infamias I83
+185 eos korr. aus eius V630; eos fehlt I83
+186 interlinear iudicamus VD38
+187 interlinear turpidinis VD38
+188 maculi I83
+189 Ne I83
+190 viro VD38
+191 in korr. aus vel SG670
+192 accusatores V630
+193 quas leges fehlt VD38
+194 am Rande reppellunt VD38
+195 imperatorum ac] imperatorum korr. aus imperatorum ac P9629
+196 ac fehlt SG670
+197 ac Romanorum fehlt V630
+198 in fehlt I83; SG670
+199 hereditatem VD38; SG670
+200 am Rande De pellendis coniunctionibus consanguineorum I83
+201 enim fehlt VD38
+202 coniunctiones korr. aus iunctiones O93
+203 legitimae sunt nec manere possunt, sed sunt repellendae. Quisquis ergo non est fehlt VD38
+204 am Rande Legitime non iunti infames sunt P9629
+205 am Rande nobilitae decore VD38
+206 benedictiones O93
+207 interlinear coniunctus VD38
+208 vel legitim coniunctos fehlt V630
+209 me VD38
+210 omnis incesti] omni hic korr. aus omni hic est SG670
+211 am Rande incestum dicitur propria fornicatio et corruptio quę fir in proximis VD38
+212 interlinear sorde VD38
+213 am Rande De raptoribus reiciendis I83
+214 solum ergo korr. aus solum P9629
+215 efficiunt VD38
+216 etiam omnes korr. aus etiam V630
+217 am Rande De raptoribus V630
+218 eis korr. aus ei O93
+219 senioribus V630; P9629
+220 am Rande accusant criminantur VD38
+221 interlinear iudicamus VD38
+222 censemur I83
+223 vero] vero quos I83; SG670
+224 am Rande praecedente VD38
+225 recipimur I83
+226 ipsam korr. aus ipsu V630
+227 infamiam korr. aus infamie V630; infamiem P9629
+228 qua sunt] quas O93; P9629; I83
+229 sunt fehlt VD38
+230 sunt aspersi] aspersi sunt SG670
+231 asperi VD38
+232 aecclaesiis P9629
+233 satisfactione VD38
+234 am Rande emendatione VD38
+235 am Rande in praesonis accusantium O93; am Rande De accusatoribus V630; Qui acusare nequeunt P9629
+236 accusationem O93; I83
+237 interlinear dubitatur VD38
+238 recipiatur O93
+239 voce VD38
+240 dubitabatur VD38
+241 est SG670
+242 ac I83; SG670
+243 is fehlt V630
+244 is, qui accusat, et is, qui accusatur, quoniam hi, qui non sunt rectae conversationis ac fidei fehlt VD38
+245 rectae korr. aus recta V630
+246 fides vita korr. aus fides O93
+247 am Rande inquirende VD38
+248 am Rande aperte sublimiter VD38
+249 recipiantur korr. aus recipiatur I83
+250 quia per korr. aus quia V630; SG670
+251 accusare VD38
+252 suam quisquis agat accusationem, nec absente eo, quem accusare voluerit fehlt VD38
+253 interlinear que SG670
+254 accusatione I83
+255 quem accusare voluerit, quicumque accusator credatur. Similiter testes fehlt SG670
+256 accusare voluerit, quicumque accusator credatur. Similiter testes per quamcumque scripturam testimonium non proferant, sed praesentes, quae viderunt et noverunt, veraciter fehlt I83
+257 am Rande ceditur VD38
+258 credat VD38
+259 quamcumque fehlt SG670
+260 testimonium non proferant, sed praesentes, quae viderunt et noverunt, veraciter fehlt VD38
+261 non proferant, sed praesentes, quae viderunt et noverunt, veraciter testimonium fehlt SG670
+262 quam O93; P9629
+263 dicunt O93
+264 am Rande facta VD38
+265 am Rande De consanguineis non recipiendis in testimonium V630; am Rande parentes adversus extran[eos] testimonium non proferant sed adv[...] P9629 (von Hand des 12. Jh.); am Rande Ut consanguinei accusatores adversus extraneos testimonium non dicant I83
+266 Accusatoris V630; N442; I83; Accusatoris korr. aus Accusatores P9629
+267 de] de una korr. aus de SG670
+268 consenserint korr. aus senserint O93
+269 er I83
+270 inter se korr. aus inter SG670
+271 affectio korr. aus affitio P9629
+272 veritatem korr. aus veritatis P9629; veritatis I83; veritati SG670
+273 impediri P9629
+274 habetant korr. aus habeant P9629; orbitant I83; habent VD38
+275 interlinear lucrum VD38
+276 credit korr. aus crediti P9629
+277 interlinear cadit VD38
+278 lapsus] lapsus non korr. aus lapsus SG670
+279 surgit V630
+280 et fehlt I83
+281 interlinear vel actibus P9629; interlinear astutus VD38
+282 actibus SG670
+283 interlinear mergitur VD38
+284 praecipitatur korr. aus praecipiatur O93; precipitatur korr. aus precipatur V630; praecipatatur I83
+285 interlinear surgat VD38
+286 am Rande mesuret tempora VD38
+287 am Rande De remissione peccati post lapsum N442
+288 ait korr. aus agit N442
+289 alteri korr. aus ateri SG670
+290 am Rande De personis acusantium P9629
+291 am Rande Necessarium habemus VD38
+292 interlinear festinantius VD38
+293 ordinem korr. aus ordanem SG670
+294 am Rande ceciderit VD38
+295 quoque P9629
+296 modo fuerit korr. aus modo O93
+297 portemus] non perdamus korr. aus perdemus V630
+298 sed V630
+299 corripiamus korr. aus corrumpamus V630
+300 am Rande caritate benevolentia VD38
+301 am Rande Quod sacerdotes qui lapsi fuerint ad pristinum possint redire gradum VD38
+302 alico P9629
+303 instruite huiusmodi korr. aus instruite N442
+304 am Rande De lapsu sacerdotis P9629; am Rande Salubria I83
+305 crimibus N442
+306 permansit korr. aus mansit O93
+307 pe P9629
+308 interlinear promittit VD38
+309 am Rande De his qui putant sacerdotes post lapsum domino ministrare non posse si dignam egerint poenitentiam V630; am Rande Quot sacerdotes post lapsum ministrare possunt I83
+310 Errant korr. aus Erant V630
+311 dignam I83
+312 egerit VD38
+313 bona O93; I83
+314 duxerint et suum sacerdotium condigne custodierint kor. aus duxerint VD38
+315 interlinear sicut decet VD38
+316 condigne korr. aus digne O93
+317 errant korr. aus erant O93
+318 etiam] etiam contra korr. aus etiam V630
+319 dissipare korr. aus disputare P9629; dissipare SG670
+320 abigere SG670
+321 solveris I83; VD38; SG670
+322 in terra] super terram P9629
+323 vera] vera est N442
+324 posse redire] redire posse I83
+325 revocari SG670
+326 dormit SG670
+327 adiciet N442; VD38; SG670
+328 aversus korr. aus adversus I83
+329 poenitentiam] penitentiam a VD38
+330 confirma korr. aus confirmat VD38
+331 post korr. aus potest VD38
+332 et fehlt VD38
+333 am Rande peccaverint VD38
+334 ut I83; et fehlt SG670
+335 condigna N442; cum dignam I83; SG670
+336 paenitentia O93
+337 gesserint korr. aus gesserit VD38
+338 impi P9629; impii korr. aus impii ad SG670
+339 pro se fehlt SG670
+340 enim korr aus enim per VD38
+341 prohetam VD38
+342 interlinear sacrificando VD38
+343 movet korr. aus monet O93
+344 interlinear humiliatione VD38
+345 Satisfatione P9629
+346 evertitur SG670
+347 non fehlt I83; SG670
+348 interlinear parcit VD38
+349 sibi] sibi non I83; SG670
+350 subveniri V630; P9629; subveniri korr. aus subvenire SG670
+351 Superabundant korr. aus Superabundat SG670
+352 superabundet fehlt V630
+353 interlinear plena VD38
+354 interlinear apud VD38
+355 gloriam I83; SG670
+356 am Rande sine merito VD38
+357 gratias O93
+358 propitiationem SG670
+359 eius P9629
+360 interlinear patientia VD38
+361 iustitiae fehlt V630
+362 Iesu Christi] in christo iesu P9629
+363 Dađđ P9629
+364 Beatus] Beatus vir P9629; I83; VD38; SG670
+365 Beatus vir, cui non imputavit dominus peccatum fehlt V630
+366 imputabit P9629; VD38
+367 Mundatus N442; SG670
+368 a lapsu] lapsus korr. aus lapsu V630
+369 interlinear casu VD38
+370 Videat] Videat autem korr. aus Videat SG670
+371 et I83; SG670
+372 sententiae P9629
+373 evangelii V630; P9629; N442
+374 maneat korr. aus manet V630
+375 quae ait fehlt V630
+376 concupicentiis SG670
+377 neque korr. aus eque VD38
+378 exhibeatisti VD38
+379 tamquam korr. aus tam P9629
+380 Quid korr. aus Quod SG670
+381 peccabimus V630; VD38; SG670
+382 non korr. aus no N442
+383 gratiam P9629
+384 quoniam cui korr. aus quoniam O93
+385 oboedistis korr. aus oboeditis V630; oboedistis I83; VD38
+386 doctrinam O93; P9629; doctrinae korr. aus doctrina N442
+387 quam SG670
+388 servi] servi autem V630
+389 servi facti korr. aus servi SG670
+390 Hamanum I83
+391 enim korr. aus enim pecca VD38
+392 Existimans I83; VD38
+393 hoc fehlt V630
+394 inquit] quod ait SG670
+395 iudicas eos korr. aus iudicat vos VD38
+396 Ignorans N442; VD38; SG670
+397 Sententiam] Sententiam autem SG670
+398 vetat] non meruerit SG670
+399 et fehlt SG670
+400 fugite SG670
+401 am Rande maior et melior VD38
+402 holocaustamatibus P9629
+403 interlinear interrogationibus VD38
+404 qui VD38
+405 oppressus P9629
+406 alios I83
+407 praeoccupatis P9629; pręoccupatus SG670
+408 iudiciis korr. aus iudicii V630; iudicii P9629
+409 interlinear hoc est invenerunt VD38
+410 invenere korr. aus inenere P9629
+411 antonioo korr. aus antonico P9629; antimo SG670
+412 vv. korr. aus cc. vv. N442
 
 
 
@@ -461,4 +461,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/036_calixtus_plurimorum_relatu.htm" \
 
 
 
-PAGE  1

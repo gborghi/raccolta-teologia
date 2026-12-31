@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Palensis (Maasinensis), Constitutio Apostolica, Detractis quibusdam territoriis a dioecesi Palensi, nova conditur dioecesis, «Maasinensis» appellanda, d. 23 m. Martii a. 1968, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/maasinensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/maasinensis" data-author="Paolo VI" data-workhref="works/paolo_vi/maasinensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Palensis (Maasinensis), Constitutio Apostolica, Detractis quibusdam territoriis a dioecesi Palensi, nova conditur dioecesis, «Maasinensis» appellanda, d. 23 m. Martii a. 1968, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1968-03-23.

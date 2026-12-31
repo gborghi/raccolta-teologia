@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quod iam diu, Litterae Encyclicae, Per quas publicae indicuntur preces pro conventu de pace componenda, d. 1 m. Decembris a. 1918, Benedicti PP. XV"
 author: "Benedetto XV"
 unitType: work
 parentWork: "works/benedetto_xv/quod-iam-diu"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xv/atomized/quod-iam-diu" data-author="Benedetto XV" data-workhref="works/benedetto_xv/quod-iam-diu"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quod iam diu, Litterae Encyclicae, Per quas publicae indicuntur preces pro conventu de pace componenda, d. 1 m. Decembris a. 1918, Benedicti PP. XV" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA ENCYCLICA

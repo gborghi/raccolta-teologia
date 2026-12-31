@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Bracarense — Documenta Omnia"
 author: "Concilium Bracarense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_bracarense/atomized/documenta-omnia" data-author="Concilium Bracarense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Bracarense — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0675-0675- Concilium Bracarense III- Documenta Omnia
@@ -397,4 +397,3 @@ EXPLICIUNT CAPITULA INCIPIT BRACARENSE CONCILIUM TERCIUM PROLOGUS E97
 
 
 
-PAGE  1

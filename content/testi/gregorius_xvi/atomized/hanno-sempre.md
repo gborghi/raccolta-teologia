@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Hanno Sempre"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/hanno-sempre" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Hanno Sempre" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Hanno sempre
@@ -35,4 +35,3 @@ Dato dal Nostro Palazzo Apostolico al Quirinale, questo dì 18 settembre 1838.
 
 
 
-PAGE  2

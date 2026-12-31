@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Catholica Ecclesia"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/cum-catholica-ecclesia" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Catholica Ecclesia" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Cum catholica Ecclesia
@@ -52,4 +52,3 @@ Dato a Roma, presso San Pietro, sotto l’anello del Pescatore, il 26 marzo 1860
 
 
 
-PAGE  3

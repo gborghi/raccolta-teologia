@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Dignum Arbitramur"
 author: "Alexander IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/alexander_iv/atomized/dignum-arbitramur" data-author="Alexander IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Dignum Arbitramur" data-chapter="" data-kind="intro"></span>
 
 
 1255, septiembre, 22.  Bula de Alejandro IV en que concede validez universal a los grados otorgados por la Universidad de Salamanca.
@@ -32,4 +32,3 @@ AUS:	Bulas Pontificias, orig. perg.; cops.:. ms. 210 fols. 33v-34r.  AVR: Reg. 2
 
 
 
-PAGE  1

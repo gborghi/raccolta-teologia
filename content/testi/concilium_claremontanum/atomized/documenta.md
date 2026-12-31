@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Claremontanum — Documenta"
 author: "Concilium Claremontanum"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_claremontanum/atomized/documenta" data-author="Concilium Claremontanum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Claremontanum — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0535-0535- Concilium Claremontanum - Documenta
@@ -123,4 +123,3 @@ Quod et thesauris uestris omnino utilius esse censimus, si per piaetatem uestram
 
 
 
-PAGE  1

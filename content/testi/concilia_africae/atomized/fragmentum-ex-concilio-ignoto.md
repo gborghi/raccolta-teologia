@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Fragmentum Ex Concilio Ignoto"
 author: "Concilia Africae"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilia_africae/atomized/fragmentum-ex-concilio-ignoto" data-author="Concilia Africae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Fragmentum Ex Concilio Ignoto" data-chapter="" data-kind="intro"></span>
 
 
 0345-0525- Concilia Africae - Fragmentum ex Concilio Ignoto
@@ -38,4 +38,3 @@ Si quando sacrae puelle in accusatione(m) fuerint uocate, accusator idonea exhib
 
 
 
-PAGE  1

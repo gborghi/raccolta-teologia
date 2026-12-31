@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Synodus Laodiciae — Documenta Omnia"
 author: "Synodus Laodiciae"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/synodus_laodiciae/atomized/documenta-omnia" data-author="Synodus Laodiciae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Synodus Laodiciae — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0363-0364- Synodus Laodiciae - Documenta Omnia
@@ -569,4 +569,3 @@ EXPLICIT SYNODUS (SYNONDUS V1341) LAUDICIAE V630; V1341; E97; ebr•os EXPLICIT 
 
 
 
-PAGE  1

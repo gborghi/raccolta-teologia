@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Chalcedonense — Documenta Omnia"
 author: "Concilium Chalcedonense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_chalcedonense/atomized/documenta-omnia" data-author="Concilium Chalcedonense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Chalcedonense — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0451-0451- Concilium Chalcedonense - Documenta Omnia
@@ -1433,4 +1433,3 @@ O93, f. 48rb; V630, f. 97ra; W411, f. 40r; B132, f. 50ra; V1341, f. 28va; E97, f
 
 
 
-PAGE  30

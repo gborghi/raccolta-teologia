@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Arelatense III — Documenta Omnia"
 author: "Concilium Arelatense III"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_arelatense_iii/atomized/documenta-omnia" data-author="Concilium Arelatense III"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Arelatense III — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0461-0461- Concilium Arelatense III - Documenta Omnia
@@ -110,4 +110,3 @@ O93, f. 59ra; V630, f. 116ra; W411, f. 71v; V1341, f. 47ra
 
 
 
-PAGE  2

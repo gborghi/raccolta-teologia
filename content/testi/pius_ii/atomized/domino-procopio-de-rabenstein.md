@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Domino Procopio de Rabenstein [1444-06-06]"
 author: "Pius II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ii/atomized/domino-procopio-de-rabenstein" data-author="Pius II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Domino Procopio de Rabenstein [1444-06-06]" data-chapter="" data-kind="intro"></span>
 
 
 1444-06-06- Piccolominus Enea [postea Pius II] - Domino Procopio de Rabenstein
@@ -35,4 +35,3 @@ ex Vienna, 6. kalendas junii, anno 1444.
 
 
 
-PAGE  1

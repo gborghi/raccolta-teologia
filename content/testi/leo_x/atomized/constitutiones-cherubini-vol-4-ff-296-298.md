@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Constitutiones (Cherubini vol 4 ff 296-298)"
 author: "Leo X"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_x/atomized/constitutiones-cherubini-vol-4-ff-296-298" data-author="Leo X"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Constitutiones (Cherubini vol 4 ff 296-298)" data-chapter="" data-kind="intro"></span>
 
 
 Leo X, Constitutiones (Cherubini vol 4 ff 296-298). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Inter Caetera"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/inter-caetera" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Inter Caetera" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Inter caetera
@@ -29,4 +29,3 @@ Battasi dunque, o Venerabili Fratelli, da Voi questa strada, e col vostro esempi
 Il Nostro Apostolico Ministero esigeva che vi scrivessimo questa Lettera. L’esempio vostro, che siete tanto vicini a Noi, moverà i più lontani a far ricorso a Noi medesimi; e Noi non mancheremo di porgere a ciascun ricorrente ogni Nostro aiuto, estendendo anche a pro di lui e della sua Diocesi le Indulgenze a Voi concesse. Infine, con pienezza di cuore abbracciandovi, diamo a ciascuno di Voi, Venerabili Fratelli, ed al Gregge a ciascuno di Voi commesso, l’Apostolica Benedizione.
 Dato a Roma, presso Santa Maria Maggiore, il 1° gennaio 1748, anno ottavo del Nostro 
 
-PAGE  3

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistula 'Sicut Rationi Congruit'"
 author: "Hormisdas Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/hormisdas_sanctus/atomized/epistula-sicut-rationi-congruit" data-author="Hormisdas Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistula 'Sicut Rationi Congruit'" data-chapter="" data-kind="intro"></span>
 
 
 0514-0523- SS Hormisdas - Epistula ‘Sicut Rationi Congruit’
@@ -93,4 +93,3 @@ Data id. aug., fl. rusticio u. c. cons..
 
 
 
-PAGE  1

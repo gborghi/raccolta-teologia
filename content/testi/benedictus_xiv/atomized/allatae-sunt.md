@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Allatae Sunt"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/allatae-sunt" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Allatae Sunt" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Allatae sunt
@@ -67,4 +67,3 @@ Dopo avere disposto nella stessa lettera ciò che si doveva fare dai Greci, enum
 Concludiamo infine questa nostra Lettera, impartendo la Benedizione Apostolica a chiunque la legga.
 Roma, presso Santa Maria Maggiore, 26 luglio 1755, anno quindicesimo del Nostro Pontificato 
 
-PAGE  1

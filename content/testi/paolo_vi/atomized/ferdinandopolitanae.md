@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Novae Segobiae (Ferdinandopolitanae ab unione), Constitutio Apostolica, Detracto territorio «La Union» ab archidioecesi Novae Segobiae, nova dioecesis excitatur, «Ferdinandopolitana ab Unione» cognominanda, d. 19 m. Ianuarii a. 1970, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/ferdinandopolitanae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/ferdinandopolitanae" data-author="Paolo VI" data-workhref="works/paolo_vi/ferdinandopolitanae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Novae Segobiae (Ferdinandopolitanae ab unione), Constitutio Apostolica, Detracto territorio «La Union» ab archidioecesi Novae Segobiae, nova dioecesis excitatur, «Ferdinandopolitana ab Unione» cognominanda, d. 19 m. Ianuarii a. 1970, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1970-01-19.

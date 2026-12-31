@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Viennense — Documenta"
 author: "Concilium Viennense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_viennense/atomized/documenta" data-author="Concilium Viennense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Viennense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 1311-1312- Concilium Viennense - Documenta
@@ -942,4 +942,3 @@ Si quis autem ....
 
 
 
-PAGE  1

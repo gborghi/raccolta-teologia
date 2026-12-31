@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Guadalaiarensis-Colimensi (Ioannopolitanae a Lacubus et Gusmanopolitanae), Constitutio Apostolica, Detractis quibusdam territoriis ab Ecclesiis Guadalaiarensi et Colimensi duae dioeceses constituuntur, nomine «Ioannopolitana a Lacubus» et «Gusmanopolitana», d. 25 m. Martii a. 1972, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/ioannopolitanae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/ioannopolitanae" data-author="Paolo VI" data-workhref="works/paolo_vi/ioannopolitanae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Guadalaiarensis-Colimensi (Ioannopolitanae a Lacubus et Gusmanopolitanae), Constitutio Apostolica, Detractis quibusdam territoriis ab Ecclesiis Guadalaiarensi et Colimensi duae dioeceses constituuntur, nomine «Ioannopolitana a Lacubus» et «Gusmanopolitana», d. 25 m. Martii a. 1972, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1972-03-25.

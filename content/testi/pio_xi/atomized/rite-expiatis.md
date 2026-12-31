@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Rite Expiatis, Litterae Encyclicae de Sancto Francisco Assisiensi septingentesimo ab eius obitu exeunte anno, d. 30 m. Aprilis a. 1926, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/rite-expiatis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/rite-expiatis" data-author="Pio XI" data-workhref="works/pio_xi/rite-expiatis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Rite Expiatis, Litterae Encyclicae de Sancto Francisco Assisiensi septingentesimo ab eius obitu exeunte anno, d. 30 m. Aprilis a. 1926, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. XI

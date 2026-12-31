@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Vita Constantini [Schaff]"
 author: "Eusebius Caesariensis Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/eusebius_caesariensis_sanctus/atomized/vita-constantini" data-author="Eusebius Caesariensis Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Vita Constantini [Schaff]" data-chapter="" data-kind="intro"></span>
 
 
 0265-0339- Eusebius Caesariensis, Sanctus. Su Documenta Catholica Omnia questa opera c'è in EN, non nella lingua originale.

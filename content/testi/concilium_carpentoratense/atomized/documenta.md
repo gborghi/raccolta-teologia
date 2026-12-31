@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Carpentoratense — Documenta"
 author: "Concilium Carpentoratense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_carpentoratense/atomized/documenta" data-author="Concilium Carpentoratense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Carpentoratense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0527-0527- Concilium Carpentoratense - Documenta
@@ -113,4 +113,3 @@ Explicit.
 
 
 
-PAGE  1

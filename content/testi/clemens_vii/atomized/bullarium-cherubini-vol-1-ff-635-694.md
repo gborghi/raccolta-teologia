@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 1 ff 635-694)"
 author: "Clemens VII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_vii/atomized/bullarium-cherubini-vol-1-ff-635-694" data-author="Clemens VII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 1 ff 635-694)" data-chapter="" data-kind="intro"></span>
 
 
 Clemens VII, Bullarium (Cherubini vol 1 ff 635-694). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

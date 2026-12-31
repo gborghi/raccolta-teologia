@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Vix Pervenit"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/vix-pervenit" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Vix Pervenit" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Vix pervenit
@@ -35,4 +35,3 @@ V. Ma occorre dedicare la massima attenzione a quanto segue: ciascuno si convinc
 Da ultimo impartiamo a Voi e al Gregge affidato alle vostre cure l’Apostolica Benedizione.
 Dato a Roma, presso Santa Maria Maggiore, il 1° novembre 1745, anno sesto del Nostro Pontificato.
 
-PAGE  3

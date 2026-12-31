@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Regulae Pastoralis Liber"
 author: "Gregorius I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_i_magnus_sanctus/atomized/regulae-pastoralis-liber" data-author="Gregorius I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Regulae Pastoralis Liber" data-chapter="" data-kind="intro"></span>
 
 
 Gregorius I Magnus Sanctus, Regulae Pastoralis Liber. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Benedictus Deus"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/benedictus-deus" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Benedictus Deus" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Benedictus Deus
@@ -47,4 +47,3 @@ Dato a Roma, presso San Pietro, il 17 giugno dell’anno 1834 dall’Incarnazion
 
 
 
-PAGE  2

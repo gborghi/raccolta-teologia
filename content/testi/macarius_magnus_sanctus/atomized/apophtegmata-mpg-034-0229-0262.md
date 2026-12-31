@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Apophtegmata (MPG 034 0229 0262)"
 author: "Macarius Magnus Sanctus"
 unitType: work
 parentWork: "works/macarius_magnus_sanctus/apophtegmata-mpg-034-0229-0262"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/macarius_magnus_sanctus/atomized/apophtegmata-mpg-034-0229-0262" data-author="Macarius Magnus Sanctus" data-workhref="works/macarius_magnus_sanctus/apophtegmata-mpg-034-0229-0262"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Apophtegmata (MPG 034 0229 0262)" data-chapter="" data-kind="intro"></span>
 
 
 0300-0390- Macarius Magnus, Sanctus, Apophtegmata (MPG 034 0229 0262). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

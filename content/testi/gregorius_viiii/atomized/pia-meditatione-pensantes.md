@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Pia Meditatione Pensantes"
 author: "Gregorius VIIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_viiii/atomized/pia-meditatione-pensantes" data-author="Gregorius VIIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Pia Meditatione Pensantes" data-chapter="" data-kind="intro"></span>
 
 
 Gregorius VIIII, Pia Meditatione Pensantes. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

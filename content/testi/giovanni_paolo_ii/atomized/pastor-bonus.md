@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Pastor Bonus (die XXVIII mensis Iunii Anno Mariali MCMLXXXVIII)"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/pastor-bonus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/pastor-bonus" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/pastor-bonus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Pastor Bonus (die XXVIII mensis Iunii Anno Mariali MCMLXXXVIII)" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1988-06-28.

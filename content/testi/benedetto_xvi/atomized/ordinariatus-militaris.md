@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ordinariatus Militaris in Bosnia et Herzegovia, d. I m. Februarii, A. D. MMXI - Constitutio Apostolica, Benedictus XVI"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/ordinariatus-militaris"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/ordinariatus-militaris" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/ordinariatus-militaris"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ordinariatus Militaris in Bosnia et Herzegovia, d. I m. Februarii, A. D. MMXI - Constitutio Apostolica, Benedictus XVI" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2011-02-01.

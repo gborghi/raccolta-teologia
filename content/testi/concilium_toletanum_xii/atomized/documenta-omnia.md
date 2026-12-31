@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Toletanum XII — Documenta Omnia"
 author: "Concilium Toletanum XII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_toletanum_xii/atomized/documenta-omnia" data-author="Concilium Toletanum XII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Toletanum XII — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0681-0681- Concilium Toletanum XII - Documenta Omnia
@@ -1442,4 +1442,3 @@ O93, f. 93vb; V630, f. 169ra; W411, f. 177r; B132, f. 29va; V1341, f. 107ra; E97
 
 
 
-PAGE  1

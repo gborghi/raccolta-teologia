@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decretum"
 author: "Concilium Romanum"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_romanum/atomized/decretum" data-author="Concilium Romanum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decretum" data-chapter="" data-kind="intro"></span>
 
 
 Concilium Romanum, Decretum. Sul sito questa opera è segnata in FR.

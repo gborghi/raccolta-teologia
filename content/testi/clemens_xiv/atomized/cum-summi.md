@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Summi"
 author: "Clemens XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_xiv/atomized/cum-summi" data-author="Clemens XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Summi" data-chapter="" data-kind="intro"></span>
 
 
 1769-12-12- SS Clemens XIV - Cum Summi
@@ -49,4 +49,3 @@ Given in Rome at St. Mary Major, 12 December 1769, in the 1st year of Our pontif
 
 
 
-PAGE  1

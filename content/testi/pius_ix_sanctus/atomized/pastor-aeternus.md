@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Pastor Aeternus"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/pastor-aeternus" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Pastor Aeternus" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Pastor aeternus
@@ -55,4 +55,3 @@ Dato a Roma, nella pubblica sessione celebrata solennemente nella Basilica Vatic
 
 
 
-PAGE  2

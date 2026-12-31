@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Indulgentiarum Sancti Petri de Filimini"
 author: "Bonifacius VIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/bonifacius_viii/atomized/indulgentiarum-sancti-petri-de-filimini" data-author="Bonifacius VIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Indulgentiarum Sancti Petri de Filimini" data-chapter="" data-kind="intro"></span>
 
 
 Bolla "Indulgentiarum sancti Petri de Filimini" 
@@ -22,4 +22,3 @@ Dato in Anagni il 4 luglio, anno primo del Nostro pontificato.
 (*)
 La bolla del 1295 della comunità benedettina di S. Pietro in Filimini, anticamente sita nel territorio penitente a Cerchio, ci informa di come Papa Bonifacio VIII ricorse allo strumento giuridico del perdono, anche per altre finalità, che emergono proprio grazie ai preziosi documenti cerchiesi. La bolla fu redatta in Anagni da un consesso di dodici vescovi riuniti nel suo palazzo residenziale. I vescovi concessero ognuno l’indulgenza di quaranta giorni a coloro che confessati e comunicati avessero visitato la chiesa di S. Pietro in Filimini nei giorni di S. Pietro, del S. Natale, in quelli di quattro feste della SS. Vergine e nella Domenica delle Palme.
 
-PAGE  1

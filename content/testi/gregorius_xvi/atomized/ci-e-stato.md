@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ci e' Stato"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/ci-e-stato" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ci e' Stato" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Ci è stato
@@ -32,4 +32,3 @@ Dato dal Nostro palazzo apostolico al Vaticano, questo dì 9 giugno 1832, anno s
 
 
 
-PAGE  2

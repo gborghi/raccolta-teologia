@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola de Causis et Gravationibus Sacerdotum"
 author: "Alexander I Sanctus Martyr"
 unitType: work
 tags:
@@ -10,119 +10,119 @@ tags:
 <div class="atom-reader" data-work="testi/alexander_i_sanctus_martyr/atomized/epistola-de-causis-et-gravationibus-sacerdotum" data-author="Alexander I Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola de Causis et Gravationibus Sacerdotum" data-chapter="" data-kind="intro"></span>
 
 
 0105-0115- SS Alexander I - Epistola de Causis et Gravationibus Sacerdotum
 
 O93, f. 10va; N442, f. 29rb; V630, f. 29vb; I83, f. 60ra; VD38, f. 54rb; SG670, f. 96a; P9629, f. 5r
 
-CUIUS HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote1sym#sdfootnote1sym" 1 SUPRA DE CAUSIS ET GRAVATIONIBUS SACERDOTUM.
+CUIUS 1 SUPRA DE CAUSIS ET GRAVATIONIBUS SACERDOTUM.
 
-Dilectissimis fratribus omnibus episcopis per diversas constitutis regiones HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote2sym#sdfootnote2sym" 2 Alexander episcopus.
+Dilectissimis fratribus omnibus episcopis per diversas constitutis regiones 2 Alexander episcopus.
 
-Nulli, fratres, dubium est, quia boni a malis semper persequuntur HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote3sym#sdfootnote3sym" 3 <SG670, f. 96b> et tribulantur. Propter quod oportet HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote4sym#sdfootnote4sym" 4  HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote5sym#sdfootnote5sym" 5  HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote6sym#sdfootnote6sym" 6 nos humiliari sub potenti manu dei, ut liberet nos in tempore tribulationis. Nam, sicut leo rugiens circuit quaerens, quem devoret, sic diabolus non cessat circuire et quaerere, quos ex fidelibus perdat, et maxime illos, <I83, f. 60rb> quos ardentiores HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote7sym#sdfootnote7sym" 7 in servitio salvatoris eique familiares HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote8sym#sdfootnote8sym" 8 invenerit. Familiares HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote9sym#sdfootnote9sym" 9 dico eos, quos sibi HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote10sym#sdfootnote10sym" 10 sacrari et in ordine apostolatus HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote11sym#sdfootnote11sym" 11 constitui voluit. Ipsi enim pro populo interpellant et peccata populi comedunt HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote12sym#sdfootnote12sym" 12, quia suis precibus et obla<VD38, f. 54va>tionibus ea delent atque HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote13sym#sdfootnote13sym" 13 consumunt HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote14sym#sdfootnote14sym" 14. Qui HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote15sym#sdfootnote15sym" 15 quanto digniores fuerint, tanto facilius HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote16sym#sdfootnote16sym" 16 pro necessitatibus, quibus HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote17sym#sdfootnote17sym" 17 clamant, exaudiuntur. Multum enim, ut ait beatus apostolus HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote18sym#sdfootnote18sym" 18 Iacobus, valet deprecatio iusti assidua. Qui enim vos persequitur, ipsum, cuius vice legatione HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote19sym#sdfootnote19sym" 19 fungimini, persequitur, quia, sicut ipse filius dei media<SG670, p. 97a>tor fuit dei et hominum, ita et vos eius vice in ecclesia estis constituti, ut inter deum et homines legatione HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote20sym#sdfootnote20sym" 20  HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote21sym#sdfootnote21sym" 21 fungamini. Si HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote22sym#sdfootnote22sym" 22 quis autem legationem vestram impedit, non unius sed multorum profectum avertit HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote23sym#sdfootnote23sym" 23. Et sicut multis nocet, ita a multis arguendus est et bonorum societate HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote24sym#sdfootnote24sym" 24 carendus HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote25sym#sdfootnote25sym" 25. Et quia dei causam impedit et statum HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote26sym#sdfootnote26sym" 26 conturbat ecclesiae, <N442, f. 29va> ideoque ab eius liminibus HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote27sym#sdfootnote27sym" 27 arceatur HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote28sym#sdfootnote28sym" 28. Ab omnibus HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote29sym#sdfootnote29sym" 29  HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote30sym#sdfootnote30sym" 30 quoque talis est cavendus et non in communione fidelium <I83, f. 60va> usque ad satisfactionem HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote31sym#sdfootnote31sym" 31 recipiendus. Est enim statutum HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote32sym#sdfootnote32sym" 32  HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote33sym#sdfootnote33sym" 33 olim HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote34sym#sdfootnote34sym" 34, ut, qui statum HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote35sym#sdfootnote35sym" 35 conturbat ecclesiae, ab eius liminibus HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote36sym#sdfootnote36sym" 36 arceatur HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote37sym#sdfootnote37sym" 37  HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote38sym#sdfootnote38sym" 38, nec cum fidelibus communicet, qui eorum bona avertit HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote39sym#sdfootnote39sym" 39  HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote40sym#sdfootnote40sym" 40. Vos ergo, si dilectionem habueritis ad invicem et unanimes HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote41sym#sdfootnote41sym" 41 fueritis, facile tales superare poteritis. Si HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote42sym#sdfootnote42sym" 42 vero, quod absit, discordes fueritis et canino dente vos derodere coeperitis, <VD38, f. 54vb> non solum eos non superabitis HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote43sym#sdfootnote43sym" 43, sed et vobis HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote44sym#sdfootnote44sym" 44 ipsis nocebitis atque ab eis <SG670, p. 97b> superabimini, et innocenter HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote45sym#sdfootnote45sym" 45 forte peribitis. Qui autem ex vestro collegio HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote46sym#sdfootnote46sym" 46 fuerit et ab auxilio vestro se subtraxerit, magis schismaticus HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote47sym#sdfootnote47sym" 47 quam sacerdos esse probabitur HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote48sym#sdfootnote48sym" 48. Ecce, inquit propheta, quam bonum et quam iocundum habitare fratres in unum. Illi vero non in unum habitant, qui a fratrum se HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote49sym#sdfootnote49sym" 49 solacio HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote50sym#sdfootnote50sym" 50 subtrahunt, aut HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote51sym#sdfootnote51sym" 51, quod deterius HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote52sym#sdfootnote52sym" 52 est, fratribus insidias praeparant aut laqueos HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote53sym#sdfootnote53sym" 53 ponunt. De his enim et eorum similibus dominus per Oseae <V630, f. 30ra> prophetam loquitur dicens: Propter vos lugebit terra et infirmabitur omnis, qui habitat in ea HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote54sym#sdfootnote54sym" 54, in bestia HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote55sym#sdfootnote55sym" 55 agri et HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote56sym#sdfootnote56sym" 56 in HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote57sym#sdfootnote57sym" 57 volucre HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote58sym#sdfootnote58sym" 58 caeli, sed et pisces maris congregabuntur. Verumtamen unusquisque non iudicet, <I83, f. 60vb> et HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote59sym#sdfootnote59sym" 59 non arguatur vir, populus enim tuus sicut hi, qui contradicunt sacerdoti, et corrues HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote60sym#sdfootnote60sym" 60 hodie et corruet etiam propheta tecum. Nocte tacere feci matrem tuam. Conticuit HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote61sym#sdfootnote61sym" 61 populus meus eo, quod non habuerit scientiam. Quia tu scientiam <SG670, p. 98a> repulisti, repellam te HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote62sym#sdfootnote62sym" 62, ne sacerdotio fungaris mihi. Et HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote63sym#sdfootnote63sym" 63 oblita es legis dei tui, obliviscar <VD38, f. 55ra> filiorum tuorum et HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote64sym#sdfootnote64sym" 64 ego. Secundum multitudinem eorum sic HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote65sym#sdfootnote65sym" 65 peccaverunt mihi, gloriam eorum et HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote66sym#sdfootnote66sym" 66 ignominiam commutabo. Peccata populi mei HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote67sym#sdfootnote67sym" 67 comedent et ad iniquitatem eorum sublevabunt animas eorum. <P9629, f. 5v> [Et erit sicut populus sic sacerdos, et visitabo super eum HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote68sym#sdfootnote68sym" 68 vias eius, et cogitationes eius reddam ei. Et comedent et non saturabuntur. Fornicati sunt et non cessaverunt, quoniam dominum dereliquerunt in non custodiendo. Haec HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote69sym#sdfootnote69sym" 69 cavete HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote70sym#sdfootnote70sym" 70, fratres, et bona semper agere] festinate, [quia in hoc cognoscent omnes, dicit dominus, quoniam mei estis discipuli, si dilectionem habueritis ad invicem. Bo]num est namque procul HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote71sym#sdfootnote71sym" 71 [dubio et omnibus <N442, f. 29vb> timentibus deum desi<I83, f. 61ra>derabile, cohibere HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote72sym#sdfootnote72sym" 72 dissensiones] et altercationes fratribusque subvenire, et invicem non invidere, [sed adiuvare. Nos ergo, qui discipuli domini et dici] et esse cupimus, portare cru<SG670, p. 98b>cem Christi et compati HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote73sym#sdfootnote73sym" 73 fratribus debemus, et non [quascumque eis HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote74sym#sdfootnote74sym" 74 insidias au]t @@@ 5:34 foveas praeparare, quia talionem HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote75sym#sdfootnote75sym" 75 meretur, qui fratribus HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote76sym#sdfootnote76sym" 76 foveam parat HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote77sym#sdfootnote77sym" 77. Nolite HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote78sym#sdfootnote78sym" 78 <O93, f. 10vb> errare, fratres, quia deus non irridetur. Huius rei HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote79sym#sdfootnote79sym" 79 gratia vobis dominus commisit HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote80sym#sdfootnote80sym" 80 ecclesiam suam, ut pro omnibus laboretis et cunctis oppressis opem HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote81sym#sdfootnote81sym" 81 ferre HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote82sym#sdfootnote82sym" 82 non neglegatis. Unde et dominus <N442, f. 55rb> per prophetam loquitur dicens: Haec dicit dominus: Iudicate mane iudicium et eruite HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote83sym#sdfootnote83sym" 83 vi HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote84sym#sdfootnote84sym" 84  HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote85sym#sdfootnote85sym" 85 oppressos HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote86sym#sdfootnote86sym" 86 de manu calumniantis, ne forte egrediatur quasi ignis indignatio mea, et succendatur, et non sit, qui exstinguat. Vos ergo HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote87sym#sdfootnote87sym" 87, qui in summo HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote88sym#sdfootnote88sym" 88 speculo a domino constituti estis, attendere HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote89sym#sdfootnote89sym" 89 eos et opprimere oportet, qui in fratres seditiones et scandala excitant, ne simul cum eis pereatis.
-Salutate omnes, qui recte laborant in evangelio Christi et ius<I83, f. 61rb>te gubernant navem eius, ne cohabitantes HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote90sym#sdfootnote90sym" 90 in ea mergantur aut suffocentur. Salutat vos omnis HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote91sym#sdfootnote91sym" 91 apostolica HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote92sym#sdfootnote92sym" 92 ecclesia in domino. Amen.
+Nulli, fratres, dubium est, quia boni a malis semper persequuntur 3 <SG670, f. 96b> et tribulantur. Propter quod oportet 4  5  6 nos humiliari sub potenti manu dei, ut liberet nos in tempore tribulationis. Nam, sicut leo rugiens circuit quaerens, quem devoret, sic diabolus non cessat circuire et quaerere, quos ex fidelibus perdat, et maxime illos, <I83, f. 60rb> quos ardentiores 7 in servitio salvatoris eique familiares 8 invenerit. Familiares 9 dico eos, quos sibi 10 sacrari et in ordine apostolatus 11 constitui voluit. Ipsi enim pro populo interpellant et peccata populi comedunt 12, quia suis precibus et obla<VD38, f. 54va>tionibus ea delent atque 13 consumunt 14. Qui 15 quanto digniores fuerint, tanto facilius 16 pro necessitatibus, quibus 17 clamant, exaudiuntur. Multum enim, ut ait beatus apostolus 18 Iacobus, valet deprecatio iusti assidua. Qui enim vos persequitur, ipsum, cuius vice legatione 19 fungimini, persequitur, quia, sicut ipse filius dei media<SG670, p. 97a>tor fuit dei et hominum, ita et vos eius vice in ecclesia estis constituti, ut inter deum et homines legatione 20  21 fungamini. Si 22 quis autem legationem vestram impedit, non unius sed multorum profectum avertit 23. Et sicut multis nocet, ita a multis arguendus est et bonorum societate 24 carendus 25. Et quia dei causam impedit et statum 26 conturbat ecclesiae, <N442, f. 29va> ideoque ab eius liminibus 27 arceatur 28. Ab omnibus 29  30 quoque talis est cavendus et non in communione fidelium <I83, f. 60va> usque ad satisfactionem 31 recipiendus. Est enim statutum 32  33 olim 34, ut, qui statum 35 conturbat ecclesiae, ab eius liminibus 36 arceatur 37  38, nec cum fidelibus communicet, qui eorum bona avertit 39  40. Vos ergo, si dilectionem habueritis ad invicem et unanimes 41 fueritis, facile tales superare poteritis. Si 42 vero, quod absit, discordes fueritis et canino dente vos derodere coeperitis, <VD38, f. 54vb> non solum eos non superabitis 43, sed et vobis 44 ipsis nocebitis atque ab eis <SG670, p. 97b> superabimini, et innocenter 45 forte peribitis. Qui autem ex vestro collegio 46 fuerit et ab auxilio vestro se subtraxerit, magis schismaticus 47 quam sacerdos esse probabitur 48. Ecce, inquit propheta, quam bonum et quam iocundum habitare fratres in unum. Illi vero non in unum habitant, qui a fratrum se 49 solacio 50 subtrahunt, aut 51, quod deterius 52 est, fratribus insidias praeparant aut laqueos 53 ponunt. De his enim et eorum similibus dominus per Oseae <V630, f. 30ra> prophetam loquitur dicens: Propter vos lugebit terra et infirmabitur omnis, qui habitat in ea 54, in bestia 55 agri et 56 in 57 volucre 58 caeli, sed et pisces maris congregabuntur. Verumtamen unusquisque non iudicet, <I83, f. 60vb> et 59 non arguatur vir, populus enim tuus sicut hi, qui contradicunt sacerdoti, et corrues 60 hodie et corruet etiam propheta tecum. Nocte tacere feci matrem tuam. Conticuit 61 populus meus eo, quod non habuerit scientiam. Quia tu scientiam <SG670, p. 98a> repulisti, repellam te 62, ne sacerdotio fungaris mihi. Et 63 oblita es legis dei tui, obliviscar <VD38, f. 55ra> filiorum tuorum et 64 ego. Secundum multitudinem eorum sic 65 peccaverunt mihi, gloriam eorum et 66 ignominiam commutabo. Peccata populi mei 67 comedent et ad iniquitatem eorum sublevabunt animas eorum. <P9629, f. 5v> [Et erit sicut populus sic sacerdos, et visitabo super eum 68 vias eius, et cogitationes eius reddam ei. Et comedent et non saturabuntur. Fornicati sunt et non cessaverunt, quoniam dominum dereliquerunt in non custodiendo. Haec 69 cavete 70, fratres, et bona semper agere] festinate, [quia in hoc cognoscent omnes, dicit dominus, quoniam mei estis discipuli, si dilectionem habueritis ad invicem. Bo]num est namque procul 71 [dubio et omnibus <N442, f. 29vb> timentibus deum desi<I83, f. 61ra>derabile, cohibere 72 dissensiones] et altercationes fratribusque subvenire, et invicem non invidere, [sed adiuvare. Nos ergo, qui discipuli domini et dici] et esse cupimus, portare cru<SG670, p. 98b>cem Christi et compati 73 fratribus debemus, et non [quascumque eis 74 insidias au]t @@@ 5:34 foveas praeparare, quia talionem 75 meretur, qui fratribus 76 foveam parat 77. Nolite 78 <O93, f. 10vb> errare, fratres, quia deus non irridetur. Huius rei 79 gratia vobis dominus commisit 80 ecclesiam suam, ut pro omnibus laboretis et cunctis oppressis opem 81 ferre 82 non neglegatis. Unde et dominus <N442, f. 55rb> per prophetam loquitur dicens: Haec dicit dominus: Iudicate mane iudicium et eruite 83 vi 84  85 oppressos 86 de manu calumniantis, ne forte egrediatur quasi ignis indignatio mea, et succendatur, et non sit, qui exstinguat. Vos ergo 87, qui in summo 88 speculo a domino constituti estis, attendere 89 eos et opprimere oportet, qui in fratres seditiones et scandala excitant, ne simul cum eis pereatis.
+Salutate omnes, qui recte laborant in evangelio Christi et ius<I83, f. 61rb>te gubernant navem eius, ne cohabitantes 90 in ea mergantur aut suffocentur. Salutat vos omnis 91 apostolica 92 ecclesia in domino. Amen.
 
 <SG670, p. 99a> 
-Data XVII HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote93sym#sdfootnote93sym" 93 Kalend. Novembris Traiano et Heliano vv. cc HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote94sym#sdfootnote94sym" 94. conss.
+Data XVII 93 Kalend. Novembris Traiano et Heliano vv. cc 94. conss.
 
 O93, f. 10vb; N442, f. 29vb; V630, f. 30ra; I83, f. 61 rb; VD38, f. 55rb; SG670, p. 99a; P9629, f. 5v
 
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote1anc#sdfootnote1anc" 1 Überschrift] Item EPISTOLA (Item EPISTOLA korr. aus EPISTOLA SG670) SANCTI ALEXANDRI PAPAE DE PERSecUTIONIBUS (PERSecUTIONIBUS korr. aus PERSUTIONIBUS SG670) EQUANIMITER TOLERANDIS SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote2anc#sdfootnote2anc" 2 regionibus O93; N442
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote3anc#sdfootnote3anc" 3 persequuntur] persecutionem patiuntur I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote4anc#sdfootnote4anc" 4 oportet fehlt N442
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote5anc#sdfootnote5anc" 5 oportet nos] nos oportet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote6anc#sdfootnote6anc" 6 nos humiliari oportet korr. aus nos humiliari O93; oportet nos humiliari] humiliemur V630; nos humiliari oportet I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote7anc#sdfootnote7anc" 7 am Rande studiosiores VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote8anc#sdfootnote8anc" 8 familiariores SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote9anc#sdfootnote9anc" 9 Familiariores SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote10anc#sdfootnote10anc" 10 interlinear id est prespiteros SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote11anc#sdfootnote11anc" 11 interlinear episcopos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote12anc#sdfootnote12anc" 12 commendant I83; commendant korr. aus commendat SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote13anc#sdfootnote13anc" 13 aque VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote14anc#sdfootnote14anc" 14 am Rande dissipant VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote15anc#sdfootnote15anc" 15 quia I83
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote16anc#sdfootnote16anc" 16 am Rande citius VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote17anc#sdfootnote17anc" 17 quibus korr. aus qui V630
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote18anc#sdfootnote18anc" 18 apostolus Iacobus] iacobus apostolus V630; iacobus I83
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote19anc#sdfootnote19anc" 19 legatione korr. aus legationi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote20anc#sdfootnote20anc" 20 legationem I83
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote21anc#sdfootnote21anc" 21 legatione fungamini korr. aus legatione O93
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote22anc#sdfootnote22anc" 22 am Rande Excommunicandum qui perturbat sacerdotes P9629
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote23anc#sdfootnote23anc" 23 interlinear destruit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote24anc#sdfootnote24anc" 24 societate korr. aus soetate P9629
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote25anc#sdfootnote25anc" 25 coercendus V630
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote26anc#sdfootnote26anc" 26 am Rande ordine VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote27anc#sdfootnote27anc" 27 liminibus] liminibus ecclesiae V630
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote28anc#sdfootnote28anc" 28 am Rande repellatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote29anc#sdfootnote29anc" 29 hominibus V630
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote30anc#sdfootnote30anc" 30 omnibus quoque] omnibus enim korr. aus omnibus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote31anc#sdfootnote31anc" 31 am Rande humiliationem placationem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote32anc#sdfootnote32anc" 32 am Rande aliquando destitutum finitum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote33anc#sdfootnote33anc" 33 statutum korr. aus statum V630
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote34anc#sdfootnote34anc" 34 olim ut] olim ut is korr. aus olim is SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote35anc#sdfootnote35anc" 35 interlinear ordine VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote36anc#sdfootnote36anc" 36 interlinear ianuis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote37anc#sdfootnote37anc" 37 interlinear repellitur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote38anc#sdfootnote38anc" 38 arceatur korr. aus arceantur V630
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote39anc#sdfootnote39anc" 39 am Rande dissipat repellit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote40anc#sdfootnote40anc" 40 avertit korr. aus evertit P9629
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote41anc#sdfootnote41anc" 41 am Rande concordes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote42anc#sdfootnote42anc" 42 am Rande De episcopis coepiscopos inquietantibus N442, am Rande De amore fraterno I83
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote43anc#sdfootnote43anc" 43 superabitis korr. aus superabi N442
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote44anc#sdfootnote44anc" 44 vobis ipsis] vos ipsi I83
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote45anc#sdfootnote45anc" 45 innocentes SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote46anc#sdfootnote46anc" 46 am Rande congregatione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote47anc#sdfootnote47anc" 47 am Rande scismaticos apellat qui cum sacerdotibus non auxiliantur P9629; am Rande divise VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote48anc#sdfootnote48anc" 48 am Rande Usque hic VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote49anc#sdfootnote49anc" 49 se solacio] solatio se V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote50anc#sdfootnote50anc" 50 am Rande auxilium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote51anc#sdfootnote51anc" 51 ac I83; et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote52anc#sdfootnote52anc" 52 am Rande peius VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote53anc#sdfootnote53anc" 53 am Rande deceptiones VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote54anc#sdfootnote54anc" 54 ea in] ea in qua korr. aus ea in ea SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote55anc#sdfootnote55anc" 55 bestiae P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote56anc#sdfootnote56anc" 56 et in] et korr. aus et in P9629
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote57anc#sdfootnote57anc" 57 in fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote58anc#sdfootnote58anc" 58 volucres VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote59anc#sdfootnote59anc" 59 et fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote60anc#sdfootnote60anc" 60 am Rande cades VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote61anc#sdfootnote61anc" 61 am Rande tacuit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote62anc#sdfootnote62anc" 62 te] te et ego korr. aus te SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote63anc#sdfootnote63anc" 63 Et] et quia I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote64anc#sdfootnote64anc" 64 et ego fehlt I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote65anc#sdfootnote65anc" 65 si P9629; I83; qui SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote66anc#sdfootnote66anc" 66 ad korr. aus et V630; in VD38; in korr. aus et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote67anc#sdfootnote67anc" 67 mei fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote68anc#sdfootnote68anc" 68 eum korr. aus eos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote69anc#sdfootnote69anc" 69 Haec fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote70anc#sdfootnote70anc" 70 am Rande praevidete VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote71anc#sdfootnote71anc" 71 am Rande certe VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote72anc#sdfootnote72anc" 72 am Rande prohibere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote73anc#sdfootnote73anc" 73 am Rande fratrum miserias quasi proprias deputare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote74anc#sdfootnote74anc" 74 eis korr. aus ei I83
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote75anc#sdfootnote75anc" 75 am Rande vindictam retributionem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote76anc#sdfootnote76anc" 76 fratribus foveam] foveam fratribus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote77anc#sdfootnote77anc" 77 preparat I83
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote78anc#sdfootnote78anc" 78 Nolite] Nolite ergo P9629
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote79anc#sdfootnote79anc" 79 regi I83
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote80anc#sdfootnote80anc" 80 interlinear credidit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote81anc#sdfootnote81anc" 81 am Rande auxilium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote82anc#sdfootnote82anc" 82 interlinear tribuere prestare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote83anc#sdfootnote83anc" 83 interlinear liberate VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote84anc#sdfootnote84anc" 84 interlinear violenti VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote85anc#sdfootnote85anc" 85 vi korr. aus vo V630; vim I83
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote86anc#sdfootnote86anc" 86 am Rande afflictus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote87anc#sdfootnote87anc" 87 ergo korr. aus ego VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote88anc#sdfootnote88anc" 88 summo speculo] summō speculō SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote89anc#sdfootnote89anc" 89 am Rande considerare opprimere castigare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote90anc#sdfootnote90anc" 90 am Rande simul VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote91anc#sdfootnote91anc" 91 omnes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote92anc#sdfootnote92anc" 92 apostolica korr. aus apostoloca SG670
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote93anc#sdfootnote93anc" 93 XVIII N442; VD38; XVIIII I83
-HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "sdfootnote94anc#sdfootnote94anc" 94 claris SG670
+1 Überschrift] Item EPISTOLA (Item EPISTOLA korr. aus EPISTOLA SG670) SANCTI ALEXANDRI PAPAE DE PERSecUTIONIBUS (PERSecUTIONIBUS korr. aus PERSUTIONIBUS SG670) EQUANIMITER TOLERANDIS SG670
+2 regionibus O93; N442
+3 persequuntur] persecutionem patiuntur I83; SG670
+4 oportet fehlt N442
+5 oportet nos] nos oportet VD38
+6 nos humiliari oportet korr. aus nos humiliari O93; oportet nos humiliari] humiliemur V630; nos humiliari oportet I83; SG670
+7 am Rande studiosiores VD38
+8 familiariores SG670
+9 Familiariores SG670
+10 interlinear id est prespiteros SG670
+11 interlinear episcopos SG670
+12 commendant I83; commendant korr. aus commendat SG670
+13 aque VD38
+14 am Rande dissipant VD38
+15 quia I83
+16 am Rande citius VD38
+17 quibus korr. aus qui V630
+18 apostolus Iacobus] iacobus apostolus V630; iacobus I83
+19 legatione korr. aus legationi P9629
+20 legationem I83
+21 legatione fungamini korr. aus legatione O93
+22 am Rande Excommunicandum qui perturbat sacerdotes P9629
+23 interlinear destruit VD38
+24 societate korr. aus soetate P9629
+25 coercendus V630
+26 am Rande ordine VD38
+27 liminibus] liminibus ecclesiae V630
+28 am Rande repellatur VD38
+29 hominibus V630
+30 omnibus quoque] omnibus enim korr. aus omnibus SG670
+31 am Rande humiliationem placationem VD38
+32 am Rande aliquando destitutum finitum VD38
+33 statutum korr. aus statum V630
+34 olim ut] olim ut is korr. aus olim is SG670
+35 interlinear ordine VD38
+36 interlinear ianuis VD38
+37 interlinear repellitur VD38
+38 arceatur korr. aus arceantur V630
+39 am Rande dissipat repellit VD38
+40 avertit korr. aus evertit P9629
+41 am Rande concordes VD38
+42 am Rande De episcopis coepiscopos inquietantibus N442, am Rande De amore fraterno I83
+43 superabitis korr. aus superabi N442
+44 vobis ipsis] vos ipsi I83
+45 innocentes SG670
+46 am Rande congregatione VD38
+47 am Rande scismaticos apellat qui cum sacerdotibus non auxiliantur P9629; am Rande divise VD38
+48 am Rande Usque hic VD38
+49 se solacio] solatio se V630; P9629
+50 am Rande auxilium VD38
+51 ac I83; et SG670
+52 am Rande peius VD38
+53 am Rande deceptiones VD38
+54 ea in] ea in qua korr. aus ea in ea SG670
+55 bestiae P9629; SG670
+56 et in] et korr. aus et in P9629
+57 in fehlt SG670
+58 volucres VD38; SG670
+59 et fehlt SG670
+60 am Rande cades VD38
+61 am Rande tacuit VD38
+62 te] te et ego korr. aus te SG670
+63 Et] et quia I83; SG670
+64 et ego fehlt I83; SG670
+65 si P9629; I83; qui SG670
+66 ad korr. aus et V630; in VD38; in korr. aus et SG670
+67 mei fehlt SG670
+68 eum korr. aus eos VD38
+69 Haec fehlt I83
+70 am Rande praevidete VD38
+71 am Rande certe VD38
+72 am Rande prohibere VD38
+73 am Rande fratrum miserias quasi proprias deputare VD38
+74 eis korr. aus ei I83
+75 am Rande vindictam retributionem VD38
+76 fratribus foveam] foveam fratribus P9629
+77 preparat I83
+78 Nolite] Nolite ergo P9629
+79 regi I83
+80 interlinear credidit VD38
+81 am Rande auxilium VD38
+82 interlinear tribuere prestare VD38
+83 interlinear liberate VD38
+84 interlinear violenti VD38
+85 vi korr. aus vo V630; vim I83
+86 am Rande afflictus VD38
+87 ergo korr. aus ego VD38
+88 summo speculo] summō speculō SG670
+89 am Rande considerare opprimere castigare VD38
+90 am Rande simul VD38
+91 omnes VD38
+92 apostolica korr. aus apostoloca SG670
+93 XVIII N442; VD38; XVIIII I83
+94 claris SG670
 
 
 
@@ -131,4 +131,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/018_alexander_nulli_fratres.htm" \l "
 
 
 
-PAGE  1

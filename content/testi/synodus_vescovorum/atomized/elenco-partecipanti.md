@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Elenco Partecipanti"
 author: "Synodus Vescovorum"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/synodus_vescovorum/atomized/elenco-partecipanti" data-author="Synodus Vescovorum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Elenco Partecipanti" data-chapter="" data-kind="intro"></span>
 
 
 Synodus Vescovorum, Elenco Partecipanti. Sul sito questa opera è segnata in IT.

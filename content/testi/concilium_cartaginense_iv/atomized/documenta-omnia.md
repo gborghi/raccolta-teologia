@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Cartaginense IV — Documenta Omnia"
 author: "Concilium Cartaginense IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_cartaginense_iv/atomized/documenta-omnia" data-author="Concilium Cartaginense IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Cartaginense IV — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0400-0400- Concilium Carthaginensis IV - Documenta Omnia
@@ -1120,4 +1120,3 @@ Zuletzt geändert am 11.1.2006
 
 
 
-PAGE  20

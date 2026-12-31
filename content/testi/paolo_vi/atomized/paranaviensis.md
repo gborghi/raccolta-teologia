@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Maringaënsis (Paranaviensis), Constitutio Apostolica, Dismembratis e Maringaënsi dioecesi territoriis, nova conditur dioecesis «Paranaviensis» appellanda, d. 20 m. Ianuarii a. 1968, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/paranaviensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/paranaviensis" data-author="Paolo VI" data-workhref="works/paolo_vi/paranaviensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Maringaënsis (Paranaviensis), Constitutio Apostolica, Dismembratis e Maringaënsi dioecesi territoriis, nova conditur dioecesis «Paranaviensis» appellanda, d. 20 m. Ianuarii a. 1968, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1968-01-20.

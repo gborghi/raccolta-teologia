@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ad Petri cathedram, Lettera Enciclica sulla conoscenza della verità, restaurazione dell’unità e della pace nella carità, 29 giugno 1959, Giovanni XXIII"
 author: "Giovanni XXIII"
 unitType: work
 parentWork: "works/giovanni_xxiii/ad-petri"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_xxiii/atomized/ad-petri" data-author="Giovanni XXIII" data-workhref="works/giovanni_xxiii/ad-petri"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ad Petri cathedram, Lettera Enciclica sulla conoscenza della verità, restaurazione dell’unità e della pace nella carità, 29 giugno 1959, Giovanni XXIII" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni XXIII, enciclica, 1959-06-29.

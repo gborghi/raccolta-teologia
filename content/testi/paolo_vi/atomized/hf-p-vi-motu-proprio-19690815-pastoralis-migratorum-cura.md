@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Pastoralis migratorum cura - Novae normae de pastorali migratorum cura statuuntur, Litterae Apostolicae Motu Proprio datae, Die 15 m. Augusti a. 1969, Paulus PP.VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/hf-p-vi-motu-proprio-19690815-pastoralis-migratorum-cura"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/hf-p-vi-motu-proprio-19690815-pastoralis-migratorum-cura" data-author="Paolo VI" data-workhref="works/paolo_vi/hf-p-vi-motu-proprio-19690815-pastoralis-migratorum-cura"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Pastoralis migratorum cura - Novae normae de pastorali migratorum cura statuuntur, Litterae Apostolicae Motu Proprio datae, Die 15 m. Augusti a. 1969, Paulus PP.VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, motu proprio, 1969-08-15.

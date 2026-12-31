@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "GUANTANAMEN.- BARACOËN., die quarto et vicesimo mensis Ianuarii, anno Domini millesimo nongentesimo nonagesimo ottavo - Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/guantanamen-baracoen"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/guantanamen-baracoen" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/guantanamen-baracoen"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="GUANTANAMEN.- BARACOËN., die quarto et vicesimo mensis Ianuarii, anno Domini millesimo nongentesimo nonagesimo ottavo - Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1998-01-24.

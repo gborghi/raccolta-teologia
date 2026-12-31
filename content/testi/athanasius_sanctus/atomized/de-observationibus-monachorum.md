@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Observationibus Monachorum"
 author: "Athanasius Sanctus"
 unitType: work
 parentWork: "works/athanasius_sanctus/de-observationibus-monachorum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/athanasius_sanctus/atomized/de-observationibus-monachorum" data-author="Athanasius Sanctus" data-workhref="works/athanasius_sanctus/de-observationibus-monachorum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Observationibus Monachorum" data-chapter="" data-kind="intro"></span>
 
 
 0295-0373- Athanasius Alexandrinus - De observationibus monachorum
@@ -59,4 +59,3 @@ Dies noctesque lectionibus atque orationibus ducite; et mei semper, quem in oper
 
 
 
-PAGE  4

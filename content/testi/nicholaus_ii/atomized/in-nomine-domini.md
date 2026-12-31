@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Nomine Domini"
 author: "Nicholaus II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/nicholaus_ii/atomized/in-nomine-domini" data-author="Nicholaus II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Nomine Domini" data-chapter="" data-kind="intro"></span>
 
 
 Bolla "In nomine Domini" 
@@ -26,4 +26,3 @@ La grazia di Dio Onnipotente protegge coloro che osserveranno questo decreto e p
 Io, Niccolò, vescovo della Santa Chiesa Cattolica Apostolica Romana, ho firmato questo decreto da noi promulgato come sopra si legge. Bonifacio, per grazia di Dio vescovo di Albano, ho firmato. Umberto, vescovo della Santa Chiesa di Silva Candida, ho firmato. Pietro, vescovo di Ostia, ho firmato, ed altri vescovi, in numero di settantasei, unitamente al presbiteri e diaconi, hanno firmato".
 Dato nella Basilica Lateranese, 12 aprile 1059
 
-PAGE  2

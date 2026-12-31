@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Cartaginense V — Documenta Omnia"
 author: "Concilium Cartaginense V"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_cartaginense_v/atomized/documenta-omnia" data-author="Concilium Cartaginense V"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Cartaginense V — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0401-0401- Concilium Cartaginense V - Documenta Omnia
@@ -293,4 +293,3 @@ Zuletzt geändert am 11.1.2006
 
 
 
-PAGE  1

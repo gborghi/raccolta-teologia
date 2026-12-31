@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Inscrutabile"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/inscrutabile" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Inscrutabile" data-chapter="" data-kind="intro"></span>
 
 
 1775-12-25- SS Pius VI - Inscrutabile
@@ -75,4 +75,3 @@ ENDNOTES
 
 
 
-PAGE  1

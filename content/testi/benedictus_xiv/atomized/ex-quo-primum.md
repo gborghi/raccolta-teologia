@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ex Quo Primum"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/ex-quo-primum" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ex Quo Primum" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Ex quo primum
@@ -154,4 +154,3 @@ Per tutto questo non dubitiamo di avere testimoniato la sincera stima Nostra e d
 Sarà vostra cura usare per il futuro questa edizione corretta dell’Eucologio e vigilare diligentemente che, qualora se ne faccia una nuova edizione, essa sia conforme in tutti i suoi paragrafi a questa che uscì nel 1754 per i tipi della Congregazione di Propaganda Fide, affinché sia precluso ogni accesso a tutti gli errori e alle assurdità che in tempi anteriori deturparono alcune altre edizioni e le insozzarono.
 Infine vi chiediamo di sostenerci con le vostre preghiere nell’ardua fatica del governo della Chiesa Universale, e vi impartiamo con tanto affetto l’Apostolica Benedizione.
 Dato a Roma, presso Santa Maria Maggiore, il 1° marzo 1756, nell’anno sedicesimo del Nostro Pontificato.
-PAGE  24

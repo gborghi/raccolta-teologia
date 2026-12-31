@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Summi Pontificatus, Litterae Encyclicae Pii XII, d. 20 m. Octobris a. 1939"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/summi-pontificatus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/summi-pontificatus" data-author="Pio XII" data-workhref="works/pio_xii/summi-pontificatus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Summi Pontificatus, Litterae Encyclicae Pii XII, d. 20 m. Octobris a. 1939" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 2010-19-39.

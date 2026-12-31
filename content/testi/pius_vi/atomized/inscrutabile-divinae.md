@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Inscrutabile Divinae"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/inscrutabile-divinae" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Inscrutabile Divinae" data-chapter="" data-kind="intro"></span>
 
 
 + Pio VI Inscrutabile divinae
@@ -47,4 +47,3 @@ Dato a Roma, presso San Pietro, il 25 dicembre 1775, anno primo del Nostro Ponti
 
 
 
-PAGE  4

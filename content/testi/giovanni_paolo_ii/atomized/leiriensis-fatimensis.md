@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Leiriensis-Fatimensis, anno Domini millesimo nongentesimo octogesimo quarto, die tertio decimo mensis Maii - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/leiriensis-fatimensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/leiriensis-fatimensis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/leiriensis-fatimensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Leiriensis-Fatimensis, anno Domini millesimo nongentesimo octogesimo quarto, die tertio decimo mensis Maii - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1984-05-13.

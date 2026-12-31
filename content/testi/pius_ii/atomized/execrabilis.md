@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Execrabilis"
 author: "Pius II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ii/atomized/execrabilis" data-author="Pius II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Execrabilis" data-chapter="" data-kind="intro"></span>
 
 
 Pius II, Execrabilis. Sul sito questa opera è segnata in ES.

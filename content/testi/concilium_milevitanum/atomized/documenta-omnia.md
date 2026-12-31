@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Milevitanum — Documenta Omnia"
 author: "Concilium Milevitanum"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_milevitanum/atomized/documenta-omnia" data-author="Concilium Milevitanum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Milevitanum — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0416-0416- Concilium Milevitanum - Documenta Omnia
@@ -547,4 +547,3 @@ LVIIII Ut si qua diocesis episcopos ab heresi liberans triennio possideri nullus
 
 
 
-PAGE  12

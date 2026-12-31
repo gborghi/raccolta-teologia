@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Benedictus Deus"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/benedictus-deus" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Benedictus Deus" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Benedictus Deus
@@ -30,4 +30,3 @@ Per chiedere ciò con la più grande fiducia a Dio Ottimo Massimo, sentito il pa
 11.	A nessuno sia lecito, in nessun modo, manomettere questa pagina della Nostra estensione, esortazione, commissione, concessione, deroga, decreto e volontà, né opporvisi con temeraria audacia. Se qualcuno osasse fare ciò, sappia che incorrerà nell’indignazione di Dio Onnipotente e dei Beati Apostoli Pietro e Paolo.
 Dato a Roma, presso Santa Maria Maggiore, nell’anno 1750 dell’Incarnazione, 25 dicembre, undicesimo anno del Nostro Pontificato. 
 
-PAGE  1

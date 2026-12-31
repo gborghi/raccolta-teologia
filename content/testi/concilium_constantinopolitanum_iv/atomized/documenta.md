@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Constantinopolitanum IV — Documenta"
 author: "Concilium Constantinopolitanum IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_constantinopolitanum_iv/atomized/documenta" data-author="Concilium Constantinopolitanum IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Constantinopolitanum IV — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0869-0870- Concilium Constantinopolitanum IV - Documenta
@@ -294,4 +294,3 @@ Quisquis ergo episcopus praeter definita sibi scripto tempora se pallio induerit
 
 
 
-PAGE  1

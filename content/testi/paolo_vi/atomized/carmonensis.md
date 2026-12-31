@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Luandensis (Carmonensis-Soteropolitanae), Constitutio Apostolica, Distractis quibusdam territoriis ex archidioecesi Luandensi, nova efficitur dioecesis, nomine «Carmonensis-Soteropolitana», d. 14 m. Martii a. 1967, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/carmonensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/carmonensis" data-author="Paolo VI" data-workhref="works/paolo_vi/carmonensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Luandensis (Carmonensis-Soteropolitanae), Constitutio Apostolica, Distractis quibusdam territoriis ex archidioecesi Luandensi, nova efficitur dioecesis, nomine «Carmonensis-Soteropolitana», d. 14 m. Martii a. 1967, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1967-03-14.

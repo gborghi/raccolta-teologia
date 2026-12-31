@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Conon"
 author: "Conon"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/conon/atomized/scheda" data-author="Conon"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Conon" data-chapter="" data-kind="intro"></span>
 
 
 Conon. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ex Omnibus"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/ex-omnibus" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ex Omnibus" data-chapter="" data-kind="intro"></span>
 
 
 1756-10-16-  SS Benedictus XIV – Ex Omnibus
@@ -51,4 +51,3 @@ Given in Rome at St. Mary Major, October 16, 1756, in the seventeenth year of Ou
 
 
 
-PAGE  2

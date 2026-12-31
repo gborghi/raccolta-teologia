@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quo Primo Tempore"
 author: "Pius V Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_v_sanctus/atomized/quo-primo-tempore" data-author="Pius V Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quo Primo Tempore" data-chapter="" data-kind="intro"></span>
 
 
 Pius V Sanctus, Quo Primo Tempore. Sul sito questa opera è segnata in ES.

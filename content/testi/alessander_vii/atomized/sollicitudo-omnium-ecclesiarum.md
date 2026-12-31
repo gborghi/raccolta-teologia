@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sollicitudo Omnium Ecclesiarum"
 author: "Alessander VII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/alessander_vii/atomized/sollicitudo-omnium-ecclesiarum" data-author="Alessander VII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sollicitudo Omnium Ecclesiarum" data-chapter="" data-kind="intro"></span>
 
 
 Alessander VII, Sollicitudo Omnium Ecclesiarum. Sul sito questa opera è segnata in ES.

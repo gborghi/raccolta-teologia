@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Gravissimo Animi"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/gravissimo-animi" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Gravissimo Animi" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Gravissimo animi
@@ -23,4 +23,3 @@ Non senza grave angustia dell’animo Nostro Ci è stato riferito da persone deg
 5.	Poc’anzi si è detto che tutti costoro sono sottoposti all’autorità direttiva delle Costituzioni dei Vescovi, che proibiscono l’accesso ai Monasteri delle Monache senza l’opportuna licenza, perché, essendo i predetti esenti dalla loro giurisdizione ordinaria, sono esenti dalla forza coattiva della giurisdizione stessa. Ciò è come dire che sono esenti dalle pene imposte contro i trasgressori, giusta la risposta del Nostro Predecessore Clemente III (nel cap. A Nobis, 21, De sententia excommunicationis). Affinché da questa esenzione non derivi qualche inconveniente, nel caso di cui si tratta, ordiniamo che qualora in avvenire (il che non crediamo) succedesse che qualcuno dei sopraddetti andasse ai Monasteri delle Monache e parlasse con queste senza la dovuta licenza, contro quanto stabilito nei Sinodi Episcopali o nelle Costituzioni o nei Bandi Episcopali, ne diano comunicazione a Noi, o alla Congregazione dei Vescovi e Regolari, la quale non tralascerà di prendere le dovute misure per vendicare l’autorità Vescovile disprezzata; e tanto più volentieri Ci appigliamo a questa decisione, perché la vediamo abbracciata e stabilita (nel caso si dovesse procedere dagli Ordinari contro gli esenti ed immediatamente soggetti alla Sede Apostolica), dal Nostro Predecessore Giovanni XXII (cap. Cum Matthaeus, De hereticis, nelle Stravaganti comuni), e dall’altro Nostro Predecessore Eugenio IV (cap. Divina, de privilegiis, pure fra le Stravaganti comuni).
 6.	Ecco quanto abbiamo creduto necessario dover fare. Resta ora a Te, Venerabile Fratello, conservare diligentemente nella tua Cancelleria questa Nostra Lettera, notificarne il contenuto nella maniera che crederai più propria a chiunque deve essere notificata. Abbracciandoti fraternamente nel Signore, diamo a Te ed al gregge a Te affidato l’Apostolica Benedizione.
 Dato a Roma, presso Santa Maria Maggiore, il 31 ottobre 1749, anno decimo del Nostro Pontificato.
-PAGE  2

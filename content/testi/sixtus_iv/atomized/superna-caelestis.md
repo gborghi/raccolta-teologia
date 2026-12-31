@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Superna Caelestis"
 author: "Sixtus IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/sixtus_iv/atomized/superna-caelestis" data-author="Sixtus IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Superna Caelestis" data-chapter="" data-kind="intro"></span>
 
 
 SS Sixtus IV - Superna Caelestis
@@ -73,4 +73,3 @@ Datam Romae apud Sanctum Petrum, anno Incarnationis dominicae millesimo quadring
 
 
 
-PAGE  1

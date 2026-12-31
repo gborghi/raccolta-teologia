@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Christo. Nova dioecesis constituitur in Mozambico, Molócuè Superioris appellanda (die vicesimo tertio mensis Ianuarii, anno Domini bismillesimo vicesimo quinto)"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/20250123-in-christo"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/20250123-in-christo" data-author="Francesco" data-workhref="works/francesco/20250123-in-christo"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Christo. Nova dioecesis constituitur in Mozambico, Molócuè Superioris appellanda (die vicesimo tertio mensis Ianuarii, anno Domini bismillesimo vicesimo quinto)" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, costituzione apostolica, data non letta nell'url.

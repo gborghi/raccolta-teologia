@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Alloquentes proxime, Motu proprio, De attribuenda Sancto Officio censura librorum et poenitentiariae apostolicae concessione indulgentiarum, d. 25 m. Martii a. 1917, Benedictus PP. XV"
 author: "Benedetto XV"
 unitType: work
 parentWork: "works/benedetto_xv/hf-ben-xv-motu-proprio-19170325-alloquentes-proxime"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xv/atomized/hf-ben-xv-motu-proprio-19170325-alloquentes-proxime" data-author="Benedetto XV" data-workhref="works/benedetto_xv/hf-ben-xv-motu-proprio-19170325-alloquentes-proxime"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Alloquentes proxime, Motu proprio, De attribuenda Sancto Officio censura librorum et poenitentiariae apostolicae concessione indulgentiarum, d. 25 m. Martii a. 1917, Benedictus PP. XV" data-chapter="" data-kind="intro"></span>
 
 
 BENEDICTUS PP. XV

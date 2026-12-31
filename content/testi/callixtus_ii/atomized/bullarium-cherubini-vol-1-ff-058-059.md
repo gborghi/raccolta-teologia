@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 1 ff 058-059)"
 author: "Callixtus II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/callixtus_ii/atomized/bullarium-cherubini-vol-1-ff-058-059" data-author="Callixtus II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 1 ff 058-059)" data-chapter="" data-kind="intro"></span>
 
 
 Callixtus II, Bullarium (Cherubini vol 1 ff 058-059). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

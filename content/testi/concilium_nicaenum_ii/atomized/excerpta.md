@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Excerpta"
 author: "Concilium Nicaenum II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_nicaenum_ii/atomized/excerpta" data-author="Concilium Nicaenum II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Excerpta" data-chapter="" data-kind="intro"></span>
 
 
 Second Council of Constantinople
@@ -126,4 +126,3 @@ Subscription. May God preserve thee in health, most honourable brother. Dated VI
 
 
 
-PAGE  15

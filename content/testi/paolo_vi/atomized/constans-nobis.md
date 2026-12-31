@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Constitutio apostolica - Constans nobis, die XI mensis Iulii, anno MCMLXXV"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/constans-nobis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/constans-nobis" data-author="Paolo VI" data-workhref="works/paolo_vi/constans-nobis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Constitutio apostolica - Constans nobis, die XI mensis Iulii, anno MCMLXXV" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1975-07-11.

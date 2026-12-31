@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Qui Pacem"
 author: "Leo XII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_xii/atomized/qui-pacem" data-author="Leo XII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Qui Pacem" data-chapter="" data-kind="intro"></span>
 
 
 + Leone XII Qui pacem
@@ -33,4 +33,3 @@ Abbiate misericordia, Venerabili Fratelli fedeli in Cristo, figli dilettissimi, 
 
 
 
-PAGE  2

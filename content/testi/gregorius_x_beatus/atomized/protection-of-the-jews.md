@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Protection Of The Jews"
 author: "Gregorius X Beatus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_x_beatus/atomized/protection-of-the-jews" data-author="Gregorius X Beatus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Protection Of The Jews" data-chapter="" data-kind="intro"></span>
 
 
 Papal Protection of the Jews
@@ -43,4 +43,3 @@ Given at Orvieto by the hand of the Magister John Lectator, vice-chancellor of t
 
 
 
-PAGE  1

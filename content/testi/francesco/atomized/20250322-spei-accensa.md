@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Spei accensa lucerna. In Paraguaia, dismembrato territorio ecclesiae Villaricensis Spiritus Sancti, nova dioecesis Ultrasilvana appellanda conditur (die altero et vicesimo mensis Martii, Anno Sancto bismillesimo vicesimo quinto)"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/20250322-spei-accensa"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/20250322-spei-accensa" data-author="Francesco" data-workhref="works/francesco/20250322-spei-accensa"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Spei accensa lucerna. In Paraguaia, dismembrato territorio ecclesiae Villaricensis Spiritus Sancti, nova dioecesis Ultrasilvana appellanda conditur (die altero et vicesimo mensis Martii, Anno Sancto bismillesimo vicesimo quinto)" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, costituzione apostolica, data non letta nell'url.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Supremo"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/in-supremo" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Supremo" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI In supremo
@@ -34,4 +34,3 @@ Dato a Roma, presso Santa Maria Maggiore, sotto l’anello del Pescatore, il 3 d
 
 
 
-PAGE  2

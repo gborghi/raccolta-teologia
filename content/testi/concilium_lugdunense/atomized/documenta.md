@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Lugdunense — Documenta"
 author: "Concilium Lugdunense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_lugdunense/atomized/documenta" data-author="Concilium Lugdunense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Lugdunense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0518-0523- Concilium Lugdunense - Documenta
@@ -84,4 +84,3 @@ Fylagrius subscripsi.
 
 
 
-PAGE  1

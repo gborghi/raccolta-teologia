@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Musicae sacrae disciplina, XXV m. Decembris, A.D. MDCCCCLV - Pius PP. XII, Encyclica"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/musicae-sacrae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/musicae-sacrae" data-author="Pio XII" data-workhref="works/pio_xii/musicae-sacrae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Musicae sacrae disciplina, XXV m. Decembris, A.D. MDCCCCLV - Pius PP. XII, Encyclica" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 1955-12-25.

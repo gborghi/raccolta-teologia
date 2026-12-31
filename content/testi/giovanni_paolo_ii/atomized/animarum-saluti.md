@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Uijongbuensis, Constitutio Apostolica, In Corea nova conditur dioecesis Uijongbuensis appellanda, d. 24 m. Iunii a. 2004, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/animarum-saluti"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/animarum-saluti" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/animarum-saluti"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Uijongbuensis, Constitutio Apostolica, In Corea nova conditur dioecesis Uijongbuensis appellanda, d. 24 m. Iunii a. 2004, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2004-06-24.

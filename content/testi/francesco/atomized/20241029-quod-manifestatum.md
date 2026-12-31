@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quod manifestatum (die undetricesimo mensis Octobris, anno Domini bismillesimo vicesimo quarto)"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/20241029-quod-manifestatum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/20241029-quod-manifestatum" data-author="Francesco" data-workhref="works/francesco/20241029-quod-manifestatum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quod manifestatum (die undetricesimo mensis Octobris, anno Domini bismillesimo vicesimo quarto)" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, costituzione apostolica, data non letta nell'url.

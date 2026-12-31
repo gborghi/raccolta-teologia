@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Singularitas regiminis (29 Iunii 1904)"
 author: "Pio X"
 unitType: work
 parentWork: "works/pio_x/hf-p-x-motu-proprio-19040629-singularitas-regiminis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_x/atomized/hf-p-x-motu-proprio-19040629-singularitas-regiminis" data-author="Pio X" data-workhref="works/pio_x/hf-p-x-motu-proprio-19040629-singularitas-regiminis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Singularitas regiminis (29 Iunii 1904)" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. X

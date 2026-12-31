@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Documenta Omnia [Altera Lectio]"
 author: "Concilium Constantinopolitanum IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_constantinopolitanum_iv/atomized/documenta-omnia" data-author="Concilium Constantinopolitanum IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Documenta Omnia [Altera Lectio]" data-chapter="" data-kind="intro"></span>
 
 
 0869- Concilium Constantinopolitanum IV - Documenta Omnia [Altera lectio]
@@ -136,7 +136,8 @@ Summary. A bishop who without due notice expels for failure to pay rent one who 
 
 Text. No bishop shall by his own authority forcibly expel, for failure to pay rent, one who possesses Church property as emphyteusis (a perpetual lease of lands and tenements in consideration of annual rent and improvements thereon); but he must notify such a one that he will lose the possession if he fails to pay rent for a period of three years. If he delays for that length of time, then the bishop shall take the matter to court and demand the return of the Church property. If any bishop acts contrary to this decision and continues in his disobedience, let him be deposed. 
 
-CANON 21
+
+CANON 21
 
 Summary. Secular authority shall not treat disrespectfully or seek to depose any patriarch; nor shall anyone direct against the pope of Rome any libelous and defamatory writing. Any secular power attempting to expel any patriarch, shall be anathematized. 
 

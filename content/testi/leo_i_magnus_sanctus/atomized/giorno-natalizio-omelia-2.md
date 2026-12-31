@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Giorno Natalizio-Omelia 2"
 author: "Leo I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_i_magnus_sanctus/atomized/giorno-natalizio-omelia-2" data-author="Leo I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Giorno Natalizio-Omelia 2" data-chapter="" data-kind="intro"></span>
 
 
 San Leone Magno
@@ -29,4 +29,3 @@ Ora, dilettissimi, «magnificate il Signore con me, e insieme esaltiamo il suo n
 
 
 
-PAGE  1

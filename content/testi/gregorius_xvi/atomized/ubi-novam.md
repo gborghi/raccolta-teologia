@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ubi Novam"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/ubi-novam" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ubi Novam" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Ubi novam
@@ -28,4 +28,3 @@ Dato a Roma, presso San Pietro, il giorno 8 novembre 1843, anno tredicesimo del 
 
 
 
-PAGE  1

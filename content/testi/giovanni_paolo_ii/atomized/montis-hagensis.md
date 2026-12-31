@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Montis Hagensis, die duodevicesiina mensis Martii, anno Domini MCMLXXXII - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/montis-hagensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/montis-hagensis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/montis-hagensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Montis Hagensis, die duodevicesiina mensis Martii, anno Domini MCMLXXXII - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1982-03-22.

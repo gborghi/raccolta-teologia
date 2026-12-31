@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Exurge Domine"
 author: "Leo X"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_x/atomized/exurge-domine" data-author="Leo X"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Exurge Domine" data-chapter="" data-kind="intro"></span>
 
 
 Bolla "Exsurge Domine"
@@ -62,4 +62,3 @@ Per questo motivo nella chiesa primitiva si confessavano soltanto quelli mortali
 40. Le anime liberate dal purgatorio per i suffragi di coloro che sono vivi godono minore beatitudine che se avessero soddisfatto da se stesse.
 41. I prelati ecclesiastici e i principi secolari non farebbero male, se eliminassero tutte le sacche di mendicità.
 [Censura:] Tutti e ciascuno gli articoli o errori sopra elencati, Noi li condanniamo, respingiamo e rigettiamo totalmente, in conformità a quanto detto sopra, rispettivamente come eretici, scandalosi, falsi, offensivi per le orecchie pie, o in quanto capaci di sedurre le menti degli uomini semplici e in contraddizione con la fede cattolica.
-PAGE  1

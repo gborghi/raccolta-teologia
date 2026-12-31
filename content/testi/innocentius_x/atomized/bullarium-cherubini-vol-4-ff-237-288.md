@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 4 ff 237-288)"
 author: "Innocentius X"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/innocentius_x/atomized/bullarium-cherubini-vol-4-ff-237-288" data-author="Innocentius X"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 4 ff 237-288)" data-chapter="" data-kind="intro"></span>
 
 
 Innocentius X, Bullarium (Cherubini vol 4 ff 237-288). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

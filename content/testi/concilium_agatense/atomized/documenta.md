@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Documenta [Lectio Altera]"
 author: "Concilium Agatense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_agatense/atomized/documenta" data-author="Concilium Agatense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Documenta [Lectio Altera]" data-chapter="" data-kind="intro"></span>
 
 
 0506-0506- Concilium Agathense - Documenta [Lectio Altera]
@@ -286,4 +286,3 @@ Clericum scurrilem et uerbis turpibus ioculatorem ab officio retrahendum.
 
 
 
-PAGE  1

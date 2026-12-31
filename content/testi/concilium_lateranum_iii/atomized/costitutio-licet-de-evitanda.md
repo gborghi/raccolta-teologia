@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Costitutio 'Licet de Evitanda'"
 author: "Concilium Lateranum III"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_lateranum_iii/atomized/costitutio-licet-de-evitanda" data-author="Concilium Lateranum III"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Costitutio 'Licet de Evitanda'" data-chapter="" data-kind="intro"></span>
 
 
 Terzo Concilio Lateranense
@@ -37,4 +37,3 @@ Inoltre chi fosse stato eletto all’ufficio apostolico da un numero inferiore a
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Pro Eximia Tua"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/pro-eximia-tua" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Pro Eximia Tua" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Pro eximia tua
@@ -22,4 +22,3 @@ Anche se eravamo informati che la detestabile mercatura, che tanto condanniamo, 
 3.	Sì grande infatti è, e tanto spesso dimostrato dai fatti stessi, l’ossequio verso di Noi e verso questa Apostolica Sede da parte del Nostro Figlio carissimo in Cristo Carlo Emmanuele, illustre Re di Sardegna, che ogni giorno Ci attendiamo maggiori e sicure attestazioni di regale osservanza e di zelo (non solo verso Noi stessi, ma anche verso la Fraternità Tua) per quanto si riferisce alla disciplina ecclesiastica, e di patrocinio verso di Noi.
 Frattanto impartiamo con molta benevolenza l’Apostolica Benedizione alla Tua Fraternità.
 Dato a Roma, presso Santa Maria Maggiore, sotto l’anello del Pescatore, il 30 giugno 1741, nell’anno primo del Nostro Pontificato.
-PAGE  1

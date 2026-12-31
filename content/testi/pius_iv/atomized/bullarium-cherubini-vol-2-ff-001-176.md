@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 2 ff 001-176)"
 author: "Pius IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_iv/atomized/bullarium-cherubini-vol-2-ff-001-176" data-author="Pius IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 2 ff 001-176)" data-chapter="" data-kind="intro"></span>
 
 
 Pius IV, Bullarium (Cherubini vol 2 ff 001-176). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

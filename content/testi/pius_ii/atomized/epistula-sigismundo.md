@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistula Sigismundo [1443-12-09]"
 author: "Pius II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ii/atomized/epistula-sigismundo" data-author="Pius II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistula Sigismundo [1443-12-09]" data-chapter="" data-kind="intro"></span>
 
 
 1443-12-09- Piccolominus Enea [postea Pius II] - Epistula Sigismundo
@@ -45,4 +45,3 @@ ex Gretz, nonis decembris anno 1443.
 
 
 
-PAGE  5

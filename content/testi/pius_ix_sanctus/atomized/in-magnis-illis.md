@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Magnis Illis"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/in-magnis-illis" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Magnis Illis" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX In magnis illis
@@ -32,4 +32,3 @@ Dato a Roma, presso San Pietro, il 27 dicembre 1873, nel ventottesimo anno del N
 
 
 
-PAGE  2

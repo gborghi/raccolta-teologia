@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Arelatense II — Documenta Omnia"
 author: "Concilium Arelatense II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_arelatense_ii/atomized/documenta-omnia" data-author="Concilium Arelatense II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Arelatense II — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0449-0449- Concilium Arelatense II - Documenta Omnia
@@ -131,7 +131,8 @@ O93, f. 58vb; V630, f. 115va; W411, f. 71r; V1341, f. 46vb
 
 15 XVI W411
 
-16 hereticis V1341
+16 hereticis V1341
+
 
 17 chrisma W411
 
@@ -165,7 +166,8 @@ O93, f. 58vb; V630, f. 115va; W411, f. 71r; V1341, f. 46vb
 
 32 florius W411
 
-33 Capuensium fehlt V630; W411; V1341
+33 Capuensium fehlt V630; W411; V1341
+
 
 34 protus V630; V1341; protinus W411
 
@@ -199,7 +201,8 @@ O93, f. 58vb; V630, f. 115va; W411, f. 71r; V1341, f. 46vb
 
 49 nicetus V630
 
-50 supra] supra viennensium V630
+50 supra] supra viennensium V630
+
 
 51 civitatis fehlt V630; W411; V1341
 
@@ -233,7 +236,8 @@ O93, f. 58vb; V630, f. 115va; W411, f. 71r; V1341, f. 46vb
 
 66 Lugdunensium Betius] heleu donavotius W411; heliu donovotius V630; V1341
 
-67 pitulius V630; V1341; pitolius W411
+67 pitulius V630; V1341; pitolius W411
+
 
 68 agrippina V630; W411; V1341
 
@@ -265,7 +269,8 @@ O93, f. 58vb; V630, f. 115va; W411, f. 71r; V1341, f. 46vb
 
 82 civitate Ursolensium Natalis presbyter et Citerius diaconus fehlt V630; W411; V1341
 
-83 civitatis Terracone] ex civitate terracona V630; W411; V1341
+83 civitatis Terracone] ex civitate terracona V630; W411; V1341
+
 
 84 probatus V630; V1341
 
@@ -299,7 +304,8 @@ O93, f. 58vb; V630, f. 115va; W411, f. 71r; V1341, f. 46vb
 
 99 cicilianus V630; W411; V1341
 
-100 et fehlt V630; W411; V1341
+100 et fehlt V630; W411; V1341
+
 
 101 ampadius W411
 
@@ -333,7 +339,8 @@ O93, f. 58vb; V630, f. 115va; W411, f. 71r; V1341, f. 46vb
 
 116 de clericis] clericus W411
 
-117 nepotem korr. aus neptem W411
+117 nepotem korr. aus neptem W411
+
 
 118 Par V630
 
@@ -367,7 +374,8 @@ O93, f. 58vb; V630, f. 115va; W411, f. 71r; V1341, f. 46vb
 
 133 quod fehlt W411
 
-134 qui] qui se W411
+134 qui] qui se W411
+
 
 135 HII W411
 
@@ -401,7 +409,8 @@ O93, f. 58vb; V630, f. 115va; W411, f. 71r; V1341, f. 46vb
 
 150 humanitatem W411
 
-151 suscipiat W411
+151 suscipiat W411
+
 
 152 quis O93; W411; V1341
 
@@ -435,7 +444,8 @@ O93, f. 58vb; V630, f. 115va; W411, f. 71r; V1341, f. 46vb
 
 167 DIACONO W411
 
-168 presumat W411; V1341
+168 presumat W411; V1341
+
 
 169 fecerit W411
 
@@ -469,7 +479,8 @@ O93, f. 58vb; V630, f. 115va; W411, f. 71r; V1341, f. 46vb
 
 184 vixerit W411
 
-185 arcantur W411
+185 arcantur W411
+
 
 186 Hoc V1341
 
@@ -514,4 +525,3 @@ O93, f. 58vb; V630, f. 115va; W411, f. 71r; V1341, f. 46vb
 
 
 
-PAGE  11

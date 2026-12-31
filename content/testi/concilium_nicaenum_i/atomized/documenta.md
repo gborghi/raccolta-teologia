@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Nicaenum I — Documenta"
 author: "Concilium Nicaenum I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_nicaenum_i/atomized/documenta" data-author="Concilium Nicaenum I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Nicaenum I — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0325-0325- Concilium Nicaenum I - Documenta
@@ -179,4 +179,3 @@ Si quid vero aliud est redactum ad regulam vel decretum praesentibus nobis cum c
 
 
 
-PAGE  5

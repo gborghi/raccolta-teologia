@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola M01 'Ad Adelboldum'"
 author: "Silvester II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/silvester_ii/atomized/epistola-m01-ad-adelboldum" data-author="Silvester II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola M01 'Ad Adelboldum'" data-chapter="" data-kind="intro"></span>
 
 
 0999-1003- Silvester II - Epistola 01 ‘Ad Adelboldum’
@@ -32,4 +32,3 @@ Et ut quod dicitur, melius intelligas, in minoribus  numeris libet exemplificare
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistolae (MPG 034 0405 0444)"
 author: "Macarius Magnus Sanctus"
 unitType: work
 parentWork: "works/macarius_magnus_sanctus/epistolae-mpg-034-0405-0444"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/macarius_magnus_sanctus/atomized/epistolae-mpg-034-0405-0444" data-author="Macarius Magnus Sanctus" data-workhref="works/macarius_magnus_sanctus/epistolae-mpg-034-0405-0444"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistolae (MPG 034 0405 0444)" data-chapter="" data-kind="intro"></span>
 
 
 0300-0390- Macarius Magnus, Sanctus, Epistolae (MPG 034 0405 0444). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

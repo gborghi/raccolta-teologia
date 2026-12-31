@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola Decretalis"
 author: "Siricius Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/siricius_sanctus/atomized/epistola-decretalis" data-author="Siricius Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola Decretalis" data-chapter="" data-kind="intro"></span>
 
 
 0385-02-10- SS Siricius - Epistola Decretalis
@@ -67,4 +67,3 @@ Data III idus Februarii, Arcadio et Bauto vv. cc. conss. (An. Christi 385.)
 
 
 
-PAGE  3

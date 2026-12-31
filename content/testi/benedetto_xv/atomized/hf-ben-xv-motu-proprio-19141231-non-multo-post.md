@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Non multo post, Motu proprio, De Romana Sancti Thomae Academia, d. 31 m. Decembris a. 1914, Benedictus PP. XV"
 author: "Benedetto XV"
 unitType: work
 parentWork: "works/benedetto_xv/hf-ben-xv-motu-proprio-19141231-non-multo-post"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xv/atomized/hf-ben-xv-motu-proprio-19141231-non-multo-post" data-author="Benedetto XV" data-workhref="works/benedetto_xv/hf-ben-xv-motu-proprio-19141231-non-multo-post"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Non multo post, Motu proprio, De Romana Sancti Thomae Academia, d. 31 m. Decembris a. 1914, Benedictus PP. XV" data-chapter="" data-kind="intro"></span>
 
 
 BENEDICTUS PP. XV

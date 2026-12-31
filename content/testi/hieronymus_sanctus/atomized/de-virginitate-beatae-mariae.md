@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Virginitate Beatae Mariae [Schaff]"
 author: "Hieronymus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/hieronymus_sanctus/atomized/de-virginitate-beatae-mariae" data-author="Hieronymus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Virginitate Beatae Mariae [Schaff]" data-chapter="" data-kind="intro"></span>
 
 
 0347-0420- Hieronymus, Sanctus. Su Documenta Catholica Omnia questa opera c'è in EN, non nella lingua originale.

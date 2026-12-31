@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Miserentissimus Redemptor, Litterae Encyclicae de communi expiatione Sacratissimo Cordi Iesu debita, d. 8 m. Maii a. 1928, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/miserentissimus-redemptor"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/miserentissimus-redemptor" data-author="Pio XI" data-workhref="works/pio_xi/miserentissimus-redemptor"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Miserentissimus Redemptor, Litterae Encyclicae de communi expiatione Sacratissimo Cordi Iesu debita, d. 8 m. Maii a. 1928, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. XI

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 1 ff 013-013)"
 author: "Leo I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_i_magnus_sanctus/atomized/bullarium-cherubini-vol-1-ff-013-013" data-author="Leo I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 1 ff 013-013)" data-chapter="" data-kind="intro"></span>
 
 
 Leo I Magnus Sanctus, Bullarium (Cherubini vol 1 ff 013-013). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

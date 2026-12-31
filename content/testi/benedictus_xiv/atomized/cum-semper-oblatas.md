@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Semper Oblatas"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/cum-semper-oblatas" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Semper Oblatas" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Cum semper oblatas
@@ -58,4 +58,3 @@ Pertanto, se costoro non possiedono un Privilegio o Indulto Apostolico – non p
 Pertanto è vostro dovere, Venerabili Fratelli, spiegare loro tutte queste responsabilità, se non vogliamo, Noi con Voi, con la nostra dissimulazione e col nostro silenzio favorire e confermare abusi e corruttele che dovevamo togliere, riprendendo coraggiosamente e scongiurando, per non essere trovati colpevoli davanti al Divin Giudice in una cosa di così grande importanza, riguardante così da vicino il culto di Dio.
 Frattanto, alle Vostre Fraternità, che con tutto il cuore abbracciamo, con tanto affetto impartiamo la Benedizione Apostolica.
 Dato a Roma, presso Santa Maria Maggiore, il 19 agosto 1744, anno quinto del Nostro Pontificato.
-PAGE  1

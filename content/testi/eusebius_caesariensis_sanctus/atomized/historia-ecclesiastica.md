@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Historia ecclesiastica [Schaff]"
 author: "Eusebius Caesariensis Sanctus"
 unitType: work
 parentWork: "works/eusebius_caesariensis_sanctus/historia-ecclesiastica"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/eusebius_caesariensis_sanctus/atomized/historia-ecclesiastica" data-author="Eusebius Caesariensis Sanctus" data-workhref="works/eusebius_caesariensis_sanctus/historia-ecclesiastica"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Historia ecclesiastica [Schaff]" data-chapter="" data-kind="intro"></span>
 
 
 0265-0339- Eusebius Caesariensis, Sanctus, Historia ecclesiastica [Schaff]. Lingua sul sito: GR. Il file è una scansione, senza strato di testo.

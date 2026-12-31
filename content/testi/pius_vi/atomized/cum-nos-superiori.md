@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Nos Superiori"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/cum-nos-superiori" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Nos Superiori" data-chapter="" data-kind="intro"></span>
 
 
 + Pio VI Cum nos superiori
@@ -39,4 +39,3 @@ Dato dal cenobio dei Certosini presso Firenze, nell’anno dell’Incarnazione d
 
 
 
-PAGE  3

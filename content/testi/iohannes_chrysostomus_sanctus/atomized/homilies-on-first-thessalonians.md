@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Homilies on First Thessalonians"
 author: "Iohannes Chrysostomus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_chrysostomus_sanctus/atomized/homilies-on-first-thessalonians" data-author="Iohannes Chrysostomus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Homilies on First Thessalonians" data-chapter="" data-kind="intro"></span>
 
 
 0345-0407- Iohannes Chrysostomus, Sanctus. Su Documenta Catholica Omnia questa opera c'è in EN, non nella lingua originale.

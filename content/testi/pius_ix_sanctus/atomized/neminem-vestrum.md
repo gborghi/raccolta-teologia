@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Neminem Vestrum"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/neminem-vestrum" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Neminem Vestrum" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Neminem vestrum
@@ -46,4 +46,3 @@ Dato a Roma, presso San Pietro, il 2 febbraio 1854, anno ottavo del Nostro Ponti
 
 
 
-PAGE  5

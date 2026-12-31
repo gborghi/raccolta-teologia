@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistula ad Sororem"
 author: "Ambrosius Mediolanensis Sanctus"
 unitType: work
 parentWork: "works/ambrosius_mediolanensis_sanctus/epistula-ad-sororem"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/ambrosius_mediolanensis_sanctus/atomized/epistula-ad-sororem" data-author="Ambrosius Mediolanensis Sanctus" data-workhref="works/ambrosius_mediolanensis_sanctus/epistula-ad-sororem"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistula ad Sororem" data-chapter="" data-kind="intro"></span>
 
 
 0339-0397- Ambrosius Mediolanensis, Sanctus, Epistula ad Sororem. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

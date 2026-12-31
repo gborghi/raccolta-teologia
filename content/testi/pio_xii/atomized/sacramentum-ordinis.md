@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sacramentum Ordinis, Constitutio Apostolica, De sacris ordinibus diaconatus, presbyteratus et episcopatus, die 30 m. Novembris, A.D. 1947, Pius PP. XII"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/sacramentum-ordinis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/sacramentum-ordinis" data-author="Pio XII" data-workhref="works/pio_xii/sacramentum-ordinis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sacramentum Ordinis, Constitutio Apostolica, De sacris ordinibus diaconatus, presbyteratus et episcopatus, die 30 m. Novembris, A.D. 1947, Pius PP. XII" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, costituzione apostolica, 1947-11-30.

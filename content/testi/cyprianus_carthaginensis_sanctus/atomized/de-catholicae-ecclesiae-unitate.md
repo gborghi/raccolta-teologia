@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Catholicae Ecclesiae Unitate"
 author: "Cyprianus Carthaginensis Sanctus"
 unitType: work
 parentWork: "works/cyprianus_carthaginensis_sanctus/de-catholicae-ecclesiae-unitate"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/cyprianus_carthaginensis_sanctus/atomized/de-catholicae-ecclesiae-unitate" data-author="Cyprianus Carthaginensis Sanctus" data-workhref="works/cyprianus_carthaginensis_sanctus/de-catholicae-ecclesiae-unitate"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Catholicae Ecclesiae Unitate" data-chapter="" data-kind="intro"></span>
 
 
 LIBER DE CATHOLICAE ECCLESIAE UNITATE 
@@ -83,7 +83,7 @@ Notae:
 (6) Tunica inconsutili Christi Domini adumbratam fuisse Ecclesiae unitatem docent praeterea Alexander alex. apud Theodoretum H. E. 1. 3; Fulgentius de Trinitate c. 1; Augustinus tr. 118. in Ev. s. Joan. n. 4; Cassiodorius in Ps. 21, 20; Gelasius tr. 2. n. 8; Anastasius II. ep. 1. n. 1; Beda in Luc. 23, 24: in Joan. 19, 23; Pseudo-Beda hom. 53; Candidus de pass. Dom. c. 17. (Mig. 106, 93.); Druthmarus in Matth. 27, 35. (ib. 1490.); Rabanus M. in eundem l. etc. 
 (7) Conjicit Petrus Langen Theol. Literatur bl. Bonn 1870 col. 262 pro edere legendum esse educere i. e. educare. Substituit cod. monacensis, sed manu aliena, alere. 
 (8) Confessores dicebantur qui coram judicibus ethnicis gloriose fidem confessi erant quique propter eandem tormenta sustinuerant, vel adhuc in vinculis detinebantur. 
-(*) Vide: Andreas Retke,  HYPERLINK "http://www.ultramontes.pl/cyprianus.htm" Patrologiae Compendium. S. Cyprianus. (Nota ab red. Ultra montes). 
+(*) Vide: Andreas Retke,  Patrologiae Compendium. S. Cyprianus. (Nota ab red. Ultra montes). 
 
 
 
@@ -96,4 +96,3 @@ Notae:
 
 
 
-PAGE  9

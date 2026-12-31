@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Documenta [Altera Lectio]"
 author: "Concilium Arausicum I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_arausicum_i/atomized/documenta" data-author="Concilium Arausicum I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Documenta [Altera Lectio]" data-chapter="" data-kind="intro"></span>
 
 
 0441-0441- Concilium Arausicanum - Documenta [Altera Lectio]
@@ -109,4 +109,3 @@ Post omnia occurrit de imbecillitatibus fragilitatis humanae, ut si quis episcop
 
 
 
-PAGE  1

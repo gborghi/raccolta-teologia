@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Compendium Novae Rationis"
 author: "Gregorius XIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xiii/atomized/compendium-novae-rationis" data-author="Gregorius XIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Compendium Novae Rationis" data-chapter="" data-kind="intro"></span>
 
 
 Compendium novæ rationis
@@ -568,7 +568,6 @@ epactarum
  Cum aureus numerus fuerit xix et epacta item xix, nova luna Decembris conficitur ultimo die ipsius mensis. Cum autem alius fuerit aureus numerus, epacta vero eadem xix, nova luna in primum Ianuarii diem incurret.
  Ut autem æquatio illa, quam diximus, commodius adhibeatur, confecit tabulam cycli epactarum, ad 30 lineas, quibus totidem alphabeti literas præfixit, expansam. Huic aureos numeros superposuit, ita collocatos ut numerus 3 qui olim Kalendis Ianuarii aptatus fuit, literæ w quæ in hoc cyclo eisdem Kalendis tributa est, omnino respondeat. Edidit etiam tabellam, tam solaris anni æquationibus, quam lunaris cum solari deservientem, in qua B æquando anno solari dextro lateri apposita, cum adest, intercalarem eum, cum abest, communem ostendit; reliquæ literæ lunaris anni cum solari æquationi inserviunt. Ea autem multiplex est; una quæ 300 annis debetur, ut diximus; altera quæ bis millenis et quadringenis, quoniam non exacte 300 illis annis unus debetur dies. Duodecim enim anni et sex menses desiderantur, qui in 2400 annis tertiam fere diei partem conficiunt et in sequentem centesimum æquationem transferunt; alia propter omissam intercalationem, quæ alias fieri debuit. Continget enim aliquando, ut dies qui unius æquationis ratione intercalandus fuit, alterius ratione omittatur. Ne igitur ea obstent quominus ex hoc cyclo novilunia perpetuis temporibus haberi possint, advertendum fuerit literarum quæ sunt tabulæ expansæ præfixæ mutationem fieri sursum versus et epactarum numerum augeri, cum ea centesimo intercalari anno contingit. Contra vero deorsum versus et epactarum numerum minui, cum dies, qui centesimo anno intercalandus fuit, non intercalatur; cum autem nihil vertenti anno aut lunari detrahitur, aut in eo centesimo detrahitur in quo lunaris annus æquatione indigebat, in eadem litera et epacta persisti. Eas tabulas hic subiecimus; necnon et alias quas temporum huius libri auctor appellat, in quibus expositæ sunt epactæ quæ singulis annis indicent novilunia. 
 Tabula epactarum expansa Aloysii Lilii, cum tabella æquationis earumdem epactarum.
-INCLUDEPICTURE "http://hermes.ulaval.ca/~sitrau/calgreg/comp1l.jpg" \* MERGEFORMATINET 
 ---------------------------------------------------------- 
 A.N.| 3| 4| 5| 6| 7| 8| 9|10|11|12|13|14|15|16|17|18|19| 1| 2|
 |-|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
@@ -632,7 +631,6 @@ A.N.| 3| 4| 5| 6| 7| 8| 9|10|11|12|13|14|15|16|17|18|19| 1| 2|
 |-|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
 |a| 1|12|23| 4|15|26| 7|18|29|10|21| 2|13|24| 5|16|27| 9|20|
 ---------------------------------------------------------- 
-INCLUDEPICTURE "http://hermes.ulaval.ca/~sitrau/calgreg/comp2l.jpg" \* MERGEFORMATINET 
 Anni Christi
 --------------
 | N |    1 |   |
@@ -751,7 +749,6 @@ Anni Christi
 
 
 
-INCLUDEPICTURE "http://hermes.ulaval.ca/~sitrau/calgreg/comp3l.jpg" \* MERGEFORMATINET 
 TABELLÆ TEMPORUM PRO EPACTARUM USU 
 
 Ab anno Domini MD usque ad eum annum cui decem dies eximentur ut æquinoctium in pristinum locum redeat, huius tabellæ epactæ novilunia indicabunt.
@@ -789,7 +786,6 @@ In tabella temporum prima aureus numerus 19 et epacta * anno Domini MD deserviun
 Perfecit præterea Lilius absolutissimam tabulam ad inveniendum legitimos Paschatis festorumque mobilium, ut vocant, dies, quoniam quæ hactenus vulgatæ sunt, non carent incertitudine. Nonnulla alia adiicit, quæ ad uberiorem explicationem, comprobationemque huius a se excogitatæ rationis attinent, sed quæ nunc ad commemorandum non necessaria videantur. 
 Restituto itaque verno æquinoctio in eum locum, ex quo deciderat, atque hoc epactarum cyclo qui ad quamcumque anni quantitatem accomodari potest, calendario apposito, intercalationisque ratione quam diximus et eius cycli æquatione adhibita, ita in posterum anni atque menses congruent cum solis ac lunæ ratione, ut nulla deinde varietas aut dissensio possit existere; quod si quando acciderit, eadem hac via bellissime in suum statum docet posse restitui. Atque hæc quidem ille auctor. 
 
-INCLUDEPICTURE "http://hermes.ulaval.ca/~sitrau/calgreg/comp4l.jpg" \* MERGEFORMATINET 
 Anni Christi
 --------------
 | c | 1584 |   |
@@ -899,9 +895,6 @@ Anni Christi
 | k | 4900 | B |
 | k | 5000 |   |
 --------------
-INCLUDEPICTURE "http://hermes.ulaval.ca/~sitrau/calgreg/comp5l.jpg" \* MERGEFORMATINET 
-INCLUDEPICTURE "http://hermes.ulaval.ca/~sitrau/calgreg/sb12-2.gif" \* MERGEFORMATINET 
-
 Abrégé du nouveau projet
 de réforme du calendrier, envoyé en 1577 par le souverain pontife Grégoire XIII aux princes chrétiens et aux plus illustres universités.
 AUX SAVANTS MATHÉMATICIENS
@@ -1456,7 +1449,6 @@ Cycle des
  Lorsque l'épacte et le nombre d'or sont tous deux égaux à 19, il y a néoménie le 31 décembre. Lorsque l'épacte est égale à 19 mais que le nombre d'or est différent de 19, il y a néoménie le premier janvier suivant. 
  Pour faciliter l'application de l'équation mentionnée ci-dessus, il a construit une table du cycle des épactes qui s'étend sur trente lignes dont chacune commence par une lettre de l'alphabet. Au-dessus de la table, il a placé les nombres d'or de manière que le nombre 3, qui jadis était assigné aux calendes de janvier, corresponde précisément à la lettre w qui dans ce cycle est attribuée à ces mêmes calendes. Il a aussi fourni une table adaptée tant à l'équation solaire qu'à l'équation luni-solaire, dans laquelle la présence ou l'absence de la lettre B à droite d'une année solaire indique si celle-ci est bissextile ou commune, respectivement; les lettres de gauche résultent de l'équation de l'année luni-solaire. Cette équation est multiple; on doit d'abord l'appliquer tous les trois cents ans, comme nous l'avons dit; ensuite tous les deux mille quatre cents ans, parce que ce n'est pas en 300 ans exactement que se produit un jour d'écart, mais en 12 ans et six mois de plus, lesquels produisent en 2400 ans un tiers de jour d'écart environ et font reporter l'application de l'équation à l'année séculaire suivante; enfin on doit l'appliquer différemment lors de l'omission d'un bissexte qui était autrefois intercalé. Il arrivera parfois en effet que le jour qui devrait être intercalé selon une des équations doive être omis selon l'autre. Afin que cela n'empêche pas de trouver indéfiniment les néoménies au moyen de ce cycle, on aura soin de remplacer la lettre de l'équation lunaire par celle qui est au-dessus dans la colonne de gauche de la table étendue, et d'augmenter ainsi les épactes, lorsqu'il y aura lieu d'appliquer l'équation lunaire lors d'une année séculaire. Au contraire, la lettre doit être remplacée par celle du dessous, et les épactes sont alors diminuées, lorsque le jour qui était autrefois intercalé durant une année séculaire ne le sera plus. Mais lorsque rien n'est enlevé ni à l'année solaire ni à l'année lunaire, ou lorsqu'on omet le jour intercalaire durant la même année séculaire où on a appliqué l'équation lunaire, on doit conserver la même lettre et les mêmes épactes. Nous vous présentons ici ces tables, ainsi que d'autres que l'auteur de ce livre appelle tables des époques, et dans lesquelles il indique, année après année, les épactes qui annonceront les néoménies. 
 Table étendue des épactes de Luigi Lilio, et table de l'équation de ces épactes
-INCLUDEPICTURE "http://hermes.ulaval.ca/~sitrau/calgreg/comp1f.jpg" \* MERGEFORMATINET 
 ---------------------------------------------------------- 
 N.O.| 3| 4| 5| 6| 7| 8| 9|10|11|12|13|14|15|16|17|18|19| 1| 2|
 |-|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
@@ -1520,7 +1512,6 @@ N.O.| 3| 4| 5| 6| 7| 8| 9|10|11|12|13|14|15|16|17|18|19| 1| 2|
 |-|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
 |a| 1|12|23| 4|15|26| 7|18|29|10|21| 2|13|24| 5|16|27| 9|20|
 ---------------------------------------------------------- 
-INCLUDEPICTURE "http://hermes.ulaval.ca/~sitrau/calgreg/comp2f.jpg" \* MERGEFORMATINET 
 Année
 --------------
 | N |    1 |   |
@@ -1634,7 +1625,6 @@ Année
 | i | 4900 |   |
 | i | 5000 |   |
 --------------
-INCLUDEPICTURE "http://hermes.ulaval.ca/~sitrau/calgreg/comp3f.jpg" \* MERGEFORMATINET 
 TABLES DES ÉPOQUES POUR L'UTILISATION DES ÉPACTES 
 
 De l'an 1500 jusqu'à l'année de laquelle on retranchera dix jours pour ramener l'équinoxe à sa date originale, on utilisera les épactes suivantes pour trouver les néoménies.
@@ -1672,7 +1662,6 @@ Dans la première table des époques, le nombre d'or 19 et l'épacte * se rappor
 En outre, Lilio a dressé une table très complète de recherche des dates canoniques de Pâques et des fêtes dites mobiles, parce que celles qui ont circulé dans le public jusqu'ici ne sont pas exemptes d'erreurs. Il ajoute plusieurs autres choses qui apportent une explication et une preuve plus complètes de la justesse du système qu'il a mis au point. Mais il ne semble pas utile de les mentionner ici. 
 Ainsi, une fois l'équinoxe vernal replacé à la date dont il s'était écarté, une fois adjoint au calendrier le cycle des épactes qui peut être adapté à toute durée de l'année, et une fois appliquées l'équation de ce cycle ainsi que la règle d'intercalation que nous avons exposée, les années et les mois seront en accord avec le cours du soleil et de la lune, de sorte qu'aucun écart ni discordance ne pourra plus exister; et si jamais cela arrivait, Lilio démontre qu'on pourrait élégamment y remédier de la même manière. Voilà donc la thèse de cet auteur. 
 
-INCLUDEPICTURE "http://hermes.ulaval.ca/~sitrau/calgreg/comp2f.jpg" \* MERGEFORMATINET 
 Année    
 --------------
 | c | 1584 |   |
@@ -1782,14 +1771,3 @@ Année
 | k | 4900 | B |
 | k | 5000 |   |
 --------------
-INCLUDEPICTURE "http://hermes.ulaval.ca/~sitrau/calgreg/comp3f.jpg" \* MERGEFORMATINET 
-
-
-
-
-
-
-
-
-
-PAGE  18

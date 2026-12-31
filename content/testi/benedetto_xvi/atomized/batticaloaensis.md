@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Sri Lanka nova conditur dioecesis Batticaloaënsis (die tertio mensis Iulii, anno Domini bismillesimo duodecimo)"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/batticaloaensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/batticaloaensis" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/batticaloaensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Sri Lanka nova conditur dioecesis Batticaloaënsis (die tertio mensis Iulii, anno Domini bismillesimo duodecimo)" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2012-07-03.

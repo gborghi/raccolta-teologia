@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Excerpta e Concilo Mosomensi [AD 0993]"
 author: "Silvester II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/silvester_ii/atomized/excerpta-e-concilo-mosomensi" data-author="Silvester II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Excerpta e Concilo Mosomensi [AD 0993]" data-chapter="" data-kind="intro"></span>
 
 
 0999-1003- Silvester II - Excerpta E Concilo Mosomensi
@@ -42,4 +42,3 @@ DISCOURS DE GERBERT.
 
 
 
-PAGE  1

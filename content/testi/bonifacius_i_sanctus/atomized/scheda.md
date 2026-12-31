@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bonifacius I Sanctus"
 author: "Bonifacius I Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/bonifacius_i_sanctus/atomized/scheda" data-author="Bonifacius I Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bonifacius I Sanctus" data-chapter="" data-kind="intro"></span>
 
 
 Bonifacius I Sanctus. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

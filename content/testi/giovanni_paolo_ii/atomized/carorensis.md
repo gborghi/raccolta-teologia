@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Carorensis, die vicesimo quinto mensis Iulii, anno Domini millesimo nongentesimo nonagesimo secundo - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/carorensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/carorensis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/carorensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Carorensis, die vicesimo quinto mensis Iulii, anno Domini millesimo nongentesimo nonagesimo secundo - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1992-07-25.

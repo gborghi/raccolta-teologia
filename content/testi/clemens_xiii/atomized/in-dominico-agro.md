@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Dominico Agro"
 author: "Clemens XIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_xiii/atomized/in-dominico-agro" data-author="Clemens XIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Dominico Agro" data-chapter="" data-kind="intro"></span>
 
 
 + Clemente XIII

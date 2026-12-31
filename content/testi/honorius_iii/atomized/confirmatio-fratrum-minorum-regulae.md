@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Confirmatio Fratrum Minorum Regulae"
 author: "Honorius III"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/honorius_iii/atomized/confirmatio-fratrum-minorum-regulae" data-author="Honorius III"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Confirmatio Fratrum Minorum Regulae" data-chapter="" data-kind="intro"></span>
 
 
 1224-12-13- SS Honorius III - Confirmatio Fratrum Minorum Regulae

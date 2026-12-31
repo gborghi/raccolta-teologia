@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Surigensis (Butuanensis), Constitutio Apostolica, Detractis quibusdam regionibus a dioecesi Surigensi, alia dioecesis conditur, nomine «Butuanensis», d. 20 m. Martii a. 1967, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/butuanensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/butuanensis" data-author="Paolo VI" data-workhref="works/paolo_vi/butuanensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Surigensis (Butuanensis), Constitutio Apostolica, Detractis quibusdam regionibus a dioecesi Surigensi, alia dioecesis conditur, nomine «Butuanensis», d. 20 m. Martii a. 1967, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1967-03-20.

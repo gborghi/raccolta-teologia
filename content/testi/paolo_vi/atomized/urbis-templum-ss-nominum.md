@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Urbis (Templum SS.morum Nominum Iesu et Mariae), Constitutio Apostolica, Templum SS.morum Nominum Iesu et Mariae in via Lata Cardinaliciae Diaconiae titulo decoratur, d. 7 m. Iunii a. 1967, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/urbis-templum-ss-nominum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/urbis-templum-ss-nominum" data-author="Paolo VI" data-workhref="works/paolo_vi/urbis-templum-ss-nominum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Urbis (Templum SS.morum Nominum Iesu et Mariae), Constitutio Apostolica, Templum SS.morum Nominum Iesu et Mariae in via Lata Cardinaliciae Diaconiae titulo decoratur, d. 7 m. Iunii a. 1967, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1967-06-07.

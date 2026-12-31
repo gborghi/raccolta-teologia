@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Registri Ecclesiae Carthaginensis"
 author: "Concilia Africae"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilia_africae/atomized/registri-ecclesiae-carthaginensis" data-author="Concilia Africae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Registri Ecclesiae Carthaginensis" data-chapter="" data-kind="intro"></span>
 
 
 0345-0525- Concilia Africae - Registri Ecclesiae Carthaginensis
@@ -957,4 +957,3 @@ Quamdiu excommunicato non communicauerit suus episcopus, eidem episcopo ab aliis
 
 
 
-PAGE  1

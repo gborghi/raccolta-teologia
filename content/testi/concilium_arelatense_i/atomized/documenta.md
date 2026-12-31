@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Documenta [Altera Lectio]"
 author: "Concilium Arelatense I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_arelatense_i/atomized/documenta" data-author="Concilium Arelatense I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Documenta [Altera Lectio]" data-chapter="" data-kind="intro"></span>
 
 
 0314-0314- Concilium Arelatense I - Documenta [Altera Lectio]
@@ -137,4 +137,3 @@ Quicumque contra hanc constitutionem fecerit, a clericatus honore deponatur.
 
 
 
-PAGE  1

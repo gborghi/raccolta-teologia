@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sollicitudinem Nostram, Motu Proprio datae, De iudiciis pro Ecclesia Orientali, d. 6 m. Ianuarii a. 1950, Pius PP. XII"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/hf-p-xii-motu-proprio-19500106-sollicitudinem-nostram"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/hf-p-xii-motu-proprio-19500106-sollicitudinem-nostram" data-author="Pio XII" data-workhref="works/pio_xii/hf-p-xii-motu-proprio-19500106-sollicitudinem-nostram"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sollicitudinem Nostram, Motu Proprio datae, De iudiciis pro Ecclesia Orientali, d. 6 m. Ianuarii a. 1950, Pius PP. XII" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, motu proprio, 1950-01-06.

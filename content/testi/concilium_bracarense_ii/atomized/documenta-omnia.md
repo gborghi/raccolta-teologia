@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Bracarense II — Documenta Omnia"
 author: "Concilium Bracarense II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_bracarense_ii/atomized/documenta-omnia" data-author="Concilium Bracarense II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Bracarense II — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0572-0572- Concilium Bracarense II - Documenta Omnia
@@ -373,4 +373,3 @@ O93, f. 96ra; V630, f. 173ra; W411, f. 184r; V1341, f. 111rb; E97, f. 352vb
 
 
 
-PAGE  8

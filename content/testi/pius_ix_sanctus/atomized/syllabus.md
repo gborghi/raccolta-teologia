@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Syllabus"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/syllabus" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Syllabus" data-chapter="" data-kind="intro"></span>
 
 
 Syllabus Pius’ IX.
@@ -261,8 +261,8 @@ VI. Irrtümer über die bürgerliche Gesellschaft, sowohl in sich als auch in ih
 69. Ecclesia sequioribus saeculis dirimentia impedimenta inducere coepit, non iure proprio, sed illo iure usa, quod a civili potestate mutuata erat. 
 69. Die Kirche begann in den nachfolgenden Jahrhunderten, trennende Hindernisse einzuführen, nicht kraft eigenen Rechtes, sondern in Ausübung jenes Rechtes, das von der bürgerlichen Gewalt entlehnt worden war.
 
-70. Tridentini canones, qui anathematis censuram illis inferunt, qui facultatem impedimenta dirimentia inducendi Ecclesiae negare audeant [cf.  HYPERLINK "http://theol.uibk.ac.at/itl/250-47.html" \l "1803" DH 1803s ], vel non sunt dogmatici vel de hac mutuata potestate intelligendi sunt.
-70. Die Kanones des Tridentinums, die jene mit der Strafe des Anathemas belegen, die die Möglichkeit der Kirche, trennende Hindernisse einzuführen, zu leugnen wagen [vgl.  HYPERLINK "http://theol.uibk.ac.at/itl/250-47.html" \l "1803" DH 1803f], sind entweder keine Lehrsätze oder sind im Sinne dieser entlehnten Vollmacht zu verstehen. 
+70. Tridentini canones, qui anathematis censuram illis inferunt, qui facultatem impedimenta dirimentia inducendi Ecclesiae negare audeant [cf.  DH 1803s ], vel non sunt dogmatici vel de hac mutuata potestate intelligendi sunt.
+70. Die Kanones des Tridentinums, die jene mit der Strafe des Anathemas belegen, die die Möglichkeit der Kirche, trennende Hindernisse einzuführen, zu leugnen wagen [vgl.  DH 1803f], sind entweder keine Lehrsätze oder sind im Sinne dieser entlehnten Vollmacht zu verstehen. 
 
 71. Tridentini forma [cf. DH 1813-1816] sub infirmitatis poena non obligat, ubi lex civilis aliam formam praestituat et velit hac nova forma interveniente matrimonium valere. 
  71. Die Form des Tridentinums [vgl. DH 1813-1816] verpflichtet nicht unter Strafe der Ungültigkeit, wenn das bürgerliche Gesetz eine andere Form vorschreibt und will, daß die Ehe bei Anwendung dieser neuen Form gelte. 
@@ -318,4 +318,3 @@ VI. Irrtümer über die bürgerliche Gesellschaft, sowohl in sich als auch in ih
 
 
 
-PAGE  13

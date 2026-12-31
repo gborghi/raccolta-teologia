@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Certum consilium (11 Iunii 1905)"
 author: "Pio X"
 unitType: work
 parentWork: "works/pio_x/il-fermo-proposito"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_x/atomized/il-fermo-proposito" data-author="Pio X" data-workhref="works/pio_x/il-fermo-proposito"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Certum consilium (11 Iunii 1905)" data-chapter="" data-kind="intro"></span>
 
 
 LITTERAE ENCYCLICAE

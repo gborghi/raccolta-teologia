@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Qui Nuper"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/qui-nuper" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Qui Nuper" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Qui nuper
@@ -33,4 +33,3 @@ Dato in Roma, presso San Pietro, il 18 giugno 1859, anno decimoquarto del Nostro
 
 
 
-PAGE  1

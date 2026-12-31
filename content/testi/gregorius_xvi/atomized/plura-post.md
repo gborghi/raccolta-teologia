@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Plura Post"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/plura-post" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Plura Post" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Plura post
@@ -43,4 +43,3 @@ Dato a Roma, presso San Pietro, sotto l’anello del Pescatore, il 2 dicembre 18
 
 
 
-PAGE  2

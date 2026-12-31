@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decretum 'Ut in Die Dominico Pascha Celebretur'"
 author: "Pius I Sanctus Martyr"
 unitType: work
 tags:
@@ -10,165 +10,165 @@ tags:
 <div class="atom-reader" data-work="testi/pius_i_sanctus_martyr/atomized/decretum-ut-in-die-dominico-pascha-celebretur" data-author="Pius I Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decretum 'Ut in Die Dominico Pascha Celebretur'" data-chapter="" data-kind="intro"></span>
 
 
 0140-0155- SS Pius I - Decretum ‘Ut in Die Dominico Pascha Celebretur’
 
 O93, f. 12va; N442, f. 33ra; V630, f. 33rb; I83, f. 69rb; VD38, f. 62ra; SG670, p. 117b; P9629, f. 8r
 
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote1sym#sdfootnote1sym" 1INCIPIT HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote2sym#sdfootnote2sym" 2 EPISTOLA PII PAPAE ECCLESIIS OMNIBUS MISSA HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote3sym#sdfootnote3sym" 3, UT IN HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote4sym#sdfootnote4sym" 4 DIE DOMINICO HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote5sym#sdfootnote5sym" 5 PASCHA CELEBRETUR HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote6sym#sdfootnote6sym" 6
+1 INCIPIT 2 EPISTOLA PII PAPAE ECCLESIIS OMNIBUS MISSA 3, UT IN 4 DIE DOMINICO 5 PASCHA CELEBRETUR 6
 
-Omnibus ecclesiis in eadem, qua sumus, fide HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote7sym#sdfootnote7sym" 7 et doctrina HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote8sym#sdfootnote8sym" 8 manentibus Pius HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote9sym#sdfootnote9sym" 9 apostolicae sedis HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote10sym#sdfootnote10sym" 10 archiepiscopus.
-Gratias agimus, fratres, deo, quoniam crescit HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote11sym#sdfootnote11sym" 11 fides vestra HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote12sym#sdfootnote12sym" 12 et abundat caritas uniuscuiusque omnium vestrum <V630, f. 33va> in invicem, ita ut nos ipsi in vobis HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote13sym#sdfootnote13sym" 13 gloriemur in ecclesiis dei.
-Videte, fratres, videte, ut nemo vos seducat volens in humi<SG670, p. 118a>litate et religione angelorum HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote14sym#sdfootnote14sym" 14, quae non vidit, ambulans frustra infla<VD38, f. 62rb>tus sensu carnis suae et non tenens caput, ex quo totum corpus <I83, f. 69va> per HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote15sym#sdfootnote15sym" 15 nexum et coniunctiones HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote16sym#sdfootnote16sym" 16 ministratum HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote17sym#sdfootnote17sym" 17 et HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote18sym#sdfootnote18sym" 18 constructum crescit in augmentum HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote19sym#sdfootnote19sym" 19 dei, sed induite vos sicut electi HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote20sym#sdfootnote20sym" 20 dei HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote21sym#sdfootnote21sym" 21 sancti HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote22sym#sdfootnote22sym" 22 et dilecti viscera misericordiae, benignitatem, humilitatem, modestiam HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote23sym#sdfootnote23sym" 23, patientiam, supportantes invicem et donantes vobismetipsis, si quis <O93, f. 12vb> habet querelam, et sicut Christus donavit vobis, ita et vos.
-Ceterum HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote24sym#sdfootnote24sym" 24 nosse vos volumus, quod pascha domini die dominico annuis temporibus sit celebranda HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote25sym#sdfootnote25sym" 25. Istis ergo HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote26sym#sdfootnote26sym" 26 temporibus Hermes HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote27sym#sdfootnote27sym" 27 doctor fidei et scripturarum HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote28sym#sdfootnote28sym" 28 effulsit HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote29sym#sdfootnote29sym" 29  HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote30sym#sdfootnote30sym" 30 inter nos, et licet nos eodem HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote31sym#sdfootnote31sym" 31 pascha praedicta die celebraremus HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote32sym#sdfootnote32sym" 32, et quidam HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote33sym#sdfootnote33sym" 33 inde dubitarent, ad corroborandas tamen animas eorum eidem Herme HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote34sym#sdfootnote34sym" 34 angelus domini in habitu pastoris apparuit et praecepit ei HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote35sym#sdfootnote35sym" 35, ut pascha die dominico ab omnibus celebraretur tempore suo. Unde et vos apostolica auctoritate instruimus omnes eadem HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote36sym#sdfootnote36sym" 36 servare debere, quia et nos eadem servamus, nec debetis HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote37sym#sdfootnote37sym" 37 a ca<SG670, p. 118b>pite quoquomodo HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote38sym#sdfootnote38sym" 38 dissidere HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote39sym#sdfootnote39sym" 39.
-Cavete diligenter omnes, ne quis vos decipiat per <I83, f. 69vb> aliquam astrologiam HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote40sym#sdfootnote40sym" 40  HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote41sym#sdfootnote41sym" 41 vel philosophiam HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote42sym#sdfootnote42sym" 42  HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote43sym#sdfootnote43sym" 43 et inanem fallaciam <VD38, f. 62va> secundum traditionem hominum, secundum elementa mundi et non secundum Christum et traditionem rectam. <N442, f. 33rb> In Christo enim habitat omnis plenitudo divinitatis corporaliter HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote44sym#sdfootnote44sym" 44, ut sitis in illo repleti, qui est caput omnis principatus et potestatis. Qui et HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote45sym#sdfootnote45sym" 45 hanc sanctam apostolicam sedem omnium ecclesiarum caput esse praecepit ipso dicente HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote46sym#sdfootnote46sym" 46 principi apostolorum Petro: Tu es Petrus et super hanc petram aedificabo ecclesiam meam, et portae HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote47sym#sdfootnote47sym" 47 inferi non praevalebunt adversus eam, et tibi dabo claves regni HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote48sym#sdfootnote48sym" 48 caelorum. Et quodcumque ligaveris super terram, erit ligatum et in caelo HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote49sym#sdfootnote49sym" 49, et quodcumque solveris super terram, erit solutum et in caelo HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote50sym#sdfootnote50sym" 50.
-Quid enim prodest illi HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote51sym#sdfootnote51sym" 51 suo errore HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote52sym#sdfootnote52sym" 52 non pollui HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote53sym#sdfootnote53sym" 53, qui consensum praestat erranti HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote54sym#sdfootnote54sym" 54? Sine HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote55sym#sdfootnote55sym" 55 dubio contra mandata dimittit HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote56sym#sdfootnote56sym" 56  HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote57sym#sdfootnote57sym" 57, et HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote58sym#sdfootnote58sym" 58 qui peccat, et qui consensum praestat erranti.
-Oves HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote59sym#sdfootnote59sym" 59 enim pastorem <V630, f. 33vb> suum non repraehendant HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote60sym#sdfootnote60sym" 60, <SG670, p. 119a> plebs HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote61sym#sdfootnote61sym" 61  HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote62sym#sdfootnote62sym" 62 vero episcopum non accuset, nec vulgus eum argu<I83, f. 70ra>at HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote63sym#sdfootnote63sym" 63, quia non est discipulus super magistrum neque servus HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote64sym#sdfootnote64sym" 64 super dominum HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote65sym#sdfootnote65sym" 65. Episcopi HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote66sym#sdfootnote66sym" 66 autem a deo sunt iudicandi, qui eos sibi oculos elegit, non HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote67sym#sdfootnote67sym" 67 a subditis aut pravae vitae homi<VD38, f. 62vb>nibus HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote68sym#sdfootnote68sym" 68 arguendi vel accusandi aut lacerandi ipso domino exemplo HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote69sym#sdfootnote69sym" 69 dante, quando per seipsum HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote70sym#sdfootnote70sym" 70 et non per alium vendentes sacerdotes et ementes eiecit HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote71sym#sdfootnote71sym" 71 de templo et mensas nummulariorum HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote72sym#sdfootnote72sym" 72 proprio evertit HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote73sym#sdfootnote73sym" 73 flagello et eiecit de templo et sicut alibi HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote74sym#sdfootnote74sym" 74 per HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote75sym#sdfootnote75sym" 75 prophetam loquitur dicens: Deus stetit in synagoga deorum, <P9629, f. 8v> in medio aut[em deos HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote76sym#sdfootnote76sym" 76 discernit HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote77sym#sdfootnote77sym" 77. Si quis vero a suo proposito retrorsum exorbitaverit HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote78sym#sdfootnote78sym" 78 et iussa HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote79sym#sdfootnote79sym" 79 apostolicae sedis HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote80sym#sdfootnote80sym" 80 libenter HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote81sym#sdfootnote81sym" 81 transgressus] fuerit, infamis [efficitur.
-Reprobari ergo oportet eorum redargutiones, qui in recta fide suspecti HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote82sym#sdfootnote82sym" 82 sunt. Fides autem et con]versatio primum scrutanda [est et HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote83sym#sdfootnote83sym" 83 denuo HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote84sym#sdfootnote84sym" 84, qui irrepraehensibiles apparuerint, sunt recipiendi, et non prius, quia bonus] homo HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote85sym#sdfootnote85sym" 85 testante <SG670, p. 119b> veritatis voce [ex bono HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote86sym#sdfootnote86sym" 86 thesauro cordis sui profert bona, et malus HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote87sym#sdfootnote87sym" 87 homo] ex malo thesauro cordis HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote88sym#sdfootnote88sym" 88 sui profert mala HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote89sym#sdfootnote89sym" 89. Ex <I83, f. 70rb> abundantia enim cor[dis os loquitur. Ideo persona et opinio] ac vita uniuscuiusque in HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote90sym#sdfootnote90sym" 90 initio HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote91sym#sdfootnote91sym" 91 rimanda HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote92sym#sdfootnote92sym" 92 est, quia boni semper infestantur a malis. Boni enim cum malis, <VD38, f. 63ra> licet mixti sint HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote93sym#sdfootnote93sym" 93 in ecclesia, vix concordari HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote94sym#sdfootnote94sym" 94 inveniuntur, quoniam dissimilis est HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote95sym#sdfootnote95sym" 95 eorum HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote96sym#sdfootnote96sym" 96 cogitatio, voluntas HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote97sym#sdfootnote97sym" 97 et actus. Nihil HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote98sym#sdfootnote98sym" 98 enim prodest homini ieiunare et orare et HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote99sym#sdfootnote99sym" 99 alia religionis bona agere, nisi mens ab iniquitate revocetur HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote100sym#sdfootnote100sym" 100 et ab obtrectationibus HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote101sym#sdfootnote101sym" 101 lingua cohibeatur HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote102sym#sdfootnote102sym" 102  HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote103sym#sdfootnote103sym" 103. Unde ait propheta: Cohibe linguam tuam a malo, et labia tua, ne loquantur HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote104sym#sdfootnote104sym" 104 dolum, deverte HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote105sym#sdfootnote105sym" 105 a malo et fac bonum. Nemo enim bonum faciens alteri verbo aut facto nocere vult, quia HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote106sym#sdfootnote106sym" 106  HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote107sym#sdfootnote107sym" 107 nec in suspicione HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote108sym#sdfootnote108sym" 108 debet venire fidelis homo, ut dicat aut faciat ea HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote109sym#sdfootnote109sym" 109, quae pati non vult, quia omnis suspicio potius repellenda est quam <SG670, p. 120a> approbanda HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote110sym#sdfootnote110sym" 110 <N442, f. 33va> vel recipienda.
-Caritas HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote111sym#sdfootnote111sym" 111 enim non quaerit, quae sua sunt, sed quae aliorum, quia unius causa multorum HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote112sym#sdfootnote112sym" 112 non est praeferenda HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote113sym#sdfootnote113sym" 113. Sectamini caritatem, aemulamini spiritalia. Caritas <V630, f. 34ra> autem patiens HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote114sym#sdfootnote114sym" 114 est, benigna HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote115sym#sdfootnote115sym" 115 est. Caritas <I83, f. 70va> non HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote116sym#sdfootnote116sym" 116 aemulatur HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote117sym#sdfootnote117sym" 117, non agit HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote118sym#sdfootnote118sym" 118 perperam HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote119sym#sdfootnote119sym" 119, non inflatur HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote120sym#sdfootnote120sym" 120, non est ambitiosa HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote121sym#sdfootnote121sym" 121, non HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote122sym#sdfootnote122sym" 122 quaerit, quae sua sunt, non irritatur HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote123sym#sdfootnote123sym" 123, non cogitat malum, non gaudet super iniquitatem, congaudet autem veritati, omnia <VD38, f. 63rb> suffert, omnia credit, omnia sperat, omnia sustinet. Caritas numquam excedit HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote124sym#sdfootnote124sym" 124  HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote125sym#sdfootnote125sym" 125.
-Semper rogo vos, ut deteriora reiciatis HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote126sym#sdfootnote126sym" 126 et meliora perficiatis, quia nos non spiritum HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote127sym#sdfootnote127sym" 127 mundi accepimus, sed spiritum HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote128sym#sdfootnote128sym" 128, qui ex deo est, ut sciamus, quae a deo donata sunt nobis, et ea sectamini HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote129sym#sdfootnote129sym" 129 indifferenter HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote130sym#sdfootnote130sym" 130. 
+Omnibus ecclesiis in eadem, qua sumus, fide 7 et doctrina 8 manentibus Pius 9 apostolicae sedis 10 archiepiscopus.
+Gratias agimus, fratres, deo, quoniam crescit 11 fides vestra 12 et abundat caritas uniuscuiusque omnium vestrum <V630, f. 33va> in invicem, ita ut nos ipsi in vobis 13 gloriemur in ecclesiis dei.
+Videte, fratres, videte, ut nemo vos seducat volens in humi<SG670, p. 118a>litate et religione angelorum 14, quae non vidit, ambulans frustra infla<VD38, f. 62rb>tus sensu carnis suae et non tenens caput, ex quo totum corpus <I83, f. 69va> per 15 nexum et coniunctiones 16 ministratum 17 et 18 constructum crescit in augmentum 19 dei, sed induite vos sicut electi 20 dei 21 sancti 22 et dilecti viscera misericordiae, benignitatem, humilitatem, modestiam 23, patientiam, supportantes invicem et donantes vobismetipsis, si quis <O93, f. 12vb> habet querelam, et sicut Christus donavit vobis, ita et vos.
+Ceterum 24 nosse vos volumus, quod pascha domini die dominico annuis temporibus sit celebranda 25. Istis ergo 26 temporibus Hermes 27 doctor fidei et scripturarum 28 effulsit 29  30 inter nos, et licet nos eodem 31 pascha praedicta die celebraremus 32, et quidam 33 inde dubitarent, ad corroborandas tamen animas eorum eidem Herme 34 angelus domini in habitu pastoris apparuit et praecepit ei 35, ut pascha die dominico ab omnibus celebraretur tempore suo. Unde et vos apostolica auctoritate instruimus omnes eadem 36 servare debere, quia et nos eadem servamus, nec debetis 37 a ca<SG670, p. 118b>pite quoquomodo 38 dissidere 39.
+Cavete diligenter omnes, ne quis vos decipiat per <I83, f. 69vb> aliquam astrologiam 40  41 vel philosophiam 42  43 et inanem fallaciam <VD38, f. 62va> secundum traditionem hominum, secundum elementa mundi et non secundum Christum et traditionem rectam. <N442, f. 33rb> In Christo enim habitat omnis plenitudo divinitatis corporaliter 44, ut sitis in illo repleti, qui est caput omnis principatus et potestatis. Qui et 45 hanc sanctam apostolicam sedem omnium ecclesiarum caput esse praecepit ipso dicente 46 principi apostolorum Petro: Tu es Petrus et super hanc petram aedificabo ecclesiam meam, et portae 47 inferi non praevalebunt adversus eam, et tibi dabo claves regni 48 caelorum. Et quodcumque ligaveris super terram, erit ligatum et in caelo 49, et quodcumque solveris super terram, erit solutum et in caelo 50.
+Quid enim prodest illi 51 suo errore 52 non pollui 53, qui consensum praestat erranti 54? Sine 55 dubio contra mandata dimittit 56  57, et 58 qui peccat, et qui consensum praestat erranti.
+Oves 59 enim pastorem <V630, f. 33vb> suum non repraehendant 60, <SG670, p. 119a> plebs 61  62 vero episcopum non accuset, nec vulgus eum argu<I83, f. 70ra>at 63, quia non est discipulus super magistrum neque servus 64 super dominum 65. Episcopi 66 autem a deo sunt iudicandi, qui eos sibi oculos elegit, non 67 a subditis aut pravae vitae homi<VD38, f. 62vb>nibus 68 arguendi vel accusandi aut lacerandi ipso domino exemplo 69 dante, quando per seipsum 70 et non per alium vendentes sacerdotes et ementes eiecit 71 de templo et mensas nummulariorum 72 proprio evertit 73 flagello et eiecit de templo et sicut alibi 74 per 75 prophetam loquitur dicens: Deus stetit in synagoga deorum, <P9629, f. 8v> in medio aut[em deos 76 discernit 77. Si quis vero a suo proposito retrorsum exorbitaverit 78 et iussa 79 apostolicae sedis 80 libenter 81 transgressus] fuerit, infamis [efficitur.
+Reprobari ergo oportet eorum redargutiones, qui in recta fide suspecti 82 sunt. Fides autem et con]versatio primum scrutanda [est et 83 denuo 84, qui irrepraehensibiles apparuerint, sunt recipiendi, et non prius, quia bonus] homo 85 testante <SG670, p. 119b> veritatis voce [ex bono 86 thesauro cordis sui profert bona, et malus 87 homo] ex malo thesauro cordis 88 sui profert mala 89. Ex <I83, f. 70rb> abundantia enim cor[dis os loquitur. Ideo persona et opinio] ac vita uniuscuiusque in 90 initio 91 rimanda 92 est, quia boni semper infestantur a malis. Boni enim cum malis, <VD38, f. 63ra> licet mixti sint 93 in ecclesia, vix concordari 94 inveniuntur, quoniam dissimilis est 95 eorum 96 cogitatio, voluntas 97 et actus. Nihil 98 enim prodest homini ieiunare et orare et 99 alia religionis bona agere, nisi mens ab iniquitate revocetur 100 et ab obtrectationibus 101 lingua cohibeatur 102  103. Unde ait propheta: Cohibe linguam tuam a malo, et labia tua, ne loquantur 104 dolum, deverte 105 a malo et fac bonum. Nemo enim bonum faciens alteri verbo aut facto nocere vult, quia 106  107 nec in suspicione 108 debet venire fidelis homo, ut dicat aut faciat ea 109, quae pati non vult, quia omnis suspicio potius repellenda est quam <SG670, p. 120a> approbanda 110 <N442, f. 33va> vel recipienda.
+Caritas 111 enim non quaerit, quae sua sunt, sed quae aliorum, quia unius causa multorum 112 non est praeferenda 113. Sectamini caritatem, aemulamini spiritalia. Caritas <V630, f. 34ra> autem patiens 114 est, benigna 115 est. Caritas <I83, f. 70va> non 116 aemulatur 117, non agit 118 perperam 119, non inflatur 120, non est ambitiosa 121, non 122 quaerit, quae sua sunt, non irritatur 123, non cogitat malum, non gaudet super iniquitatem, congaudet autem veritati, omnia <VD38, f. 63rb> suffert, omnia credit, omnia sperat, omnia sustinet. Caritas numquam excedit 124  125.
+Semper rogo vos, ut deteriora reiciatis 126 et meliora perficiatis, quia nos non spiritum 127 mundi accepimus, sed spiritum 128, qui ex deo est, ut sciamus, quae a deo donata sunt nobis, et ea sectamini 129 indifferenter 130. 
 
-Data HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote131sym#sdfootnote131sym" 131 VII HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote132sym#sdfootnote132sym" 132 Kl HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote133sym#sdfootnote133sym" 133.  HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote134sym#sdfootnote134sym" 134 Aprilis Claro et Severo HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote135sym#sdfootnote135sym" 135. cc. consulibus.
+Data 131 VII 132 Kl 133.  134 Aprilis Claro et Severo 135. cc. consulibus.
 
 O93, f. 12vb; N442, f. 33va; V630, f. 34ra; I83, f. 70 va; VD38, f. 63rb; SG670, p. 120a; P9629, f. 8v
 
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote1anc#sdfootnote1anc" 1 In P9629 sind einige Passagen des Briefes wegen Beschädigung der Handschrift nicht lesbar; diese sind im Text durch [ ... ] gekennzeichnet
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote2anc#sdfootnote2anc" 2 Überschrift] EPISTOLA PII PAPAE QUOD PASCHA DIE DOMINICA SIT CELEBRANDUM ET QUOD PASTORES AB OVIBUS NON SINT LACERANDI VEL CONCULCANDI SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote3anc#sdfootnote3anc" 3 MISSA fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote4anc#sdfootnote4anc" 4 IN fehlt V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote5anc#sdfootnote5anc" 5 DOMINICA I83
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote6anc#sdfootnote6anc" 6 CELEBRETUR] CELECRETUR DECRETA PII PAPAE P9629
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote7anc#sdfootnote7anc" 7 fide korr. aus fidem P9629
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote8anc#sdfootnote8anc" 8 doctrinam O93
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote9anc#sdfootnote9anc" 9 pius korr. aus pus V630
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote10anc#sdfootnote10anc" 10 sedis korr. aus dis O93
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote11anc#sdfootnote11anc" 11 supercrescit korr. aus crescit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote12anc#sdfootnote12anc" 12 nostra I83
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote13anc#sdfootnote13anc" 13 vobis korr. aus nobis V630; nobis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote14anc#sdfootnote14anc" 14 angelorum] angelica loqui SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote15anc#sdfootnote15anc" 15 am Rande perligaturam et vinculum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote16anc#sdfootnote16anc" 16 coniunctiones] coniunctione si I83; coniunctione SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote17anc#sdfootnote17anc" 17 sumministratum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote18anc#sdfootnote18anc" 18 et constructum fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote19anc#sdfootnote19anc" 19 am Rande incrementum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote20anc#sdfootnote20anc" 20 electi korr. aus electis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote21anc#sdfootnote21anc" 21 die sancti] sancti die VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote22anc#sdfootnote22anc" 22 sancti fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote23anc#sdfootnote23anc" 23 am Rande temperantiam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote24anc#sdfootnote24anc" 24 am Rande Quo die pascha celebretur P9629; am Rande De sancto ermeto I83
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote25anc#sdfootnote25anc" 25 celebrandum VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote26anc#sdfootnote26anc" 26 ergo temporibus] temporibus ergo P9629
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote27anc#sdfootnote27anc" 27 am Rande proprium nomen VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote28anc#sdfootnote28anc" 28 scriturarum O93; scripturarum korr. aus scripturam V630
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote29anc#sdfootnote29anc" 29 am Rande resplendit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote30anc#sdfootnote30anc" 30 fulsit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote31anc#sdfootnote31anc" 31 eidem korr. aus eodem P9629; eidem I83; idem VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote32anc#sdfootnote32anc" 32 celebremus V630; celebraremus korr. aus celebremus VD38; celebraremus korr. aus celebramus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote33anc#sdfootnote33anc" 33 quidam korr. aus quibus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote34anc#sdfootnote34anc" 34 ermeti I83; hermeti SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote35anc#sdfootnote35anc" 35 ei fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote36anc#sdfootnote36anc" 36 eadem servare debere, quia et nos eadem korr. aus eadem V630
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote37anc#sdfootnote37anc" 37 debetis korr. aus debemus V630
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote38anc#sdfootnote38anc" 38 am Rande aliquo modo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote39anc#sdfootnote39anc" 39 discedere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote40anc#sdfootnote40anc" 40 am Rande astrologia dicitur ars in qua de cursu astrorum disputatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote41anc#sdfootnote41anc" 41 astralogiam I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote42anc#sdfootnote42anc" 42 interlinear filsophorum astutiam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote43anc#sdfootnote43anc" 43 filosophiam] filosophiam proprię amor dicitur sapientię VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote44anc#sdfootnote44anc" 44 am Rande veraciter VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote45anc#sdfootnote45anc" 45 et fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote46anc#sdfootnote46anc" 46 dicente principi korr. aus dicente N442
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote47anc#sdfootnote47anc" 47 am Rande porte inferi peccata sunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote48anc#sdfootnote48anc" 48 regni korr. aus regi O93
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote49anc#sdfootnote49anc" 49 caelis I83
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote50anc#sdfootnote50anc" 50 caelis I83
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote51anc#sdfootnote51anc" 51 illi korr. aus illo O93
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote52anc#sdfootnote52anc" 52 errore non korr. aus errore SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote53anc#sdfootnote53anc" 53 am Rande sordidari VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote54anc#sdfootnote54anc" 54 erranti korr. aus errante O93
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote55anc#sdfootnote55anc" 55 Sine dubio contra mandata agit, et qui peccat, et qui consensum praestat erranti fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote56anc#sdfootnote56anc" 56 am Rande pugnat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote57anc#sdfootnote57anc" 57 agit V630;I83; dimicat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote58anc#sdfootnote58anc" 58 et qui peccat, et qui consensum praestat fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote59anc#sdfootnote59anc" 59 am Rande Non accusandos episcopos a plebis suis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote60anc#sdfootnote60anc" 60 reprehendunt korr. aus repehendant SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote61anc#sdfootnote61anc" 61 am Rande Ut episcopus non calumpnietur I83
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote62anc#sdfootnote62anc" 62 ples O93
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote63anc#sdfootnote63anc" 63 arguet O93; P9629; arguatur korr. aus arguantur N442
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote64anc#sdfootnote64anc" 64 servum O93
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote65anc#sdfootnote65anc" 65 dominum] dominum suum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote66anc#sdfootnote66anc" 66 Episcopi autem korr. aus Episcopi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote67anc#sdfootnote67anc" 67 non a] nam a korr. aus nam V630; nam P9629; nam a VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote68anc#sdfootnote68anc" 68 hominibus] hominibus non sunt korr. aus hominibus V630; hominibus] hominibus non sunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote69anc#sdfootnote69anc" 69 exemplum korr. aus exemplo V630; exempla I83; exemplum VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote70anc#sdfootnote70anc" 70 semetipsum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote71anc#sdfootnote71anc" 71 eicit I83
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote72anc#sdfootnote72anc" 72 nummolariorum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote73anc#sdfootnote73anc" 73 am Rande deiecit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote74anc#sdfootnote74anc" 74 alibi per korr. aus alibi O93
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote75anc#sdfootnote75anc" 75 per fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote76anc#sdfootnote76anc" 76 deus I83
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote77anc#sdfootnote77anc" 77 discernunt O93
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote78anc#sdfootnote78anc" 78 am Rande declinaverit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote79anc#sdfootnote79anc" 79 iussum V630
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote80anc#sdfootnote80anc" 80 sedis korr. aus sedes O93; V630
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote81anc#sdfootnote81anc" 81 libenter fehlt I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote82anc#sdfootnote82anc" 82 am Rande dubii VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote83anc#sdfootnote83anc" 83 et denuo] dein vero SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote84anc#sdfootnote84anc" 84 am Rande iterum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote85anc#sdfootnote85anc" 85 bono I83
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote86anc#sdfootnote86anc" 86 bone O93
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote87anc#sdfootnote87anc" 87 mali O93
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote88anc#sdfootnote88anc" 88 cordis sui fehlt I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote89anc#sdfootnote89anc" 89 malum O93
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote90anc#sdfootnote90anc" 90 in initio] inimici SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote91anc#sdfootnote91anc" 91 interiori VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote92anc#sdfootnote92anc" 92 rimanda] rimandantha korr. aus rimandatha VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote93anc#sdfootnote93anc" 93 sint in korr. aus sint O93
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote94anc#sdfootnote94anc" 94 concordare korr. aus concordari V630; concordare SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote95anc#sdfootnote95anc" 95 est eorum korr. aus est SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote96anc#sdfootnote96anc" 96 eorum fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote97anc#sdfootnote97anc" 97 vovoluntas V630
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote98anc#sdfootnote98anc" 98 Nihil enim korr. aus Nihil P9629
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote99anc#sdfootnote99anc" 99 et alia fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote100anc#sdfootnote100anc" 100 am Rande retrahatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote101anc#sdfootnote101anc" 101 hoctrectationibus O93
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote102anc#sdfootnote102anc" 102 am Rande comprimatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote103anc#sdfootnote103anc" 103 cohibeatur korr. aus cohibetur N442; V630; coerceatur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote104anc#sdfootnote104anc" 104 loquantur korr. aus loquatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote105anc#sdfootnote105anc" 105 Diverte V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote106anc#sdfootnote106anc" 106 quia korr. aus qui O93
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote107anc#sdfootnote107anc" 107 quia nec] quanto minus korr. aus quanto V630
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote108anc#sdfootnote108anc" 108 suspitionem V630; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote109anc#sdfootnote109anc" 109 eo O93
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote110anc#sdfootnote110anc" 110 adprobandam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote111anc#sdfootnote111anc" 111 Caritas enim korr. aus Caritas P9629
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote112anc#sdfootnote112anc" 112 multorum] multorum ore VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote113anc#sdfootnote113anc" 113 perferenda N442; proferenda I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote114anc#sdfootnote114anc" 114 am Rande patiens est ut sustineat mala VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote115anc#sdfootnote115anc" 115 interlinear qui tribuit sua VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote116anc#sdfootnote116anc" 116 am Rande invidet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote117anc#sdfootnote117anc" 117 emulator O93
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote118anc#sdfootnote118anc" 118 ait O93
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote119anc#sdfootnote119anc" 119 interlinear perverse VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote120anc#sdfootnote120anc" 120 interlinear superbit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote121anc#sdfootnote121anc" 121 interlinear cupida avara VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote122anc#sdfootnote122anc" 122 am Rande subauditur tatum quia sicut propriam sic aliorum desiderat salutem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote123anc#sdfootnote123anc" 123 interlinear incitat ad malum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote124anc#sdfootnote124anc" 124 am Rande peccat transgreditur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote125anc#sdfootnote125anc" 125 excidit V630; P9629; excidet korr. aus excidit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote126anc#sdfootnote126anc" 126 reiciatis] non revocetis I83; respuatis VD38; non renovetis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote127anc#sdfootnote127anc" 127 spiritu I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote128anc#sdfootnote128anc" 128 spiritu I83
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote129anc#sdfootnote129anc" 129 am Rande imitamini VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote130anc#sdfootnote130anc" 130 am Rande cotidie iugiter VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote131anc#sdfootnote131anc" 131 Dato VD38
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote132anc#sdfootnote132anc" 132 VIII N442; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote133anc#sdfootnote133anc" 133 idus V630
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote134anc#sdfootnote134anc" 134 Kl. Aprilis Claro et Severo cc. consulibus] Kl. APR. claro et severo v. c. cs. SG670
-HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfootnote135anc#sdfootnote135anc" 135 Severo] severo vv. N442
+1 In P9629 sind einige Passagen des Briefes wegen Beschädigung der Handschrift nicht lesbar; diese sind im Text durch [ ... ] gekennzeichnet
+2 Überschrift] EPISTOLA PII PAPAE QUOD PASCHA DIE DOMINICA SIT CELEBRANDUM ET QUOD PASTORES AB OVIBUS NON SINT LACERANDI VEL CONCULCANDI SG670
+3 MISSA fehlt V630
+4 IN fehlt V630; P9629
+5 DOMINICA I83
+6 CELEBRETUR] CELECRETUR DECRETA PII PAPAE P9629
+7 fide korr. aus fidem P9629
+8 doctrinam O93
+9 pius korr. aus pus V630
+10 sedis korr. aus dis O93
+11 supercrescit korr. aus crescit SG670
+12 nostra I83
+13 vobis korr. aus nobis V630; nobis P9629
+14 angelorum] angelica loqui SG670
+15 am Rande perligaturam et vinculum VD38
+16 coniunctiones] coniunctione si I83; coniunctione SG670
+17 sumministratum SG670
+18 et constructum fehlt SG670
+19 am Rande incrementum VD38
+20 electi korr. aus electis VD38
+21 die sancti] sancti die VD38
+22 sancti fehlt SG670
+23 am Rande temperantiam VD38
+24 am Rande Quo die pascha celebretur P9629; am Rande De sancto ermeto I83
+25 celebrandum VD38; SG670
+26 ergo temporibus] temporibus ergo P9629
+27 am Rande proprium nomen VD38
+28 scriturarum O93; scripturarum korr. aus scripturam V630
+29 am Rande resplendit VD38
+30 fulsit SG670
+31 eidem korr. aus eodem P9629; eidem I83; idem VD38; SG670
+32 celebremus V630; celebraremus korr. aus celebremus VD38; celebraremus korr. aus celebramus SG670
+33 quidam korr. aus quibus P9629
+34 ermeti I83; hermeti SG670
+35 ei fehlt VD38
+36 eadem servare debere, quia et nos eadem korr. aus eadem V630
+37 debetis korr. aus debemus V630
+38 am Rande aliquo modo VD38
+39 discedere VD38
+40 am Rande astrologia dicitur ars in qua de cursu astrorum disputatur VD38
+41 astralogiam I83; VD38
+42 interlinear filsophorum astutiam VD38
+43 filosophiam] filosophiam proprię amor dicitur sapientię VD38
+44 am Rande veraciter VD38
+45 et fehlt SG670
+46 dicente principi korr. aus dicente N442
+47 am Rande porte inferi peccata sunt VD38
+48 regni korr. aus regi O93
+49 caelis I83
+50 caelis I83
+51 illi korr. aus illo O93
+52 errore non korr. aus errore SG670
+53 am Rande sordidari VD38
+54 erranti korr. aus errante O93
+55 Sine dubio contra mandata agit, et qui peccat, et qui consensum praestat erranti fehlt V630
+56 am Rande pugnat VD38
+57 agit V630;I83; dimicat VD38
+58 et qui peccat, et qui consensum praestat fehlt SG670
+59 am Rande Non accusandos episcopos a plebis suis P9629
+60 reprehendunt korr. aus repehendant SG670
+61 am Rande Ut episcopus non calumpnietur I83
+62 ples O93
+63 arguet O93; P9629; arguatur korr. aus arguantur N442
+64 servum O93
+65 dominum] dominum suum VD38
+66 Episcopi autem korr. aus Episcopi SG670
+67 non a] nam a korr. aus nam V630; nam P9629; nam a VD38
+68 hominibus] hominibus non sunt korr. aus hominibus V630; hominibus] hominibus non sunt VD38
+69 exemplum korr. aus exemplo V630; exempla I83; exemplum VD38; SG670
+70 semetipsum SG670
+71 eicit I83
+72 nummolariorum SG670
+73 am Rande deiecit VD38
+74 alibi per korr. aus alibi O93
+75 per fehlt VD38
+76 deus I83
+77 discernunt O93
+78 am Rande declinaverit VD38
+79 iussum V630
+80 sedis korr. aus sedes O93; V630
+81 libenter fehlt I83; SG670
+82 am Rande dubii VD38
+83 et denuo] dein vero SG670
+84 am Rande iterum VD38
+85 bono I83
+86 bone O93
+87 mali O93
+88 cordis sui fehlt I83; VD38; SG670
+89 malum O93
+90 in initio] inimici SG670
+91 interiori VD38
+92 rimanda] rimandantha korr. aus rimandatha VD38
+93 sint in korr. aus sint O93
+94 concordare korr. aus concordari V630; concordare SG670
+95 est eorum korr. aus est SG670
+96 eorum fehlt I83
+97 vovoluntas V630
+98 Nihil enim korr. aus Nihil P9629
+99 et alia fehlt SG670
+100 am Rande retrahatur VD38
+101 hoctrectationibus O93
+102 am Rande comprimatur VD38
+103 cohibeatur korr. aus cohibetur N442; V630; coerceatur SG670
+104 loquantur korr. aus loquatur VD38
+105 Diverte V630; SG670
+106 quia korr. aus qui O93
+107 quia nec] quanto minus korr. aus quanto V630
+108 suspitionem V630; VD38; SG670
+109 eo O93
+110 adprobandam VD38
+111 Caritas enim korr. aus Caritas P9629
+112 multorum] multorum ore VD38
+113 perferenda N442; proferenda I83; VD38
+114 am Rande patiens est ut sustineat mala VD38
+115 interlinear qui tribuit sua VD38
+116 am Rande invidet VD38
+117 emulator O93
+118 ait O93
+119 interlinear perverse VD38
+120 interlinear superbit VD38
+121 interlinear cupida avara VD38
+122 am Rande subauditur tatum quia sicut propriam sic aliorum desiderat salutem VD38
+123 interlinear incitat ad malum VD38
+124 am Rande peccat transgreditur VD38
+125 excidit V630; P9629; excidet korr. aus excidit SG670
+126 reiciatis] non revocetis I83; respuatis VD38; non renovetis SG670
+127 spiritu I83; VD38
+128 spiritu I83
+129 am Rande imitamini VD38
+130 am Rande cotidie iugiter VD38
+131 Dato VD38
+132 VIII N442; I83; VD38; SG670
+133 idus V630
+134 Kl. Aprilis Claro et Severo cc. consulibus] Kl. APR. claro et severo v. c. cs. SG670
+135 Severo] severo vv. N442
 
 
 
@@ -177,4 +177,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/025_pius_gratias_agimus.htm" \l "sdfo
 
 
 
-PAGE  1

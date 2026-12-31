@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Populorum Progressio, Litterae encyclicae, die XXVI mensis Martii, anno MDCCCCLXVII - Paulus VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/populorum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/populorum" data-author="Paolo VI" data-workhref="works/paolo_vi/populorum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Populorum Progressio, Litterae encyclicae, die XXVI mensis Martii, anno MDCCCCLXVII - Paulus VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, enciclica, 1967-03-26.

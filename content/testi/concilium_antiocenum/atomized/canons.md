@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Canons [Schaff]"
 author: "Concilium Antiocenum"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_antiocenum/atomized/canons" data-author="Concilium Antiocenum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Canons [Schaff]" data-chapter="" data-kind="intro"></span>
 
 
 Concilium Antiocenum, Canons [Schaff]. Sul sito questa opera è segnata in EN.

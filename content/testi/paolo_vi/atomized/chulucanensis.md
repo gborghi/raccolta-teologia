@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Piurensis (Chulucanensis), Constitutio Apostolica, Detractis quibusdam territoriis ex dioecesi Piurensi, conditur praelatura «nullius», nomine «Chulucanensis», d. 4 m. Martii a. 1964, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/chulucanensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/chulucanensis" data-author="Paolo VI" data-workhref="works/paolo_vi/chulucanensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Piurensis (Chulucanensis), Constitutio Apostolica, Detractis quibusdam territoriis ex dioecesi Piurensi, conditur praelatura «nullius», nomine «Chulucanensis», d. 4 m. Martii a. 1964, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1964-03-04.

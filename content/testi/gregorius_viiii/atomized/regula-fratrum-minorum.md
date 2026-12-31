@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Regula Fratrum Minorum"
 author: "Gregorius VIIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_viiii/atomized/regula-fratrum-minorum" data-author="Gregorius VIIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Regula Fratrum Minorum" data-chapter="" data-kind="intro"></span>
 
 
 1227-1241- SS Gregorius IX – Regula fratrum minorum
@@ -65,4 +65,3 @@ tags:
 
 
 
-PAGE  1

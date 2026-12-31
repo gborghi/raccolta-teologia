@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Superiore anno (die 30 Augusti 1884)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/superiore-anno"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/superiore-anno" data-author="Leone XIII" data-workhref="works/leone_xiii/superiore-anno"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Superiore anno (die 30 Augusti 1884)" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA ENCYCLICA SSmi D.N. LEONIS XIII

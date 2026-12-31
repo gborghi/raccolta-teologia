@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "About The Organization Of The Church in Bavaria"
 author: "Gregorius III Sanctus"
 unitType: work
 tags:
@@ -10,15 +10,15 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_iii_sanctus/atomized/about-the-organization-of-the-church-in-bavaria" data-author="Gregorius III Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="About The Organization Of The Church in Bavaria" data-chapter="" data-kind="intro"></span>
 
 
-0739-11-29- SS Gregorius III - About the Organization of the Church in  HYPERLINK "http://www.catholic-forum.com/saints/pst00060.htm" \o "patrons of Bavaria" Bavaria
+0739-11-29- SS Gregorius III - About the Organization of the Church in  Bavaria
 
-Pope Gregory III Writes to Boniface about the Organization of the Church in  HYPERLINK "http://www.catholic-forum.com/saints/pst00060.htm" \o "patrons of Bavaria" Bavaria (29 October 739) 
+Pope Gregory III Writes to Boniface about the Organization of the Church in  Bavaria (29 October 739) 
   To our most reverend and holy brother Boniface, Gregory, servant of the servants of God. 
  A sentence of the teacher of all nations, the celebrated Apostle Saint Paul, tells us that everything helps to secure the good of those who love God. Therefore when we learned from your report that God in His mercy had loosed a great number of the German people from the toils of paganism and had brought as many as a hundred thousand souls into the Church through your efforts and those of Prince Charles, we raised our hands in prayer and thanked God, the Giver of all good, for having opened the gates of mercy and love to make known to the West the path of salvation. Glory be to Him for ever. 
- You tell us that you have made a journey into  HYPERLINK "http://www.catholic-forum.com/saints/pst00060.htm" \o "patrons of Bavaria" Bavaria and found the people there living in a manner contrary to the ordinances of the Church, and that, because they have no bishops except Vivilo, whom we consecrated some time ago, you have, with the approval of Odilo, Duke of  HYPERLINK "http://www.catholic-forum.com/saints/pst00060.htm" \o "patrons of Bavaria" Bavaria, and the nobles of the province, consecrated three other bishops. You say also that you have divided the province into four districts, so that each bishop may have his own diocese. In carrying out our commands and in performing the task that was enjoined upon you you have acted wisely and well. 
+ You tell us that you have made a journey into  Bavaria and found the people there living in a manner contrary to the ordinances of the Church, and that, because they have no bishops except Vivilo, whom we consecrated some time ago, you have, with the approval of Odilo, Duke of  Bavaria, and the nobles of the province, consecrated three other bishops. You say also that you have divided the province into four districts, so that each bishop may have his own diocese. In carrying out our commands and in performing the task that was enjoined upon you you have acted wisely and well. 
  Continue, reverend brother, to teach them the holy, Catholic and apostolic traditions of the See of Rome, so that the ignorant may be enlightened and may follow the path that leads to eternal bliss. 
  As to the priests whom you have found there, if the bishops who ordained them are not known to you and a doubt remains whether they were true bishops or not, let them be ordained by a bishop and fulfil their sacred charge, provided they are Catholics of blameless life, trained to the service of God, wen versed in the teachings of the Church and fitted to hold office. 
  Those who were baptized with a formula expressed in a heathen tongue, provided their Baptism was performed in the name of the Trinity should be confirmed with sacred chrism and the laying-on-of-hands. 
@@ -36,4 +36,3 @@ Pope Gregory III Writes to Boniface about the Organization of the Church in  HYP
 
 
 
-PAGE  1

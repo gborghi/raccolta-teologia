@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ubi Lutetiam"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/ubi-lutetiam" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ubi Lutetiam" data-chapter="" data-kind="intro"></span>
 
 
 + Pio VI Ubi lutetiam
@@ -43,4 +43,3 @@ Dato a Roma, presso San Pietro, il 13 giugno 1792, anno diciottesimo del Nostro 
 
 
 
-PAGE  3

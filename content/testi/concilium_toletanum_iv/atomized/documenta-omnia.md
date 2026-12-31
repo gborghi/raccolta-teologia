@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Toletanum IV — Documenta Omnia"
 author: "Concilium Toletanum IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_toletanum_iv/atomized/documenta-omnia" data-author="Concilium Toletanum IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Toletanum IV — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0633-0633- Concilium Toletanum IV - Documenta Omnia
@@ -1706,4 +1706,3 @@ O93, f. 78ra; V630, f. 144vb; W411. f. 126v; V1341, f. 78va; E97, f. 319ra
 
 
 
-PAGE  38

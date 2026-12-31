@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Corumbensis-Registrensis, die XV m. Iunii, A.D. MCMLVII - Pius PP. XII, Constitutio Apostolica"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/corumbensis-registrensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/corumbensis-registrensis" data-author="Pio XII" data-workhref="works/pio_xii/corumbensis-registrensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Corumbensis-Registrensis, die XV m. Iunii, A.D. MCMLVII - Pius PP. XII, Constitutio Apostolica" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, costituzione apostolica, 1957-06-15.

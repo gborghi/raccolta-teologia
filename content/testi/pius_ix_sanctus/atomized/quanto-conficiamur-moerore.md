@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quanto Conficiamur Moerore"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/quanto-conficiamur-moerore" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quanto Conficiamur Moerore" data-chapter="" data-kind="intro"></span>
 
 
 1863-08-10- SS Pius IX - Quanto Conficiamur Moerore
@@ -80,4 +80,3 @@ Given at Rome, at St. Peter's, 10 August, 1863, in the eighteenth year of Our Po
 
 
 
-PAGE  1

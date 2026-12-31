@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Summary"
 author: "Concilium Nicaenum I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_nicaenum_i/atomized/summary" data-author="Concilium Nicaenum I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Summary" data-chapter="" data-kind="intro"></span>
 
 
 0325 - COUNCIL OF NICAEA I
@@ -116,4 +116,3 @@ Translation taken from Decrees of the Ecumenical Councils, ed. Norman P. Tanner
 
 
 
-PAGE  5

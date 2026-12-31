@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quettensis, d. XXIX m. Aprilis, A.D. MMX - Constitutio Apostolica, Benedictus XVI"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/quettensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/quettensis" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/quettensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quettensis, d. XXIX m. Aprilis, A.D. MMX - Constitutio Apostolica, Benedictus XVI" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2010-04-29.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Rescriptum ad Aurelium Carthaginensem"
 author: "Damasus I Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/damasus_i_sanctus/atomized/rescriptum-ad-aurelium-carthaginensem" data-author="Damasus I Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Rescriptum ad Aurelium Carthaginensem" data-chapter="" data-kind="intro"></span>
 
 
 Damasus I Sanctus, Rescriptum ad Aurelium Carthaginensem. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

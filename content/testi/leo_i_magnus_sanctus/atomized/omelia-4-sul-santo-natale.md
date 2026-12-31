@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Omelia 4 Sul Santo Natale"
 author: "Leo I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_i_magnus_sanctus/atomized/omelia-4-sul-santo-natale" data-author="Leo I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Omelia 4 Sul Santo Natale" data-chapter="" data-kind="intro"></span>
 
 
 San Leone Magno
@@ -59,4 +59,3 @@ Attaccatevi a questa unità, dilettissimi, con incrollabile animo; e in essa "ce
 
 
 
-PAGE  1

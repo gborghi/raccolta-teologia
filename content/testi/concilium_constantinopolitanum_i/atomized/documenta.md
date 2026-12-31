@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Constantinopolitanum I — Documenta"
 author: "Concilium Constantinopolitanum I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_constantinopolitanum_i/atomized/documenta" data-author="Concilium Constantinopolitanum I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Constantinopolitanum I — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0381-0381- Concilium Constantinopolitanum I - Documenta
@@ -155,4 +155,3 @@ Et sic eos catechizamus sive initiamus, et curamus ut longo tempore versentur in
 
 
 
-PAGE  1

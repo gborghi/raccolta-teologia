@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bulla 'Triumphantis Hierusalem' [AD 1588]"
 author: "Sixtus V"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/sixtus_v/atomized/bulla-triumphantis-hierusalem" data-author="Sixtus V"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bulla 'Triumphantis Hierusalem' [AD 1588]" data-chapter="" data-kind="intro"></span>
 
 
 SS Sistus V - Triumphantis Hierusalem
@@ -64,4 +64,3 @@ Given at Rome in the Basilica of the Twelve Holy Apostles, in the year of the In
 
 
 
-PAGE  1

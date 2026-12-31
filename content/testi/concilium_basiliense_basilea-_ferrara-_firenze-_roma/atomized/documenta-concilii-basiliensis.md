@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Documenta Concilii Basiliensis"
 author: "Concilium Basiliense Basilea- Ferrara- Firenze- Roma"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_basiliense_basilea-_ferrara-_firenze-_roma/atomized/documenta-concilii-basiliensis" data-author="Concilium Basiliense Basilea- Ferrara- Firenze- Roma"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Documenta Concilii Basiliensis" data-chapter="" data-kind="intro"></span>
 
 
 1431-1431- Concilium Basiliense - Documenta Concilii Basiliensis
@@ -1018,4 +1018,3 @@ Ut igitur semper divina gratia assistente praemissa omnia et singula debitum sor
 
 
 
-PAGE  1

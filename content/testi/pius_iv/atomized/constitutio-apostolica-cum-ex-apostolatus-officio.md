@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Constitutio Apostolica 'Cum Ex Apostolatus Officio'"
 author: "Pius IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_iv/atomized/constitutio-apostolica-cum-ex-apostolatus-officio" data-author="Pius IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Constitutio Apostolica 'Cum Ex Apostolatus Officio'" data-chapter="" data-kind="intro"></span>
 
 
 1559-03-15- Paulus IV - Constitutio Apostolica ‘Cum ex Apostolatus officio’
@@ -127,4 +127,3 @@ La traduzione della Bolla, a causa della grande estensione dei periodi nell’or
 
 
 
-PAGE  1

@@ -7,6 +7,7 @@
 import { promises as fs } from "node:fs"
 import { fixMarkdown } from "./scripts/fix-markdown.mjs"
 import { fixTitlesTree } from "./scripts/fix-titles.mjs"
+import { cleanContentTree, cleanWordFields, syncSearchTitles } from "./scripts/clean-content.mjs"
 import { readFileSync, existsSync, writeFileSync } from "node:fs"
 import path from "node:path"
 import matter from "gray-matter"
@@ -512,7 +513,7 @@ function chapterLabel(name) {
 //     real curly quote so it never pairs into inline <code>.
 // These corpora contain no genuine code, so both transforms are safe.
 function normalizeProse(s) {
-  return String(s)
+  return cleanWordFields(String(s))
     .replace(/^[ \t]+/gm, "")
     .replace(/`/g, "‘")
 }
@@ -2660,6 +2661,10 @@ Se trovi una traduzione sbagliata o un errore in una pagina, [segnalalo](/feedba
   // split reading pages titled with their file name -> the work's title (scripts/fix-titles.mjs)
   const retitled = await fixTitlesTree(CONTENT)
   console.log(`titles: ${retitled.changed} reading pages retitled from their work`)
+  const cleaned = await cleanContentTree(CONTENT)
+  console.log(`content cleanup: ${JSON.stringify(cleaned)}`)
+  const synced = await syncSearchTitles(CONTENT)
+  console.log(`search titles: ${JSON.stringify(synced)}`)
   const deadTotal = [...deadStripped.values()].reduce((a, b) => a + b, 0)
   const topDead = [...deadStripped.entries()]
     .sort((a, b) => b[1] - a[1])

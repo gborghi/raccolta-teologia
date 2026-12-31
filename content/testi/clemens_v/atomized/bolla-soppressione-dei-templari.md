@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bolla Soppressione Dei Templari"
 author: "Clemens V"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_v/atomized/bolla-soppressione-dei-templari" data-author="Clemens V"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bolla Soppressione Dei Templari" data-chapter="" data-kind="intro"></span>
 
 
 Concilio di Vienne
@@ -52,4 +52,3 @@ Vienne, 22 marzo (1312), anno settimo del nostro pontificato.
 
 
 
-PAGE  4

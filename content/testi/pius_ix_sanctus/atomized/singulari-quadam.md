@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Singulari Quadam"
 author: "Pius IX Sanctus"
 unitType: work
 parentWork: "works/pio_x/singulari-quadam"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/singulari-quadam" data-author="Pius IX Sanctus" data-workhref="works/pio_x/singulari-quadam"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Singulari Quadam" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Singulari quadam
@@ -41,4 +41,3 @@ Infine, alzando le Nostre mani al cielo, benediciamo Voi ed i1 vostro gregge con
 
 
 
-PAGE  4

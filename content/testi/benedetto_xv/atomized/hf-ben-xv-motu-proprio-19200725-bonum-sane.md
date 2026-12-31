@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bonum sane, Motu proprio, De sacris solemnibus anni quinquagesimi ex quo S. Ioseph B. M. V. Sponsus Ecclesiae Catholicae patronus renuntiatus est, d. 25 m. Iulii a. 1920, Benedictus PP. XV"
 author: "Benedetto XV"
 unitType: work
 parentWork: "works/benedetto_xv/hf-ben-xv-motu-proprio-19200725-bonum-sane"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xv/atomized/hf-ben-xv-motu-proprio-19200725-bonum-sane" data-author="Benedetto XV" data-workhref="works/benedetto_xv/hf-ben-xv-motu-proprio-19200725-bonum-sane"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bonum sane, Motu proprio, De sacris solemnibus anni quinquagesimi ex quo S. Ioseph B. M. V. Sponsus Ecclesiae Catholicae patronus renuntiatus est, d. 25 m. Iulii a. 1920, Benedictus PP. XV" data-chapter="" data-kind="intro"></span>
 
 
 BENEDICTUS PP. XV

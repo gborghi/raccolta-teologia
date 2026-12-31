@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Regula Sanctae Clarae"
 author: "Innocentius IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/innocentius_iv/atomized/regula-sanctae-clarae" data-author="Innocentius IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Regula Sanctae Clarae" data-chapter="" data-kind="intro"></span>
 
 
 Innocentius IV, Regula Sanctae Clarae. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

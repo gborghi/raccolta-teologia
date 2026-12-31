@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Caracensis (Tequinensis), Constitutio Apostolica, Territorio quodam ab archidioecesi Caracensi separato, nova dioecesis conditur «Tequinensis» appellanda, d. 23 m. Iulii a. 1965, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/tequinensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/tequinensis" data-author="Paolo VI" data-workhref="works/paolo_vi/tequinensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Caracensis (Tequinensis), Constitutio Apostolica, Territorio quodam ab archidioecesi Caracensi separato, nova dioecesis conditur «Tequinensis» appellanda, d. 23 m. Iulii a. 1965, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1965-07-23.

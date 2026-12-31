@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decretum ad Severum Episcopum"
 author: "Dionysius Sanctus"
 unitType: work
 tags:
@@ -10,173 +10,173 @@ tags:
 <div class="atom-reader" data-work="testi/dionysius_sanctus/atomized/decretum-ad-severum-episcopum" data-author="Dionysius Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decretum ad Severum Episcopum" data-chapter="" data-kind="intro"></span>
 
 
 0260-0268- SS Dionysius - Decretum ad Severum Episcopum
 
 O93, f. 24vb; N442, f. 54vb; V630, f. 57ra; I83, f. 119ra; VD38, f. 112va; SG670, p. 233a; P9629, f. 31r
 
-CUIUS HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote1sym#sdfootnote1sym" 1 SUPRA SEVERO EPISCOPO HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote2sym#sdfootnote2sym" 2 DIRECTA.
+CUIUS 1 SUPRA SEVERO EPISCOPO 2 DIRECTA.
 
 Dionysius episcopus Severo episcopo salutem.
 
-Olim et ab initio tantam HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote3sym#sdfootnote3sym" 3 percepimus a beato Petro apostolorum HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote4sym#sdfootnote4sym" 4 principe fiduciam, ut habeamus auctoritatem universali ecclesiae auxiliante domino subvenire HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote5sym#sdfootnote5sym" 5 et, quicquid nocivum est, auctoritate apostolica corrigere et emendare.
-Ad HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote6sym#sdfootnote6sym" 6 hoc enim divinae dispen<SG670, p. 233b>sationis HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote7sym#sdfootnote7sym" 7  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote8sym#sdfootnote8sym" 8 provisio HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote9sym#sdfootnote9sym" 9  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote10sym#sdfootnote10sym" 10 gradus et diversos constituit ordines esse distinctos HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote11sym#sdfootnote11sym" 11, ut, dum reverentiam HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote12sym#sdfootnote12sym" 12 minores potioribus HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote13sym#sdfootnote13sym" 13  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote14sym#sdfootnote14sym" 14 exhiberent et potiores minoribus dilectionem im<V630, f. 57rb><VD38, f. 112vb>penderent, una concordia HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote15sym#sdfootnote15sym" 15 fieret ex diversitate contextio HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote16sym#sdfootnote16sym" 16  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote17sym#sdfootnote17sym" 17 et HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote18sym#sdfootnote18sym" 18 recte officiorum generetur HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote19sym#sdfootnote19sym" 19  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote20sym#sdfootnote20sym" 20 administratio HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote21sym#sdfootnote21sym" 21  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote22sym#sdfootnote22sym" 22 singulorum. Neque universitas alia poterat ratione subsistere HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote23sym#sdfootnote23sym" 23, nisi huiusmodi magnus <I83, f. 119rb> eam differentiae ordo servaret. Quia vero creatura in una eademque aequalitate HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote24sym#sdfootnote24sym" 24 gubernari vel vivere non potest, caelestium militiarum HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote25sym#sdfootnote25sym" 25 exemplar HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote26sym#sdfootnote26sym" 26 nos instruit, quia HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote27sym#sdfootnote27sym" 27, dum sint angeli, sint HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote28sym#sdfootnote28sym" 28 archangeli, liquet HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote29sym#sdfootnote29sym" 29, quia non aequales sunt, sed in potestate HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote30sym#sdfootnote30sym" 30 et HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote31sym#sdfootnote31sym" 31 ordine, sicut nosti, differt alter ab altero. Si ergo inter hos, qui sine peccato sunt, ista constat HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote32sym#sdfootnote32sym" 32 esse distinctio, quis HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote33sym#sdfootnote33sym" 33 hominum abnuat HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote34sym#sdfootnote34sym" 34 huic se libenter dispositioni submittere HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote35sym#sdfootnote35sym" 35? Hinc etenim pax et caritas mutua HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote36sym#sdfootnote36sym" 36 se vice HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote37sym#sdfootnote37sym" 37 complectuntur HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote38sym#sdfootnote38sym" 38 et manet firma concordiae HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote39sym#sdfootnote39sym" 39 in alterna HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote40sym#sdfootnote40sym" 40 et deo placita dilectione <SG670, p. 234a> sinceritas HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote41sym#sdfootnote41sym" 41. Quia igitur unumquodque tunc salubriter HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote42sym#sdfootnote42sym" 42 completur officium, cum fuerit unus, ad quem possit recurri praepositus.
-<P9629, f. 31v> De HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote43sym#sdfootnote43sym" 43 ecclesiis ergo HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote44sym#sdfootnote44sym" 44 parrochianis, unde apostolicam sedem consulere voluisti, qualiter sint custodiendae per Cordubensem provinciam HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote45sym#sdfootnote45sym" 45 ac dividendae sacerdotibus, <VD38, f. 113ra> nihil tuae caritati melius nobis videtur intimare HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote46sym#sdfootnote46sym" 46, quam ut sequaris, quod nos in Ro<N442, f. 55ra>mana ecclesia nuper HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote47sym#sdfootnote47sym" 47 egisse HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote48sym#sdfootnote48sym" 48 cognoscitur. Ecclesias HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote49sym#sdfootnote49sym" 49 <I83, f. 119va> vero singulas singulis presbyteris dedimus, parrochiasque HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote50sym#sdfootnote50sym" 50 et cimiteria eis divisimus et unicuique ius HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote51sym#sdfootnote51sym" 51 proprium habere HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote52sym#sdfootnote52sym" 52 statuimus ita videlicet, ut nullus alterius HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote53sym#sdfootnote53sym" 53 parrochiae terminos HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote54sym#sdfootnote54sym" 54 aut HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote55sym#sdfootnote55sym" 55 ius invadat, sed unusquisque HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote56sym#sdfootnote56sym" 56 suis terminis HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote57sym#sdfootnote57sym" 57 sit contentus HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote58sym#sdfootnote58sym" 58, et taliter ecclesiam et HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote59sym#sdfootnote59sym" 59 plebem sibi commissam custodiat, ut ante tribunal aeterni iudicis ex omnibus sibi commissis rationem reddat et non iudicium HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote60sym#sdfootnote60sym" 60, sed gloriam pro suis actibus accipiat. Hanc quoque normam HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote61sym#sdfootnote61sym" 61, carissime, te et omnes episcopos sequi convenit HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote62sym#sdfootnote62sym" 62 <SG670, p. 234b> et, quod tibi scribitur, omnibus, quibuscumque potueris, notum facias, ut non specialis, sed generalis HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote63sym#sdfootnote63sym" 63 fiat ista praeceptio.
-Crimina HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote64sym#sdfootnote64sym" 64 vero, quae episcopis HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote65sym#sdfootnote65sym" 65 impingere HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote66sym#sdfootnote66sym" 66 dicis, per alios non sinas HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote67sym#sdfootnote67sym" 67 ullo modo fieri nisi per ipsos, qui crimina intendunt HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote68sym#sdfootnote68sym" 68  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote69sym#sdfootnote69sym" 69, si tamen ipsi digni et irrepraehensibiles HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote70sym#sdfootnote70sym" 70 apparuerint et HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote71sym#sdfootnote71sym" 71 actis HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote72sym#sdfootnote72sym" 72  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote73sym#sdfootnote73sym" 73 docuerint publicis omni se carere suspicione ac inimicitia et irrepraehensibilem fidem conversationemque <O93, f. 25ra> ducere. Nemini HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote74sym#sdfootnote74sym" 74 enim de se HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote75sym#sdfootnote75sym" 75 confesso HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote76sym#sdfootnote76sym" 76 credi HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote77sym#sdfootnote77sym" 77 potest super crimen alienum, <VD38, f. 113rb> <I83, f. 119vb> quoniam eius HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote78sym#sdfootnote78sym" 78 omnisque rei professio HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote79sym#sdfootnote79sym" 79 periculosa est et admitti HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote80sym#sdfootnote80sym" 80  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote81sym#sdfootnote81sym" 81 non debet.
-Similiter HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote82sym#sdfootnote82sym" 82 alieni erroris <V630, f. 57va> socium vel a sui voluntarie propositi HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote83sym#sdfootnote83sym" 83  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote84sym#sdfootnote84sym" 84 tramite HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote85sym#sdfootnote85sym" 85 recedentem aut sacris patrum regulis et constitutionibus HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote86sym#sdfootnote86sym" 86 inoboedientem suscipere non possumus nec debemus HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote87sym#sdfootnote87sym" 87 nec impetere HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote88sym#sdfootnote88sym" 88  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote89sym#sdfootnote89sym" 89 recte credentes vel sanctorum patrum HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote90sym#sdfootnote90sym" 90 sanctionibus HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote91sym#sdfootnote91sym" 91 obtemperantes permittimus, quia in<SG670, p. 235a>fames omnes esse censemus HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote92sym#sdfootnote92sym" 92, qui suam aut HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote93sym#sdfootnote93sym" 93 christianam praevaricant HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote94sym#sdfootnote94sym" 94 legem aut apostolicam vel regularem HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote95sym#sdfootnote95sym" 95 libenter postponunt HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote96sym#sdfootnote96sym" 96 auctoritatem.
-Haec HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote97sym#sdfootnote97sym" 97 itaque, frater carissime, quae pro affectu HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote98sym#sdfootnote98sym" 98  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote99sym#sdfootnote99sym" 99 sacerdotalis nominis et honoris impendimus, tibi tuisque subditis HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote100sym#sdfootnote100sym" 100 et omnibus tenenda et aliis nuntianda atque praedicanda mandamus, quibus et pietas ad utilitatem et sit ad fructum dilectio. Unde obiurgando HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote101sym#sdfootnote101sym" 101, hortando, suadendo, blandiendo HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote102sym#sdfootnote102sym" 102, consolando HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote103sym#sdfootnote103sym" 103 prodesse, quibus possumus, festinemus.
-Lingua nostra bonis HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote104sym#sdfootnote104sym" 104 fomentum HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote105sym#sdfootnote105sym" 105  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote106sym#sdfootnote106sym" 106 sit, pravis aculeus HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote107sym#sdfootnote107sym" 107. Tumidos HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote108sym#sdfootnote108sym" 108 retundat HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote109sym#sdfootnote109sym" 109, iratos mitiget HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote110sym#sdfootnote110sym" 110, pigros HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote111sym#sdfootnote111sym" 111 exacuet HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote112sym#sdfootnote112sym" 112  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote113sym#sdfootnote113sym" 113, desides HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote114sym#sdfootnote114sym" 114 hortando succendat, refugientibus suadeat HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote115sym#sdfootnote115sym" 115, <I83, f. 120ra> asperis HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote116sym#sdfootnote116sym" 116 blandiatur, desperatos HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote117sym#sdfootnote117sym" 117 consoletur, ut, quia doctores dicimur HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote118sym#sdfootnote118sym" 118, viam <VD38, f. 113va> salutis gradientibus ostendamus HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote119sym#sdfootnote119sym" 119. Simus in custodia vigilantes, aditus HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote120sym#sdfootnote120sym" 120  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote121sym#sdfootnote121sym" 121 contra hostis HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote122sym#sdfootnote122sym" 122 insidias <SG670, p. 235b> solliciti muniamus HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote123sym#sdfootnote123sym" 123. Et si quando perditam ovem de comissis gregibus error adduxerit HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote124sym#sdfootnote124sym" 124  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote125sym#sdfootnote125sym" 125, toto HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote126sym#sdfootnote126sym" 126 illam annisu HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote127sym#sdfootnote127sym" 127  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote128sym#sdfootnote128sym" 128 ad HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote129sym#sdfootnote129sym" 129 caulas HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote130sym#sdfootnote130sym" 130 revocare dominicas contendamus HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote131sym#sdfootnote131sym" 131, ut de pastoris nomine, quod habemus, non supplicium, sed praemium HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote132sym#sdfootnote132sym" 132 consequamur.
-<N442, f. 55rb> Quia ergo in his omnibus divinae gratiae adiutorium HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote133sym#sdfootnote133sym" 133  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote134sym#sdfootnote134sym" 134 opus est, omnipotentis dei assiduis HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote135sym#sdfootnote135sym" 135 precibus clementiam exoremus, quatenus ad haec nobis operanda et velle HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote136sym#sdfootnote136sym" 136 tribuat et posse HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote137sym#sdfootnote137sym" 137 concedat atque in ea HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote138sym#sdfootnote138sym" 138 nos via cum fructu boni operis, quam se pastor pastorum esse testatus est, dirigat, ut sine quo nihil aspergimus HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote139sym#sdfootnote139sym" 139  HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote140sym#sdfootnote140sym" 140, per ipsum implere omnia valeamus.
+Olim et ab initio tantam 3 percepimus a beato Petro apostolorum 4 principe fiduciam, ut habeamus auctoritatem universali ecclesiae auxiliante domino subvenire 5 et, quicquid nocivum est, auctoritate apostolica corrigere et emendare.
+Ad 6 hoc enim divinae dispen<SG670, p. 233b>sationis 7  8 provisio 9  10 gradus et diversos constituit ordines esse distinctos 11, ut, dum reverentiam 12 minores potioribus 13  14 exhiberent et potiores minoribus dilectionem im<V630, f. 57rb><VD38, f. 112vb>penderent, una concordia 15 fieret ex diversitate contextio 16  17 et 18 recte officiorum generetur 19  20 administratio 21  22 singulorum. Neque universitas alia poterat ratione subsistere 23, nisi huiusmodi magnus <I83, f. 119rb> eam differentiae ordo servaret. Quia vero creatura in una eademque aequalitate 24 gubernari vel vivere non potest, caelestium militiarum 25 exemplar 26 nos instruit, quia 27, dum sint angeli, sint 28 archangeli, liquet 29, quia non aequales sunt, sed in potestate 30 et 31 ordine, sicut nosti, differt alter ab altero. Si ergo inter hos, qui sine peccato sunt, ista constat 32 esse distinctio, quis 33 hominum abnuat 34 huic se libenter dispositioni submittere 35? Hinc etenim pax et caritas mutua 36 se vice 37 complectuntur 38 et manet firma concordiae 39 in alterna 40 et deo placita dilectione <SG670, p. 234a> sinceritas 41. Quia igitur unumquodque tunc salubriter 42 completur officium, cum fuerit unus, ad quem possit recurri praepositus.
+<P9629, f. 31v> De 43 ecclesiis ergo 44 parrochianis, unde apostolicam sedem consulere voluisti, qualiter sint custodiendae per Cordubensem provinciam 45 ac dividendae sacerdotibus, <VD38, f. 113ra> nihil tuae caritati melius nobis videtur intimare 46, quam ut sequaris, quod nos in Ro<N442, f. 55ra>mana ecclesia nuper 47 egisse 48 cognoscitur. Ecclesias 49 <I83, f. 119va> vero singulas singulis presbyteris dedimus, parrochiasque 50 et cimiteria eis divisimus et unicuique ius 51 proprium habere 52 statuimus ita videlicet, ut nullus alterius 53 parrochiae terminos 54 aut 55 ius invadat, sed unusquisque 56 suis terminis 57 sit contentus 58, et taliter ecclesiam et 59 plebem sibi commissam custodiat, ut ante tribunal aeterni iudicis ex omnibus sibi commissis rationem reddat et non iudicium 60, sed gloriam pro suis actibus accipiat. Hanc quoque normam 61, carissime, te et omnes episcopos sequi convenit 62 <SG670, p. 234b> et, quod tibi scribitur, omnibus, quibuscumque potueris, notum facias, ut non specialis, sed generalis 63 fiat ista praeceptio.
+Crimina 64 vero, quae episcopis 65 impingere 66 dicis, per alios non sinas 67 ullo modo fieri nisi per ipsos, qui crimina intendunt 68  69, si tamen ipsi digni et irrepraehensibiles 70 apparuerint et 71 actis 72  73 docuerint publicis omni se carere suspicione ac inimicitia et irrepraehensibilem fidem conversationemque <O93, f. 25ra> ducere. Nemini 74 enim de se 75 confesso 76 credi 77 potest super crimen alienum, <VD38, f. 113rb> <I83, f. 119vb> quoniam eius 78 omnisque rei professio 79 periculosa est et admitti 80  81 non debet.
+Similiter 82 alieni erroris <V630, f. 57va> socium vel a sui voluntarie propositi 83  84 tramite 85 recedentem aut sacris patrum regulis et constitutionibus 86 inoboedientem suscipere non possumus nec debemus 87 nec impetere 88  89 recte credentes vel sanctorum patrum 90 sanctionibus 91 obtemperantes permittimus, quia in<SG670, p. 235a>fames omnes esse censemus 92, qui suam aut 93 christianam praevaricant 94 legem aut apostolicam vel regularem 95 libenter postponunt 96 auctoritatem.
+Haec 97 itaque, frater carissime, quae pro affectu 98  99 sacerdotalis nominis et honoris impendimus, tibi tuisque subditis 100 et omnibus tenenda et aliis nuntianda atque praedicanda mandamus, quibus et pietas ad utilitatem et sit ad fructum dilectio. Unde obiurgando 101, hortando, suadendo, blandiendo 102, consolando 103 prodesse, quibus possumus, festinemus.
+Lingua nostra bonis 104 fomentum 105  106 sit, pravis aculeus 107. Tumidos 108 retundat 109, iratos mitiget 110, pigros 111 exacuet 112  113, desides 114 hortando succendat, refugientibus suadeat 115, <I83, f. 120ra> asperis 116 blandiatur, desperatos 117 consoletur, ut, quia doctores dicimur 118, viam <VD38, f. 113va> salutis gradientibus ostendamus 119. Simus in custodia vigilantes, aditus 120  121 contra hostis 122 insidias <SG670, p. 235b> solliciti muniamus 123. Et si quando perditam ovem de comissis gregibus error adduxerit 124  125, toto 126 illam annisu 127  128 ad 129 caulas 130 revocare dominicas contendamus 131, ut de pastoris nomine, quod habemus, non supplicium, sed praemium 132 consequamur.
+<N442, f. 55rb> Quia ergo in his omnibus divinae gratiae adiutorium 133  134 opus est, omnipotentis dei assiduis 135 precibus clementiam exoremus, quatenus ad haec nobis operanda et velle 136 tribuat et posse 137 concedat atque in ea 138 nos via cum fructu boni operis, quam se pastor pastorum esse testatus est, dirigat, ut sine quo nihil aspergimus 139  140, per ipsum implere omnia valeamus.
 
-Data V HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote141sym#sdfootnote141sym" 141 Idus Septembris Claudio HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote142sym#sdfootnote142sym" 142 et Paterno vv HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote143sym#sdfootnote143sym" 143. cc. conss.
+Data V 141 Idus Septembris Claudio 142 et Paterno vv 143. cc. conss.
 
 O93, f. 25ra; N442, f. 55ra; V630, f. 57va; I83, f. 120ra; VD38, f. 113va; SG670, p. 235b; P9629, f. 31v
 
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote1anc#sdfootnote1anc" 1 Überschrift] EPISTOLA DIONISII PAPAE DE PRIVILEGIO SEDIS APOSTOLICAE SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote2anc#sdfootnote2anc" 2 EPISCOPO] EPISCOPO DIONISII PAPE I83
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote3anc#sdfootnote3anc" 3 tanta O93
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote4anc#sdfootnote4anc" 4 apostolo SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote5anc#sdfootnote5anc" 5 am Rande auxiliari VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote6anc#sdfootnote6anc" 6 am Rande Quod reverentiam minores potioribus et potiores minoribus exhibere debeant (korr. aus debeat) V630
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote7anc#sdfootnote7anc" 7 am Rande Ordinationis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote8anc#sdfootnote8anc" 8 dispensationes I83
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote9anc#sdfootnote9anc" 9 am Rande providentia curatio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote10anc#sdfootnote10anc" 10 provisio korr. aus pro iustitia P9629; provisos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote11anc#sdfootnote11anc" 11 am Rande divisos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote12anc#sdfootnote12anc" 12 am Rande Honorem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote13anc#sdfootnote13anc" 13 am Rande Maioribus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote14anc#sdfootnote14anc" 14 prioribus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote15anc#sdfootnote15anc" 15 concordiae I83
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote16anc#sdfootnote16anc" 16 am Rande Coniunctio colligatio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote17anc#sdfootnote17anc" 17 contextionis korr. aus contextio V630
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote18anc#sdfootnote18anc" 18 et korr. aus e VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote19anc#sdfootnote19anc" 19 am Rande ageretur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote20anc#sdfootnote20anc" 20 gereretur I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote21anc#sdfootnote21anc" 21 am Rande Servitium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote22anc#sdfootnote22anc" 22 administratio] et ministratio, interlinear ad SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote23anc#sdfootnote23anc" 23 am Rande permanere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote24anc#sdfootnote24anc" 24 qualitate V630; ęqualitatem P9629
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote25anc#sdfootnote25anc" 25 am Rande servitutum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote26anc#sdfootnote26anc" 26 am Rande Similtudo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote27anc#sdfootnote27anc" 27 am Rande De dignitatum distinctione I83
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote28anc#sdfootnote28anc" 28 sint korr. aus sin VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote29anc#sdfootnote29anc" 29 am Rande manifestum est VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote30anc#sdfootnote30anc" 30 potestate korr. aus potesta VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote31anc#sdfootnote31anc" 31 et] et in N442
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote32anc#sdfootnote32anc" 32 constet O93
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote33anc#sdfootnote33anc" 33 qus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote34anc#sdfootnote34anc" 34 am Rande Renuat contradicat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote35anc#sdfootnote35anc" 35 am Rande Subiugere supponere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote36anc#sdfootnote36anc" 36 mutua korr. aus mutuas P9629
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote37anc#sdfootnote37anc" 37 vicem I83
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote38anc#sdfootnote38anc" 38 am Rande constringant VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote39anc#sdfootnote39anc" 39 concordia SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote40anc#sdfootnote40anc" 40 alena N442
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote41anc#sdfootnote41anc" 41 am Rande puritas mentis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote42anc#sdfootnote42anc" 42 am Rande sane perfecte VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote43anc#sdfootnote43anc" 43 am Rande De ecclesiis parrochianis N442; V630; am Rande Ut ecclesie singule singulis dentur presbyteris I83
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote44anc#sdfootnote44anc" 44 vero I83
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote45anc#sdfootnote45anc" 45 provinciam korr. aus proviciam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote46anc#sdfootnote46anc" 46 am Rande significare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote47anc#sdfootnote47anc" 47 am Rande paulo ante VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote48anc#sdfootnote48anc" 48 gisse N442; egisse korr. aus egisset V630
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote49anc#sdfootnote49anc" 49 am Rande De ecclesiis et presbiteris P9629
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote50anc#sdfootnote50anc" 50 parrochiasque et cimiteria eis divisimus fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote51anc#sdfootnote51anc" 51 am Rande legem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote52anc#sdfootnote52anc" 52 abere korr aus are VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote53anc#sdfootnote53anc" 53 am Rande altari VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote54anc#sdfootnote54anc" 54 terminis, interlinear o SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote55anc#sdfootnote55anc" 55 aut ius fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote56anc#sdfootnote56anc" 56 unsuquisque fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote57anc#sdfootnote57anc" 57 terminis fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote58anc#sdfootnote58anc" 58 am Rande Sufficiens VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote59anc#sdfootnote59anc" 59 aut SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote60anc#sdfootnote60anc" 60 am Rande condempnationem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote61anc#sdfootnote61anc" 61 am Rande Regulam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote62anc#sdfootnote62anc" 62 am Rande oportet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote63anc#sdfootnote63anc" 63 generalis fiat korr. aus generalis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote64anc#sdfootnote64anc" 64 am Rande Crimina que episcopis impingere sentimus per alios nullo modo fiant nisi per ipsos qui crimina intendunt V630; am Rande Qualis esse debeat acusator P9629
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote65anc#sdfootnote65anc" 65 episcopis] episcopis quosdam korr. aus episcopis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote66anc#sdfootnote66anc" 66 am Rande inicere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote67anc#sdfootnote67anc" 67 am Rande Dimittas VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote68anc#sdfootnote68anc" 68 am Rande obiciunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote69anc#sdfootnote69anc" 69 interlinear Rethorica scilicet intentio et depulsio SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote70anc#sdfootnote70anc" 70 inreprehensibiles korr. aus inprehensibiles N442
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote71anc#sdfootnote71anc" 71 et] et in SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote72anc#sdfootnote72anc" 72 interlinear acta quoque verbum redoricum est SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote73anc#sdfootnote73anc" 73 actibus I83
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote74anc#sdfootnote74anc" 74 am Rande Non suscipiendi suspecti I83
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote75anc#sdfootnote75anc" 75 seipso korr. aus se SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote76anc#sdfootnote76anc" 76 confessio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote77anc#sdfootnote77anc" 77 credere V630; P9629; N442; I83; credi korr. aus credere VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote78anc#sdfootnote78anc" 78 eius omnisque] omnis korr. aus eius omnisque VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote79anc#sdfootnote79anc" 79 professioni I83
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote80anc#sdfootnote80anc" 80 am Rande Suscipi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote81anc#sdfootnote81anc" 81 admitti korr. aus amitti SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote82anc#sdfootnote82anc" 82 Similiter alieni korr. aus Alieni similiter O93
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote83anc#sdfootnote83anc" 83 am Rande Dispositionis Deiectionis habitus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote84anc#sdfootnote84anc" 84 praepositi P9629; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote85anc#sdfootnote85anc" 85 tramitem I83
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote86anc#sdfootnote86anc" 86 am Rande Decretis praeceptis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote87anc#sdfootnote87anc" 87 debemus korr. aus delemus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote88anc#sdfootnote88anc" 88 am Rande Accusari VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote89anc#sdfootnote89anc" 89 impetire O93; P9629; impeti I83; VD38; impetere] impeti ab eis korr. aus impeti SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote90anc#sdfootnote90anc" 90 patrum korr. aus patrum patrum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote91anc#sdfootnote91anc" 91 am Rande Institutionibus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote92anc#sdfootnote92anc" 92 am Rande Iudicamus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote93anc#sdfootnote93anc" 93 aut korr. aus aut ut SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote94anc#sdfootnote94anc" 94 praevaricantur I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote95anc#sdfootnote95anc" 95 regulam I83
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote96anc#sdfootnote96anc" 96 am Rande contemnunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote97anc#sdfootnote97anc" 97 Haec itaque fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote98anc#sdfootnote98anc" 98 am Rande Devotione dilectione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote99anc#sdfootnote99anc" 99 affectu korr. aus affecta V630
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote100anc#sdfootnote100anc" 100 subditi I83
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote101anc#sdfootnote101anc" 101 am Rande Increpando VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote102anc#sdfootnote102anc" 102 blandendo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote103anc#sdfootnote103anc" 103 consolaendo korr. aus consolando P9629
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote104anc#sdfootnote104anc" 104 bonis korr. aus bnis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote105anc#sdfootnote105anc" 105 am Rande nutrimentum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote106anc#sdfootnote106anc" 106 frumentum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote107anc#sdfootnote107anc" 107 am Rande Stimulus punctio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote108anc#sdfootnote108anc" 108 am Rande Superbos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote109anc#sdfootnote109anc" 109 am Rande Reprimat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote110anc#sdfootnote110anc" 110 am Rande Ratificet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote111anc#sdfootnote111anc" 111 pigros korr. aus prigros P9629
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote112anc#sdfootnote112anc" 112 am Rande excitet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote113anc#sdfootnote113anc" 113 exacuat VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote114anc#sdfootnote114anc" 114 am Rande Segens pigros VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote115anc#sdfootnote115anc" 115 suadeat korr. aus suadet SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote116anc#sdfootnote116anc" 116 Asperis korr. aus Aspris VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote117anc#sdfootnote117anc" 117 disperatos O93; VD38; desperatos korr. aus disperatos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote118anc#sdfootnote118anc" 118 dicimus I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote119anc#sdfootnote119anc" 119 ostendimus N442
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote120anc#sdfootnote120anc" 120 am Rande Divinis secretis caelestibus mysteriis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote121anc#sdfootnote121anc" 121 aditum V630; aditis O93; I83; aditus korr. aus aditis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote122anc#sdfootnote122anc" 122 am Rande Inimici VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote123anc#sdfootnote123anc" 123 muniamur P9629; I83
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote124anc#sdfootnote124anc" 124 am Rande abstraxerit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote125anc#sdfootnote125anc" 125 abduxerit VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote126anc#sdfootnote126anc" 126 totam I83
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote127anc#sdfootnote127anc" 127 am Rande conamine virtute VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote128anc#sdfootnote128anc" 128 nisu korr. aus adnisu P9629
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote129anc#sdfootnote129anc" 129 ad fehlt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote130anc#sdfootnote130anc" 130 am Rande ovili ecclesiastica VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote131anc#sdfootnote131anc" 131 am Rande Laboremus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote132anc#sdfootnote132anc" 132 praemium korr. aus proemium SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote133anc#sdfootnote133anc" 133 adiutorio VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote134anc#sdfootnote134anc" 134 adiutorium opus est] adiutorio indigemus korr. aus adiutorio SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote135anc#sdfootnote135anc" 135 assiduis korr. aus assi V630
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote136anc#sdfootnote136anc" 136 am Rande voluntatem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote137anc#sdfootnote137anc" 137 am Rande possibilitatem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote138anc#sdfootnote138anc" 138 ea nos via] eam nos viam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote139anc#sdfootnote139anc" 139 am Rande Seminamus hoc est praedicamus VD38; interlinear id est incipimus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote140anc#sdfootnote140anc" 140 aspergimus] agere possumus V630
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote141anc#sdfootnote141anc" 141 VI VD38
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote142anc#sdfootnote142anc" 142 claudio korr. aus cladio SG670
-HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \l "sdfootnote143anc#sdfootnote143anc" 143 vv. cc.] v. c. SG670
+1 Überschrift] EPISTOLA DIONISII PAPAE DE PRIVILEGIO SEDIS APOSTOLICAE SG670
+2 EPISCOPO] EPISCOPO DIONISII PAPE I83
+3 tanta O93
+4 apostolo SG670
+5 am Rande auxiliari VD38
+6 am Rande Quod reverentiam minores potioribus et potiores minoribus exhibere debeant (korr. aus debeat) V630
+7 am Rande Ordinationis VD38
+8 dispensationes I83
+9 am Rande providentia curatio VD38
+10 provisio korr. aus pro iustitia P9629; provisos SG670
+11 am Rande divisos VD38
+12 am Rande Honorem VD38
+13 am Rande Maioribus VD38
+14 prioribus SG670
+15 concordiae I83
+16 am Rande Coniunctio colligatio VD38
+17 contextionis korr. aus contextio V630
+18 et korr. aus e VD38
+19 am Rande ageretur VD38
+20 gereretur I83; VD38; SG670
+21 am Rande Servitium VD38
+22 administratio] et ministratio, interlinear ad SG670
+23 am Rande permanere VD38
+24 qualitate V630; ęqualitatem P9629
+25 am Rande servitutum VD38
+26 am Rande Similtudo VD38
+27 am Rande De dignitatum distinctione I83
+28 sint korr. aus sin VD38
+29 am Rande manifestum est VD38
+30 potestate korr. aus potesta VD38
+31 et] et in N442
+32 constet O93
+33 qus P9629
+34 am Rande Renuat contradicat VD38
+35 am Rande Subiugere supponere VD38
+36 mutua korr. aus mutuas P9629
+37 vicem I83
+38 am Rande constringant VD38
+39 concordia SG670
+40 alena N442
+41 am Rande puritas mentis VD38
+42 am Rande sane perfecte VD38
+43 am Rande De ecclesiis parrochianis N442; V630; am Rande Ut ecclesie singule singulis dentur presbyteris I83
+44 vero I83
+45 provinciam korr. aus proviciam VD38
+46 am Rande significare VD38
+47 am Rande paulo ante VD38
+48 gisse N442; egisse korr. aus egisset V630
+49 am Rande De ecclesiis et presbiteris P9629
+50 parrochiasque et cimiteria eis divisimus fehlt SG670
+51 am Rande legem VD38
+52 abere korr aus are VD38
+53 am Rande altari VD38
+54 terminis, interlinear o SG670
+55 aut ius fehlt SG670
+56 unsuquisque fehlt SG670
+57 terminis fehlt SG670
+58 am Rande Sufficiens VD38
+59 aut SG670
+60 am Rande condempnationem VD38
+61 am Rande Regulam VD38
+62 am Rande oportet VD38
+63 generalis fiat korr. aus generalis SG670
+64 am Rande Crimina que episcopis impingere sentimus per alios nullo modo fiant nisi per ipsos qui crimina intendunt V630; am Rande Qualis esse debeat acusator P9629
+65 episcopis] episcopis quosdam korr. aus episcopis SG670
+66 am Rande inicere VD38
+67 am Rande Dimittas VD38
+68 am Rande obiciunt VD38
+69 interlinear Rethorica scilicet intentio et depulsio SG670
+70 inreprehensibiles korr. aus inprehensibiles N442
+71 et] et in SG670
+72 interlinear acta quoque verbum redoricum est SG670
+73 actibus I83
+74 am Rande Non suscipiendi suspecti I83
+75 seipso korr. aus se SG670
+76 confessio VD38
+77 credere V630; P9629; N442; I83; credi korr. aus credere VD38; SG670
+78 eius omnisque] omnis korr. aus eius omnisque VD38
+79 professioni I83
+80 am Rande Suscipi VD38
+81 admitti korr. aus amitti SG670
+82 Similiter alieni korr. aus Alieni similiter O93
+83 am Rande Dispositionis Deiectionis habitus VD38
+84 praepositi P9629; VD38
+85 tramitem I83
+86 am Rande Decretis praeceptis VD38
+87 debemus korr. aus delemus SG670
+88 am Rande Accusari VD38
+89 impetire O93; P9629; impeti I83; VD38; impetere] impeti ab eis korr. aus impeti SG670
+90 patrum korr. aus patrum patrum SG670
+91 am Rande Institutionibus VD38
+92 am Rande Iudicamus VD38
+93 aut korr. aus aut ut SG670
+94 praevaricantur I83; VD38; SG670
+95 regulam I83
+96 am Rande contemnunt VD38
+97 Haec itaque fehlt SG670
+98 am Rande Devotione dilectione VD38
+99 affectu korr. aus affecta V630
+100 subditi I83
+101 am Rande Increpando VD38
+102 blandendo VD38
+103 consolaendo korr. aus consolando P9629
+104 bonis korr. aus bnis VD38
+105 am Rande nutrimentum VD38
+106 frumentum SG670
+107 am Rande Stimulus punctio VD38
+108 am Rande Superbos VD38
+109 am Rande Reprimat VD38
+110 am Rande Ratificet VD38
+111 pigros korr. aus prigros P9629
+112 am Rande excitet VD38
+113 exacuat VD38; SG670
+114 am Rande Segens pigros VD38
+115 suadeat korr. aus suadet SG670
+116 Asperis korr. aus Aspris VD38
+117 disperatos O93; VD38; desperatos korr. aus disperatos SG670
+118 dicimus I83; VD38
+119 ostendimus N442
+120 am Rande Divinis secretis caelestibus mysteriis VD38
+121 aditum V630; aditis O93; I83; aditus korr. aus aditis P9629
+122 am Rande Inimici VD38
+123 muniamur P9629; I83
+124 am Rande abstraxerit VD38
+125 abduxerit VD38; SG670
+126 totam I83
+127 am Rande conamine virtute VD38
+128 nisu korr. aus adnisu P9629
+129 ad fehlt P9629
+130 am Rande ovili ecclesiastica VD38
+131 am Rande Laboremus VD38
+132 praemium korr. aus proemium SG670
+133 adiutorio VD38; SG670
+134 adiutorium opus est] adiutorio indigemus korr. aus adiutorio SG670
+135 assiduis korr. aus assi V630
+136 am Rande voluntatem VD38
+137 am Rande possibilitatem VD38
+138 ea nos via] eam nos viam SG670
+139 am Rande Seminamus hoc est praedicamus VD38; interlinear id est incipimus SG670
+140 aspergimus] agere possumus V630
+141 VI VD38
+142 claudio korr. aus cladio SG670
+143 vv. cc.] v. c. SG670
 
 
 
@@ -185,4 +185,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/052_dionysius_olim_et_ab_initi.htm" \
 
 
 
-PAGE  1

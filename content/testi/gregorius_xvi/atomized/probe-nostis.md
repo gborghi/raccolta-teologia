@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Probe Nostis"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/probe-nostis" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Probe Nostis" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Probe nostis
@@ -41,4 +41,3 @@ Dato a Roma, presso Santa Maria Maggiore, sotto l’anello del Pescatore, il 18 
 
 
 
-PAGE  3

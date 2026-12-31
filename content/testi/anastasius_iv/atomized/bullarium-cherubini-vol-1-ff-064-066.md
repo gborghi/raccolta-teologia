@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 1 ff 064-066)"
 author: "Anastasius IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/anastasius_iv/atomized/bullarium-cherubini-vol-1-ff-064-066" data-author="Anastasius IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 1 ff 064-066)" data-chapter="" data-kind="intro"></span>
 
 
 Anastasius IV, Bullarium (Cherubini vol 1 ff 064-066). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

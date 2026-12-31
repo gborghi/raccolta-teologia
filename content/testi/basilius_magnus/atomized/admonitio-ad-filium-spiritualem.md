@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Admonitio ad Filium Spiritualem"
 author: "Basilius Magnus"
 unitType: work
 parentWork: "works/basilius_magnus/admonitio-ad-filium-spiritualem"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/basilius_magnus/atomized/admonitio-ad-filium-spiritualem" data-author="Basilius Magnus" data-workhref="works/basilius_magnus/admonitio-ad-filium-spiritualem"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Admonitio ad Filium Spiritualem" data-chapter="" data-kind="intro"></span>
 
 
 0329-0379- Basilius Caesareae - Admonitio ad filium spiritualem
@@ -158,4 +158,3 @@ Semper ante oculos versatur ultimus dies. Cum enim diluculo surrexeris, ad vespe
 
 
 
-PAGE  9

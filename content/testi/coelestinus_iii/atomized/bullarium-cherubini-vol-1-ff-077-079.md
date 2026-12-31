@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 1 ff 077-079)"
 author: "Coelestinus III"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/coelestinus_iii/atomized/bullarium-cherubini-vol-1-ff-077-079" data-author="Coelestinus III"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 1 ff 077-079)" data-chapter="" data-kind="intro"></span>
 
 
 Coelestinus III, Bullarium (Cherubini vol 1 ff 077-079). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

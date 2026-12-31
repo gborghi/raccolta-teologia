@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ahwaz Chaldaeorum (Sehnaensis Chaldaeorum), Constitutio Apostolica, Detractis nonnullis territoriis ab archidioecesi Sehnaensi Chaldaeorum, nova conditur archidioecesis, quae vulgato nomine «Ahwaz Chaldaeorum» cognominabitur, d. 3 m. Ianuarii a. 1966, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/ahwaz-chaldaeorum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/ahwaz-chaldaeorum" data-author="Paolo VI" data-workhref="works/paolo_vi/ahwaz-chaldaeorum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ahwaz Chaldaeorum (Sehnaensis Chaldaeorum), Constitutio Apostolica, Detractis nonnullis territoriis ab archidioecesi Sehnaensi Chaldaeorum, nova conditur archidioecesis, quae vulgato nomine «Ahwaz Chaldaeorum» cognominabitur, d. 3 m. Ianuarii a. 1966, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1966-01-03.

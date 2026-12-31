@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Acta Decretaque"
 author: "Concilium Mosomenses"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_mosomenses/atomized/acta-decretaque" data-author="Concilium Mosomenses"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Acta Decretaque" data-chapter="" data-kind="intro"></span>
 
 
 0995-0995- Concilium Mosomenses - Acta Decretaque 
@@ -33,4 +33,3 @@ Hanc orationem Gerbertus finiens, Leoni abbati scriptam protulit, et epistolam p
 
 
 
-PAGE  1

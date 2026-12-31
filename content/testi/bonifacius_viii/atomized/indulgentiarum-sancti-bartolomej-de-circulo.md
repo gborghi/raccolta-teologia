@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Indulgentiarum Sancti Bartolomej de Circulo"
 author: "Bonifacius VIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/bonifacius_viii/atomized/indulgentiarum-sancti-bartolomej-de-circulo" data-author="Bonifacius VIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Indulgentiarum Sancti Bartolomej de Circulo" data-chapter="" data-kind="intro"></span>
 
 
 Bolla "Indulgentiarum sancti Bartolomej de Circulo" 
@@ -24,4 +24,3 @@ A testimonianza di ciò facemmo apporre a questo privilegio il nostro sigillo.
 Noi Gabriele Maccafani in relazione a quanto ritenuto dalla Sede Apostolica nella Grazia di Dio, apponiamo a questo privilegio la nostra volontà, quale Vescovo della Diocesi dei Marsi, a concedere il consenso alla stessa concessione di numero quaranta giorni su esplicita richiesta. In fede della nostra sottoscrizione apponiamo per mano nostra il sigillo. Dato in Cerchio nella casa, di Antonio Cola Pietro Ciechi di Cerchio, parroco e rettore della sunnominata chiesa di San Bartolomeo, il giorno ventiquattro marzo dell'anno del Signore 1492. Pontificato di Papa Innocenzo VIII a lode di Dio nostro santissimo Onnipotente.
 Vescovi sottoscrittori e componenti il Consilio pontificio in Anagni sono: Basilio Fìlimitanis Tommaso Estense, Monaldo di Civita Castellana, Giacomo Castellanense, Stefano Opitense, Nicola Di Capri, Nicolo Cortibulense Giacomo Calcedomeni, Simone Brugnatense, Angelo Nepenzino Di Valva, Giovanni Imolense, Angelo Di Sessa, Federico Valvense, Giovanni di Imola, Angelo Di Sessa, Mauro di Amelia, Nicola di Vittorino ed Enrico Redestense.
 
-PAGE  1

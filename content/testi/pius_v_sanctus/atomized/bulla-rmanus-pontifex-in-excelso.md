@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bulla 'Rmanus Pontifex in Excelso'"
 author: "Pius V Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_v_sanctus/atomized/bulla-rmanus-pontifex-in-excelso" data-author="Pius V Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bulla 'Rmanus Pontifex in Excelso'" data-chapter="" data-kind="intro"></span>
 
 
 1569-08-27- SS Pius V – Bulla ‘Rmanus Pontifex in excelso’
@@ -20,22 +20,22 @@ Bull of Pope Pius V, 27 Aug 1569
  (Source: Magnum Bullarium Romanum, tom. 4, par. 3, p. 74-76.  1746). 
 Cosmus Medices Reipublicae Florentinae Dux, ejusque successores Magni Duces Etruriae creantur. 
   
-HYPERLINK "http://www.heraldica.org/topics/national/bull1569.htm" \l "exordium#exordium" Exordium 
-HYPERLINK "http://www.heraldica.org/topics/national/bull1569.htm" \l "1#1" Etruriae Provinciae commendatio. 
-HYPERLINK "http://www.heraldica.org/topics/national/bull1569.htm" \l "2#2" Maxime ob ejus obsequia Romanis Pontificibus praestita. 
-HYPERLINK "http://www.heraldica.org/topics/national/bull1569.htm" \l "3#3" Quae signanter Cosmus Medices praestate studuit, & praestitit. 
-HYPERLINK "http://www.heraldica.org/topics/national/bull1569.htm" \l "4#4" Militiam Sancti Stephani instituit. 
-HYPERLINK "http://www.heraldica.org/topics/national/bull1569.htm" \l "5#5" Statum suum optime regit. 
-HYPERLINK "http://www.heraldica.org/topics/national/bull1569.htm" \l "6#6" Praeclara multa operatur. 
-HYPERLINK "http://www.heraldica.org/topics/national/bull1569.htm" \l "7#7" Superioremque in suo dominio non recognoscit. 
-HYPERLINK "http://www.heraldica.org/topics/national/bull1569.htm" \l "8#8" Creatio Cosmi Medices, & ejus successorum in Magnos Duces Etruriae. 
-HYPERLINK "http://www.heraldica.org/topics/national/bull1569.htm" \l "9#9" Coronae Regalis donatio 
-HYPERLINK "http://www.heraldica.org/topics/national/bull1569.htm" \l "10#10" Clausulae praeservativae 
-HYPERLINK "http://www.heraldica.org/topics/national/bull1569.htm" \l "11#11" Decretum irritans. 
-HYPERLINK "http://www.heraldica.org/topics/national/bull1569.htm" \l "12.#12." Clausulae derogatoriae. 
-HYPERLINK "http://www.heraldica.org/topics/national/bull1569.htm" \l "13.#13." Declaratio quod talis creatio non parejudicat jurisdictioni S. R. E. nec Imperatoris, Regum &c. 
-HYPERLINK "http://www.heraldica.org/topics/national/bull1569.htm" \l "14.#14." Sanctio poenalis. 
-HYPERLINK "http://www.heraldica.org/topics/national/bull1569.htm" \l "Datum#Datum" D.P. An. IV. 27. Augusti. 
+Exordium 
+Etruriae Provinciae commendatio. 
+Maxime ob ejus obsequia Romanis Pontificibus praestita. 
+Quae signanter Cosmus Medices praestate studuit, & praestitit. 
+Militiam Sancti Stephani instituit. 
+Statum suum optime regit. 
+Praeclara multa operatur. 
+Superioremque in suo dominio non recognoscit. 
+Creatio Cosmi Medices, & ejus successorum in Magnos Duces Etruriae. 
+Coronae Regalis donatio 
+Clausulae praeservativae 
+Decretum irritans. 
+Clausulae derogatoriae. 
+Declaratio quod talis creatio non parejudicat jurisdictioni S. R. E. nec Imperatoris, Regum &c. 
+Sanctio poenalis. 
+D.P. An. IV. 27. Augusti. 
  
 PIUS EPISCOPUS  SERVUS SERVORUM DEI
  Ad perpetuam rei memoriam.
@@ -67,4 +67,3 @@ Datum Romae apud S. Petrum, Anno Incarnationis Domincae 1569., sexto Kal. Sept. 
 
 
 
-PAGE  1

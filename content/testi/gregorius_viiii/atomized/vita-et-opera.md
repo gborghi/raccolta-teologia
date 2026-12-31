@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Vita et Opera"
 author: "Gregorius VIIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_viiii/atomized/vita-et-opera" data-author="Gregorius VIIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Vita et Opera" data-chapter="" data-kind="intro"></span>
 
 
 1227-1241- Gregorius IX – Vita et Opera
@@ -24,17 +24,17 @@ Gregorius papa IX (Hugolinus de Segni) in oppido Agnani circa annum 1160 natus e
 Opera
 
 Regula ordinis sororum pauperum       (1218/19)
-HYPERLINK "http://www.fh-augsburg.de/~harsch/Chronologia/Lspost13/GregoriusIX/gre_rfra.html"Regula ordinis fratrum minorum       (1223)
-HYPERLINK "http://www.fh-augsburg.de/~harsch/Chronologia/Lspost13/GregoriusIX/gre_paup.html"Bulla «Privilegium Paupertatis»       (1228) 
+Regula ordinis fratrum minorum       (1223)
+Bulla «Privilegium Paupertatis»       (1228) 
 Bulla «Quo elongati»        (1230)
-HYPERLINK "http://www.fh-augsburg.de/~harsch/Chronologia/Lspost13/GregoriusIX/gre_exco.html"Edictum «Excommunicamus»        (1231)
-HYPERLINK "http://www.fh-augsburg.de/~harsch/Chronologia/Lspost13/GregoriusIX/gre_buca.html"Litterae ad priorem Bucardum et fratrem Theodoricum        (1231)
-HYPERLINK "http://www.fh-augsburg.de/~harsch/Chronologia/Lspost13/GregoriusIX/gre_scie.html"Bulla «Parens scientiarum»       (1231)
-HYPERLINK "http://www.unav.es/filosofia/alarcon/amicis/bl05.html"Litterae ad Patriarcham Antiochenum pro libertate Haymonis de Aquino        (1234)
+Edictum «Excommunicamus»        (1231)
+Litterae ad priorem Bucardum et fratrem Theodoricum        (1231)
+Bulla «Parens scientiarum»       (1231)
+Litterae ad Patriarcham Antiochenum pro libertate Haymonis de Aquino        (1234)
 Bulla «Rex pacificus»        (1234)
 Libri V decretalium Gregorii IX        (1234, Raimundus de Penaforte conscripsit anno 1230)
-HYPERLINK "http://www.unav.es/filosofia/alarcon/amicis/bl06.html"Litterae ad Riccardum de Egido de Philippo de Aquino et monasterio Casinensi        (1236)
-HYPERLINK "http://www.fh-augsburg.de/~harsch/Chronologia/Lspost13/GregoriusIX/gre_reme.html"Litterae ad Henricum archiepiscopum Remensem       (1239)
+Litterae ad Riccardum de Egido de Philippo de Aquino et monasterio Casinensi        (1236)
+Litterae ad Henricum archiepiscopum Remensem       (1239)
 Hymni   
 
 
@@ -49,4 +49,3 @@ Hymni
 
 
 
-PAGE  1

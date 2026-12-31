@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Fodinensis (Maldonadensis-Orientalis Orae), Constitutio Apostolica, Quibusdam distractis territoriis a dioecesi Fodinensi, nova conditur Sedes cathedralis, «Maldonadensis-Orientalis Orae» appellanda, d. 10 m. Ianuarii a. 1966, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/maldonadensis-orientalis-orae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/maldonadensis-orientalis-orae" data-author="Paolo VI" data-workhref="works/paolo_vi/maldonadensis-orientalis-orae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Fodinensis (Maldonadensis-Orientalis Orae), Constitutio Apostolica, Quibusdam distractis territoriis a dioecesi Fodinensi, nova conditur Sedes cathedralis, «Maldonadensis-Orientalis Orae» appellanda, d. 10 m. Ianuarii a. 1966, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1966-01-10.

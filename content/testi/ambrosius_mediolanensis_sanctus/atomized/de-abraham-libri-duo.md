@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Abraham Libri Duo"
 author: "Ambrosius Mediolanensis Sanctus"
 unitType: work
 parentWork: "works/ambrosius_mediolanensis_sanctus/de-abraham-libri-duo"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/ambrosius_mediolanensis_sanctus/atomized/de-abraham-libri-duo" data-author="Ambrosius Mediolanensis Sanctus" data-workhref="works/ambrosius_mediolanensis_sanctus/de-abraham-libri-duo"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Abraham Libri Duo" data-chapter="" data-kind="intro"></span>
 
 
 0339-0397- Ambrosius Mediolanensis, Sanctus, De Abraham Libri Duo. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

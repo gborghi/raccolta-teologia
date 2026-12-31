@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Balasorensis, die duodevicesimo mensis Decembris, anno Domini millesimo nongentesimo undenonagesimo - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/balasorensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/balasorensis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/balasorensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Balasorensis, die duodevicesimo mensis Decembris, anno Domini millesimo nongentesimo undenonagesimo - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1989-12-18.

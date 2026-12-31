@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Argentoratensis, die primo mensis Iunii, anno Domini millesimo nongentesimo octogesimo ottavo - Constitutio Apostolica, Ioannes Paulus PP. II />"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/argentoratensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/argentoratensis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/argentoratensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Argentoratensis, die primo mensis Iunii, anno Domini millesimo nongentesimo octogesimo ottavo - Constitutio Apostolica, Ioannes Paulus PP. II />" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1988-06-01.

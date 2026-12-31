@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decretum 'Apostolicam Actuositatem'"
 author: "Concilium Vaticanum II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_vaticanum_ii/atomized/decretum-apostolicam-actuositatem" data-author="Concilium Vaticanum II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decretum 'Apostolicam Actuositatem'" data-chapter="" data-kind="intro"></span>
 
 
 Apostolicam Actuositatem

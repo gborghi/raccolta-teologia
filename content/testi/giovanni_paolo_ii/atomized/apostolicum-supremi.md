@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Osoriensis, Constitutio Apostolica, Nova dioecesis conditur in Brasilia, Osoriensis appellanda, d. 10 m. Novembris a. 1999, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/apostolicum-supremi"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/apostolicum-supremi" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/apostolicum-supremi"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Osoriensis, Constitutio Apostolica, Nova dioecesis conditur in Brasilia, Osoriensis appellanda, d. 10 m. Novembris a. 1999, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1999-11-10.

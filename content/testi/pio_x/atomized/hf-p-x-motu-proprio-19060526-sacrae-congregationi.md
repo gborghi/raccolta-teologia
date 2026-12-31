@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Sacris Congregationibus (26 Maii 1906)"
 author: "Pio X"
 unitType: work
 parentWork: "works/pio_x/hf-p-x-motu-proprio-19060526-sacrae-congregationi"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_x/atomized/hf-p-x-motu-proprio-19060526-sacrae-congregationi" data-author="Pio X" data-workhref="works/pio_x/hf-p-x-motu-proprio-19060526-sacrae-congregationi"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Sacris Congregationibus (26 Maii 1906)" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. X

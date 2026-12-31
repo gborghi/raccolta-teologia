@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Exarchia Apostolica Miskolcensis pro Ecclesia Byzantina Hungariae ad gradum Eparchiae evehitur (die 19 Martii 2015)"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/papa-francesco-costituzione-ap-20150319-miskolcensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/papa-francesco-costituzione-ap-20150319-miskolcensis" data-author="Francesco" data-workhref="works/francesco/papa-francesco-costituzione-ap-20150319-miskolcensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Exarchia Apostolica Miskolcensis pro Ecclesia Byzantina Hungariae ad gradum Eparchiae evehitur (die 19 Martii 2015)" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, costituzione apostolica, 2015-03-19.

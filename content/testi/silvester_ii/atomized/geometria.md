@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Geometria"
 author: "Silvester II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/silvester_ii/atomized/geometria" data-author="Silvester II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Geometria" data-chapter="" data-kind="intro"></span>
 
 
 0999-1003- Silvester II - Geometria
@@ -390,4 +390,3 @@ Est et alia ratio, qua tribus umbris comprehensis  meridianum describemus. In lo
 
 
 
-PAGE  1

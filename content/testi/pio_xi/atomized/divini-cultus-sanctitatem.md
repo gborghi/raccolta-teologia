@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Divini cultus sanctitatem, De Liturgia deque cantu gregoriano et musica sacra cotidie magis provehendis (d. 20 m. Decembris a. 1928)"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/divini-cultus-sanctitatem"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/divini-cultus-sanctitatem" data-author="Pio XI" data-workhref="works/pio_xi/divini-cultus-sanctitatem"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Divini cultus sanctitatem, De Liturgia deque cantu gregoriano et musica sacra cotidie magis provehendis (d. 20 m. Decembris a. 1928)" data-chapter="" data-kind="intro"></span>
 
 
 PIUS EPISCOPUS

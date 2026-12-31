@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Boni Pastoris, Litterae Apostolicae Motu proprio datae Pontificium Consilium rei cinematographicae, radiophonicae et televisificae praepositum novis legibus constituitur, XXII Februarii MCMLIX, Ioannes XXIII"
 author: "Giovanni XXIII"
 unitType: work
 parentWork: "works/giovanni_xxiii/hf-j-xxiii-motu-proprio-22021959-boni-pastoris"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_xxiii/atomized/hf-j-xxiii-motu-proprio-22021959-boni-pastoris" data-author="Giovanni XXIII" data-workhref="works/giovanni_xxiii/hf-j-xxiii-motu-proprio-22021959-boni-pastoris"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Boni Pastoris, Litterae Apostolicae Motu proprio datae Pontificium Consilium rei cinematographicae, radiophonicae et televisificae praepositum novis legibus constituitur, XXII Februarii MCMLIX, Ioannes XXIII" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni XXIII, motu proprio, 1959-02-22.

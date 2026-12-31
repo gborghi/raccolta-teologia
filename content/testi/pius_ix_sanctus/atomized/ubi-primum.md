@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ubi Primum"
 author: "Pius IX Sanctus"
 unitType: work
 parentWork: "works/leone_xiii/ubi-primum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/ubi-primum" data-author="Pius IX Sanctus" data-workhref="works/leone_xiii/ubi-primum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ubi Primum" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Ubi primum
@@ -41,4 +41,3 @@ Dato a Roma, presso Santa Maria Maggiore, il 17 giugno 1847, anno primo del Nost
 
 
 
-PAGE  3

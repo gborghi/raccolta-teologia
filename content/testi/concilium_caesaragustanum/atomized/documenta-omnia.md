@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Caesaragustanum — Documenta Omnia"
 author: "Concilium Caesaragustanum"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_caesaragustanum/atomized/documenta-omnia" data-author="Concilium Caesaragustanum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Caesaragustanum — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0380-0380- Concilium Caesaragustanum - Documenta Omnia
@@ -151,4 +151,3 @@ O93, f. 67ra; V630, f. 128rb; W411, f. 95v; V 1341, f. 60ra; E97, f. 301ra
 
 
 
-PAGE  3

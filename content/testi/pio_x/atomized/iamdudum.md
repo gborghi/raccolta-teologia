@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Iamdudum (24 Maii 1911)"
 author: "Pio X"
 unitType: work
 parentWork: "works/pio_x/iamdudum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_x/atomized/iamdudum" data-author="Pio X" data-workhref="works/pio_x/iamdudum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Iamdudum (24 Maii 1911)" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA ENCYCLICA

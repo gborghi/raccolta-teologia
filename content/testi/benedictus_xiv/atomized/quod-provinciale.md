@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quod Provinciale"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/quod-provinciale" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quod Provinciale" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Quod provinciale
@@ -25,4 +25,3 @@ Quanto fu stabilito con sapienza e religione dai vostri Predecessori fu verament
 Frattanto a Voi, Venerabili Fratelli, Diletti Figli, doniamo affettuosamente la Benedizione Apostolica, la quale vogliamo che sia data a Nostro nome ai Cristiani di retta fede da ogni Venerabile Fratello Vescovo nella sua Diocesi.
 Dato a Roma, presso Santa Maria Maggiore, il 1° agosto 1754, anno quattordicesimo del Nostro Pontificato.
 
-PAGE  2

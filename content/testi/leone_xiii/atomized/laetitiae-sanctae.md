@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Laetitiae sanctae (8 Septembris 1893)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/laetitiae-sanctae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/laetitiae-sanctae" data-author="Leone XIII" data-workhref="works/leone_xiii/laetitiae-sanctae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Laetitiae sanctae (8 Septembris 1893)" data-chapter="" data-kind="intro"></span>
 
 
 SANCTISSIMI DOMINI NOSTRI

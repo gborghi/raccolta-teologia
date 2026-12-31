@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Augustissimam Beatissimi"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/augustissimam-beatissimi" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Augustissimam Beatissimi" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Augustissimam beatissimi
@@ -34,4 +34,3 @@ Dato a Roma, presso San Pietro, il 21 dicembre 1840, nel decimo anno del Nostro 
 
 
 
-PAGE  2

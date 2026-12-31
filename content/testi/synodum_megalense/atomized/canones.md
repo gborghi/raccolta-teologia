@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Canones"
 author: "Synodum Megalense"
 unitType: work
 parentWork: "works/iohannes_chrysostomus_sanctus/canones"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/synodum_megalense/atomized/canones" data-author="Synodum Megalense" data-workhref="works/iohannes_chrysostomus_sanctus/canones"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Canones" data-chapter="" data-kind="intro"></span>
 
 
 Synodum Megalense, Canones. Lingua sul sito: GR. Il file è una scansione, senza strato di testo.

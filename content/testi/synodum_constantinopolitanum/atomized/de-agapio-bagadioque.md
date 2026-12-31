@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Agapio Bagadioque [Schaff]"
 author: "Synodum Constantinopolitanum"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/synodum_constantinopolitanum/atomized/de-agapio-bagadioque" data-author="Synodum Constantinopolitanum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Agapio Bagadioque [Schaff]" data-chapter="" data-kind="intro"></span>
 
 
 Synodum Constantinopolitanum, De Agapio Bagadioque [Schaff]. Lingua sul sito: GR. Il file è una scansione, senza strato di testo.

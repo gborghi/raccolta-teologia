@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum inde, Motu Proprio Pontificium Athenaeum Lateranense universitatis titulo et honore decoratur, XVII Maii MDCCCCLIX, Ioannes PP. XXIII"
 author: "Giovanni XXIII"
 unitType: work
 parentWork: "works/giovanni_xxiii/hf-j-xxiii-motu-proprio-19590517-cum-inde"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_xxiii/atomized/hf-j-xxiii-motu-proprio-19590517-cum-inde" data-author="Giovanni XXIII" data-workhref="works/giovanni_xxiii/hf-j-xxiii-motu-proprio-19590517-cum-inde"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum inde, Motu Proprio Pontificium Athenaeum Lateranense universitatis titulo et honore decoratur, XVII Maii MDCCCCLIX, Ioannes PP. XXIII" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni XXIII, motu proprio, 1959-05-17.

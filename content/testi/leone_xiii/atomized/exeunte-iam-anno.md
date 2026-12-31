@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Exeunte iam anno (die 25 Decembris 1888)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/exeunte-iam-anno"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/exeunte-iam-anno" data-author="Leone XIII" data-workhref="works/leone_xiii/exeunte-iam-anno"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Exeunte iam anno (die 25 Decembris 1888)" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA

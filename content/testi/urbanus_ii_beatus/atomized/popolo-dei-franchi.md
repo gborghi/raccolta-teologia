@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Popolo Dei Franchi"
 author: "Urbanus II Beatus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/urbanus_ii_beatus/atomized/popolo-dei-franchi" data-author="Urbanus II Beatus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Popolo Dei Franchi" data-chapter="" data-kind="intro"></span>
 
 
 "Popolo dei Franchi"
@@ -25,4 +25,3 @@ Quando andrete all'assalto dei bellicosi nemici, sia questo l'unanime grido di t
 E noi non invitiamo ad intraprendere questo cammino i vecchi o quelli che noti sono idonei a portare le armi; né le mogli si muovano senza i mariti o senza i fratelli o senza i legittimi testimoni: tutti costoro sono più un impedimento che un aiuto, più un peso che un vantaggio. I ricchi sovvengano i poveri e conducano a proprie spese con loro uomini pronti a combattere. Ai sacerdoti e ai chierici di qualunque ordine non sia lecito partire licenza dei loro vescovi, perché questo viaggio sarebbe inutile per loro senza questo consenso; e neppure ai laici sia permesso partire senza la benedizione del loro sacerdote. Chiunque vorrà compiere questo santo pellegrinaggio e ne avrà fatto promessa a Dio e a lui si sarà consacrato come vittima vivente santa e accettevole porti sul suo petto il segno della croce del Signore; chi poi, pago dei suo voto, vorrà ritornarsene, ponga alle sue terga; sarà così adempiuto il precetto che il Signore dà nel Vangelo: "Chi non porta la sua croce e non viene dietro di me non è degno di me".
 Clermont, 27 novembre 1095
 
-PAGE  2

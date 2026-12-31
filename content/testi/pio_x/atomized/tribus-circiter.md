@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Tribus Circiter (5 Aprilis 1906)"
 author: "Pio X"
 unitType: work
 parentWork: "works/pio_x/tribus-circiter"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_x/atomized/tribus-circiter" data-author="Pio X" data-workhref="works/pio_x/tribus-circiter"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Tribus Circiter (5 Aprilis 1906)" data-chapter="" data-kind="intro"></span>
 
 
 LITTERAE ENCYCLICAE

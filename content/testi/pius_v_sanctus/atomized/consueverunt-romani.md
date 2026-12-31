@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Consueverunt Romani"
 author: "Pius V Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_v_sanctus/atomized/consueverunt-romani" data-author="Pius V Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Consueverunt Romani" data-chapter="" data-kind="intro"></span>
 
 
 1569-09-17- SS Pius V - Consueverunt Romani
@@ -34,4 +34,3 @@ Given at Rome at St. Peter's, under the Fisherman's ring, 17 September 1569, in 
 
 
 
-PAGE  1

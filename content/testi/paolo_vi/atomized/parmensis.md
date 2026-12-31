@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Pittsburgensi Ruthenorum (Parmensis Ruthenorum), Constitutio Apostolica, Detractis quibusdam territoriis ab eparchia Piusburgensi, nova quaedam eparchia constituitur, «Parmensis Ruthenorum» cognominanda, d. 21 m. Februarii a. 1969, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/parmensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/parmensis" data-author="Paolo VI" data-workhref="works/paolo_vi/parmensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Pittsburgensi Ruthenorum (Parmensis Ruthenorum), Constitutio Apostolica, Detractis quibusdam territoriis ab eparchia Piusburgensi, nova quaedam eparchia constituitur, «Parmensis Ruthenorum» cognominanda, d. 21 m. Februarii a. 1969, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1969-02-21.

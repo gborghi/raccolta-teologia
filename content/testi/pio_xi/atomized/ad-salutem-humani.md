@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ad salutem humani, Litterae Encyclica, De Sancto Augustino Episcopo Hipponensi et Ecclesiae doctore, millesimo et quingentesimo ab eius obitu exeunte anno, d. 20 m. Aprilis a. 1930, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/ad-salutem-humani"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/ad-salutem-humani" data-author="Pio XI" data-workhref="works/pio_xi/ad-salutem-humani"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ad salutem humani, Litterae Encyclica, De Sancto Augustino Episcopo Hipponensi et Ecclesiae doctore, millesimo et quingentesimo ab eius obitu exeunte anno, d. 20 m. Aprilis a. 1930, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 Pio XI, enciclica, 1930-04-20.

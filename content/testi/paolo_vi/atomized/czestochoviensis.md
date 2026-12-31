@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Częstochoviensi, Constitutio Apostolica, In urbe Wieluń, in dioecesi Częstochoviensi, Capitulum collegiale restituitur in tempio Visitationis Beatae Mariae Virginis, d. 20 m. Octobris a. 1965, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/czestochoviensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/czestochoviensis" data-author="Paolo VI" data-workhref="works/paolo_vi/czestochoviensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Częstochoviensi, Constitutio Apostolica, In urbe Wieluń, in dioecesi Częstochoviensi, Capitulum collegiale restituitur in tempio Visitationis Beatae Mariae Virginis, d. 20 m. Octobris a. 1965, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1965-10-20.

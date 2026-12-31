@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Dum Nos"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/dum-nos" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Dum Nos" data-chapter="" data-kind="intro"></span>
 
 
 + Pio VI Dum nos
@@ -42,4 +42,3 @@ Dato a Roma, presso San Pietro, il 19 aprile 1792, nel diciottesimo anno del Nos
 
 
 
-PAGE  3

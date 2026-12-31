@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Multorum Charitate"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/cum-multorum-charitate" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Multorum Charitate" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Cum multorum charitate
@@ -20,4 +20,3 @@ Mentre langue la carità di molti, abbonda talmente spesso la malizia degli uomi
 2.	È Nostro impegno far affluire le copiose sorgenti della Divina misericordia anche nel Regno di Francia e nelle sue Province, principalmente allo scopo che colà siano rese fervide grazie a Dio onnipotente da parte di tutti coloro che vogliono essere partecipi di questi doni celesti, oltre che dei doveri da Noi prescritti: a Dio, poiché per Sua intercessione il figlio Nostro carissimo in Cristo, il Cristianissimo Re Lodovico, di recente guarì da malattia assai grave e deplorata. Pertanto tutte le genti di Francia, nel pronunciare solenni voti per la salute del Principe e per la duratura stabilità del Regno, si effondano in preci affinché Colui che è il solo Signore dei regnanti accumuli sul Re giorni su giorni e, tenendo in mano il suo cuore, faccia in modo ch’egli proceda secondo i Suoi comandamenti, speri sempre nel Signore e riposi nella misericordia dell’Altissimo.
 3.	Affinché poi la Nostra presente Lettera (che non può essere recapitata in ogni singolo luogo) più facilmente pervenga a conoscenza di tutti, vogliamo che, ricevuta la stessa, oppure una copia di essa, anche stampata, sottoscritta di pugno da un pubblico notaio e munita del sigillo di persona investita di dignità Ecclesiastica, sia considerata del tutto degna di fede, come se fosse mostrata e presentata la presente.
 Dato in Roma, presso Santa Maria Maggiore, sotto l’anello del Pescatore, il 18 febbraio 1745, anno quinto del Nostro Pontificato.
-PAGE  1

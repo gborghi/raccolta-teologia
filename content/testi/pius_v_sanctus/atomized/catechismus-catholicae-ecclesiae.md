@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Catechismus Catholicae Ecclesiae"
 author: "Pius V Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_v_sanctus/atomized/catechismus-catholicae-ecclesiae" data-author="Pius V Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Catechismus Catholicae Ecclesiae" data-chapter="" data-kind="intro"></span>
 
 
 The work presented here is variously known as The Catechism of the Council of Trent, the Roman Catechism, or the Catechism of Pius V.
@@ -29,7 +29,7 @@ TABLE OF CONTENTS
 
 Preface
 
-TOC \o "1-7" \n LIST OF WORDS NOT PASSED BY SPELL-CHECK PROGRAM
+LIST OF WORDS NOT PASSED BY SPELL-CHECK PROGRAM
 ORIGIN OF THE ROMAN CATECHISM
 AUTHORITY AND EXCELLENCE OF THE ROMAN CATECHISM
 CATECHISM OF THE COUNCIL OF TRENT FOR PARISH PRIESTS
@@ -2457,7 +2457,8 @@ Restoration Of All That Pertains To The Nature And Adornment Of The Body
 
 Not only will the body rise, but whatever belongs to the reality of its nature, and adorns and ornaments man will be restored. For this we have the admirable words of St. Augustine: There
 
-shall then be no deformity of body; if some have been overburdened with flesh, they shall not resume its entire weight. All that exceeds the proper proportion shall be deemed superfluous. On the other hand, should the body be wasted by disease or old age, or be emaciated from any other cause, it shall be repaired by the divine power of Christ, who will not only restore the body unto us, but will repair whatever it shall have lost through the wretchedness of this life. In another place he says: Man shall not resume his former hair, but shall be adorned with such as will become him, according to the words: "The very hairs of your head are all numbered." God will restore them according to His wisdom.
+
+shall then be no deformity of body; if some have been overburdened with flesh, they shall not resume its entire weight. All that exceeds the proper proportion shall be deemed superfluous. On the other hand, should the body be wasted by disease or old age, or be emaciated from any other cause, it shall be repaired by the divine power of Christ, who will not only restore the body unto us, but will repair whatever it shall have lost through the wretchedness of this life. In another place he says: Man shall not resume his former hair, but shall be adorned with such as will become him, according to the words: "The very hairs of your head are all numbered." God will restore them according to His wisdom.
 
 Restoration Of All That Pertains To The Integrity Of The Body
 

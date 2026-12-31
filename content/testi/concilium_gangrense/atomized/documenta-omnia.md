@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Gangrense — Documenta Omnia"
 author: "Concilium Gangrense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_gangrense/atomized/documenta-omnia" data-author="Concilium Gangrense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Gangrense — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0340-0340- Concilium Gangrense - Documenta Omnia
@@ -370,4 +370,3 @@ O93, f. 39va; V630, f. 82vb; W411, f. 14v; V1341, f. 14va; E97, f. 251vb
 
 
 
-PAGE  8

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Spectata fides (die 27 Novembris 1885)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/spectata-fides"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/spectata-fides" data-author="Leone XIII" data-workhref="works/leone_xiii/spectata-fides"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Spectata fides (die 27 Novembris 1885)" data-chapter="" data-kind="intro"></span>
 
 
 LITTERAE

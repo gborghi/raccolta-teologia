@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Dei Filius"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/dei-filius" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Dei Filius" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Dei Filius
@@ -104,4 +104,3 @@ Dato a Roma, nella pubblica Sessione solennemente celebrata nella Basilica Vatic
 
 
 
-PAGE  5

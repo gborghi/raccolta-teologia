@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Officio sanctissimo (22 Decembris 1887)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/officio-sanctissimo"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/officio-sanctissimo" data-author="Leone XIII" data-workhref="works/leone_xiii/officio-sanctissimo"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Officio sanctissimo (22 Decembris 1887)" data-chapter="" data-kind="intro"></span>
 
 
 LITTERAE SANCTISSIMI D. N. LEONIS XIII

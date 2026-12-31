@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bis saeculari die, die XXVII m. Septembris a. MCMXLVIII - Pius PP. XII, Constitutio Apostolica"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/bis-saeculari"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/bis-saeculari" data-author="Pio XII" data-workhref="works/pio_xii/bis-saeculari"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bis saeculari die, die XXVII m. Septembris a. MCMXLVIII - Pius PP. XII, Constitutio Apostolica" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, costituzione apostolica, 1948-09-27.

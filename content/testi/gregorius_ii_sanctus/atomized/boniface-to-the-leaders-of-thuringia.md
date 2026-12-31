@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Boniface To The Leaders Of Thuringia"
 author: "Gregorius II Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_ii_sanctus/atomized/boniface-to-the-leaders-of-thuringia" data-author="Gregorius II Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Boniface To The Leaders Of Thuringia" data-chapter="" data-kind="intro"></span>
 
 
 0722-12-01- SS Gregorius II - Gregory II Commends Boniface to the Leaders of Thuringia
@@ -33,4 +33,3 @@ We bid you to show obedience in all things to our dearest brother Boniface, now 
 
 
 
-PAGE  1

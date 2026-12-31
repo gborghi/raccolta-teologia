@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Documenta [Altera Lectio]"
 author: "Concilium Arelatense II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_arelatense_ii/atomized/documenta" data-author="Concilium Arelatense II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Documenta [Altera Lectio]" data-chapter="" data-kind="intro"></span>
 
 
 0449-0449- Concilium Arelatense II - Documenta [Altera Lectio]
@@ -167,4 +167,3 @@ Hoc etiam placuit custodiri ut nihil contra magnam synodum metropolitani sibi ae
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Documenta [Lectio Altera]"
 author: "Concilium Chalcedonense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_chalcedonense/atomized/documenta" data-author="Concilium Chalcedonense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Documenta [Lectio Altera]" data-chapter="" data-kind="intro"></span>
 
 
 0451-0451- Concilium Chalcedonense - Documenta [Lectio Altera]
@@ -322,4 +322,3 @@ Magnificentissimi et gloriosissimi iudices et amplissimus senatus dixerunt: Sanc
 
 
 
-PAGE  7

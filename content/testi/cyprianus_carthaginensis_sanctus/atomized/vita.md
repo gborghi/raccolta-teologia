@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Vita"
 author: "Cyprianus Carthaginensis Sanctus"
 unitType: work
 parentWork: "works/cyprianus_carthaginensis_sanctus/vita"
@@ -11,16 +11,13 @@ tags:
 <div class="atom-reader" data-work="testi/cyprianus_carthaginensis_sanctus/atomized/vita" data-author="Cyprianus Carthaginensis Sanctus" data-workhref="works/cyprianus_carthaginensis_sanctus/vita"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Vita" data-chapter="" data-kind="intro"></span>
 
 
 0200-0258- Sanctus Cyprianus Carthaginensis
 
 
-HYPERLINK "http://la.wikipedia.org/wiki/Imago:Cyprian.jpg" \o ""  INCLUDEPICTURE "http://upload.wikimedia.org/wikipedia/commons/4/40/Cyprian.jpg" \* MERGEFORMATINET 
-
-
-Sanctus Cyprianus, episcopus et martyr,  HYPERLINK "http://la.wikipedia.org/wiki/Doctor_Ecclesiae" \o "Doctor Ecclesiae" Doctor Ecclesiae, alias Thascius Caecilius Cyprianus natus est in Africa ca a.D. 200 et passus 14 Septembris 258.
+Sanctus Cyprianus, episcopus et martyr,  Doctor Ecclesiae, alias Thascius Caecilius Cyprianus natus est in Africa ca a.D. 200 et passus 14 Septembris 258.
 
 Vita et passio
 
@@ -33,8 +30,8 @@ Vita eius scripta est a diacono Pontio, sub titulo "Vita Cypriani". Eius passion
 Opera
 
 Sanctus Cyprianus multa tractata scripsit et litteras, ad Christianismum defendendum et ad fidem Christifidelium tuendam.
-Usque ad tempus  HYPERLINK "http://la.wikipedia.org/wiki/Sanctus_Augustinus" \o "Sanctus Augustinus" sancti Augustini, praecipuus erat scriptor ecclesiasticus Latinus. Huius opera multi lecturi sunt.
-HYPERLINK "http://la.wikipedia.org/wiki/Aurelius_Prudentius_Clemens" \o "Aurelius Prudentius Clemens" Prudentius poeta stylum eius celebravit in  HYPERLINK "http://la.wikipedia.org/wiki/Prudentii_Peristephanon" \o "Prudentii Peristephanon" Peristephanon liber, poema 13 :
+Usque ad tempus  sancti Augustini, praecipuus erat scriptor ecclesiasticus Latinus. Huius opera multi lecturi sunt.
+Prudentius poeta stylum eius celebravit in  Peristephanon liber, poema 13 :
 
 Punica terra tulit quo splendeat omne quidquid usquam est, 
 inde domo Cyprianum, sed decus orbis et magistrum. 
@@ -47,7 +44,7 @@ te leget omnis amans Christum, tua, Cypriane, discet.
 Spiritus ille Dei, qui fluxerat auctor in prophetas, 
 fontibus eloquii te cælitus actus irrigauit. 
 
-HYPERLINK "http://la.wikipedia.org/wiki/Sanctus_Hieronymus" \o "Sanctus Hieronymus" Sanctus Hieronymus scipsit de eo "De viris illustribus", 67: Huius ingenii superfluum est indicem texere, cum sole clariora sint eius opera.
+Sanctus Hieronymus scipsit de eo "De viris illustribus", 67: Huius ingenii superfluum est indicem texere, cum sole clariora sint eius opera.
 
 Cultus
 
@@ -72,4 +69,3 @@ Festum sancti Cypriani apparet in omnibus calendariis liturgicis antiquissimis. 
 
 
 
-PAGE  1

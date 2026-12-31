@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Haerentem Diu"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/haerentem-diu" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Haerentem Diu" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Haerentem diu
@@ -32,4 +32,3 @@ Sostenuti da questa speranza, non tralasciamo, con fiduciosa preghiera, di alzar
 
 
 
-PAGE  1

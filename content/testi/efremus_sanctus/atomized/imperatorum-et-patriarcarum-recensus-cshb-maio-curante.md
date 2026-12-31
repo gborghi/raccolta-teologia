@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Imperatorum et Patriarcarum Recensus (CSHB Maio Curante)"
 author: "Efremus Sanctus"
 unitType: work
 parentWork: "works/efremus_sanctus/imperatorum-et-patriarcarum-recensus-cshb-maio-curante"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/efremus_sanctus/atomized/imperatorum-et-patriarcarum-recensus-cshb-maio-curante" data-author="Efremus Sanctus" data-workhref="works/efremus_sanctus/imperatorum-et-patriarcarum-recensus-cshb-maio-curante"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Imperatorum et Patriarcarum Recensus (CSHB Maio Curante)" data-chapter="" data-kind="intro"></span>
 
 
 0306-0373- Efremus, Sanctus, Imperatorum et Patriarcarum Recensus (CSHB Maio Curante). Lingua sul sito: GR. Il file è una scansione, senza strato di testo.

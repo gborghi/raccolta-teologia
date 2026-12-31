@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Humanum genus (die 20 Aprilis 1884)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/humanum-genus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/humanum-genus" data-author="Leone XIII" data-workhref="works/leone_xiii/humanum-genus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Humanum genus (die 20 Aprilis 1884)" data-chapter="" data-kind="intro"></span>
 
 
 SS. D.N. LEONIS PAPAE XIII

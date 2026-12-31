@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Montereyensis-Fresnensis, Constitutio Apostolica, Quibusdam detractis territoriis a dioecesi Montereyensi-Fresnensi, nova dioecesis conditur, nomine «Montereyensis in California». Prioris autem dioecesis nomen erit deinceps «Fresnensis», d. 6 m. Octobris a. 1967, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/montereyensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/montereyensis" data-author="Paolo VI" data-workhref="works/paolo_vi/montereyensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Montereyensis-Fresnensis, Constitutio Apostolica, Quibusdam detractis territoriis a dioecesi Montereyensi-Fresnensi, nova dioecesis conditur, nomine «Montereyensis in California». Prioris autem dioecesis nomen erit deinceps «Fresnensis», d. 6 m. Octobris a. 1967, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1967-10-06.

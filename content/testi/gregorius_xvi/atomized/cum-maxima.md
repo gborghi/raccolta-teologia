@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Maxima"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/cum-maxima" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Maxima" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Cum maxima
@@ -31,4 +31,3 @@ Dato a Roma, presso San Pietro, il 31 marzo 1844, anno quattordicesimo del Nostr
 
 
 
-PAGE  2

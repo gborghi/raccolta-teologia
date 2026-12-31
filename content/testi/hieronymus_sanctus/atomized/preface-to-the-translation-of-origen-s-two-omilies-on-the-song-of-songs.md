@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Preface to the Translation of Origen's Two Omilies on the Song of Songs [Schaff]"
 author: "Hieronymus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/hieronymus_sanctus/atomized/preface-to-the-translation-of-origen-s-two-omilies-on-the-song-of-songs" data-author="Hieronymus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Preface to the Translation of Origen's Two Omilies on the Song of Songs [Schaff]" data-chapter="" data-kind="intro"></span>
 
 
 0347-0420- Hieronymus, Sanctus. Su Documenta Catholica Omnia questa opera c'è in EN, non nella lingua originale.

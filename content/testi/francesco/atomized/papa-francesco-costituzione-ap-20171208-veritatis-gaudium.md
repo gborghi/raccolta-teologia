@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Veritatis gaudium, De universitatibus et facultatibus ecclesiasticis (8 Decembris 2017)"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/papa-francesco-costituzione-ap-20171208-veritatis-gaudium"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/papa-francesco-costituzione-ap-20171208-veritatis-gaudium" data-author="Francesco" data-workhref="works/francesco/papa-francesco-costituzione-ap-20171208-veritatis-gaudium"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Veritatis gaudium, De universitatibus et facultatibus ecclesiasticis (8 Decembris 2017)" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, costituzione apostolica, 2017-12-08.

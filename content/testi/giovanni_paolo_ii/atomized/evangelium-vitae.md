@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Evangelium Vitae, Lytterae Enciclicae de vitae humanae inviolabili bono, XXV Martii MCMXCV, Ioannes Paulus PP.II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/evangelium-vitae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/evangelium-vitae" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/evangelium-vitae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Evangelium Vitae, Lytterae Enciclicae de vitae humanae inviolabili bono, XXV Martii MCMXCV, Ioannes Paulus PP.II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, enciclica, 1995-03-25.

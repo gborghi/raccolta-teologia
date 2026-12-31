@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Synodus Constantinopolitanum — Documenta Omnia"
 author: "Synodus Constantinopolitanum"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/synodus_constantinopolitanum/atomized/documenta-omnia" data-author="Synodus Constantinopolitanum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Synodus Constantinopolitanum — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0382-0382- Synodus Constantinopolitanum - Documenta Omnia
@@ -190,4 +190,3 @@ O93, f. 43rb; V630, f. 89ra; W411, f. 26r; V1341, f. 20va; E97, f. 258vb
 
 
 
-PAGE  4

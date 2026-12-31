@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quemadmodum Nihil"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/quemadmodum-nihil" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quemadmodum Nihil" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Quemadmodum nihil
@@ -25,4 +25,3 @@ Vogliamo inoltre che si presti la stessa fede e autorità alla presente Lettera,
 Frattanto impartiamo a Voi, Venerabili Fratelli, con sommo affetto l’Apostolica Benedizione.
 Dato a Roma, presso Santa Maria Maggiore, sotto l’anello del Pescatore, il 16 dicembre 1746, anno sesto del Nostro Pontificato.
 
-PAGE  2

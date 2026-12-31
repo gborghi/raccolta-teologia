@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Satis Vobis Compertum"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/satis-vobis-compertum" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Satis Vobis Compertum" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Satis vobis compertum
@@ -49,4 +49,3 @@ I certificati e le attestazioni dei matrimoni segreti, redatti dal parroco o dal
 Del resto con questa Nostra lettera non vogliamo accantonare quei più validi rimedi che la vostra prudenza riconosce adatti a questo male in continua recrudescenza, da aggredire con ogni mezzo in forza del compito pastorale.
 Nel contempo impartiamo a voi, in segno di amore paterno e di benevolenza, l’Apostolica Benedizione.
 Dato a Roma, presso Santa Maria Maggiore, il giorno 17 novembre 1741, nel secondo anno del Nostro Pontificato.
-PAGE  3

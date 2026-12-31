@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Montisclarensis, Constitutio Apostolica, Provincia ecclesiastica Montisclarensis conditur, d. 25 m. Aprilis a. 2001, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/maiori-christifidelium"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/maiori-christifidelium" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/maiori-christifidelium"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Montisclarensis, Constitutio Apostolica, Provincia ecclesiastica Montisclarensis conditur, d. 25 m. Aprilis a. 2001, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2001-04-25.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Qui res Christi gerit - Littera apostolica motu proprio"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/hf-jp-ii-motu-proprio-19821003-qui-res-christi-gerit"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/hf-jp-ii-motu-proprio-19821003-qui-res-christi-gerit" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/hf-jp-ii-motu-proprio-19821003-qui-res-christi-gerit"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Qui res Christi gerit - Littera apostolica motu proprio" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, motu proprio, 1982-10-03.

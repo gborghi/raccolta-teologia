@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Mystici Corporis Christi (29 giugno 1943)"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/mystici-corporis-christi"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/mystici-corporis-christi" data-author="Pio XII" data-workhref="works/pio_xii/mystici-corporis-christi"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Mystici Corporis Christi (29 giugno 1943)" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 1943-06-29.

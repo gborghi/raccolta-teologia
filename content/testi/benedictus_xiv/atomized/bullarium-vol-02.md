@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium Vol 02"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/bullarium-vol-02" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium Vol 02" data-chapter="" data-kind="intro"></span>
 
 
 Benedictus XIV, Bullarium Vol 02. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

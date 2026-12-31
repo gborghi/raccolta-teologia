@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Huanucensis et Huarazensis, die XV m. Maii, A.D. MCMLVIII - Pius PP. XII, Constitutio Apostolica"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/huanucensis-huarazensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/huanucensis-huarazensis" data-author="Pio XII" data-workhref="works/pio_xii/huanucensis-huarazensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Huanucensis et Huarazensis, die XV m. Maii, A.D. MCMLVIII - Pius PP. XII, Constitutio Apostolica" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, costituzione apostolica, 1958-05-15.

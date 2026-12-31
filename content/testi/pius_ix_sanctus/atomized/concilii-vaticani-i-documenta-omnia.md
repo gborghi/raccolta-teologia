@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilii Vaticani I Documenta Omnia"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/concilii-vaticani-i-documenta-omnia" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilii Vaticani I Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 1870-07-18- SS Piux X - Concilii Vaticani I Documenta Omnia
@@ -18,24 +18,24 @@ tags:
 FIRST VATICAN COUNCIL (1869-1870)
 
 Contents
-HYPERLINK "http://www.ewtn.com/library/COUNCILS/V1.HTM" \l "1#1" Introduction HYPERLINK "http://www.ewtn.com/library/COUNCILS/V1.HTM" \l "2#2" Session 1: Opening of the Council
-HYPERLINK "http://www.ewtn.com/library/COUNCILS/V1.HTM" \l "3#3" Session 2: Profession of Faith
-HYPERLINK "http://www.ewtn.com/library/COUNCILS/V1.HTM" \l "4#4" Session 3: Dogmatic Constitution on the Catholic Faith
+Introduction Session 1: Opening of the Council
+Session 2: Profession of Faith
+Session 3: Dogmatic Constitution on the Catholic Faith
 —Chapter 1 On God the creator of all things
 —Chapter 2 On revelation
 —Chapter 3 On faith
 —Chapter 4. On faith and reason
-HYPERLINK "http://www.ewtn.com/library/COUNCILS/V1.HTM" \l "5#5" Canons  —1. On God the creator of all things
+Canons  —1. On God the creator of all things
 —2. On revelation
 —3. On faith
 —4. On faith and reason
-HYPERLINK "http://www.ewtn.com/library/COUNCILS/V1.HTM" \l "6#6" Session 4 : 18 July 1870—First Dogmatic Constitution on the Church of Christ
+Session 4 : 18 July 1870—First Dogmatic Constitution on the Church of Christ
 —Chapter 1. On the institution of the apostolic primacy in blessed Peter
 —Chapter 2. On the permanence of the primacy of blessed Peter in the Roman pontiffs
 —Chapter 3. On the power and character of the primacy of the Roman Pontiff
 —Chapter 4. On the infallible teaching authority of the Roman Pontiff
 —The definition of Papal Infallibility
-HYPERLINK "http://www.ewtn.com/library/COUNCILS/V1.HTM" \l "7#7" Notes
+Notes
 
 
 Introduction
@@ -306,4 +306,3 @@ The translation found here is that which appears in Decrees of the Ecumenical Co
 
 
 
-PAGE  1

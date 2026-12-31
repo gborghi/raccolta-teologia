@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Constitutio Apostolica 'Ineffabilis Deus'"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/constitutio-apostolica-ineffabilis-deus" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Constitutio Apostolica 'Ineffabilis Deus'" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Ineffabilis Deus
@@ -77,4 +77,3 @@ Dato a Roma, presso San Pietro, nell'anno dell'Incarnazione del Signore 1854, il
 
 
 
-PAGE  7

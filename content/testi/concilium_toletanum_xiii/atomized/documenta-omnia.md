@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Toletanum XIII — Documenta Omnia"
 author: "Concilium Toletanum XIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_toletanum_xiii/atomized/documenta-omnia" data-author="Concilium Toletanum XIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Toletanum XIII — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0683-0683- Concilium Toletanum XIII - Documenta Omnia
@@ -274,4 +274,3 @@ O93, f. 94rb; V630, f. 170ra; W411, f. 179r; V1341, f. 108ra; E97, f. 349rb
 
 
 
-PAGE  6

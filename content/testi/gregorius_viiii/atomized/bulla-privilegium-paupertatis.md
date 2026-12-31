@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bulla 'Privilegium Paupertatis'"
 author: "Gregorius VIIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_viiii/atomized/bulla-privilegium-paupertatis" data-author="Gregorius VIIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bulla 'Privilegium Paupertatis'" data-chapter="" data-kind="intro"></span>
 
 
 1227-1241- SS Gregorius IX - Bulla ‘Privilegium Paupertatis’
@@ -40,4 +40,3 @@ _____________________________________      
 
 
 
-PAGE  1

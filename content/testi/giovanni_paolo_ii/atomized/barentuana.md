@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Barentuana, die uno et vicesimo mensis Decembris, anno Domini millesimo nongentesimo nonagesimo quinto - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/barentuana"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/barentuana" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/barentuana"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Barentuana, die uno et vicesimo mensis Decembris, anno Domini millesimo nongentesimo nonagesimo quinto - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1995-12-21.

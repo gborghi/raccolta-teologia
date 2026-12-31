@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Litterae Encyclicae Lumen Fidei - Episcopis Presbyteris Ac Diaconis Viris Et Mulieribus Consecratis Omnibusque Christifidelibus Laicis De Fide, die XXIX m. Iunii, A.D. MMXIII"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/papa-francesco-20130629-enciclica-lumen-fidei"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/papa-francesco-20130629-enciclica-lumen-fidei" data-author="Francesco" data-workhref="works/francesco/papa-francesco-20130629-enciclica-lumen-fidei"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Litterae Encyclicae Lumen Fidei - Episcopis Presbyteris Ac Diaconis Viris Et Mulieribus Consecratis Omnibusque Christifidelibus Laicis De Fide, die XXIX m. Iunii, A.D. MMXIII" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, enciclica, 2013-06-29.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Dominum et vivificantem, Litterae Encyclicae de Spiritu Sancto in vita ecclesiae et mundi, die XVIII mensis Maii, anno MCMLXXXVI, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/dominum-et-vivificantem"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/dominum-et-vivificantem" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/dominum-et-vivificantem"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Dominum et vivificantem, Litterae Encyclicae de Spiritu Sancto in vita ecclesiae et mundi, die XVIII mensis Maii, anno MCMLXXXVI, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 IOANNIS PAULI PP. II

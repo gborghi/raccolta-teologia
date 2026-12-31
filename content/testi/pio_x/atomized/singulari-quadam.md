@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Singulari quadam (24 Septembris 1912)"
 author: "Pio X"
 unitType: work
 parentWork: "works/pio_x/singulari-quadam"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_x/atomized/singulari-quadam" data-author="Pio X" data-workhref="works/pio_x/singulari-quadam"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Singulari quadam (24 Septembris 1912)" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA ENCYCLICA

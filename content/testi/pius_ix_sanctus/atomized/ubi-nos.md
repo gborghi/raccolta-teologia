@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ubi Nos"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/ubi-nos" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ubi Nos" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Ubi nos
@@ -36,4 +36,3 @@ Dato a Roma, presso San Pietro, il 15 maggio 1871, nel venticinquesimo anno del 
 
 
 
-PAGE  3

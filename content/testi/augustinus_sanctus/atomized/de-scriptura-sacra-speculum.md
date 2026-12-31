@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Scriptura Sacra Speculum"
 author: "Augustinus Sanctus"
 unitType: work
 parentWork: "works/augustinus_sanctus/de-scriptura-sacra-speculum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/augustinus_sanctus/atomized/de-scriptura-sacra-speculum" data-author="Augustinus Sanctus" data-workhref="works/augustinus_sanctus/de-scriptura-sacra-speculum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Scriptura Sacra Speculum" data-chapter="" data-kind="intro"></span>
 
 
 DE SCRIPTURA SACRA SPECULUM
@@ -961,4 +961,3 @@ DE LIBRO CUIUSNOMENESTAPOCALYPSIS IOANNIS
 428. [Apoc 21]. Circa autem finem libri, cum de sancta civitate loqueretur: Nec intrabit, inquit, in ea aliquid coinquinatum, et faciens abominationem et mendacium [21, 27].
 429. [Apoc 22]. Et alibi: Beati qui lavant stolas suas in sanguine Agni, ut sit potestas eorum in ligno vitae, et portis intrent civitatem. Foris canes, et venefici, et impudici, et homicidae, et idolis servientes, et omnis qui amat et facit mendacium. Ego Iesus misi angelum meum testificari haec vobis [22, 14-16].
 
-PAGE  6

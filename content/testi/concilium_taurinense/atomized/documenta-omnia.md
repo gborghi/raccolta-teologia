@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Taurinense — Documenta Omnia"
 author: "Concilium Taurinense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_taurinense/atomized/documenta-omnia" data-author="Concilium Taurinense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Taurinense — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0398-0398- Concilium Taurinense - Documenta Omnia
@@ -182,4 +182,3 @@ O93, f. 59vb; V630, f. 117ra; W411, f. 73v; V1341, f. 48rb
 
 
 
-PAGE  4

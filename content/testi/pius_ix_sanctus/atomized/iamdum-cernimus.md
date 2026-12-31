@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Iamdum Cernimus"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/iamdum-cernimus" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Iamdum Cernimus" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Iamdum cernimus
@@ -36,4 +36,3 @@ Quali che siano poi i futuri investigabili disegni della divina provvidenza, pre
 
 
 
-PAGE  3

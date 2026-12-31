@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Homiliae IX in Hexaemeron (Altera Lectio)"
 author: "Basilius Magnus"
 unitType: work
 parentWork: "works/basilius_magnus/homiliae-ix-in-hexaemeron-altera-lectio"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/basilius_magnus/atomized/homiliae-ix-in-hexaemeron-altera-lectio" data-author="Basilius Magnus" data-workhref="works/basilius_magnus/homiliae-ix-in-hexaemeron-altera-lectio"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Homiliae IX in Hexaemeron (Altera Lectio)" data-chapter="" data-kind="intro"></span>
 
 
 0330-0379- Basilius Magnus, Homiliae IX in Hexaemeron (Altera Lectio). Lingua sul sito: GR. Il file è una scansione, senza strato di testo.

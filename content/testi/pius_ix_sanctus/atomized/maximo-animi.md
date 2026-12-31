@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Maximo Animi"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/maximo-animi" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Maximo Animi" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Maximo animi
@@ -33,4 +33,3 @@ Del resto, Venerabili Fratelli, ricorriamo con fiducia al trono della grazia per
 
 
 
-PAGE  2

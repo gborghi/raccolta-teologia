@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Epaonense — Documenta"
 author: "Concilium Epaonense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_epaonense/atomized/documenta" data-author="Concilium Epaonense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Epaonense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0517-0517- Concilium Epaonense - Documenta
@@ -226,4 +226,3 @@ Expliciunt canones epaoninsis episcoporum numero xxiiii.
 
 
 
-PAGE  1

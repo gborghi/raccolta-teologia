@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola ad Corinthios"
 author: "Clemens I Sanctus Martyr"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_i_sanctus_martyr/atomized/epistola-ad-corinthios" data-author="Clemens I Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola ad Corinthios" data-chapter="" data-kind="intro"></span>
 
 
 0088-0097- SS Clemens I - Epistola ad Corinthios
@@ -162,4 +162,3 @@ LXV, 1. Rimandateci presto nella pace e nella gioia i messaggeri da noi inviati,
 
 
 
-PAGE  1

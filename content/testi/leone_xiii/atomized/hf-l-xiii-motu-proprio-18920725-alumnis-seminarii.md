@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Alumnis Seminarii Vaticani (25 Iulii 1892)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/hf-l-xiii-motu-proprio-18920725-alumnis-seminarii"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/hf-l-xiii-motu-proprio-18920725-alumnis-seminarii" data-author="Leone XIII" data-workhref="works/leone_xiii/hf-l-xiii-motu-proprio-18920725-alumnis-seminarii"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Alumnis Seminarii Vaticani (25 Iulii 1892)" data-chapter="" data-kind="intro"></span>
 
 
 MOTU PROPRIO SANCTISSIMI D. N. LEONIS XIII

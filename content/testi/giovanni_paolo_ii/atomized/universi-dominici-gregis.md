@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Constitutio Apostolica Universi Dominici Gregis, die XXII mensis Februarii, anno MCMXCVI"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/universi-dominici-gregis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/universi-dominici-gregis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/universi-dominici-gregis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Constitutio Apostolica Universi Dominici Gregis, die XXII mensis Februarii, anno MCMXCVI" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1996-02-22.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola encyclica Militantis Ecclesiae (die I Augusti MDCCCXCVII)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/militantis-ecclesiae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/militantis-ecclesiae" data-author="Leone XIII" data-workhref="works/leone_xiii/militantis-ecclesiae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola encyclica Militantis Ecclesiae (die I Augusti MDCCCXCVII)" data-chapter="" data-kind="intro"></span>
 
 
 SANCTISSIMI DOMINI NOSTRI LEONIS XIII

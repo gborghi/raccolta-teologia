@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ordo Servandus in sacris Congregationibus, Tribunalibus, Officiis Romanae Curiae - Normae peculiares (29 Iunii 1908)"
 author: "Pio X"
 unitType: work
 parentWork: "works/pio_x/ordo-servandus-normae-2"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_x/atomized/ordo-servandus-normae-2" data-author="Pio X" data-workhref="works/pio_x/ordo-servandus-normae-2"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ordo Servandus in sacris Congregationibus, Tribunalibus, Officiis Romanae Curiae - Normae peculiares (29 Iunii 1908)" data-chapter="" data-kind="intro"></span>
 
 
 ORDO SERVANDUS*

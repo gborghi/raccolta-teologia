@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Canones"
 author: "Iohannes Chrysostomus Sanctus"
 unitType: work
 parentWork: "works/iohannes_chrysostomus_sanctus/canones"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_chrysostomus_sanctus/atomized/canones" data-author="Iohannes Chrysostomus Sanctus" data-workhref="works/iohannes_chrysostomus_sanctus/canones"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Canones" data-chapter="" data-kind="intro"></span>
 
 
 0345-0407- Iohannes Chrysostomus, Sanctus, Canones. Lingua sul sito: GR. Il file è una scansione, senza strato di testo.

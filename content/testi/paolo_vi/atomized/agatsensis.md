@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Meraukensi (Agatsensis), Constitutio Apostolica, Detractis quibusdam territoriis ab Ecclesia Meraukensi, nova dioecesis « Agatsensis » conditur, d. 29 m. Maii a. 1969, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/agatsensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/agatsensis" data-author="Paolo VI" data-workhref="works/paolo_vi/agatsensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Meraukensi (Agatsensis), Constitutio Apostolica, Detractis quibusdam territoriis ab Ecclesia Meraukensi, nova dioecesis « Agatsensis » conditur, d. 29 m. Maii a. 1969, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1969-05-29.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Inter Cunctas"
 author: "Martinus V"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/martinus_v/atomized/inter-cunctas" data-author="Martinus V"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Inter Cunctas" data-chapter="" data-kind="intro"></span>
 
 
 Bolla "Inter cunctas" 
@@ -55,4 +55,3 @@ Domande da porsi ai wyclifiti e hussiti
 38. Ugualmente, se crede che ai singoli sacerdoti è lecito predicare liberamente la parola di Dio, dovunque, in qualsiasi momento e a chiunque loro piaccia, anche se non sono mandati.
 39. Ugualmente, se crede che tutti i peccati mortali, e specialmente quelli manifesti, debbono 
 
-PAGE  2

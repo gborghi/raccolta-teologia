@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Synodus Autissiodorensis — Documenta"
 author: "Synodus Autissiodorensis"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/synodus_autissiodorensis/atomized/documenta" data-author="Synodus Autissiodorensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Synodus Autissiodorensis — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0561-0605- Synodus Autissiodorensis - Documenta
@@ -212,4 +212,3 @@ Explicit autisioderensis sinodus.
 
 
 
-PAGE  1

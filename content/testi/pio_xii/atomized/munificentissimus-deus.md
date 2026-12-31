@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Munificentissimus Deus, die I m. Novembrus, A.D. MCML - Pius PP. XII, Constitutio Apostolica"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/munificentissimus-deus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/munificentissimus-deus" data-author="Pio XII" data-workhref="works/pio_xii/munificentissimus-deus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Munificentissimus Deus, die I m. Novembrus, A.D. MCML - Pius PP. XII, Constitutio Apostolica" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, costituzione apostolica, 1950-11-01.

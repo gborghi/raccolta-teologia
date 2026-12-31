@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Collectio canonum falso Isidori Mercatore adscripta"
 author: "Concilium Arelatense I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_arelatense_i/atomized/collectio-canonum-falso-isidori-mercatore-adscripta" data-author="Concilium Arelatense I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Collectio canonum falso Isidori Mercatore adscripta" data-chapter="" data-kind="intro"></span>
 
 
 Concilium Arelatense I - Documenta Omnia
@@ -239,4 +239,3 @@ O93, f. 58ra; V630, f. 114va; W411, f. 69r; V1341, f. 45vb
 
 
 
-PAGE  1

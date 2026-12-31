@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Lateranum I"
 author: "Concilium Lateranum I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_lateranum_i/atomized/concilium-lateranum-i" data-author="Concilium Lateranum I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Lateranum I" data-chapter="" data-kind="intro"></span>
 
 
 Primo Concilio Lateranense
@@ -33,4 +33,3 @@ NOTE (1) Sinodo di Tolosa, tenuto nel luglio 1119 sotto la Presidenza di Calli
 
 
 
-PAGE  1

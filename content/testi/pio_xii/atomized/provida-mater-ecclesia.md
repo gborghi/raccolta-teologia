@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Provida Mater Ecclesia, Constitutio Apostolica, De statibus canonicis institutisque saecularibus christianae perfectionis adquirendae, d. 2 m. Februarii, a. 1947"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/provida-mater-ecclesia"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/provida-mater-ecclesia" data-author="Pio XII" data-workhref="works/pio_xii/provida-mater-ecclesia"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Provida Mater Ecclesia, Constitutio Apostolica, De statibus canonicis institutisque saecularibus christianae perfectionis adquirendae, d. 2 m. Februarii, a. 1947" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, costituzione apostolica, 1947-02-02.

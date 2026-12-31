@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Commentariorum in Amos Prophetam Libri Tres"
 author: "Eusebius Caesariensis Sanctus"
 unitType: work
 parentWork: "works/eusebius_caesariensis_sanctus/commentariorum-in-amos-prophetam-libri-tres"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/eusebius_caesariensis_sanctus/atomized/commentariorum-in-amos-prophetam-libri-tres" data-author="Eusebius Caesariensis Sanctus" data-workhref="works/eusebius_caesariensis_sanctus/commentariorum-in-amos-prophetam-libri-tres"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Commentariorum in Amos Prophetam Libri Tres" data-chapter="" data-kind="intro"></span>
 
 
 0265-0339- Eusebius Caesariensis, Sanctus, Commentariorum in Amos Prophetam Libri Tres. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

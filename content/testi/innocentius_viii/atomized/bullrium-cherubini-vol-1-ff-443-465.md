@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullrium (Cherubini vol 1 ff 443-465)"
 author: "Innocentius VIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/innocentius_viii/atomized/bullrium-cherubini-vol-1-ff-443-465" data-author="Innocentius VIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullrium (Cherubini vol 1 ff 443-465)" data-chapter="" data-kind="intro"></span>
 
 
 Innocentius VIII, Bullrium (Cherubini vol 1 ff 443-465). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

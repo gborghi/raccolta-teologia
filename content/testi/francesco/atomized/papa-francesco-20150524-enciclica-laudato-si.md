@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Laudato si'. De communi domo colenda (die XXIV mensis Maii, anno MMXV)"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/papa-francesco-20150524-enciclica-laudato-si"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/papa-francesco-20150524-enciclica-laudato-si" data-author="Francesco" data-workhref="works/francesco/papa-francesco-20150524-enciclica-laudato-si"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Laudato si'. De communi domo colenda (die XXIV mensis Maii, anno MMXV)" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, enciclica, 2015-05-24.

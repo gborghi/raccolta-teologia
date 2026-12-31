@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Romanae Urbis, Litterae Apostolicae Motu proprio datae, Romanae dioecesis ordinatio ad horum dierum necessitates aptius accommodatur, d. 2 m. Februarii a. 1966, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/hf-p-vi-motu-proprio-19660202-romanae-urbis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/hf-p-vi-motu-proprio-19660202-romanae-urbis" data-author="Paolo VI" data-workhref="works/paolo_vi/hf-p-vi-motu-proprio-19660202-romanae-urbis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Romanae Urbis, Litterae Apostolicae Motu proprio datae, Romanae dioecesis ordinatio ad horum dierum necessitates aptius accommodatur, d. 2 m. Februarii a. 1966, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, motu proprio, 1966-02-02.

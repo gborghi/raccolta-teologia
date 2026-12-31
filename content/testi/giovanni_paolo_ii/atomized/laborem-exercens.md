@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Laborem Exercens, Litterae Encyclicae de labore humano, LXXXX expleto anno ab editis Litteris Encyclicis Rerum Novarum, XIV Septembris MCMLXXXI, Ioannes Paulus PP.II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/laborem-exercens"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/laborem-exercens" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/laborem-exercens"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Laborem Exercens, Litterae Encyclicae de labore humano, LXXXX expleto anno ab editis Litteris Encyclicis Rerum Novarum, XIV Septembris MCMLXXXI, Ioannes Paulus PP.II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, enciclica, 1981-09-14.

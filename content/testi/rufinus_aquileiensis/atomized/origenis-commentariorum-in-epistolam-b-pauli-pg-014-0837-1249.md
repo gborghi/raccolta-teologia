@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Origenis Commentariorum in Epistolam B Pauli (PG 014 0837-1249)"
 author: "Rufinus Aquileiensis"
 unitType: work
 parentWork: "works/rufinus_aquileiensis/origenis-commentariorum-in-epistolam-b-pauli-pg-014-0837-1249"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/rufinus_aquileiensis/atomized/origenis-commentariorum-in-epistolam-b-pauli-pg-014-0837-1249" data-author="Rufinus Aquileiensis" data-workhref="works/rufinus_aquileiensis/origenis-commentariorum-in-epistolam-b-pauli-pg-014-0837-1249"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Origenis Commentariorum in Epistolam B Pauli (PG 014 0837-1249)" data-chapter="" data-kind="intro"></span>
 
 
 0345-0410- Rufinus Aquileiensis, Origenis Commentariorum in Epistolam B Pauli (PG 014 0837-1249). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

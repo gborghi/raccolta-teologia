@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sergius IV"
 author: "Sergius IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/sergius_iv/atomized/scheda" data-author="Sergius IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sergius IV" data-chapter="" data-kind="intro"></span>
 
 
 Sergius IV. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Incerti Loci Galliae — Documenta"
 author: "Concilium Incerti Loci Galliae"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_incerti_loci_galliae/atomized/documenta" data-author="Concilium Incerti Loci Galliae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Incerti Loci Galliae — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0614-0614- Concilium Incerti Loci Galliae - Documenta
@@ -74,4 +74,3 @@ Si quis admonitus --- dare distulerit, ueniat --- sententia de qua dictum --- qu
 
 
 
-PAGE  1

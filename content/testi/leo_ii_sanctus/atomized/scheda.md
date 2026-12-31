@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Leo II Sanctus"
 author: "Leo II Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_ii_sanctus/atomized/scheda" data-author="Leo II Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Leo II Sanctus" data-chapter="" data-kind="intro"></span>
 
 
 Leo II Sanctus. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

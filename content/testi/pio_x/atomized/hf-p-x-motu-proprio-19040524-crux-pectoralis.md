@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Crux pectoralis (24 Maii 1905)"
 author: "Pio X"
 unitType: work
 parentWork: "works/pio_x/hf-p-x-motu-proprio-19040524-crux-pectoralis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_x/atomized/hf-p-x-motu-proprio-19040524-crux-pectoralis" data-author="Pio X" data-workhref="works/pio_x/hf-p-x-motu-proprio-19040524-crux-pectoralis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Crux pectoralis (24 Maii 1905)" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. X

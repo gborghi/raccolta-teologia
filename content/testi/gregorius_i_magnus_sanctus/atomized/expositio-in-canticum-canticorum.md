@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Expositio in Canticum Canticorum"
 author: "Gregorius I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_i_magnus_sanctus/atomized/expositio-in-canticum-canticorum" data-author="Gregorius I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Expositio in Canticum Canticorum" data-chapter="" data-kind="intro"></span>
 
 
 0590-0604- SS Gregorius Magnus - Expositio in Canticum Canticorum
@@ -662,4 +662,3 @@ Equitatui meo te adsimilaui: id est, electis meis similem te adtendi.
 
 
 
-PAGE  1

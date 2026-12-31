@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Causa Fausti Abbatis"
 author: "Concilium Arelatense I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_arelatense_i/atomized/in-causa-fausti-abbatis" data-author="Concilium Arelatense I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Causa Fausti Abbatis" data-chapter="" data-kind="intro"></span>
 
 
 0314-0314- Concilium Arelatense I - In Causa Fausti Abbatis
@@ -48,4 +48,3 @@ Hoc enim et rationis et religionis plenum est ut clerici ad ordinationem episcop
 
 
 
-PAGE  1

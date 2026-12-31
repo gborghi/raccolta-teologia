@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Osascana, die quinto decimo mensis Martii, anno Domini millesimo nongentesimo octogesimo nono - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/osascana"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/osascana" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/osascana"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Osascana, die quinto decimo mensis Martii, anno Domini millesimo nongentesimo octogesimo nono - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1989-03-15.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola ad Cyprianum"
 author: "Cornelius Sanctus Martyr"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/cornelius_sanctus_martyr/atomized/epistola-ad-cyprianum" data-author="Cornelius Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola ad Cyprianum" data-chapter="" data-kind="intro"></span>
 
 
 Cornelius papa – Episotola ad Cyprianum

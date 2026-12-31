@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Uagaduguensis-Kupelaënsis (Kayanae), Constitutio Apostolica, Ab Ecclesiis Uagaduguensi atque Kupelaënsi separato territorio civllis provinciae Kayanae, nova dioecesis efficitur, «Kayana» nomine, d. 24 m. Iunii a. 1969, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/kayanae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/kayanae" data-author="Paolo VI" data-workhref="works/paolo_vi/kayanae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Uagaduguensis-Kupelaënsis (Kayanae), Constitutio Apostolica, Ab Ecclesiis Uagaduguensi atque Kupelaënsi separato territorio civllis provinciae Kayanae, nova dioecesis efficitur, «Kayana» nomine, d. 24 m. Iunii a. 1969, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1969-06-24.

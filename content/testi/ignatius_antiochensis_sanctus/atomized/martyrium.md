@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Martyrium [Schaff]"
 author: "Ignatius Antiochensis Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/ignatius_antiochensis_sanctus/atomized/martyrium" data-author="Ignatius Antiochensis Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Martyrium [Schaff]" data-chapter="" data-kind="intro"></span>
 
 
 0030-0100- Ignatius Antiochensis, Sanctus. Su Documenta Catholica Omnia questa opera c'è in EN, non nella lingua originale.

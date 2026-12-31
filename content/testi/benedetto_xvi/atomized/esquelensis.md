@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Esquelensis, d. XIV m. Martii, A.D. MMIX - Constitutio Apostolica, Benedictus XVI"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/esquelensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/esquelensis" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/esquelensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Esquelensis, d. XIV m. Martii, A.D. MMIX - Constitutio Apostolica, Benedictus XVI" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2009-03-14.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Segundo Livro Dos Dialogos-Vida de Sao Bento"
 author: "Gregorius I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_i_magnus_sanctus/atomized/segundo-livro-dos-dialogos-vida-de-sao-bento" data-author="Gregorius I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Segundo Livro Dos Dialogos-Vida de Sao Bento" data-chapter="" data-kind="intro"></span>
 
 
 Gregorius I Magnus Sanctus, Segundo Livro Dos Dialogos-Vida de Sao Bento. Sul sito questa opera è segnata in PT.

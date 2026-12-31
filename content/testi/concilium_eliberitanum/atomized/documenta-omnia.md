@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Eliberitanum — Documenta Omnia"
 author: "Concilium Eliberitanum"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_eliberitanum/atomized/documenta-omnia" data-author="Concilium Eliberitanum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Eliberitanum — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0306- Concilium Eliberitanum - Documenta Omnia
@@ -25,9 +25,7 @@ The textual history of these canons is complicated.  Hamilton Hess discusses th
 
 
 
- 	 INCLUDEPICTURE "http://faculty.cua.edu/pennington/Canon%20Law/ElviraMap.jpg" \* MERGEFORMATINET 
-
-CANONS
+ 	 CANONS
 
 
 1.       A baptized adult who commits the capital crime of sacrificing to the idols is not to receive communion even when death approaches.
@@ -123,4 +121,3 @@ CANONS
 
 
 
-PAGE  1

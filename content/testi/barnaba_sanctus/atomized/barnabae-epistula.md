@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Barnabae Epistula [Schaff]"
 author: "Barnaba Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/barnaba_sanctus/atomized/barnabae-epistula" data-author="Barnaba Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Barnabae Epistula [Schaff]" data-chapter="" data-kind="intro"></span>
 
 
 0050-0053- Barnaba, Sanctus. Su Documenta Catholica Omnia questa opera c'è in EN, non nella lingua originale.

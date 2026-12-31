@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Soliloquiorum Libri Duo"
 author: "Augustinus Sanctus"
 unitType: work
 parentWork: "works/augustinus_sanctus/soliloquiorum-libri-duo"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/augustinus_sanctus/atomized/soliloquiorum-libri-duo" data-author="Augustinus Sanctus" data-workhref="works/augustinus_sanctus/soliloquiorum-libri-duo"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Soliloquiorum Libri Duo" data-chapter="" data-kind="intro"></span>
 
 
 LIBER PRIMUS
@@ -666,4 +666,3 @@ A. - Non potest satis dici quantum hoc malum metuendum sit. Qualis enim erit ill
 R. - Bono animo esto; Deus aderit, ut iam sentimus, quaerentibus nobis, qui beatissimum quiddam post hoc corpus, et veritatis plenissimum sine ullo mendacio pollicetur.
 A. - Fiat ut speramus.
 
-PAGE  26

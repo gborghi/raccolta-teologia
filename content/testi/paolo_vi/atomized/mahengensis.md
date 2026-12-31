@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Daressalaamensis (Mahengensis), Constitutio Apostolica, Ex quibusdam distractis territoriis ab archidioecesi Daressalaamensi nova efficitur dioecesis, «Mahengensis» nomine, d. 21 m. Aprilis a. 1964, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/mahengensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/mahengensis" data-author="Paolo VI" data-workhref="works/paolo_vi/mahengensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Daressalaamensis (Mahengensis), Constitutio Apostolica, Ex quibusdam distractis territoriis ab archidioecesi Daressalaamensi nova efficitur dioecesis, «Mahengensis» nomine, d. 21 m. Aprilis a. 1964, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1964-04-21.

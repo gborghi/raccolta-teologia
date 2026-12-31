@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol1 ff 534-628)"
 author: "Leo X"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_x/atomized/bullarium-cherubini-vol1-ff-534-628" data-author="Leo X"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol1 ff 534-628)" data-chapter="" data-kind="intro"></span>
 
 
 Leo X, Bullarium (Cherubini vol1 ff 534-628). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

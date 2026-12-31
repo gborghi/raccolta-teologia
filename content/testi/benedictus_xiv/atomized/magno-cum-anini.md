@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Magno Cum Anini"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/magno-cum-anini" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Magno Cum Anini" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Magno cum animi
@@ -80,4 +80,3 @@ Perciò al fine di eliminare gli abusi e di rinnovare la riverenza al tremendo M
 Allo stesso modo negli Oratori privati concessi dalla Santa Sede non è lecito ai Regolari di qualsiasi Ordine, Istituto e Congregazione, anche della Compagnia di Gesù, o anche di qualunque Ordine Militare, anche di San Giovanni Gerosolimitano, o a qualsiasi altro sacerdote anche se Vescovo, celebrare nei giorni di Pasqua, Pentecoste e Natale del Signore e nelle altre feste più solenni dell’anno o nei giorni esclusi nell’Indulto. Negli altri giorni, invece, non è lecito a nessun Sacerdote anche se Vescovo celebrare nei sopra detti Oratori se vi è già stata celebrata l’unica Messa concessa nell’Indulto. Su tutto questo è tenuto a indagare e a informarsi con esattezza chi intende celebrare. E quell’unica Messa non si può celebrare nemmeno nei casi permessi al pomeriggio. In tutti i casi si deve raccomandare e dichiarare che tutti coloro che assistono a dette Messe non soddisfano al precetto della Chiesa.
 Quanto poi all’Altare portatile, sempre aderendo alle sopraddette dichiarazioni, il Decreto stabilisce che le licenze o i privilegi concessi ad alcuni Regolari nel cap. In his, de privil., e concessi da alcuni Pontefici ad altri Regolari di usare il detto Altare portatile e di celebrarvi senza licenza degli Ordinari nei luoghi dove dimorano, sono stati tutti revocati dallo stesso Concilio di Trento. Perciò si proibisce ai detti Regolari di servirsi di quegli Altari e, secondo il tenore del presente Decreto, si ordina ai Vescovi e agli altri Ordinari dei luoghi, in qualità di Delegati della Sede Apostolica, di procedere contro tutti i trasgressori, anche se Regolari, con pene prescritte dallo stesso sacro Concilio nel detto Decreto sess. 22, cap. unico, fino alle Censure "latae sententiae". Questo Decreto dà loro anche la facoltà di procedere come se la detta facoltà fosse stata concessa in modo speciale dalla Santa Sede. Così Sua Santità dichiara e comanda di osservare.
 
-PAGE  9

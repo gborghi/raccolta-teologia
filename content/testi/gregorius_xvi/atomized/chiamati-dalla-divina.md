@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Chiamati Dalla Divina"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/chiamati-dalla-divina" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Chiamati Dalla Divina" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Chiamati dalla Divina
@@ -30,4 +30,3 @@ Dato a Roma, presso San Pietro, il 9 febbraio 1831, anno primo del Nostro Pontif
 
 
 
-PAGE  1

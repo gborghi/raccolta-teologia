@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Arausicum I — Documenta Omnia"
 author: "Concilium Arausicum I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_arausicum_i/atomized/documenta-omnia" data-author="Concilium Arausicum I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Arausicum I — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0441-0441- Concilium Arausicum – Documenta Omnia
@@ -356,4 +356,3 @@ O93, f. 61ra; V630, f. 119ra; W411, f. 77v; V1341, f. 50rb
 
 
 
-PAGE  7

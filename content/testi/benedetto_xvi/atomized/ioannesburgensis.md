@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ioannesburgensis, d. V m. Iunii, A.D. MMVII - Constitutio Apostolica, Benedictus XVI"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/ioannesburgensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/ioannesburgensis" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/ioannesburgensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ioannesburgensis, d. V m. Iunii, A.D. MMVII - Constitutio Apostolica, Benedictus XVI" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2007-06-05.

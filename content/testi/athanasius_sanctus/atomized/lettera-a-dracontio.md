@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Lettera A Dracontio"
 author: "Athanasius Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/athanasius_sanctus/atomized/lettera-a-dracontio" data-author="Athanasius Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Lettera A Dracontio" data-chapter="" data-kind="intro"></span>
 
 
 0295-0373- Athanasius, Sanctus. Su Documenta Catholica Omnia questa opera c'è in RU, non nella lingua originale.

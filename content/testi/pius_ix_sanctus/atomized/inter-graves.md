@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Inter Graves"
 author: "Pius IX Sanctus"
 unitType: work
 parentWork: "works/leone_xiii/inter-graves"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/inter-graves" data-author="Pius IX Sanctus" data-workhref="works/leone_xiii/inter-graves"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Inter Graves" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Inter graves
@@ -36,4 +36,3 @@ Venerabili Fratelli, siamo pervasi da immensa gioia rilevando che i vostri parer
 
 
 
-PAGE  1

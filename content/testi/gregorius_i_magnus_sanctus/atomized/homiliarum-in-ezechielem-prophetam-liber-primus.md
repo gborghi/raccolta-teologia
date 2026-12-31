@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Homiliarum in Ezechielem Prophetam Liber Primus"
 author: "Gregorius I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_i_magnus_sanctus/atomized/homiliarum-in-ezechielem-prophetam-liber-primus" data-author="Gregorius I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Homiliarum in Ezechielem Prophetam Liber Primus" data-chapter="" data-kind="intro"></span>
 
 
 Gregorius I Magnus Sanctus, Homiliarum in Ezechielem Prophetam Liber Primus. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

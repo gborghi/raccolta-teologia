@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Contra Haereses Libri Quinque (MPG 007b 1119 1225)"
 author: "Iraeneus"
 unitType: work
 parentWork: "works/iraeneus/contra-haereses-libri-quinque-mpg-007b-1119-1225"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iraeneus/atomized/contra-haereses-libri-quinque-mpg-007b-1119-1225" data-author="Iraeneus" data-workhref="works/iraeneus/contra-haereses-libri-quinque-mpg-007b-1119-1225"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Contra Haereses Libri Quinque (MPG 007b 1119 1225)" data-chapter="" data-kind="intro"></span>
 
 
 0130-0202- Iraeneus, Contra Haereses Libri Quinque (MPG 007b 1119 1225). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

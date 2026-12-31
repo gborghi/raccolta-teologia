@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Regula ad Monachos (MPG 034 0967 0990)"
 author: "Macarius Magnus Sanctus"
 unitType: work
 parentWork: "works/macarius_magnus_sanctus/regula-ad-monachos-mpg-034-0967-0990"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/macarius_magnus_sanctus/atomized/regula-ad-monachos-mpg-034-0967-0990" data-author="Macarius Magnus Sanctus" data-workhref="works/macarius_magnus_sanctus/regula-ad-monachos-mpg-034-0967-0990"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Regula ad Monachos (MPG 034 0967 0990)" data-chapter="" data-kind="intro"></span>
 
 
 0300-0390- Macarius Magnus, Sanctus, Regula ad Monachos (MPG 034 0967 0990). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Phnom Penh (Chomponchamensis), Constitutio Apostolica, Quibusdam detractis territoriis a vicariatu apostolico nomine «Phnom Penh», nova conditur praefectura apostolica «Chomponchamensis» appellanda, d. 26 m. Septembris a. 1968, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/chomponchamensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/chomponchamensis" data-author="Paolo VI" data-workhref="works/paolo_vi/chomponchamensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Phnom Penh (Chomponchamensis), Constitutio Apostolica, Quibusdam detractis territoriis a vicariatu apostolico nomine «Phnom Penh», nova conditur praefectura apostolica «Chomponchamensis» appellanda, d. 26 m. Septembris a. 1968, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1968-09-26.

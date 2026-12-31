@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Pergrata nobis (4 Septembris 1886)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/pergrata"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/pergrata" data-author="Leone XIII" data-workhref="works/leone_xiii/pergrata"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Pergrata nobis (4 Septembris 1886)" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA ENCYCLICA

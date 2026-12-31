@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Summo Iugiter Studio"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/summo-iugiter-studio" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Summo Iugiter Studio" data-chapter="" data-kind="intro"></span>
 
 
 1832-05-27- SS Gregorius XVI - Summo Iugiter Studio
@@ -55,4 +55,3 @@ Given in Rome, at St. Peter's under the ring of the Fisherman, May 27, 1832, the
 
 
 
-PAGE  1

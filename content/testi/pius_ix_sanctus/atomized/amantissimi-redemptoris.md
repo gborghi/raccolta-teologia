@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Amantissimi Redemptoris"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/amantissimi-redemptoris" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Amantissimi Redemptoris" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Amantissimi Redemptoris
@@ -51,4 +51,3 @@ Dato a Roma, presso San Pietro, il 3 maggio 1858, anno dodicesimo del Nostro Pon
 
 
 
-PAGE  3

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Venerabilis Frater Iosephus Maria Hernāndez Gonzālez, tunc sacrorum Antistes Netzahualcoy"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/chalcensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/chalcensis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/chalcensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Venerabilis Frater Iosephus Maria Hernāndez Gonzālez, tunc sacrorum Antistes Netzahualcoy" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2003-07-08.

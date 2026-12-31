@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola ad Episcopos Regni Francorum"
 author: "Gregorius IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_iv/atomized/epistola-ad-episcopos-regni-francorum" data-author="Gregorius IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola ad Episcopos Regni Francorum" data-chapter="" data-kind="intro"></span>
 
 
 0827-0844- SS Gregorius IV - Epistola ad Episcopos Regni Francorum
@@ -70,4 +70,3 @@ Romano pontifici scribentes, contrariis eum in praefatione nominibus appellastis
 
 
 
-PAGE  1

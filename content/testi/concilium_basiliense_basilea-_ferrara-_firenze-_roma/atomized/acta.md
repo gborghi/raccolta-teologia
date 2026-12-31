@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Acta"
 author: "Concilium Basiliense Basilea- Ferrara- Firenze- Roma"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_basiliense_basilea-_ferrara-_firenze-_roma/atomized/acta" data-author="Concilium Basiliense Basilea- Ferrara- Firenze- Roma"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Acta" data-chapter="" data-kind="intro"></span>
 
 
 Concilio di Basilea – Ferrara – Firenze – Roma
@@ -542,4 +542,3 @@ NOTE
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Clippiacense — Documenta"
 author: "Concilium Clippiacense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_clippiacense/atomized/documenta" data-author="Concilium Clippiacense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Clippiacense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0626-0627- Concilium Clippiacense - Documenta
@@ -217,4 +217,3 @@ Factum concilium sub die v kal. octobris, anno xliii regis domni nostri hlothari
 
 
 
-PAGE  1

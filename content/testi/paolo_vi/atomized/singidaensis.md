@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Taboraënsis et aliarum (Singidaënsis), Constitutio Apostolica, Detractis nonnullis territoriis a Taboraënsi aliisque dioecesibus, nova conditur dioecesis Singidaënsis appellanda, d. 25 m. Martii a. 1972, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/singidaensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/singidaensis" data-author="Paolo VI" data-workhref="works/paolo_vi/singidaensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Taboraënsis et aliarum (Singidaënsis), Constitutio Apostolica, Detractis nonnullis territoriis a Taboraënsi aliisque dioecesibus, nova conditur dioecesis Singidaënsis appellanda, d. 25 m. Martii a. 1972, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1972-03-25.

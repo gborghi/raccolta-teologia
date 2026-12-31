@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Aurilianense I — Documenta Omnia"
 author: "Concilium Aurilianense I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_aurilianense_i/atomized/documenta-omnia" data-author="Concilium Aurilianense I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Aurilianense I — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0511-0511- Concilium Aurilianense I - Documenta Omnia
@@ -313,4 +313,3 @@ W411
 
 
 
-PAGE  6

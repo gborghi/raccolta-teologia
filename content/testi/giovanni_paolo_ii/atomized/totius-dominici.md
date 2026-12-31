@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Zariensis, Constitutio Apostolica, In Nigeria nova conditur dioecesis Zariensis appellanda, d. 5 m. Decembris a. 2000, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/totius-dominici"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/totius-dominici" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/totius-dominici"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Zariensis, Constitutio Apostolica, In Nigeria nova conditur dioecesis Zariensis appellanda, d. 5 m. Decembris a. 2000, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2000-12-05.

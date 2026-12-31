@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola ad Italicos Archiepiscopos"
 author: "Pius I Sanctus Martyr"
 unitType: work
 tags:
@@ -10,194 +10,194 @@ tags:
 <div class="atom-reader" data-work="testi/pius_i_sanctus_martyr/atomized/epistola-ad-italicos-archiepiscopos" data-author="Pius I Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola ad Italicos Archiepiscopos" data-chapter="" data-kind="intro"></span>
 
 
 0140-0155- SS Pius I - Epistola ad Italicos Archiepiscopos
 
 O93, f. 12vb; V630, f. 34ra; N442, f. 33va; I83, f. 70va; VD38, f. 63rb; SG670, p. 121a; P9629, f. 8v; Bcan4, f. 61r; E97, f. 36rb; P102; BII13, f. 59ra; S105, f. 47r
 
-CUIUS HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote1sym#sdfootnote1sym" 1  HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote2sym#sdfootnote2sym" 2 SUPRA ITALICIS DIRECTA.
+CUIUS 1  2 SUPRA ITALICIS DIRECTA.
 Bcan4: VII
-P102; BII13: VII Qua monet HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote3sym#sdfootnote3sym" 3 eos cavere a contentione et emulatione et ne HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote4sym#sdfootnote4sym" 4 praedia divinis usibus tradita applicent suis usibus
-[H. 7] Pius HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote5sym#sdfootnote5sym" 5 Romanae urbis archiepiscopus Italicis fratribus salutem in domino.
-Scitis, fratres, quia dei agricultura sumus, ideo eius adiutores esse debemus secundum gratiam, quam ipse HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote6sym#sdfootnote6sym" 6 dedit nobis. Si autem hoc esse neglexerimus, nulli dubium est, quod damnabimur HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote7sym#sdfootnote7sym" 7. Si vero in eius servitio pro HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote8sym#sdfootnote8sym" 8 viribus laboraverimus verique eius adiutores fuerimus eiusque voluntatem <O93, f. 13ra> imple<I83, f. 70vb>re studuerimus HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote9sym#sdfootnote9sym" 9, profecto HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote10sym#sdfootnote10sym" 10 ab HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote11sym#sdfootnote11sym" 11 eo ditabimur HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote12sym#sdfootnote12sym" 12  HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote13sym#sdfootnote13sym" 13, quia uniuscuiusque opus, quale HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote14sym#sdfootnote14sym" 14 sit, ut ait apostolus, dies domini declarabit HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote15sym#sdfootnote15sym" 15 et ignis probabit HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote16sym#sdfootnote16sym" 16.
+P102; BII13: VII Qua monet 3 eos cavere a contentione et emulatione et ne 4 praedia divinis usibus tradita applicent suis usibus
+[H. 7] Pius 5 Romanae urbis archiepiscopus Italicis fratribus salutem in domino.
+Scitis, fratres, quia dei agricultura sumus, ideo eius adiutores esse debemus secundum gratiam, quam ipse 6 dedit nobis. Si autem hoc esse neglexerimus, nulli dubium est, quod damnabimur 7. Si vero in eius servitio pro 8 viribus laboraverimus verique eius adiutores fuerimus eiusque voluntatem <O93, f. 13ra> imple<I83, f. 70vb>re studuerimus 9, profecto 10 ab 11 eo ditabimur 12  13, quia uniuscuiusque opus, quale 14 sit, ut ait apostolus, dies domini declarabit 15 et ignis probabit 16.
 S105: Ne praedia ecclesiastica aliquis tollat et suis usibus amplicetur
-Ad HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote17sym#sdfootnote17sym" 17 sedem autem apostolicam perlatum HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote18sym#sdfootnote18sym" 18 est, quod sint inter vos contentiones et aemulationes HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote19sym#sdfootnote19sym" 19, et praedia HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote20sym#sdfootnote20sym" 20 divi<SG670, p. 121b>nis usibus tradita quidam humanis applicant HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote21sym#sdfootnote21sym" 21 usibus et domino deo, cui tradita sunt, ea subtrahunt HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote22sym#sdfootnote22sym" 22, ut HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote23sym#sdfootnote23sym" 23 suis usibus inserviant. <VD38, f. 63va>
+Ad 17 sedem autem apostolicam perlatum 18 est, quod sint inter vos contentiones et aemulationes 19, et praedia 20 divi<SG670, p. 121b>nis usibus tradita quidam humanis applicant 21 usibus et domino deo, cui tradita sunt, ea subtrahunt 22, ut 23 suis usibus inserviant. <VD38, f. 63va>
 P9629: Episcopos non acusandos
-Quapropter HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote24sym#sdfootnote24sym" 24 ab omnibus illius usurpationis HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote25sym#sdfootnote25sym" 25 contumelia HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote26sym#sdfootnote26sym" 26 depellenda est, ne HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote27sym#sdfootnote27sym" 27 praedia sibi HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote28sym#sdfootnote28sym" 28 secretorum caelestium HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote29sym#sdfootnote29sym" 29 dicata HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote30sym#sdfootnote30sym" 30  HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote31sym#sdfootnote31sym" 31  HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote32sym#sdfootnote32sym" 32 a quibusdam irruentibus vexentur.
+Quapropter 24 ab omnibus illius usurpationis 25 contumelia 26 depellenda est, ne 27 praedia sibi 28 secretorum caelestium 29 dicata 30  31  32 a quibusdam irruentibus vexentur.
 P9629; S105: Predia ecclesia invadens et sacerdotes infamans sacrilegus est
 Bcan4: VIII
-P102; BII13: VIII Quod HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote33sym#sdfootnote33sym" 33 sacrilegi habeantur qui praedia ecclesiastica sibi usurpant ipsosque clericos et domini sacerdotes persecuntur
-[H. 8] Quod, si quis praesumpserit HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote34sym#sdfootnote34sym" 34, sacrilegus HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote35sym#sdfootnote35sym" 35 habeatur et sicut sacrilegus HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote36sym#sdfootnote36sym" 36 iudicetur.
-Ipsos autem, qui hoc agunt, clericos HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote37sym#sdfootnote37sym" 37 et domini sacerdotes persequi HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote38sym#sdfootnote38sym" 38 eosque infamari HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote39sym#sdfootnote39sym" 39 audivimus, ut malum super <BII13, f. 59rb> malum addant HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote40sym#sdfootnote40sym" 40 et deteriores HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote41sym#sdfootnote41sym" 41 fiant HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote42sym#sdfootnote42sym" 42, non intellegentes, quod ecclesia HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote43sym#sdfootnote43sym" 43 dei in sacerdotibus HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote44sym#sdfootnote44sym" 44 consistit HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote45sym#sdfootnote45sym" 45 et crescit in templum dei HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote46sym#sdfootnote46sym" 46 et HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote47sym#sdfootnote47sym" 47, sicut, qui ecclesiam dei vastat, eius HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote48sym#sdfootnote48sym" 48 praedia et donaria HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote49sym#sdfootnote49sym" 49 exspoliat HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote50sym#sdfootnote50sym" 50 et invadit, fit sacrilegus HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote51sym#sdfootnote51sym" 51,
+P102; BII13: VIII Quod 33 sacrilegi habeantur qui praedia ecclesiastica sibi usurpant ipsosque clericos et domini sacerdotes persecuntur
+[H. 8] Quod, si quis praesumpserit 34, sacrilegus 35 habeatur et sicut sacrilegus 36 iudicetur.
+Ipsos autem, qui hoc agunt, clericos 37 et domini sacerdotes persequi 38 eosque infamari 39 audivimus, ut malum super <BII13, f. 59rb> malum addant 40 et deteriores 41 fiant 42, non intellegentes, quod ecclesia 43 dei in sacerdotibus 44 consistit 45 et crescit in templum dei 46 et 47, sicut, qui ecclesiam dei vastat, eius 48 praedia et donaria 49 exspoliat 50 et invadit, fit sacrilegus 51,
 I83: Quod sacrilegus sit, qui sacerdotes dei insequitur
-sic et HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote52sym#sdfootnote52sym" 52 ille, qui eius sacerdotes insequitur, sacrilegii HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote53sym#sdfootnote53sym" 53 reus exsistit <I83, f. 71ra> et sacrilegus iudicatur. <SG670, p. 122a> Aemulamini, fratres, carismata HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote54sym#sdfootnote54sym" 54 meliora et nolite talia HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote55sym#sdfootnote55sym" 55 agere, nec HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote56sym#sdfootnote56sym" 56 eis misceri aut <V630, f. 34rb> consentire, qui talia HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote57sym#sdfootnote57sym" 57 agunt, quoniam HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote58sym#sdfootnote58sym" 58 non solum, qui talia agunt, sunt huius HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote59sym#sdfootnote59sym" 59 criminis HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote60sym#sdfootnote60sym" 60 rei HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote61sym#sdfootnote61sym" 61, sed HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote62sym#sdfootnote62sym" 62 qui facientibus <S105, f. 47v> consentiunt.
+sic et 52 ille, qui eius sacerdotes insequitur, sacrilegii 53 reus exsistit <I83, f. 71ra> et sacrilegus iudicatur. <SG670, p. 122a> Aemulamini, fratres, carismata 54 meliora et nolite talia 55 agere, nec 56 eis misceri aut <V630, f. 34rb> consentire, qui talia 57 agunt, quoniam 58 non solum, qui talia agunt, sunt huius 59 criminis 60 rei 61, sed 62 qui facientibus <S105, f. 47v> consentiunt.
 Bcan4: VIIII
 P102; BII13: VIIII Quod gravius peccatum sit sacrilegium quam fornicatio
-[H. 9] Non HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote63sym#sdfootnote63sym" 63 ergo gravius peccatum est <N442, f. 33vb> fornicatio quam sacrilegium HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote64sym#sdfootnote64sym" 64, et HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote65sym#sdfootnote65sym" 65 sicut maius peccatum HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote66sym#sdfootnote66sym" 66 est, quod in deum HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote67sym#sdfootnote67sym" 67 committitur HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote68sym#sdfootnote68sym" 68 quam quod in hominem, sic gravius est sacrilegium HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote69sym#sdfootnote69sym" 69 agere quam fornicari HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote70sym#sdfootnote70sym" 70. De talibus enim ait apostolus: Et vos inflati estis et non magis luctum habuistis, ut tollatur de HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote71sym#sdfootnote71sym" 71 medio vestrum, qui hoc opus fecit. Ego quidem absens HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote72sym#sdfootnote72sym" 72 corpo<VD38, f. 63vb>re, praesens autem HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote73sym#sdfootnote73sym" 73 spiritu, iam iudicavi ut HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote74sym#sdfootnote74sym" 74 praesens eum, qui sic HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote75sym#sdfootnote75sym" 75 operatus est, in nomine HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote76sym#sdfootnote76sym" 76 domini nostri HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote77sym#sdfootnote77sym" 77 Iesu Christi congregatis HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote78sym#sdfootnote78sym" 78 vobis <E97, f. 36va> et meo spiritu cum virtute domini Iesu tradere huiusmodi satanae in interitum carnis, ut spiritus salvus sit in die domini nostri Iesu Christi. Non bona gloriatio vestra. Nescitis, quia modicum fermentum totam massam corrumpit? Expurgate, inquit apostolus, vetus fermentum, ut sitis HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote79sym#sdfootnote79sym" 79 nova conspersio HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote80sym#sdfootnote80sym" 80, sicut estis azimi HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote81sym#sdfootnote81sym" 81. Etenim HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote82sym#sdfootnote82sym" 82 pascha nostrum immolatus est Christus. Itaque <SG670, p. 122b> epulemur, <BII13, f. 59vb> non in fermento veteri HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote83sym#sdfootnote83sym" 83 neque HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote84sym#sdfootnote84sym" 84 in fermento maliciae <P9629, f. 9r> [et nequitiae, sed in azimis sinceritatis et veritatis. Scripsi vobis in epistola, ait idem HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote85sym#sdfootnote85sym" 85 apostolus, ne HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote86sym#sdfootnote86sym" 86 commisceam]ini fornicariis, [non utique forni<I83, f. 71rb>cariis HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote87sym#sdfootnote87sym" 87 huius mundi aut HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote88sym#sdfootnote88sym" 88 avaris aut rapacibus aut idolis HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote89sym#sdfootnote89sym" 89 servientibus. Alioquin HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote90sym#sdfootnote90sym" 90] debueratis de hoc mundo exisse HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote91sym#sdfootnote91sym" 91. [Nunc autem scripsi vobis non commisceri. Si quis HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote92sym#sdfootnote92sym" 92 frater nominatus HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote93sym#sdfootnote93sym" 93 est] fornicator aut avarus aut idolis HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote94sym#sdfootnote94sym" 94 serviens HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote95sym#sdfootnote95sym" 95 aut maledic[us aut ebriosus aut rapax, cum eiusmodi nec HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote96sym#sdfootnote96sym" 96 cibum] sumere. Quid enim mihi HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote97sym#sdfootnote97sym" 97  HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote98sym#sdfootnote98sym" 98 <Bcan4, f. 61v> de HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote99sym#sdfootnote99sym" 99 his, qui foris HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote100sym#sdfootnote100sym" 100 sunt, iudicare? Non[ne HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote101sym#sdfootnote101sym" 101 de his, qui intus sunt, vos iudicatis HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote102sym#sdfootnote102sym" 102? Nam eos, qui foris HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote103sym#sdfootnote103sym" 103] sunt, deus iudicabit HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote104sym#sdfootnote104sym" 104. Auferte HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote105sym#sdfootnote105sym" 105 malum ex vobis ipsis. Audet HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote106sym#sdfootnote106sym" 106 aliquis vestrum HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote107sym#sdfootnote107sym" 107, habens negotium a[dversus alterum,] iudicari apud iniquos et non apud sanctos? <SG670, p. 123a> An HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote108sym#sdfootnote108sym" 108 nescitis, quoniam sancti HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote109sym#sdfootnote109sym" 109 de HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote110sym#sdfootnote110sym" 110 mundo iudicabunt HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote111sym#sdfootnote111sym" 111? <VD38, f. 64ra> Et si in vobis HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote112sym#sdfootnote112sym" 112 iudicabitur mundus, indigni estis quidem HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote113sym#sdfootnote113sym" 113, ut de minimis iudicetis HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote114sym#sdfootnote114sym" 114. Nescitis, quoniam angelos HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote115sym#sdfootnote115sym" 115  HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote116sym#sdfootnote116sym" 116 iudicabimus, quanto magis saecularia? Saecularia igitur iudicia HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote117sym#sdfootnote117sym" 117, <V630, f. 34va> si habueritis, contemptibiles HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote118sym#sdfootnote118sym" 118  HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote119sym#sdfootnote119sym" 119, qui sunt in ecclesia, illos constituite ad iudicandum. Ad verecundiam vestram dico, sic non est inter vos sapiens quisquam, qui possit iudicare inter fratrem HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote120sym#sdfootnote120sym" 120 <I83, f. 71va> suum, sed frater cum <S105, f. 48r> fratre HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote121sym#sdfootnote121sym" 121 iudicio contendit, et hoc apud HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote122sym#sdfootnote122sym" 122 infideles HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote123sym#sdfootnote123sym" 123? Iam HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote124sym#sdfootnote124sym" 124 quidem omnino HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote125sym#sdfootnote125sym" 125 delictum est in vobis, quod iudicia HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote126sym#sdfootnote126sym" 126 habetis HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote127sym#sdfootnote127sym" 127  HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote128sym#sdfootnote128sym" 128 inter vos. Quare <BII13, f. 59vb> non magis iniuriam accipitis? Quare non magis fraudem HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote129sym#sdfootnote129sym" 129 patimini? Sed vos iniuriam facitis et fraudatis, et hoc fratribus. An nescitis, quia iniqui regnum dei non possidebunt? Nolite errare. Neque fornicarii HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote130sym#sdfootnote130sym" 130, <SG670, p. 123b> neque HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote131sym#sdfootnote131sym" 131 idolis <N442, f. 34ra> servientes, neque adulteri, neque molles, neque masculorum concubitores, neque fures, neque avari, neque ebriosi, neque maledici, <E97, f. 36vb> neque rapaces regnum dei HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote132sym#sdfootnote132sym" 132 possidebunt. Et haec quidem fuistis, sed abluti estis, sed sanctificati estis HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote133sym#sdfootnote133sym" 133 in nomine HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote134sym#sdfootnote134sym" 134 domini HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote135sym#sdfootnote135sym" 135 nostri Iesu Christi et in spiritu dei nostri.
-De cetero salva in omnibus apostolica auctoritate quaecumque sunt ad religionis obser<VD38, f. 64rb>vantiam pertinentia HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote136sym#sdfootnote136sym" 136, locis suis et a HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote137sym#sdfootnote137sym" 137 suae dioceseos HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote138sym#sdfootnote138sym" 138 synodis audiantur HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote139sym#sdfootnote139sym" 139.
+[H. 9] Non 63 ergo gravius peccatum est <N442, f. 33vb> fornicatio quam sacrilegium 64, et 65 sicut maius peccatum 66 est, quod in deum 67 committitur 68 quam quod in hominem, sic gravius est sacrilegium 69 agere quam fornicari 70. De talibus enim ait apostolus: Et vos inflati estis et non magis luctum habuistis, ut tollatur de 71 medio vestrum, qui hoc opus fecit. Ego quidem absens 72 corpo<VD38, f. 63vb>re, praesens autem 73 spiritu, iam iudicavi ut 74 praesens eum, qui sic 75 operatus est, in nomine 76 domini nostri 77 Iesu Christi congregatis 78 vobis <E97, f. 36va> et meo spiritu cum virtute domini Iesu tradere huiusmodi satanae in interitum carnis, ut spiritus salvus sit in die domini nostri Iesu Christi. Non bona gloriatio vestra. Nescitis, quia modicum fermentum totam massam corrumpit? Expurgate, inquit apostolus, vetus fermentum, ut sitis 79 nova conspersio 80, sicut estis azimi 81. Etenim 82 pascha nostrum immolatus est Christus. Itaque <SG670, p. 122b> epulemur, <BII13, f. 59vb> non in fermento veteri 83 neque 84 in fermento maliciae <P9629, f. 9r> [et nequitiae, sed in azimis sinceritatis et veritatis. Scripsi vobis in epistola, ait idem 85 apostolus, ne 86 commisceam]ini fornicariis, [non utique forni<I83, f. 71rb>cariis 87 huius mundi aut 88 avaris aut rapacibus aut idolis 89 servientibus. Alioquin 90] debueratis de hoc mundo exisse 91. [Nunc autem scripsi vobis non commisceri. Si quis 92 frater nominatus 93 est] fornicator aut avarus aut idolis 94 serviens 95 aut maledic[us aut ebriosus aut rapax, cum eiusmodi nec 96 cibum] sumere. Quid enim mihi 97  98 <Bcan4, f. 61v> de 99 his, qui foris 100 sunt, iudicare? Non[ne 101 de his, qui intus sunt, vos iudicatis 102? Nam eos, qui foris 103] sunt, deus iudicabit 104. Auferte 105 malum ex vobis ipsis. Audet 106 aliquis vestrum 107, habens negotium a[dversus alterum,] iudicari apud iniquos et non apud sanctos? <SG670, p. 123a> An 108 nescitis, quoniam sancti 109 de 110 mundo iudicabunt 111? <VD38, f. 64ra> Et si in vobis 112 iudicabitur mundus, indigni estis quidem 113, ut de minimis iudicetis 114. Nescitis, quoniam angelos 115  116 iudicabimus, quanto magis saecularia? Saecularia igitur iudicia 117, <V630, f. 34va> si habueritis, contemptibiles 118  119, qui sunt in ecclesia, illos constituite ad iudicandum. Ad verecundiam vestram dico, sic non est inter vos sapiens quisquam, qui possit iudicare inter fratrem 120 <I83, f. 71va> suum, sed frater cum <S105, f. 48r> fratre 121 iudicio contendit, et hoc apud 122 infideles 123? Iam 124 quidem omnino 125 delictum est in vobis, quod iudicia 126 habetis 127  128 inter vos. Quare <BII13, f. 59vb> non magis iniuriam accipitis? Quare non magis fraudem 129 patimini? Sed vos iniuriam facitis et fraudatis, et hoc fratribus. An nescitis, quia iniqui regnum dei non possidebunt? Nolite errare. Neque fornicarii 130, <SG670, p. 123b> neque 131 idolis <N442, f. 34ra> servientes, neque adulteri, neque molles, neque masculorum concubitores, neque fures, neque avari, neque ebriosi, neque maledici, <E97, f. 36vb> neque rapaces regnum dei 132 possidebunt. Et haec quidem fuistis, sed abluti estis, sed sanctificati estis 133 in nomine 134 domini 135 nostri Iesu Christi et in spiritu dei nostri.
+De cetero salva in omnibus apostolica auctoritate quaecumque sunt ad religionis obser<VD38, f. 64rb>vantiam pertinentia 136, locis suis et a 137 suae dioceseos 138 synodis audiantur 139.
 P9629: Non acusandos episcopos
 I83: De sacerdotibus vel clericis insidiantibus episcopo
 Bcan4: X
-P102; BII13: X Ut nullus sacerdos vel clericus HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote140sym#sdfootnote140sym" 140 inoboediens existat suo episcopo neque ei insidias paret
-[H. 10] Et HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote141sym#sdfootnote141sym" 141 si quis sacerdotum vel reliquorum HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote142sym#sdfootnote142sym" 142 clericorum suo HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote143sym#sdfootnote143sym" 143 episcopo inoboediens fuerit aut ei in<I83, f. 71vb>sidias paraverit aut contumeliam aut calumniam et convinci HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote144sym#sdfootnote144sym" 144 poterit HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote145sym#sdfootnote145sym" 145, mox curiae HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote146sym#sdfootnote146sym" 146 tradatur HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote147sym#sdfootnote147sym" 147. Qui HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote148sym#sdfootnote148sym" 148 autem facit iniuriam, recipiat HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote149sym#sdfootnote149sym" 149 hoc, quod inique HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote150sym#sdfootnote150sym" 150 gessit. Corrumpunt enim mores bonos colloquia mala. Evigilate HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote151sym#sdfootnote151sym" 151 iusti HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote152sym#sdfootnote152sym" 152 et nolite peccare.
+P102; BII13: X Ut nullus sacerdos vel clericus 140 inoboediens existat suo episcopo neque ei insidias paret
+[H. 10] Et 141 si quis sacerdotum vel reliquorum 142 clericorum suo 143 episcopo inoboediens fuerit aut ei in<I83, f. 71vb>sidias paraverit aut contumeliam aut calumniam et convinci 144 poterit 145, mox curiae 146 tradatur 147. Qui 148 autem facit iniuriam, recipiat 149 hoc, quod inique 150 gessit. Corrumpunt enim mores bonos colloquia mala. Evigilate 151 iusti 152 et nolite peccare.
 
 Data Idus Martii Claro et Severo vv. cc. conss.
 O93, f. 13ra; V630, f. 34va; N442, f. 34 ra; I83, f. 71vb; VD38, f. 64rb; SG670, p. 123b; P9629, f. 9r; Bcan4, f. 61v; E97, f. 36vb; P102; BII13, f. 59vb; S105, f. 48r
 
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote1anc#sdfootnote1anc" 1 CUIUS SUPRA] Epistola eiusdem P102; BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote2anc#sdfootnote2anc" 2 CUIUS SUPRA ITALICIS DIRECTA] ITEM EIUSDEM I83; EPISTOLA PII PAPAE NE EPISCOPI PASSIM ACCUSENTUR ET QUOD CAUSAE IBI FINIRI DEBEANT UBI FUERINT EXORTAE SG670; Cuius unde supra Bcan4; Überschrift fehlt, am Rande Cuius supra quod gravius sit sacrilegium agere quam fornicare S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote3anc#sdfootnote3anc" 3 monet korr. aus manet P102
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote4anc#sdfootnote4anc" 4 ne fehlt BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote5anc#sdfootnote5anc" 5 IUS S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote6anc#sdfootnote6anc" 6 ipsa O93; ipse korr. aus ipsa V630
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote7anc#sdfootnote7anc" 7 dampnabimus P9629
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote8anc#sdfootnote8anc" 8 am Rande secundum virtutes VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote9anc#sdfootnote9anc" 9 studuerimus korr. aus studerimus Bcan4
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote10anc#sdfootnote10anc" 10 interlinear certe VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote11anc#sdfootnote11anc" 11 ab eo] a deo Bcan4
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote12anc#sdfootnote12anc" 12 am Rande divites efficiemur VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote13anc#sdfootnote13anc" 13 ditabitur P9629; dabimur Bcan4
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote14anc#sdfootnote14anc" 14 quales S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote15anc#sdfootnote15anc" 15 declarabit korr. aus clarabit O93
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote16anc#sdfootnote16anc" 16 probabit korr. aus probavit O93
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote17anc#sdfootnote17anc" 17 A I83
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote18anc#sdfootnote18anc" 18 am Rande denuntiatum VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote19anc#sdfootnote19anc" 19 interlinear invidie VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote20anc#sdfootnote20anc" 20 am Rande agros VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote21anc#sdfootnote21anc" 21 applicaent korr. aus applicant SG670; applicant korr. aus applicatP102 
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote22anc#sdfootnote22anc" 22 subtrahant korr. aus subtrahunt SG670
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote23anc#sdfootnote23anc" 23 et Bcan4
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote24anc#sdfootnote24anc" 24 am Rande Nota V630
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote25anc#sdfootnote25anc" 25 usurpationibus VD38; P102; BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote26anc#sdfootnote26anc" 26 am Rande obprobrium calumnia VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote27anc#sdfootnote27anc" 27 am Rande Predia ecclesie invadens et sacerdotes infamans sacrilegus est S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote28anc#sdfootnote28anc" 28 usibus VD38; P102; BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote29anc#sdfootnote29anc" 29 caelestia I83; Bcan4
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote30anc#sdfootnote30anc" 30 am Rande Tradita VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote31anc#sdfootnote31anc" 31 indicata I83; Bcan4; indita VD38; P102; BII13; vindicata SG670; vindicata korr. aus vindicate S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote32anc#sdfootnote32anc" 32 dicata a] dicata korr. aus dicat a V630
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote33anc#sdfootnote33anc" 33 Ut BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote34anc#sdfootnote34anc" 34 praesumpserit] praesumpserit ut E97
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote35anc#sdfootnote35anc" 35 am Rande fur sacrarum rerum VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote36anc#sdfootnote36anc" 36 sacrilegus] sacrilegus habeatur et sicut sacrilegus Bcan4
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote37anc#sdfootnote37anc" 37 cleros V630; E97
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote38anc#sdfootnote38anc" 38 vexare VD38; persequi korr. aus sequi Bcan4
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote39anc#sdfootnote39anc" 39 infamare V630: vexare VD38; infamare korr. aus infamari SG670; infamari fehlt P102; BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote40anc#sdfootnote40anc" 40 addant korr. aus reddant P9629 (zuvor reddant korr. aus reddat)
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote41anc#sdfootnote41anc" 41 am Rande peiores VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote42anc#sdfootnote42anc" 42 faciant P102; BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote43anc#sdfootnote43anc" 43 ecclesiam I83; VD38; Bcan4
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote44anc#sdfootnote44anc" 44 sacerdotibus korr. aus sacerdotabus O93
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote45anc#sdfootnote45anc" 45 consistit et crescit] consistat et crescat SG670; S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote46anc#sdfootnote46anc" 46 domini P102
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote47anc#sdfootnote47anc" 47 am Rande Nota V630
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote48anc#sdfootnote48anc" 48 eiusque SG670; S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote49anc#sdfootnote49anc" 49 donaria] donari O93 donari et I83; donaria et Bcan4
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote50anc#sdfootnote50anc" 50 spoliat VD38; P102; BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote51anc#sdfootnote51anc" 51 sacrilegus, sic et ille, qui eius sacerdotes insequitur, sacrilegii reus exsistit et sacrilegus korr. aus sacrilegus O93
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote52anc#sdfootnote52anc" 52 et fehlt VD38; P102
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote53anc#sdfootnote53anc" 53 sacrilegi P102
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote54anc#sdfootnote54anc" 54 Kirismata Bcan4
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote55anc#sdfootnote55anc" 55 talia agere nec eis misceri aut consentire qui talia korr. aus talia E97
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote56anc#sdfootnote56anc" 56 nec eis misceri aut consentire, qui talia agunt fehlt I83; VD38; SG670; Bcan4; P102; BII13; S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote57anc#sdfootnote57anc" 57 tali O93; talia korr. aus tali N442
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote58anc#sdfootnote58anc" 58 quoniam non korr. aus quoniam O93
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote59anc#sdfootnote59anc" 59 unius I83; SG670; Bcan4; S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote60anc#sdfootnote60anc" 60 criminis korr. aus crimini VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote61anc#sdfootnote61anc" 61 reis korr. aus reus VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote62anc#sdfootnote62anc" 62 sed korr. aus se
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote63anc#sdfootnote63anc" 63 am Rande drei Punkte N442
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote64anc#sdfootnote64anc" 64 sacrilegium korr. aus sacrilegum O93; sacrilegum S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote65anc#sdfootnote65anc" 65 am Rande Nota V630
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote66anc#sdfootnote66anc" 66 peccatum est] est peccatum V630; P9629; E97
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote67anc#sdfootnote67anc" 67 dm BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote68anc#sdfootnote68anc" 68 commititur korr. aus commitatur O93
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote69anc#sdfootnote69anc" 69 sacrilegum S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote70anc#sdfootnote70anc" 70 fornicare O93; N442; I83
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote71anc#sdfootnote71anc" 71 de medio vestrum fehlt I83; SG670; Bcan4; S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote72anc#sdfootnote72anc" 72 abscens P102
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote73anc#sdfootnote73anc" 73 autem fehlt SG670; S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote74anc#sdfootnote74anc" 74 ut presens korr. aus ut pre ut presens I83
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote75anc#sdfootnote75anc" 75 sic korr. aus si P9629
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote76anc#sdfootnote76anc" 76 nomini P102
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote77anc#sdfootnote77anc" 77 nostri fehlt I83; SG670; P102; S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote78anc#sdfootnote78anc" 78 congregatis vobis et meo spiritu cum virtute domini Iesu tradere huiusmodi satanae in interitum carnis, ut spiritus salvus sit in die domini nostri Iesu Christi fehlt I83; VD38; SG670; Bcan4; P102; BII13; S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote79anc#sdfootnote79anc" 79 sitis korr. aus scitis Bcan4
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote80anc#sdfootnote80anc" 80 consparsio O93; I83; VD38; Bcan4; conspaersio korr. aus consparsio P102
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote81anc#sdfootnote81anc" 81 azimi korr. aus agimi VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote82anc#sdfootnote82anc" 82 Etenim] Et eram VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote83anc#sdfootnote83anc" 83 veteri neque in fermento fehlt S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote84anc#sdfootnote84anc" 84 neque in fermento korr. aus neque in fermento neque in fermento V630
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote85anc#sdfootnote85anc" 85 idem] idem ipse V630; E97
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote86anc#sdfootnote86anc" 86 Non SG670; S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote87anc#sdfootnote87anc" 87 fornicariis fehlt VD38; P102; BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote88anc#sdfootnote88anc" 88 aut korr. aus ait P102
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote89anc#sdfootnote89anc" 89 idoli N442; idolis korr. aus idbolis P102
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote90anc#sdfootnote90anc" 90 am Rande aliter VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote91anc#sdfootnote91anc" 91 exire korr. aus exisse BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote92anc#sdfootnote92anc" 92 quis] is qui N442; quis autem V630; E97; qui SG670
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote93anc#sdfootnote93anc" 93 nominatur N442; S105; nominatus korr. aus nominatur SG670
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote94anc#sdfootnote94anc" 94 idolis korr. aus idbolis P102
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote95anc#sdfootnote95anc" 95 servientibus BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote96anc#sdfootnote96anc" 96 nec korr. aus ne BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote97anc#sdfootnote97anc" 97 mihi de his korr. aus mihi SG670
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote98anc#sdfootnote98anc" 98 mihi de his, qui foris sunt, iudicare? Nonne] mihi qui foris sunt, iudicare Nonne korr. aus mihi E97
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote99anc#sdfootnote99anc" 99 de his fehlt I83; Bcan4; E97; S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote100anc#sdfootnote100anc" 100 fori VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote101anc#sdfootnote101anc" 101 non O93
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote102anc#sdfootnote102anc" 102 iudicastis I83
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote103anc#sdfootnote103anc" 103 fori VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote104anc#sdfootnote104anc" 104 iucabit N442
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote105anc#sdfootnote105anc" 105 auferte korr. aus aut ferte O93
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote106anc#sdfootnote106anc" 106 Audet] Aut det VD38; Audet korr. aus Aut det BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote107anc#sdfootnote107anc" 107 vestram P102
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote108anc#sdfootnote108anc" 108 A S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote109anc#sdfootnote109anc" 109 sancti] sancti dei V630; P9629; VD38; E97
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote110anc#sdfootnote110anc" 110 de] de hoc E97
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote111anc#sdfootnote111anc" 111 iudicabunt korr. aus iudiabunt O93
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote112anc#sdfootnote112anc" 112 nobis SG670; S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote113anc#sdfootnote113anc" 113 quidem ut de minimis] qui de mundo VD38; P102; BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote114anc#sdfootnote114anc" 114 iudicetis] iudicetis An korr. aus iudicetis SG670
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote115anc#sdfootnote115anc" 115 am Rande demones VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote116anc#sdfootnote116anc" 116 angelos korr. aus angelus Bcan4; P102
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote117anc#sdfootnote117anc" 117 iudica S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote118anc#sdfootnote118anc" 118 am Rande dispecti VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote119anc#sdfootnote119anc" 119 contemptibiles korr. aus contemptibles S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote120anc#sdfootnote120anc" 120 fratrem] fratrem et fratrem VD38; P102; BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote121anc#sdfootnote121anc" 121 fratre] fratre in I83; SG670; Bcan4; S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote122anc#sdfootnote122anc" 122 agunt Bcan4
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote123anc#sdfootnote123anc" 123 infideles korr. aus fideles O93
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote124anc#sdfootnote124anc" 124 Tamen BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote125anc#sdfootnote125anc" 125 omnino delictum] delictum omnino E97
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote126anc#sdfootnote126anc" 126 iudicia korr. aus iudicio I83
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote127anc#sdfootnote127anc" 127 habetis fehlt I83; Bcan4; sint SG670; S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote128anc#sdfootnote128anc" 128 habetis inter vos] inter vos habetis VD38; P102; inter vos habeatis korr. aus inter vos habetis BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote129anc#sdfootnote129anc" 129 fraude I83
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote130anc#sdfootnote130anc" 130 fornicari P9629
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote131anc#sdfootnote131anc" 131 neque idolis servientes, neque adulteri, neque molles] neque molles neque idolis servientes neque adulteri P102
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote132anc#sdfootnote132anc" 132 dei korr. aus dei non I83; P102; dei] dei non VD38; BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote133anc#sdfootnote133anc" 133 estis] estis sed iustificati estis E97
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote134anc#sdfootnote134anc" 134 nomini P102
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote135anc#sdfootnote135anc" 135 domini korr. aus domine S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote136anc#sdfootnote136anc" 136 pertinentia korr. aus pertinentiam V630; pertinentia in I83; SG670; Bcan4; S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote137anc#sdfootnote137anc" 137 a suae dioceseos] suae dioceseos in SG670; S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote138anc#sdfootnote138anc" 138 dioceseos] dioceseos in SG670; S105; diocesios P9629; dioceseos korr. aus doceseos E97
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote139anc#sdfootnote139anc" 139 audiatur I83; VD38; audiantur korr. aus audiatur Bcan4
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote140anc#sdfootnote140anc" 140 clericos P102
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote141anc#sdfootnote141anc" 141 am Rande Nota V630; am Rande drei Punkte N442
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote142anc#sdfootnote142anc" 142 reliquorum clericorum] clericorum reliquorum Bcan4
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote143anc#sdfootnote143anc" 143 suo fehlt VD38
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote144anc#sdfootnote144anc" 144 convinci korr. aus convincti S105
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote145anc#sdfootnote145anc" 145 potuerit korr. aus poterit V630; potuerit N442; I83; SG670; Bcan4; S105; potuerit korr. aus potuit P102
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote146anc#sdfootnote146anc" 146 am Rande servitio rei publice VD38; interlinear id est laicorum iudicio non synodo SG670
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote147anc#sdfootnote147anc" 147 tradatur] tradatur serviendus E97
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote148anc#sdfootnote148anc" 148 Quia P102
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote149anc#sdfootnote149anc" 149 recipiet VD38; P102; BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote150anc#sdfootnote150anc" 150 inique gessit] gessit inique I83
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote151anc#sdfootnote151anc" 151 Evigilate] Et vigilate P102; Evigilate korr. aus Et vigilate BII13
-HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote152anc#sdfootnote152anc" 152 iuste VD38; BII13; iusti korr. aus iuste P102
+1 CUIUS SUPRA] Epistola eiusdem P102; BII13
+2 CUIUS SUPRA ITALICIS DIRECTA] ITEM EIUSDEM I83; EPISTOLA PII PAPAE NE EPISCOPI PASSIM ACCUSENTUR ET QUOD CAUSAE IBI FINIRI DEBEANT UBI FUERINT EXORTAE SG670; Cuius unde supra Bcan4; Überschrift fehlt, am Rande Cuius supra quod gravius sit sacrilegium agere quam fornicare S105
+3 monet korr. aus manet P102
+4 ne fehlt BII13
+5 IUS S105
+6 ipsa O93; ipse korr. aus ipsa V630
+7 dampnabimus P9629
+8 am Rande secundum virtutes VD38
+9 studuerimus korr. aus studerimus Bcan4
+10 interlinear certe VD38
+11 ab eo] a deo Bcan4
+12 am Rande divites efficiemur VD38
+13 ditabitur P9629; dabimur Bcan4
+14 quales S105
+15 declarabit korr. aus clarabit O93
+16 probabit korr. aus probavit O93
+17 A I83
+18 am Rande denuntiatum VD38
+19 interlinear invidie VD38
+20 am Rande agros VD38
+21 applicaent korr. aus applicant SG670; applicant korr. aus applicatP102 
+22 subtrahant korr. aus subtrahunt SG670
+23 et Bcan4
+24 am Rande Nota V630
+25 usurpationibus VD38; P102; BII13
+26 am Rande obprobrium calumnia VD38
+27 am Rande Predia ecclesie invadens et sacerdotes infamans sacrilegus est S105
+28 usibus VD38; P102; BII13
+29 caelestia I83; Bcan4
+30 am Rande Tradita VD38
+31 indicata I83; Bcan4; indita VD38; P102; BII13; vindicata SG670; vindicata korr. aus vindicate S105
+32 dicata a] dicata korr. aus dicat a V630
+33 Ut BII13
+34 praesumpserit] praesumpserit ut E97
+35 am Rande fur sacrarum rerum VD38
+36 sacrilegus] sacrilegus habeatur et sicut sacrilegus Bcan4
+37 cleros V630; E97
+38 vexare VD38; persequi korr. aus sequi Bcan4
+39 infamare V630: vexare VD38; infamare korr. aus infamari SG670; infamari fehlt P102; BII13
+40 addant korr. aus reddant P9629 (zuvor reddant korr. aus reddat)
+41 am Rande peiores VD38
+42 faciant P102; BII13
+43 ecclesiam I83; VD38; Bcan4
+44 sacerdotibus korr. aus sacerdotabus O93
+45 consistit et crescit] consistat et crescat SG670; S105
+46 domini P102
+47 am Rande Nota V630
+48 eiusque SG670; S105
+49 donaria] donari O93 donari et I83; donaria et Bcan4
+50 spoliat VD38; P102; BII13
+51 sacrilegus, sic et ille, qui eius sacerdotes insequitur, sacrilegii reus exsistit et sacrilegus korr. aus sacrilegus O93
+52 et fehlt VD38; P102
+53 sacrilegi P102
+54 Kirismata Bcan4
+55 talia agere nec eis misceri aut consentire qui talia korr. aus talia E97
+56 nec eis misceri aut consentire, qui talia agunt fehlt I83; VD38; SG670; Bcan4; P102; BII13; S105
+57 tali O93; talia korr. aus tali N442
+58 quoniam non korr. aus quoniam O93
+59 unius I83; SG670; Bcan4; S105
+60 criminis korr. aus crimini VD38
+61 reis korr. aus reus VD38
+62 sed korr. aus se
+63 am Rande drei Punkte N442
+64 sacrilegium korr. aus sacrilegum O93; sacrilegum S105
+65 am Rande Nota V630
+66 peccatum est] est peccatum V630; P9629; E97
+67 dm BII13
+68 commititur korr. aus commitatur O93
+69 sacrilegum S105
+70 fornicare O93; N442; I83
+71 de medio vestrum fehlt I83; SG670; Bcan4; S105
+72 abscens P102
+73 autem fehlt SG670; S105
+74 ut presens korr. aus ut pre ut presens I83
+75 sic korr. aus si P9629
+76 nomini P102
+77 nostri fehlt I83; SG670; P102; S105
+78 congregatis vobis et meo spiritu cum virtute domini Iesu tradere huiusmodi satanae in interitum carnis, ut spiritus salvus sit in die domini nostri Iesu Christi fehlt I83; VD38; SG670; Bcan4; P102; BII13; S105
+79 sitis korr. aus scitis Bcan4
+80 consparsio O93; I83; VD38; Bcan4; conspaersio korr. aus consparsio P102
+81 azimi korr. aus agimi VD38
+82 Etenim] Et eram VD38
+83 veteri neque in fermento fehlt S105
+84 neque in fermento korr. aus neque in fermento neque in fermento V630
+85 idem] idem ipse V630; E97
+86 Non SG670; S105
+87 fornicariis fehlt VD38; P102; BII13
+88 aut korr. aus ait P102
+89 idoli N442; idolis korr. aus idbolis P102
+90 am Rande aliter VD38
+91 exire korr. aus exisse BII13
+92 quis] is qui N442; quis autem V630; E97; qui SG670
+93 nominatur N442; S105; nominatus korr. aus nominatur SG670
+94 idolis korr. aus idbolis P102
+95 servientibus BII13
+96 nec korr. aus ne BII13
+97 mihi de his korr. aus mihi SG670
+98 mihi de his, qui foris sunt, iudicare? Nonne] mihi qui foris sunt, iudicare Nonne korr. aus mihi E97
+99 de his fehlt I83; Bcan4; E97; S105
+100 fori VD38
+101 non O93
+102 iudicastis I83
+103 fori VD38
+104 iucabit N442
+105 auferte korr. aus aut ferte O93
+106 Audet] Aut det VD38; Audet korr. aus Aut det BII13
+107 vestram P102
+108 A S105
+109 sancti] sancti dei V630; P9629; VD38; E97
+110 de] de hoc E97
+111 iudicabunt korr. aus iudiabunt O93
+112 nobis SG670; S105
+113 quidem ut de minimis] qui de mundo VD38; P102; BII13
+114 iudicetis] iudicetis An korr. aus iudicetis SG670
+115 am Rande demones VD38
+116 angelos korr. aus angelus Bcan4; P102
+117 iudica S105
+118 am Rande dispecti VD38
+119 contemptibiles korr. aus contemptibles S105
+120 fratrem] fratrem et fratrem VD38; P102; BII13
+121 fratre] fratre in I83; SG670; Bcan4; S105
+122 agunt Bcan4
+123 infideles korr. aus fideles O93
+124 Tamen BII13
+125 omnino delictum] delictum omnino E97
+126 iudicia korr. aus iudicio I83
+127 habetis fehlt I83; Bcan4; sint SG670; S105
+128 habetis inter vos] inter vos habetis VD38; P102; inter vos habeatis korr. aus inter vos habetis BII13
+129 fraude I83
+130 fornicari P9629
+131 neque idolis servientes, neque adulteri, neque molles] neque molles neque idolis servientes neque adulteri P102
+132 dei korr. aus dei non I83; P102; dei] dei non VD38; BII13
+133 estis] estis sed iustificati estis E97
+134 nomini P102
+135 domini korr. aus domine S105
+136 pertinentia korr. aus pertinentiam V630; pertinentia in I83; SG670; Bcan4; S105
+137 a suae dioceseos] suae dioceseos in SG670; S105
+138 dioceseos] dioceseos in SG670; S105; diocesios P9629; dioceseos korr. aus doceseos E97
+139 audiatur I83; VD38; audiantur korr. aus audiatur Bcan4
+140 clericos P102
+141 am Rande Nota V630; am Rande drei Punkte N442
+142 reliquorum clericorum] clericorum reliquorum Bcan4
+143 suo fehlt VD38
+144 convinci korr. aus convincti S105
+145 potuerit korr. aus poterit V630; potuerit N442; I83; SG670; Bcan4; S105; potuerit korr. aus potuit P102
+146 am Rande servitio rei publice VD38; interlinear id est laicorum iudicio non synodo SG670
+147 tradatur] tradatur serviendus E97
+148 Quia P102
+149 recipiet VD38; P102; BII13
+150 inique gessit] gessit inique I83
+151 Evigilate] Et vigilate P102; Evigilate korr. aus Et vigilate BII13
+152 iuste VD38; BII13; iusti korr. aus iuste P102
 
 
 
@@ -206,4 +206,3 @@ HYPERLINK "http://www.pseudoisidor.mgh.de/html/026.htm" \l "sdfootnote152anc#sdf
 
 
 
-PAGE  1

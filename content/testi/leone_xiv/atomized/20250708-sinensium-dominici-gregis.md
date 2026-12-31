@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sinensium Dominici gregis: In Sinis, praevia olim dioecesium Sivanzeanae atque Siüenhoavensis suppressione, nova conditur dioecesis Zhangjiakouensis nuncupanda (die octavo mensis Iulii, Anno Sancto bismillesimo vicesimo quinto)"
 author: "Leone XIV"
 unitType: work
 parentWork: "works/leone_xiv/20250708-sinensium-dominici-gregis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiv/atomized/20250708-sinensium-dominici-gregis" data-author="Leone XIV" data-workhref="works/leone_xiv/20250708-sinensium-dominici-gregis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sinensium Dominici gregis: In Sinis, praevia olim dioecesium Sivanzeanae atque Siüenhoavensis suppressione, nova conditur dioecesis Zhangjiakouensis nuncupanda (die octavo mensis Iulii, Anno Sancto bismillesimo vicesimo quinto)" data-chapter="" data-kind="intro"></span>
 
 
 Leone XIV, costituzione apostolica, data non letta nell'url.

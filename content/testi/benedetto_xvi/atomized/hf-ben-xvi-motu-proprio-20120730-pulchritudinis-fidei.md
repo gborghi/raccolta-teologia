@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Pulchritudinis fidei, Quibus Pontificia Commissio de Bonis Culturalibus Ecclesiae coniungitur cum Pontificio Consilio de Cultura (die XXX mensis Iulii anno Domini bismillesimo duodecimo)"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/hf-ben-xvi-motu-proprio-20120730-pulchritudinis-fidei"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/hf-ben-xvi-motu-proprio-20120730-pulchritudinis-fidei" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/hf-ben-xvi-motu-proprio-20120730-pulchritudinis-fidei"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Pulchritudinis fidei, Quibus Pontificia Commissio de Bonis Culturalibus Ecclesiae coniungitur cum Pontificio Consilio de Cultura (die XXX mensis Iulii anno Domini bismillesimo duodecimo)" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, motu proprio, 2012-07-30.

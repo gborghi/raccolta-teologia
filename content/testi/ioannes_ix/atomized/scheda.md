@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ioannes IX"
 author: "Ioannes IX"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/ioannes_ix/atomized/scheda" data-author="Ioannes IX"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ioannes IX" data-chapter="" data-kind="intro"></span>
 
 
 Ioannes IX. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

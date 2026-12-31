@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quaerit semper (die XXX mensis Augusti, anno Domini MMXI)"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/hf-ben-xvi-motu-proprio-20110830-quaerit-semper"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/hf-ben-xvi-motu-proprio-20110830-quaerit-semper" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/hf-ben-xvi-motu-proprio-20110830-quaerit-semper"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quaerit semper (die XXX mensis Augusti, anno Domini MMXI)" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, motu proprio, 2011-08-30.

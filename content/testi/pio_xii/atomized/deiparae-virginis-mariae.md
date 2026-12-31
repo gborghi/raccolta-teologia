@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Deiparae Virginis Mariae, Litterae Encyclicae, Quibus quaestio proponitur de assumptione corporea beatae virginis mariae tamquam dogmate fidei proponenda ac definienda, d. 1 m. Maii a. 1946, Pius PP. XII"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/deiparae-virginis-mariae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/deiparae-virginis-mariae" data-author="Pio XII" data-workhref="works/pio_xii/deiparae-virginis-mariae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Deiparae Virginis Mariae, Litterae Encyclicae, Quibus quaestio proponitur de assumptione corporea beatae virginis mariae tamquam dogmate fidei proponenda ac definienda, d. 1 m. Maii a. 1946, Pius PP. XII" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 1946-05-01.

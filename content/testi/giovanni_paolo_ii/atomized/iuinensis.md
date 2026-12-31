@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Iuinensis, die tertio et vicesimo mensis Decembris, anno Domini millesimo nongentesimo nonagesimo septimo - Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/iuinensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/iuinensis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/iuinensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Iuinensis, die tertio et vicesimo mensis Decembris, anno Domini millesimo nongentesimo nonagesimo septimo - Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1997-12-02.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Cartaginense III — Documenta Omnia"
 author: "Concilium Cartaginense III"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_cartaginense_iii/atomized/documenta-omnia" data-author="Concilium Cartaginense III"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Cartaginense III — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0399-0399- Concilium Carthaginensis III - Documenta Omnia
@@ -203,7 +203,8 @@ O93, f. 51va; V630, f. 103ra; W411, f. 50v; B132, f. 57va; V1341, f. 34va; E97, 
 
 10 quot V630; quod korr. aus quo V1341
 
-11 examinetur korr. aus examinatur W411
+11 examinetur korr. aus examinatur W411
+
 
 12 appellent korr. aus appellant V630
 
@@ -237,7 +238,8 @@ O93, f. 51va; V630, f. 103ra; W411, f. 50v; B132, f. 57va; V1341, f. 34va; E97, 
 
 27 comprobatos E97
 
-28 XIIII W411
+28 XIIII W411
+
 
 29 sint korr. aus sinant W411
 
@@ -271,7 +273,8 @@ O93, f. 51va; V630, f. 103ra; W411, f. 50v; B132, f. 57va; V1341, f. 34va; E97, 
 
 44 soli] soli non W411
 
-45 proficiscatur korr. aus profiscatur V1341
+45 proficiscatur korr. aus profiscatur V1341
+
 
 46 missa a korr. aus missa V1341
 
@@ -303,7 +306,8 @@ O93, f. 51va; V630, f. 103ra; W411, f. 50v; B132, f. 57va; V1341, f. 34va; E97, 
 
 60 Rubrik] De baptizatis a donatistis E97
 
-61 contradictodictores W411
+61 contradictodictores W411
+
 
 62 habeat korr. aus habeant W411
 
@@ -335,7 +339,8 @@ O93, f. 51va; V630, f. 103ra; W411, f. 50v; B132, f. 57va; V1341, f. 34va; E97, 
 
 76 nullus korr. aus nulli W411
 
-77 ordinare fehlt W411
+77 ordinare fehlt W411
+
 
 78 Rubrik] De visitandis provinciis E97
 
@@ -365,7 +370,8 @@ O93, f. 51va; V630, f. 103ra; W411, f. 50v; B132, f. 57va; V1341, f. 34va; E97, 
 L Ut unaqueque provintia propter longinquitatem primatem habeat proprium.
 LI De episcopis vel subsequentibus ordinibus qui sacrosancta mysteria contractant placuit ab uxoribus contineri.
 LII Ut res ecclesi• nemo distrahat.
-LIII Presbyteri et diaconi in graviore culpa convicti manus impositionem tamquam laici nequaquam 
+LIII Presbyteri et diaconi in graviore culpa convicti manus impositionem tamquam laici nequaquam 
+
 
 suscipiant.
 LIIII Presbyteri, diaconi vel clerici, qui causa sua ad transmarina putaverint appellandum, in communione minime suscipiantur.
@@ -387,7 +393,8 @@ folgt L Ut episcopus in diocesi factuis solam eam teneat plebem in qua extitit o
 
 94 EPISCOPUS korr. aus EPISCOPUS SUIS W411
 
-95 UNA CUM EPISCOPIS SUIS CONSEDISSET] CONSEDISSET CUM EPISCOPIS SUIS W411
+95 UNA CUM EPISCOPIS SUIS CONSEDISSET] CONSEDISSET CUM EPISCOPIS SUIS W411
+
 
 96 coepiscopis E97
 
@@ -419,7 +426,8 @@ folgt L Ut episcopus in diocesi factuis solam eam teneat plebem in qua extitit o
 
 110 suis] suis et korr. aus suis W411
 
-111 et W411
+111 et W411
+
 
 112 metropoli W411
 
@@ -453,7 +461,8 @@ folgt L Ut episcopus in diocesi factuis solam eam teneat plebem in qua extitit o
 
 127 placuit] placuit ut etiam V1341; placuit ut E97
 
-128 solemnissimum W411
+128 solemnissimum W411
+
 
 129 solum korr. aus solitum W411
 
@@ -487,7 +496,8 @@ folgt L Ut episcopus in diocesi factuis solam eam teneat plebem in qua extitit o
 
 144 cui crimen intenditur fehlt W411
 
-145 electorum iudicum die statuta] prime sedis W411
+145 electorum iudicum die statuta] prime sedis W411
+
 
 146 iudicium V1341
 
@@ -521,7 +531,8 @@ folgt L Ut episcopus in diocesi factuis solam eam teneat plebem in qua extitit o
 
 161 autem] autem nec W411
 
-162 noluerit] ut voluerit W411; voluerit E97
+162 noluerit] ut voluerit W411; voluerit E97
+
 
 163 damnationis] damnationis suae V630
 
@@ -555,7 +566,8 @@ folgt L Ut episcopus in diocesi factuis solam eam teneat plebem in qua extitit o
 
 178 acusatoris korr. aus acausatoris W411
 
-179 personam W411
+179 personam W411
+
 
 180 agendum W411
 
@@ -589,7 +601,8 @@ folgt L Ut episcopus in diocesi factuis solam eam teneat plebem in qua extitit o
 
 195 qui fehlt W411
 
-196 causam W411
+196 causam W411
+
 
 197 discutiunt W411
 
@@ -621,7 +634,8 @@ folgt L Ut episcopus in diocesi factuis solam eam teneat plebem in qua extitit o
 
 211 ipso] ipso ei V630
 
-212 sententia] sententia sententia W411
+212 sententia] sententia sententia W411
+
 
 213 et fehlt W411
 
@@ -655,7 +669,8 @@ folgt L Ut episcopus in diocesi factuis solam eam teneat plebem in qua extitit o
 
 228 sola W411
 
-229 potuerit W411; potuerint korr. aus potuerit E97
+229 potuerit W411; potuerint korr. aus potuerit E97
+
 
 230 aut fehlt W411
 
@@ -689,7 +704,8 @@ folgt L Ut episcopus in diocesi factuis solam eam teneat plebem in qua extitit o
 
 245 Kapitel fehlt W411
 
-246 consanguinei korr. aus consanguinei non V630
+246 consanguinei korr. aus consanguinei non V630
+
 
 247 XIII W411
 
@@ -721,7 +737,8 @@ folgt L Ut episcopus in diocesi factuis solam eam teneat plebem in qua extitit o
 
 261 recipiat fehlt W411
 
-262 Vor Ut] UT CUM CLERICIS EXTRANEAE FEMINE (EXTRANEAE FEMINE korr. aus EXTRANEAE) NON COHABITENT W411
+262 Vor Ut] UT CUM CLERICIS EXTRANEAE FEMINE (EXTRANEAE FEMINE korr. aus EXTRANEAE) NON COHABITENT W411
+
 
 263 hominibus W411
 
@@ -753,7 +770,8 @@ folgt L Ut episcopus in diocesi factuis solam eam teneat plebem in qua extitit o
 
 277 Vor Placuit] UT clerici (clerici korr. aus cleri) cum ad pubertatem venerint aut coniugium aut castitatem proficiantur W411
 
-278 ad fehlt W411
+278 ad fehlt W411
+
 
 279 coutatur W411
 
@@ -787,7 +805,8 @@ folgt L Ut episcopus in diocesi factuis solam eam teneat plebem in qua extitit o
 
 294 Vor Ut] DE PRAECIBUS ET ORATIONIBUS W411
 
-295 et fehlt W411
+295 et fehlt W411
+
 
 296 altari W411
 
@@ -819,7 +838,8 @@ folgt L Ut episcopus in diocesi factuis solam eam teneat plebem in qua extitit o
 
 310 ut W411
 
-311 solum W41
+311 solum W41
+
 
 312 se W411
 
@@ -853,7 +873,8 @@ folgt L Ut episcopus in diocesi factuis solam eam teneat plebem in qua extitit o
 
 327 consultu V1341
 
-328 cuiuscumque V630
+328 cuiuscumque V630
+
 
 329 primate fehlt W411
 
@@ -887,7 +908,8 @@ folgt L Ut episcopus in diocesi factuis solam eam teneat plebem in qua extitit o
 
 344 absente episcopo] absentiam episcopi W411
 
-345 Cuiuscumque] Cuiuscumque autem V1341
+345 Cuiuscumque] Cuiuscumque autem V1341
+
 
 346 abscidat W411
 
@@ -921,7 +943,8 @@ folgt L Ut episcopus in diocesi factuis solam eam teneat plebem in qua extitit o
 
 361 inconsulto] non consulto W411; V1341
 
-362 XXXVII fehlt V630
+362 XXXVII fehlt V630
+
 
 363 Vor Ut] UT clerici sine necessitate in aliena civitate non inmorentur W411
 
@@ -944,7 +967,8 @@ Quibus insertis (interlinear id est finito concilio ii legati suggesserunt quae 
 
 371 noceat W411
 
-372 repabtizationes] rebaptizationes et V630
+372 repabtizationes] rebaptizationes et V630
+
 
 373 crefonius E97
 
@@ -978,7 +1002,8 @@ Quibus insertis (interlinear id est finito concilio ii legati suggesserunt quae 
 
 388 episcopus dixit] dixit episcopus E97
 
-389 forma korr. aus formae V1341
+389 forma korr. aus formae V1341
+
 
 390 aestimabitur W411; V1341; E97
 
@@ -1010,7 +1035,8 @@ Quibus insertis (interlinear id est finito concilio ii legati suggesserunt quae 
 
 404 Vor Honoratus] UT NON PRAESUMAT EPISCOPUS ORDINARE PONTIFICEM W411
 
-405 Honorandus W411
+405 Honorandus W411
+
 
 406 episcopi fehlt W411
 
@@ -1044,7 +1070,8 @@ Quibus insertis (interlinear id est finito concilio ii legati suggesserunt quae 
 
 421 in] in hac korr. aus in V630; in hac W411; V1341
 
-422 ecclesia W411; V1341; E97; ecclesia korr. aus ecclesiam V630
+422 ecclesia W411; V1341; E97; ecclesia korr. aus ecclesiam V630
+
 
 423 frequentes B132
 
@@ -1078,7 +1105,8 @@ Quibus insertis (interlinear id est finito concilio ii legati suggesserunt quae 
 
 438 personae] person• cui V1341
 
-439 contradicendum B132; contradicentium korr. aus contradicendum est V1341
+439 contradicendum B132; contradicentium korr. aus contradicendum est V1341
+
 
 440 quae korr. aus qua V630
 
@@ -1110,7 +1138,8 @@ Quibus insertis (interlinear id est finito concilio ii legati suggesserunt quae 
 
 454 convenerimus korr. aus cumvenerimus W411
 
-455 per legatos] praelatos korr. aus perlatos W411
+455 per legatos] praelatos korr. aus perlatos W411
+
 
 456 petimus korr. aus ferimus W411
 
@@ -1137,7 +1166,8 @@ XLV Honoratus et urbanus dixerunt Et illud nobis verbo mandatum est ut quia cons
 
 467 At korr. aus Ad W411
 
-468 nonnull O93
+468 nonnull O93
+
 
 469 adepto korr. aus adempto W411
 
@@ -1171,7 +1201,8 @@ XLV Honoratus et urbanus dixerunt Et illud nobis verbo mandatum est ut quia cons
 
 484 malos fehlt W411; malos korr. aus maliis V1341
 
-485 cogitatus korr. aus cogitatos W411
+485 cogitatus korr. aus cogitatos W411
+
 
 486 pravae korr. aus prava W411
 
@@ -1201,7 +1232,8 @@ XLV Honoratus et urbanus dixerunt Et illud nobis verbo mandatum est ut quia cons
 
 499 fuerunt B132
 
-500 cartaginiensem V630
+500 cartaginiensem V630
+
 
 501 propriis quas korr. aus propriis W411
 
@@ -1235,7 +1267,8 @@ XLV Honoratus et urbanus dixerunt Et illud nobis verbo mandatum est ut quia cons
 
 516 propriis] propriis bonis korr. aus propriis W411
 
-517 puplica korr. aus supplicare W411
+517 puplica korr. aus supplicare W411
+
 
 518 careant auctoritate] auctoritate careant korr. aus auctoritate W411
 
@@ -1269,7 +1302,8 @@ XLV Honoratus et urbanus dixerunt Et illud nobis verbo mandatum est ut quia cons
 
 533 hunc fehlt W411
 
-534 baptizatus korr. aus baptizatu W411
+534 baptizatus korr. aus baptizatu W411
+
 
 535 parvitatis meae constat, id est] meam korr. aus apparuit baptismi constat W411
 
@@ -1303,7 +1337,8 @@ XLV Honoratus et urbanus dixerunt Et illud nobis verbo mandatum est ut quia cons
 
 550 id videtur] videtur korr. aus invidetur W411
 
-551 dicamus W411
+551 dicamus W411
+
 
 552 omnes korr. aus omne V630
 
@@ -1337,7 +1372,8 @@ XLV Honoratus et urbanus dixerunt Et illud nobis verbo mandatum est ut quia cons
 
 567 novistis korr. aus istis W411
 
-568 interlinear da E97
+568 interlinear da E97
+
 
 569 cumsacerdotum W411
 
@@ -1371,7 +1407,8 @@ XLV Honoratus et urbanus dixerunt Et illud nobis verbo mandatum est ut quia cons
 
 584 quod licet] quodlibet V630; B132; V1341
 
-585 vindandum B132
+585 vindandum B132
+
 
 586 fuerit sibi] sibi fuerit W411
 
@@ -1405,7 +1442,8 @@ XLV Honoratus et urbanus dixerunt Et illud nobis verbo mandatum est ut quia cons
 
 601 dixerunt korr. aus dixerint B132
 
-602 Audiamus W411
+602 Audiamus W411
+
 
 603 ut fehlt W411
 
@@ -1684,4 +1722,3 @@ XLV Honoratus et urbanus dixerunt Et illud nobis verbo mandatum est ut quia cons
 
 
 
-PAGE  35

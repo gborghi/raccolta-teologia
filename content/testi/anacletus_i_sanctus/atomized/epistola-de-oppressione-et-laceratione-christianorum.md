@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola de Oppressione et Laceratione Christianorum"
 author: "Anacletus I Sanctus"
 unitType: work
 tags:
@@ -10,535 +10,535 @@ tags:
 <div class="atom-reader" data-work="testi/anacletus_i_sanctus/atomized/epistola-de-oppressione-et-laceratione-christianorum" data-author="Anacletus I Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola de Oppressione et Laceratione Christianorum" data-chapter="" data-kind="intro"></span>
 
 
 0076-0088- SS Anacletus I - Epistola de Oppressione et Laceratione Christianorum
 
 O93, f. 4ra; N442, f. 19rb; V630, f. 18vb; I83. f. 35ra; VD38, f. 32rb; SG670, p. 40 (49)a; Bcan4, f. 39v
 
-INCIPIT HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote1sym#sdfootnote1sym" 1  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote2sym#sdfootnote2sym" 2 EPISTOLA HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote3sym#sdfootnote3sym" 3 ANACLETI PAPAE DE HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote4sym#sdfootnote4sym" 4 OPPRESSIONE ET HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote5sym#sdfootnote5sym" 5 LACERATIONE CHRISTIANORUM ET, QUOD HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote6sym#sdfootnote6sym" 6 ECCLESIA NAVI COMPARETUR, ATQUE DE CETERIS IBI HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote7sym#sdfootnote7sym" 7 INSERTIS HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote8sym#sdfootnote8sym" 8 OMNIBUS EPISCOPIS DIRECTA HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote9sym#sdfootnote9sym" 9. <VD38, f. 32va> 
+INCIPIT 1  2 EPISTOLA 3 ANACLETI PAPAE DE 4 OPPRESSIONE ET 5 LACERATIONE CHRISTIANORUM ET, QUOD 6 ECCLESIA NAVI COMPARETUR, ATQUE DE CETERIS IBI 7 INSERTIS 8 OMNIBUS EPISCOPIS DIRECTA 9. <VD38, f. 32va> 
 
-Anacletus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote10sym#sdfootnote10sym" 10 servus Christi Iesu in sede apostolica domino serviens episcopis omnibus et ceteris cunctis fidelibus, qui coaequalem vobiscum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote11sym#sdfootnote11sym" 11 sortiti HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote12sym#sdfootnote12sym" 12 sunt fidem, gratia vobis et pax atque consolatio <I83, f. 35rb> multiplicetur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote13sym#sdfootnote13sym" 13 a domino in saecula HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote14sym#sdfootnote14sym" 14.
-Benedictus deus et pater domini nostri Iesu Christi, qui secundum magnam misericordiam suam regeneravit nos in spem vivam per resurrectionem Christi Iesu ex mortuis in hereditatem <O93, f. 4va> incorruptibilem et incontaminatam HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote15sym#sdfootnote15sym" 15 et immarcescibilem HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote16sym#sdfootnote16sym" 16 conservatam in caelis in vobis, qui in virtute dei custodimini HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote17sym#sdfootnote17sym" 17 per fidem in HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote18sym#sdfootnote18sym" 18 salutem paratam revelari in tempore <SG670, p. 40 (49)b> novissimo, in quo exultabitis, modicum nunc, si HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote19sym#sdfootnote19sym" 19 oportet HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote20sym#sdfootnote20sym" 20 contristari <V630, f. 19ra> in variis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote21sym#sdfootnote21sym" 21 temptationibus, ut probatio vestrae fidei multo pretiosior sit auro, quod per ignem probatur, si tamen in tribulationibus experti HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote22sym#sdfootnote22sym" 22 probati inveniamini. Patientes estote, dilectissimi, quia patientia probationem operatur, probatio HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote23sym#sdfootnote23sym" 23 vero spem, spes autem non confundit. Ecce agricola exspectat pretiosum fructum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote24sym#sdfootnote24sym" 24 terrae patienter ferens, donec accipiat temporaneum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote25sym#sdfootnote25sym" 25 et serotinum. Si agricolae haec patienter ferunt pro temporalibus fructibus, quanto magis vos pro aeternis patientes esse debetis? Estote ergo patientes et confirmate corda vestra, ut adveniente <I83, f. 35va> iudice Christo laeti et probati esse valeatis. Nolite ingemiscere in alterutrum, <VD38, f. 32vb> ut non iudicemini. Ecce HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote26sym#sdfootnote26sym" 26 iudex ante ianuam assistit. Exemplum accipite HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote27sym#sdfootnote27sym" 27, carissimi, laboris et patientiae prophetas HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote28sym#sdfootnote28sym" 28, qui locuti sunt <SG670, p. 41 (48)a> in nomine domini. En HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote29sym#sdfootnote29sym" 29 beatificamus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote30sym#sdfootnote30sym" 30, qui sustinuerunt. Sufferentiam HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote31sym#sdfootnote31sym" 31 Iob audistis et finem domini vidistis, quoniam misericors et miserator est HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote32sym#sdfootnote32sym" 32 dominus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote33sym#sdfootnote33sym" 33.
-Tribulationes vestras audivimus, fratres, tam per vestros quam et per aliorum apocrisiarios HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote34sym#sdfootnote34sym" 34, super quibus valde dolemus vobisque compatimur et auxilium ferre, prout ipse largitus fuerit, qui pro nobis non solum tribulatus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote35sym#sdfootnote35sym" 35, sed etiam passus est, parati sumus. Nolite mirari, carissimi, qui persecutiones patimini, quasi novi vobis aliquid contingat, sed communicantes Christi passionibus gaudete, ut HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote36sym#sdfootnote36sym" 36 et in revelatione gloriae eius gaudeatis exultantes. <N442, f. 19va> Si exprobramini HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote37sym#sdfootnote37sym" 37  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote38sym#sdfootnote38sym" 38 in nomine Christi, beati eritis, quoniam, quod est honoris, gloriae et virtutis dei et HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote39sym#sdfootnote39sym" 39, quia HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote40sym#sdfootnote40sym" 40 est eius spiritus, super vos requiescet. Nemo autem vestrum patiatur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote41sym#sdfootnote41sym" 41 quasi homicida aut fur aut maledicus aut alienorum appetitor HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote42sym#sdfootnote42sym" 42, si <I83, f. 35vb> autem ut christianus, non <SG670, p. 41 (48)b> erubescat, glorificet autem deum in isto nomine, quoniam tempus est, ut incipiat HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote43sym#sdfootnote43sym" 43 iudicium de domo dei. Si autem primum a nobis, quis finis eorum, qui non credunt dei evangelio? Et si iustus vix HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote44sym#sdfootnote44sym" 44 salvabitur, impius et peccator, ubi parebunt? <VD38, f. 33ra> Itaque et hi, qui patiuntur secundum voluntatem dei, fideli creatori commendant animas suas in benefactis.
-Nam HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote45sym#sdfootnote45sym" 45, ut ait beatus Clemens praedictus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote46sym#sdfootnote46sym" 46 antecessor noster, similis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote47sym#sdfootnote47sym" 47  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote48sym#sdfootnote48sym" 48 est omnis ecclesiae status HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote49sym#sdfootnote49sym" 49 navi magnae, quae per undosum pelagus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote50sym#sdfootnote50sym" 50 diversis e locis et regionibus viros <Bcan4, f. 40r> portat ad unam potentis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote51sym#sdfootnote51sym" 51 regni urbem properare cupientes HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote52sym#sdfootnote52sym" 52. Sit ergo navis auctor HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote53sym#sdfootnote53sym" 53 huius dominus ipse omnipotens deus, gubernator vero sit HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote54sym#sdfootnote54sym" 54 Christus, tunc HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote55sym#sdfootnote55sym" 55 deinde proretae officium episcopus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote56sym#sdfootnote56sym" 56 impleat, presbyteri HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote57sym#sdfootnote57sym" 57 nautarum, <V630, f. 19rb> diaconi dispensatorum locum teneant, hi, qui catecizant HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote58sym#sdfootnote58sym" 58, naustologis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote59sym#sdfootnote59sym" 59 conferuntur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote60sym#sdfootnote60sym" 60. Epibatis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote61sym#sdfootnote61sym" 61 autem toti<SG670, p. 42a>us fraternitatis multitudo sit similis. Ipsum quoque mare hic mundus habeatur. Ventorum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote62sym#sdfootnote62sym" 62 vero varietates et turbinum diversis temptationibus conferantur, <I83, f. 36ra> persecutiones, tribulationes sive pericula fluctibus exaequentur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote63sym#sdfootnote63sym" 63. Terreni vero spiritus, qui vel HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote64sym#sdfootnote64sym" 64 de torrentibus vel convallibus spirant, pseudoprophetarum et seductorum seu pravae doctrinae verba docentur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote65sym#sdfootnote65sym" 65, promuntoria vero et loca confragosa hi, qui in potestatibus saeculi HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote66sym#sdfootnote66sym" 66 sunt iudices et pericula minantur ac mortes HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote67sym#sdfootnote67sym" 67. Bithalassa vero loca HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote68sym#sdfootnote68sym" 68, quae duplicibus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote69sym#sdfootnote69sym" 69 undae fallacis aestibus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote70sym#sdfootnote70sym" 70 verberantur, dubiis mente et repromissionum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote71sym#sdfootnote71sym" 71 veritate HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote72sym#sdfootnote72sym" 72 nutantibus conferantur atque his, <VD38, f. 33rb> qui irrationabili fidem nostram HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote73sym#sdfootnote73sym" 73 ratione discutiunt HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote74sym#sdfootnote74sym" 74. Hypocritae vero et dolosi piratis similes habeantur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote75sym#sdfootnote75sym" 75. Iam vero rapidus vertex HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote76sym#sdfootnote76sym" 76 et tartarea carybdis et saxis illisa HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote77sym#sdfootnote77sym" 77 naufragia ac mortiferae sub<SG670, p. 42b>mersiones, quid aliud aestimanda sunt quam peccata? Restat igitur, ut haec navis cursu HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote78sym#sdfootnote78sym" 78 prospero tuta possit portum desideratae urbis intrare HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote79sym#sdfootnote79sym" 79 et ita deo precem fundere, ut navigantes mereantur audiri.
-Audivimus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote80sym#sdfootnote80sym" 80, fratres, quod quidam HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote81sym#sdfootnote81sym" 81 detrahunt et accusant sacerdotes dei cupientes eos damnare HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote82sym#sdfootnote82sym" 82 non intellegentes forsitan, quod <I83, f. 36rb> iniuria HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote83sym#sdfootnote83sym" 83 sacerdotum ad Christum pertinet, cuius vice funguntur. Nec HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote84sym#sdfootnote84sym" 84 hoc aspiciunt, quod beatus princeps apostolorum instructor noster ait: Deponentes igitur omnem maliciam et omnem HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote85sym#sdfootnote85sym" 85 dolum et simulationes et invi<N442, f. 19vb>dias et omnes detractiones, sicut modo geniti infantes rationabiles HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote86sym#sdfootnote86sym" 86 sine dolo lac concupiscite, ut in eo <O93, f. 4vb> crescatis in salutem. Et dominus per prophetam inquit: Qui vult vitam diligere et videre dies bonos, coerceat linguam suam a malo, et labia eius ne loquantur dolum, <SG670, p. 43a> et cetera HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote87sym#sdfootnote87sym" 87. Qui autem ista transgrediuntur, profecto transgressores legis dei et contemptores atque inoboedientes <VD38, f. 33va> eius praeceptis exsistunt. Unde et beatus Iacobus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote88sym#sdfootnote88sym" 88 apostolus ait: Si diligitis proximos sicut vosmetipsos HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote89sym#sdfootnote89sym" 89, bene facitis, si autem personas accipitis, peccatum operamini, redarguti HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote90sym#sdfootnote90sym" 90  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote91sym#sdfootnote91sym" 91 a lege quasi transgressores, et cetera. Et beati HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote92sym#sdfootnote92sym" 92 apostoli ac praedecessor HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote93sym#sdfootnote93sym" 93 noster Clemens, vir apostolicus et spiritu dei plenus, unacum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote94sym#sdfootnote94sym" 94 reliquis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote95sym#sdfootnote95sym" 95 sanctis collegis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote96sym#sdfootnote96sym" 96  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote97sym#sdfootnote97sym" 97 suis statuit dicens: Accusandi HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote98sym#sdfootnote98sym" 98 vel testificandi licentia denegetur, <I83, f. 36va> qui christia<V630, f. 19va>nae religionis et nominis dignitatem et suae legis vel sui propositi HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote99sym#sdfootnote99sym" 99 normam aut regulariter prohibita neglexerint. Transgressores HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote100sym#sdfootnote100sym" 100 enim sponte legis suae eiusque violatores apostatae HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote101sym#sdfootnote101sym" 101  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote102sym#sdfootnote102sym" 102 nominantur. Omnis enim apostata HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote103sym#sdfootnote103sym" 103 refutandus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote104sym#sdfootnote104sym" 104 est HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote105sym#sdfootnote105sym" 105 ante reversionem suam, non HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote106sym#sdfootnote106sym" 106 in accu<SG670, p. 43b>satione recte agentium aut testimonio suscipiendus, quia vir duplex animo inconstans HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote107sym#sdfootnote107sym" 107  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote108sym#sdfootnote108sym" 108 est in omnibus viis suis. Quicumque HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote109sym#sdfootnote109sym" 109 autem, ut ait apostolus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote110sym#sdfootnote110sym" 110 Iacobus, totam legem servaverit, offendit autem in uno, factus est omnium reus. Qui enim dixit: Non moechaberis, dixit et: non occides. Quod si non moechaberis, occides HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote111sym#sdfootnote111sym" 111 autem, factus es transgressor legis. Sic loquimini et sic facite sicut per legem libertatis incipientes iudicari. Iudicium enim sine misericordia illi, qui non fecit HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote112sym#sdfootnote112sym" 112 misericordiam. Superexaltat HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote113sym#sdfootnote113sym" 113 autem misericordia HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote114sym#sdfootnote114sym" 114 iudicio HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote115sym#sdfootnote115sym" 115, <VD38, f. 33vb> et dominus ait: Nolo mortem peccatoris, <Bcan4, f. 40v> sed ut convertatur et vivat, et multa talia horumque HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote116sym#sdfootnote116sym" 116 similia. Nemo HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote117sym#sdfootnote117sym" 117 enim, inquit apostolus, nostrum sibi vivit, et nemo sibi moritur, sive HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote118sym#sdfootnote118sym" 118 ergo vivimus sive morimur, domini sumus. In <I83, f. 36vb> hoc enim HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote119sym#sdfootnote119sym" 119 Christus mor<SG670, p. 44a>tuus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote120sym#sdfootnote120sym" 120 est HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote121sym#sdfootnote121sym" 121 et revixit, ut et mortuorum et vivorum dominetur. Tu autem, quid HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote122sym#sdfootnote122sym" 122 iudicas fratrem tuum, aut tu, quare spernis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote123sym#sdfootnote123sym" 123 fratrem tuum? Omnes enim stabimus ante tribunal dei HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote124sym#sdfootnote124sym" 124. Scriptum est enim: Vivo ego, dicit dominus, quoniam mihi flectetur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote125sym#sdfootnote125sym" 125 omne genu, et omnis lingua confitebitur deo HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote126sym#sdfootnote126sym" 126. Itaque HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote127sym#sdfootnote127sym" 127 unusquisque nostrum pro se rationem reddet deo. Non ergo amplius invicem iudicemus, sed hoc iudicate magis, ne ponatis offendiculum fratri vel scandalum. Scimus enim, quia multum derogatio praevalet, quando derogator HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote128sym#sdfootnote128sym" 128 creditur fide dignus. Ideo, fratres, variis detractionibus et HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote129sym#sdfootnote129sym" 129 accusationibus non oportet labefactari HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote130sym#sdfootnote130sym" 130 iudices et primates ecclesiae, sed magis apostolorum et doctorum regulis informari et roborari. Unde iustum est omnes HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote131sym#sdfootnote131sym" 131 in HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote132sym#sdfootnote132sym" 132 universo Romanorum orbe doctores legis ea, quae legis sunt recte sapere et operari HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote133sym#sdfootnote133sym" 133, et <SG670, p. 44b> non regulas nascentis <N442, f. 20ra> ecclesiae confundi HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote134sym#sdfootnote134sym" 134, aut fidem ac HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote135sym#sdfootnote135sym" 135 doctrinam apostolorum variis maculare doctrinis, nec fratres infestare HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote136sym#sdfootnote136sym" 136. Si autem omnia in hoc <I83, f. 37ra> saeculo vindicata essent, <VD38, f. 34ra> locum divina iudicia non haberent. Supervacuis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote137sym#sdfootnote137sym" 137 enim ad HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote138sym#sdfootnote138sym" 138 beneficia HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote139sym#sdfootnote139sym" 139 laborat impendiis, qui HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote140sym#sdfootnote140sym" 140 solem certat facibus adiuvare HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote141sym#sdfootnote141sym" 141. Ideo si aliquis putat HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote142sym#sdfootnote142sym" 142 deo in hoc placere, quod servos suos HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote143sym#sdfootnote143sym" 143 accusat et, ut meliores fiant, dicit se hoc agere, in vanum laborat <V630, f. 19vb> et plus invidiae HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote144sym#sdfootnote144sym" 144 stimulis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote145sym#sdfootnote145sym" 145 agitatur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote146sym#sdfootnote146sym" 146  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote147sym#sdfootnote147sym" 147 quam caritatis, quoniam gratiae plenitudo adiectione non indiget nec ulla HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote148sym#sdfootnote148sym" 148 requirit commendationis augmenta. Erigit HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote149sym#sdfootnote149sym" 149 ergo doctores conscientia HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote150sym#sdfootnote150sym" 150 sua et, si quando incertis temporum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote151sym#sdfootnote151sym" 151 flatibus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote152sym#sdfootnote152sym" 152 opponuntur, sustinent mala, quae saeculis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote153sym#sdfootnote153sym" 153 magis sunt ascribenda quam meritis. Datam HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote154sym#sdfootnote154sym" 154 enim scimus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote155sym#sdfootnote155sym" 155 satanae potestatem, ut servos <SG670, p. 45a> Christi cribraret HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote156sym#sdfootnote156sym" 156, ut, quod de tritico inveniri HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote157sym#sdfootnote157sym" 157 possit HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote158sym#sdfootnote158sym" 158, horreis iungeretur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote159sym#sdfootnote159sym" 159 et, quod de paleis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote160sym#sdfootnote160sym" 160, ad ignium HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote161sym#sdfootnote161sym" 161 alimenta transiret HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote162sym#sdfootnote162sym" 162.
-Ad vos specialiter dictum est: Nolite timere pusillus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote163sym#sdfootnote163sym" 163 grex HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote164sym#sdfootnote164sym" 164, complacuit HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote165sym#sdfootnote165sym" 165 patri HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote166sym#sdfootnote166sym" 166 vestro dare HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote167sym#sdfootnote167sym" 167 vobis regnum, venit inter vos gladius perfidorum, ut marcida HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote168sym#sdfootnote168sym" 168 ecclesiae membra resecaret HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote169sym#sdfootnote169sym" 169 et ad caelestem gloriam sana HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote170sym#sdfootnote170sym" 170 perduceret. Quos ha<I83, f. 37rb>beat Christus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote171sym#sdfootnote171sym" 171 milites, certamen ostendit, qui triumphum mereantur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote172sym#sdfootnote172sym" 172, per bella cognoscuntur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote173sym#sdfootnote173sym" 173.
-Scimus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote174sym#sdfootnote174sym" 174 autem multos ob id infestare HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote175sym#sdfootnote175sym" 175 doctores, ut eos perdant et propriae voluntatis placita adimpleant. Non propterea tamen doctores, in quantum vires <VD38, f. 34rb> suppetunt HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote176sym#sdfootnote176sym" 176, a recta aemulatione HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote177sym#sdfootnote177sym" 177 et bona intentione HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote178sym#sdfootnote178sym" 178 recedere debent scientes, quia beati, qui persecutionem HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote179sym#sdfootnote179sym" 179 paciuntur propter iustitiam.
-Nihil HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote180sym#sdfootnote180sym" 180 autem illo HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote181sym#sdfootnote181sym" 181 est pastore miserius, qui luporum <SG670, p. 45b> laudibus gloriatur. Quibus si HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote182sym#sdfootnote182sym" 182 placere voluerit atque ab HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote183sym#sdfootnote183sym" 183 his amari delegerit, erit HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote184sym#sdfootnote184sym" 184 hinc HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote185sym#sdfootnote185sym" 185 ovibus magna pernicies HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote186sym#sdfootnote186sym" 186. Nullus ergo pastorum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote187sym#sdfootnote187sym" 187 placere lupis et gregibus ovium potest. Perdit enim laboris memoriam mens terrenis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote188sym#sdfootnote188sym" 188 obligata carceribus. Sicut artium in suo HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote189sym#sdfootnote189sym" 189 quoque HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote190sym#sdfootnote190sym" 190 opere HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote191sym#sdfootnote191sym" 191 invenitur mater instantia, ita noverca eruditionis est neglegentia. Nullus ergo praeiudicium alteri faciat, <O93, f. 5ra> neque, quod sibi fieri non vult, exerceat HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote192sym#sdfootnote192sym" 192. Nemo dictum de aliquo inveniet HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote193sym#sdfootnote193sym" 193, quod in eius HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote194sym#sdfootnote194sym" 194 actibus non agnoscat. Ego autem labefactatam HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote195sym#sdfootnote195sym" 195 <I83, f. 37va> non solum quietem meam, sed et salutem inimicorum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote196sym#sdfootnote196sym" 196 valetudine et rumorum procellis agnosco. Potens est divinitas immensae HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote197sym#sdfootnote197sym" 197 tempestatis incerta bono serenitatis amovere. Et quid aliud, si HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote198sym#sdfootnote198sym" 198 Christus passus est pro nobis, vobis relinquens exemplum, <SG670, p. 46a> ut HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote199sym#sdfootnote199sym" 199 sequamur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote200sym#sdfootnote200sym" 200 vestigia eius, <Bcan4, f. 41r> et apostoli passi sunt, sequentes eius exemplum et reliqui patres, nisi ut sequamur tam doctrinam eorum quam et exemplum, et patiamur adversa pro Christo, et cum patribus atque cum fratribus crucem portemus eorumque tribulationibus compatiamur, ut Christi veri discipuli inveniamur, qui dixit: <VD38, f. 34va> Qui vult venire post me, abneget semet<N442, f. 20rb>ipsum et tollat <V630, f. 20ra> crucem suam et sequatur me, et reliqua. Praesumptio HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote201sym#sdfootnote201sym" 201 est, si dominorum beneficia HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote202sym#sdfootnote202sym" 202 famuli non sequantur. Obsequium ergo aestimandum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote203sym#sdfootnote203sym" 203 puto, quod pariturus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote204sym#sdfootnote204sym" 204 impendo. Quid est enim HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote205sym#sdfootnote205sym" 205, quod plus creditur filii vocabulum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote206sym#sdfootnote206sym" 206 valere quam obsequium? Et non quaeritur, quid in HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote207sym#sdfootnote207sym" 207 amoris lance promoveas HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote208sym#sdfootnote208sym" 208, sed quale <I83, f. 37vb> ad praeiudicium aestimanti HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote209sym#sdfootnote209sym" 209 nomen opponas, cum apud prudentes frustra <SG670, p. 46b> sobolem HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote210sym#sdfootnote210sym" 210 dicimus, nisi exhibeat, quod vocatur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote211sym#sdfootnote211sym" 211. Ego vero nolo HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote212sym#sdfootnote212sym" 212 errore meo alienas culpas asserere HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote213sym#sdfootnote213sym" 213, ut HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote214sym#sdfootnote214sym" 214 factum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote215sym#sdfootnote215sym" 215, quod HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote216sym#sdfootnote216sym" 216 doleo, admisisse HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote217sym#sdfootnote217sym" 217 convincar. Odisti, inquit dominus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote218sym#sdfootnote218sym" 218 per prophetam, omnes operantes iniquitatem, perdes loquentes mendacium. Virum sanguinum et dolosum abominabitur dominus, ego autem in multitudine misericordiae tuae HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote219sym#sdfootnote219sym" 219 introibo in domum tuam adoraboque HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote220sym#sdfootnote220sym" 220 in templo sancto tuo in timore tuo. Domine HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote221sym#sdfootnote221sym" 221, deduc me in iustitia tua propter inimicos HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote222sym#sdfootnote222sym" 222 meos, dirige ante faciem meam viam tuam, non est HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote223sym#sdfootnote223sym" 223 in ore eorum rectum, interiora eorum insidiae, sepulchrum patens HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote224sym#sdfootnote224sym" 224 guttur eorum, linguam suam lenificant HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote225sym#sdfootnote225sym" 225  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote226sym#sdfootnote226sym" 226. Condemna eos, deus, decidant a consiliis suis, iuxta multitudinem HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote227sym#sdfootnote227sym" 227 scelerum eorum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote228sym#sdfootnote228sym" 228  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote229sym#sdfootnote229sym" 229 expelle eos, quoniam provocaverunt HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote230sym#sdfootnote230sym" 230 te HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote231sym#sdfootnote231sym" 231. Et laetentur omnes, qui sperant in te, in saeculum laudabunt HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote232sym#sdfootnote232sym" 232. <VD38, f. 34vb> Et proteges eos, et laetabuntur in te, qui diligunt <SG670, p. 47a> nomen tuum, quia HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote233sym#sdfootnote233sym" 233 tu benedicis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote234sym#sdfootnote234sym" 234 iusto. Domine, ut HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote235sym#sdfootnote235sym" 235 hasta placabilitatis coronabis eum. <I83, f. 38ra> Deo HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote236sym#sdfootnote236sym" 236 enim perfecte sacrificantes non debent vexari, sed portari HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote237sym#sdfootnote237sym" 237, consolari atque ab omnibus venerari.
-Ipsi autem, quando domino sacrificant, non soli hoc agere debent, sed testes secum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote238sym#sdfootnote238sym" 238 adhibeant, ut domino perfecte in sacratis deo sacrificare locis probentur. Ait namque auctoritas legis divinae: Vide, ne offeras HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote239sym#sdfootnote239sym" 239 holocausta tua in omni loco, quem videris, sed in loco, quem elegerit HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote240sym#sdfootnote240sym" 240 dominus deus tuus.
-Episcopus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote241sym#sdfootnote241sym" 241  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote242sym#sdfootnote242sym" 242  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote243sym#sdfootnote243sym" 243 deo sacrificans testes HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote244sym#sdfootnote244sym" 244, ut HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote245sym#sdfootnote245sym" 245 praefixum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote246sym#sdfootnote246sym" 246 est, secum habeat et plures quam alius HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote247sym#sdfootnote247sym" 247 sacerdos. Sicut HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote248sym#sdfootnote248sym" 248 enim maioris HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote249sym#sdfootnote249sym" 249 honoris gradu fruitur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote250sym#sdfootnote250sym" 250  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote251sym#sdfootnote251sym" 251, sic maioris testimonii HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote252sym#sdfootnote252sym" 252 incrementatione HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote253sym#sdfootnote253sym" 253 indiget. In sollemnioribus quippe diebus aut septem aut quinque aut tres diaconos, qui eius oculi dicuntur, et subdiaconos atque reliquos ministros secum habeat, qui sacris induti ves<SG670, p. 47b>timentis in fronte HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote254sym#sdfootnote254sym" 254 et a tergo et HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote255sym#sdfootnote255sym" 255 presbyteri e HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote256sym#sdfootnote256sym" 256 regione dextra levaque HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote257sym#sdfootnote257sym" 257, contrito corde <V630, f. 20rb> et humiliato spiritu HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote258sym#sdfootnote258sym" 258 ac prono HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote259sym#sdfootnote259sym" 259 stent vultu custodientes eum a malivolis hominibus et consensum eius praebeant sacrificio. Peracta HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote260sym#sdfootnote260sym" 260 autem consecratione omnes communi<I83, f. 38rb>cent, qui noluerint ecclesiasticis carere liminibus. <VD38, f. 35ra> Sic HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote261sym#sdfootnote261sym" 261 enim et apostoli statuerunt et HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote262sym#sdfootnote262sym" 262 sancta Romana tenet ecclesia.
-Servite, inquit dominus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote263sym#sdfootnote263sym" 263  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote264sym#sdfootnote264sym" 264 per prophetam HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote265sym#sdfootnote265sym" 265 David, in timore et exultate HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote266sym#sdfootnote266sym" 266 ei in HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote267sym#sdfootnote267sym" 267 tremore, <N442, f. 20va> adorate pure, ne forte irascatur et pereatis de via. Ille enim non HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote268sym#sdfootnote268sym" 268 perit HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote269sym#sdfootnote269sym" 269 de via, qui recte graditur et praecepta custodit maiorum. Doceri HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote270sym#sdfootnote270sym" 270 ergo omnes oportet, qui domini sacerdotio funguntur, ut et HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote271sym#sdfootnote271sym" 271 ceteros instruant HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote272sym#sdfootnote272sym" 272 et sibi proficiant. Scriptum est autem: Qui docti fuerint, fulgebunt quasi splendor firmamenti, et qui ad iustitiam erudiunt multos, quasi stellae in perpetuas aeternitates. Et alibi: <SG670, p. 48a> Populus autem sciens deum suum obtinebit et faciet, et docti in populo docebunt plurimos HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote273sym#sdfootnote273sym" 273. Ipsa enim <Bcan4, f. 41v> veritas per se infert et dicit: Beatus est, qui non fuerit scandalizatus in me. Ille procul dubio scandalizatus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote274sym#sdfootnote274sym" 274 est in deum, qui recte HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote275sym#sdfootnote275sym" 275 non docet, et qui eius scandalizat episcopum vel sacerdotem. Impie namque agen<I83, f. 38va>tes sunt impii, neque intellegent HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote276sym#sdfootnote276sym" 276 omnes impii, porro docti intellegent HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote277sym#sdfootnote277sym" 277. Omnes enim in HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote278sym#sdfootnote278sym" 278 invicem humilitatem insinuate, quia deus superbis resistit, humilibus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote279sym#sdfootnote279sym" 279 dat gratiam. Nolite, inquit Ioannes apostolus, omni HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote280sym#sdfootnote280sym" 280 spiritui HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote281sym#sdfootnote281sym" 281 credere, sed probate spiritus, si ex deo sunt, quoniam pseudoprophetae exierunt in mundum. <VD38, f. 35rb> Et idem ipse alibi ait: Vos, quod HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote282sym#sdfootnote282sym" 282 audistis ab initio, in vobis permaneat, si in vobis permanserit, quod ab initio audistis, et vos in filio et patre manebitis. Et haec est repromissio HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote283sym#sdfootnote283sym" 283, <O93, f. 5rb> quam ipse pollicitus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote284sym#sdfootnote284sym" 284  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote285sym#sdfootnote285sym" 285 est nobis, vita aeter<SG670, p. 48b>na HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote286sym#sdfootnote286sym" 286. Haec scripsi vobis de his, qui seducunt HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote287sym#sdfootnote287sym" 287 vos. Et vos unctionem, quam accepistis ab eo, maneat in vobis. Et non necesse habetis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote288sym#sdfootnote288sym" 288, ut aliquis doceat vos, sed sicut unctio eius docet vos de omnibus, et verum est, et HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote289sym#sdfootnote289sym" 289 non est mendacium, et sicut docuit vos, manete in eo. Et nunc, filioli, manete in eo et HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote290sym#sdfootnote290sym" 290, cum apparuerit, habemus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote291sym#sdfootnote291sym" 291 fiduciam, et HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote292sym#sdfootnote292sym" 292 non confundamur ab eo in adventu eius. Scitis, quoniam iustus est, scitote, quoniam et omnis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote293sym#sdfootnote293sym" 293, qui facit iustitiam HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote294sym#sdfootnote294sym" 294, <I83, f. 38vb> ex ipso natus est. Videte, qualem caritatem dedit nobis pater, ut filii dei nominemur et simus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote295sym#sdfootnote295sym" 295. Propter hoc mundus non novit nos, quia non novit eum. Carissimi, nunc filii dei sumus et nondum apparuit, quid HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote296sym#sdfootnote296sym" 296 erimus. Scimus, quoniam, cum <V630, f. 20va> apparuerit, similes ei erimus, quoniam videbimus eum, sicuti est. Et omnis, qui habet spem hanc in eo, sanctificat se, sicut et ille sanctus est. Omnis, qui facit peccatum, <SG670, p. 49a> et iniquitatem facit, et peccatum est iniquitas. Et scitis, quia ille apparuit, ut peccata tolleret, et peccatum in eo non est. Omnis, qui in eo HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote297sym#sdfootnote297sym" 297 <VD38, f. 35va> manet, non peccat HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote298sym#sdfootnote298sym" 298, et omnis, qui peccat, non vidit eum nec cognovit eum. Filioli, nemo vos seducat. Qui facit iustitiam, iustus est, sicut et ille iustus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote299sym#sdfootnote299sym" 299 est. Qui facit peccatum, ex diabolo est, quoniam ab initio diabolus peccat. In hoc apparuit filius dei, ut dissolvat HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote300sym#sdfootnote300sym" 300 opera diaboli. Omnis, qui natus est ex deo, peccatum non facit, quoniam semen ipsius in eo manet, et non potest peccare, quoniam ex deo natus est. In hoc manifesti sunt filii dei et filii diaboli. Omnis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote301sym#sdfootnote301sym" 301, qui non est iustus, <I83, f. 39ra> non est de HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote302sym#sdfootnote302sym" 302 deo et, qui non diligit fratrem suum, quoniam haec est annuntiatio, quam audistis ab i<N442, f. 20vb>nitio, ut diligamus alterutrum, non sicut Cain, qui ex maligno <SG670, p. 49b> erat et occidit fratrem suum, et propter hoc occidit eum, quoniam opera eius maligna erant HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote303sym#sdfootnote303sym" 303, fratris autem HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote304sym#sdfootnote304sym" 304 eius HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote305sym#sdfootnote305sym" 305 iusta. Nolite mirari, fratres, si odit vos mundus. Nos scimus, quoniam translati sumus de morte in HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote306sym#sdfootnote306sym" 306 vitam, quoniam diligimus fratres. Qui non diligit, manet in morte. Omnis, qui odit fratrem suum, homicida est. Et scitis, quia HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote307sym#sdfootnote307sym" 307 omnis homicida non habet vitam aeternam in semetipso HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote308sym#sdfootnote308sym" 308 manentem. In hoc cognovimus caritatem dei, quoniam HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote309sym#sdfootnote309sym" 309 ille pro nobis animam suam posuit, et nos debemus pro fratribus animas ponere. Qui habuerit substantiam HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote310sym#sdfootnote310sym" 310 mundi et viderit fratrem <VD38, f. 35vb> suum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote311sym#sdfootnote311sym" 311 necessitatem HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote312sym#sdfootnote312sym" 312 habere et clauserit viscera sua ab eo, quomodo caritas dei manet in eo? Filioli HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote313sym#sdfootnote313sym" 313, non diligamus verbo nec HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote314sym#sdfootnote314sym" 314 lingua, sed opere et veritate. In hoc cognoscimus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote315sym#sdfootnote315sym" 315, quoniam ex veritate sumus, et in conspectu eius suademus corda nostra, quoniam, <SG670, p. 50a> si repraehenderit nos cor HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote316sym#sdfootnote316sym" 316, maior est deus corde nostro, et no<I83, f. 39rb>vit omnia. Carissimi, si cor nostrum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote317sym#sdfootnote317sym" 317 repraehenderit nos, fiduciam habemus ad HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote318sym#sdfootnote318sym" 318 deum, et quicquid petierimus, accipiemus ab eo, quoniam mandata eius custodimus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote319sym#sdfootnote319sym" 319 et ea, quae sunt placita coram eo, facimus. Et hoc est mandatum eius HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote320sym#sdfootnote320sym" 320, ut credamus in nomine filii eius Iesu Christi et diligamus alterutrum, sicut dedit mandatum nobis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote321sym#sdfootnote321sym" 321. Et qui servat mandata eius, in illo manet et ipse in eo, et in hoc HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote322sym#sdfootnote322sym" 322 scimus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote323sym#sdfootnote323sym" 323, quoniam <V630, f. 20vb> manet in nobis de spiritu, quem dedit nobis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote324sym#sdfootnote324sym" 324.
-<Bcan4, f. 42r> Et HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote325sym#sdfootnote325sym" 325 sicut deus creator, qui hominem ad HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote326sym#sdfootnote326sym" 326 similitudinem suam creavit HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote327sym#sdfootnote327sym" 327, est HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote328sym#sdfootnote328sym" 328 caritas, est HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote329sym#sdfootnote329sym" 329 bonus, iustus, patiens atque mitis et misericors, et cetera virtutum sanctarum insignia HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote330sym#sdfootnote330sym" 330, quae de eo leguntur. Ita homo creatus est, ut caritatem haberet, ut bonus esset HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote331sym#sdfootnote331sym" 331 et iustus, ut HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote332sym#sdfootnote332sym" 332 patiens atque mitis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote333sym#sdfootnote333sym" 333, mundus et miseri<SG670, p. 50b>cors foret HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote334sym#sdfootnote334sym" 334. Quas virtutes, quanto plus quisque HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote335sym#sdfootnote335sym" 335 in seipso habet, tanto pro<VD38, f. 36ra>pius HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote336sym#sdfootnote336sym" 336 est deo et maior est HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote337sym#sdfootnote337sym" 337 ac HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote338sym#sdfootnote338sym" 338 sui conditoris gerit HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote339sym#sdfootnote339sym" 339  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote340sym#sdfootnote340sym" 340 similitudinem. Si vero, quod absit, aliquis per devia HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote341sym#sdfootnote341sym" 341 vitiorum et divortia HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote342sym#sdfootnote342sym" 342 criminum ab hac nobilissima sui con<I83, f. 39va>ditoris HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote343sym#sdfootnote343sym" 343 similitudine HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote344sym#sdfootnote344sym" 344 degener HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote345sym#sdfootnote345sym" 345  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote346sym#sdfootnote346sym" 346 oberrat, tunc fiet de eo, quod scriptum est: Et homo, cum in honore esset, non intellexit HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote347sym#sdfootnote347sym" 347, comparatus est iumentis insipientibus et similis factus est illis. Qui HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote348sym#sdfootnote348sym" 348 maior honor potuit HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote349sym#sdfootnote349sym" 349 homini esse, quam ut ad similitudinem sui factoris conderetur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote350sym#sdfootnote350sym" 350 et eisdem virtutum vestimentis ornaretur, quibus et conditor, de quo legitur: Dominus regnavit, decore indutus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote351sym#sdfootnote351sym" 351 est, id est omnium virtutum splendore et totius bonitatis decore ornatus, vel quod maius homini HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote352sym#sdfootnote352sym" 352 potest esse dede<SG670, p. 51a>cus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote353sym#sdfootnote353sym" 353  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote354sym#sdfootnote354sym" 354 aut infelicior HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote355sym#sdfootnote355sym" 355 miseria, quam ut hac similitudinis gloria sui conditoris amissa HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote356sym#sdfootnote356sym" 356 ad informem HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote357sym#sdfootnote357sym" 357 et irrationabilem brutorum iumentorum delabitur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote358sym#sdfootnote358sym" 358  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote359sym#sdfootnote359sym" 359 similitudinem? Quapropter quisque diligentius attendat primae condicionis suae excellentiam HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote360sym#sdfootnote360sym" 360 et venerandam HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote361sym#sdfootnote361sym" 361 sanctae trinitatis in seipso imaginem HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote362sym#sdfootnote362sym" 362 agnoscat <O93, f. 5va> honoremque similitudinis divinae, ad <N442, f. 21ra> quem HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote363sym#sdfootnote363sym" 363 creatus est, nobilitate HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote364sym#sdfootnote364sym" 364  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote365sym#sdfootnote365sym" 365 morum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote366sym#sdfootnote366sym" 366, exsecratio HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote367sym#sdfootnote367sym" 367 virtutum, dignitatem HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote368sym#sdfootnote368sym" 368 <I83, f. 39vb> meritorum habere contendat, ut, quando apparuerit, qualis sit, tunc similis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote369sym#sdfootnote369sym" 369 <VD38, f. 36rb>ei appareat, qui se mirabiliter ad similitudinem suam in primo Adam condidit, mirabiliusque in secundo reformavit HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote370sym#sdfootnote370sym" 370. Omnis igitur homo, qui ad imaginem dei factus est HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote371sym#sdfootnote371sym" 371, illum debet imitari, cuius ad HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote372sym#sdfootnote372sym" 372 imaginem conditus est, illius debet sequi vestigia, qui eum ad imaginem sui HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote373sym#sdfootnote373sym" 373 condidit.
-Consiliarium vero ac protectorem melius HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote374sym#sdfootnote374sym" 374 repperiri HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote375sym#sdfootnote375sym" 375  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote376sym#sdfootnote376sym" 376 non poterit quam illum, qui eum ad imaginem sui HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote377sym#sdfootnote377sym" 377 condidit, <SG670, p. 51b> qui eum pretioso sanguine suo redemit, et propter eum homo fieri non est dedignatus, quem procul dubio inveniet, si in eum totam spem suam iuxta psalmistae vocem proiecerit. Ait namque: Proice HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote378sym#sdfootnote378sym" 378 super dominum caritatem HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote379sym#sdfootnote379sym" 379 tuam, et ipse te enutriet nec dabit in aeternum fluctuationem iusto. Omnis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote380sym#sdfootnote380sym" 380 enim homo in HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote381sym#sdfootnote381sym" 381 sua causa HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote382sym#sdfootnote382sym" 382 deficiens et in HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote383sym#sdfootnote383sym" 383 suis hesitans HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote384sym#sdfootnote384sym" 384  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote385sym#sdfootnote385sym" 385 consiliis quaerit sibi amicum fidelem, in cuius consiliis confidat, qui in suis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote386sym#sdfootnote386sym" 386 diffidebat, et talem <V630, f. 21ra> fiduciam habet in illo, ut omne secretum <I83, f. 40ra> sui pectoris HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote387sym#sdfootnote387sym" 387 ei pandat et aperiat. Quid dulcius est, quam habeas HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote388sym#sdfootnote388sym" 388 illum, cum quo omnia possis loqui ut tecum? Si ista cum hominibus fiunt, quanto magis cum deo hoc est agendum, qui HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote389sym#sdfootnote389sym" 389 omnes HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote390sym#sdfootnote390sym" 390 vult salvos fieri et neminem HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote391sym#sdfootnote391sym" 391 perire? Nam si veraciter HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote392sym#sdfootnote392sym" 392 deum credimus eumque diligi<SG670, p. 52a>mus, ut debemus, <VD38, f. 36va> et proximos sicut nosmetipsos, in eumque totam spem proiecerimus nostram, ipse nos eripiet et consolabitur. Et, sicut per angelum suum Habacuc prophetam cum prandiis in lacum leonum ad Danielem vatem HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote393sym#sdfootnote393sym" 393 misit, et Philippum, unum de septem diaconibus, ad eunuchum, ita dabit vobis liberationem et consolationem.
-Haec sectamini HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote394sym#sdfootnote394sym" 394, carissimi, et nulli umquam nocete. Fratres estis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote395sym#sdfootnote395sym" 395, invicem vos diligite, ut veri domini discipuli dici HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote396sym#sdfootnote396sym" 396 et HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote397sym#sdfootnote397sym" 397 effici mereamini. Nam HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote398sym#sdfootnote398sym" 398 qui rancida HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote399sym#sdfootnote399sym" 399 corda virorum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote400sym#sdfootnote400sym" 400 inficit HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote401sym#sdfootnote401sym" 401, maliciam inter homines spargit. Et HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote402sym#sdfootnote402sym" 402 qui detrahit fratrem HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote403sym#sdfootnote403sym" 403 suum, homicida est.
-Et qui abstulerit HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote404sym#sdfootnote404sym" 404 aliquid patri vel matri, dicitque HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote405sym#sdfootnote405sym" 405 hoc peccatum <Bcan4, f. 42v> non esse HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote406sym#sdfootnote406sym" 406, homicidae particeps <I83, f. 40rb> est. Pater noster sine dubio deus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote407sym#sdfootnote407sym" 407 est, qui nos creavit, mater vero HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote408sym#sdfootnote408sym" 408 nostra ecclesia, quae nos HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote409sym#sdfootnote409sym" 409 in baptis<SG670, p. 52b>mo spiritaliter regeneravit. Ergo qui Christi HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote410sym#sdfootnote410sym" 410 pecunias et ecclesiae rapit, aufert HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote411sym#sdfootnote411sym" 411 vel fraudat, homicida est, atque homicida ante conspectum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote412sym#sdfootnote412sym" 412 iusti HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote413sym#sdfootnote413sym" 413 iudicis esse deputabitur. Qui rapit pecuniam proximi sui, iniquitatem operatur, qui autem pecuniam HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote414sym#sdfootnote414sym" 414 vel res ecclesiae abstulerit, sacrilegium facit.
-Privilegia HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote415sym#sdfootnote415sym" 415 enim ecclesiarum et sacerdotum sancti apostoli iussu salvatoris intemerata HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote416sym#sdfootnote416sym" 416 et inviolata aevis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote417sym#sdfootnote417sym" 417 decreverunt HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote418sym#sdfootnote418sym" 418 <VD38, f. 36vb> manere temporibus. Leges ecclesiae apostolica firmamus auctoritate et peregrina HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote419sym#sdfootnote419sym" 419 iudicia submovemus. Unde <N442, f. 21rb> et dominus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote420sym#sdfootnote420sym" 420 mentionem faciens Loth per Moysen loquitur dicens: Ingressus es HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote421sym#sdfootnote421sym" 421, quidam HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote422sym#sdfootnote422sym" 422 inquiunt, ut advena, numquid ut iudices HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote423sym#sdfootnote423sym" 423?
-Unaquaeque enim HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote424sym#sdfootnote424sym" 424 provincia tam iuxta ecclesiasticas quam iuxta saeculi leges suos debet iustos et non iniquos habere iudices, et non externos HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote425sym#sdfootnote425sym" 425, nisi <SG670, p. 53a> apostolicae huius sedis decreverit auctoritas HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote426sym#sdfootnote426sym" 426, quatenus, quicumque causam habuerit apud suos HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote427sym#sdfootnote427sym" 427 iudices iudicetur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote428sym#sdfootnote428sym" 428, et non ad HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote429sym#sdfootnote429sym" 429 alienos causa vagan<I83, f. 40va>di stimulante HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote430sym#sdfootnote430sym" 430 protervia HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote431sym#sdfootnote431sym" 431  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote432sym#sdfootnote432sym" 432  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote433sym#sdfootnote433sym" 433 suam despiciens patriam transeat, sed ad HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote434sym#sdfootnote434sym" 434 duodecim eiusdem provinciae iudices, ad quorum iudicium HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote435sym#sdfootnote435sym" 435 omnes causae civitatum referuntur, deferatur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote436sym#sdfootnote436sym" 436 negotium. Si HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote437sym#sdfootnote437sym" 437 autem fuerit ecclesiasticum apud episcopos interveniente primate, si HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote438sym#sdfootnote438sym" 438 maior causa fuerit, si HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote439sym#sdfootnote439sym" 439 vero minor, <V630, f. 21rb> metropolitano. Si vero fuerit saeculare, apud eiusdem ordinis viros HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote440sym#sdfootnote440sym" 440 iudicio tamen episcoporum, cum apostolus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote441sym#sdfootnote441sym" 441 privatorum christianorum causas magis ad HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote442sym#sdfootnote442sym" 442 ecclesias HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote443sym#sdfootnote443sym" 443 deferri <VD38, f. 37ra> et ibidem sacerdotali HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote444sym#sdfootnote444sym" 444 iudicio terminari voluit. Omnis enim oppressus libere sacerdotum, si voluerit, appellet iudicium et a nullo prohibeatur, sed ab HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote445sym#sdfootnote445sym" 445 his fulciatur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote446sym#sdfootnote446sym" 446 et liberetur. Si autem difficiles causae aut maiora negotia orta fuerint, <SG670, p. 53b> ad maiorem sedem referantur, et si illic facile discerni HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote447sym#sdfootnote447sym" 447 non poterint HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote448sym#sdfootnote448sym" 448 aut iuste terminari, ubi fuerit HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote449sym#sdfootnote449sym" 449 summorum congregatio congregata, quod per singulos annos bis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote450sym#sdfootnote450sym" 450 fieri solet et debet, iuste et deo placite coram patriarcha aut primate ecclesiastica HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote451sym#sdfootnote451sym" 451 et coram patri<O93, f. 5vb>cio saecularia HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote452sym#sdfootnote452sym" 452 iudicentur negotia in commune. Quod HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote453sym#sdfootnote453sym" 453 si difficiliores ortae fuerint quaestiones aut episcoporum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote454sym#sdfootnote454sym" 454 vel maiorum iudicia aut maiores <I83, f. 40vb> causae fuerint, ad HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote455sym#sdfootnote455sym" 455 sedem apostolicam, si appellatum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote456sym#sdfootnote456sym" 456 fuerit, referantur, quoniam hoc apostoli statuerunt HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote457sym#sdfootnote457sym" 457 iussione salvatoris, ut maiores et difficiliores quaestiones semper ad sedem deferantur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote458sym#sdfootnote458sym" 458 apostolicam, super quam Christus universam construxit ecclesiam, dicente HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote459sym#sdfootnote459sym" 459 ipso ad beatum principem apostolorum Petrum: Tu es, inquit, Petrus, et super hanc petram aedificabo ecclesiam meam, et reliqua.
-Sit ergo, <VD38, f. 37rb> fratres, constantia vestra adversus <SG670, p. 54a> contentiones eorum, qui adversa sapiunt, et non, quae dei sunt HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote460sym#sdfootnote460sym" 460, et erit fortior petra constantia vestra, sicut scriptum est: Ne timueritis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote461sym#sdfootnote461sym" 461 ab eis, neque terreamini a facie eorum, qui corpus occidunt, animam autem non possunt occidere. Quod autem in aure HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote462sym#sdfootnote462sym" 462 auditis, praedicate in lumine illum timentes, qui potest animam et corpus occidere et mittere <N442, f. 21va> in gehennam. Fratres mei, in carne enim HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote463sym#sdfootnote463sym" 463 ambulantes non secundum carnem militamus. Arma enim militiae nostrae non carnalia, sed potentia deo ad destructionem munitionum consilia destruentes et omnem exaltationem extollentem se adversus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote464sym#sdfootnote464sym" 464 scientiam dei, et in captivitatem redigentes HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote465sym#sdfootnote465sym" 465 omnem <I83, f. 41ra> cogitationem in obsequium Christo HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote466sym#sdfootnote466sym" 466 perducentes HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote467sym#sdfootnote467sym" 467.
-De cetero, fratres, confortamini <Bcan4, f. 43r> in domino et in potentia fortitudinis eius, ut HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote468sym#sdfootnote468sym" 468 pax vobis multa et gratia HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote469sym#sdfootnote469sym" 469 a deo et domino nostro Iesu Christo ministretur. Amplectimur HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote470sym#sdfootnote470sym" 470  HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote471sym#sdfootnote471sym" 471 et osculamur ac, si praesentes cari<SG670, p. 54b>tatem vestram in unitate spiritus HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote472sym#sdfootnote472sym" 472, in vinculo pacis et caritatis Christi. Propter quod, carissimi, exspectantes satagite HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote473sym#sdfootnote473sym" 473 immaculati <VD38, f. 37va> et inviolati HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote474sym#sdfootnote474sym" 474 inveniri in pace et domini nostri longanimitatem HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote475sym#sdfootnote475sym" 475 salutem arbitramini. Sicut et carissimus frater noster <V630, f. 21va> Paulus secundum datam sibi sapientiam scripsit vobis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote476sym#sdfootnote476sym" 476, et HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote477sym#sdfootnote477sym" 477 sicut in HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote478sym#sdfootnote478sym" 478 omnibus epistolis loquens in eis de his, in quibus sunt quaedam difficilia intellectu, quae HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote479sym#sdfootnote479sym" 479 indocti et instabiles depravant HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote480sym#sdfootnote480sym" 480 sicut HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote481sym#sdfootnote481sym" 481 et HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote482sym#sdfootnote482sym" 482 ceteras scripturas HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote483sym#sdfootnote483sym" 483 ad suam perditionem. Vos autem HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote484sym#sdfootnote484sym" 484 igitur, fratres, praescientes custodite, ne insipientium errore transducti excidatis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote485sym#sdfootnote485sym" 485 a HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote486sym#sdfootnote486sym" 486 propria firmitate. Crescite vero in gratia et HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote487sym#sdfootnote487sym" 487 cognitione domini nostri HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote488sym#sdfootnote488sym" 488 Iesu Christi et salvatoris. Vos autem, carissimi, memores estote verborum, quae praedicta sunt ab apostolis domini nostri Iesu Christi, qui dicebant vobis, quoniam in novissimo tempore venient illusores HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote489sym#sdfootnote489sym" 489 secundum sua desideria ambulantes HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote490sym#sdfootnote490sym" 490 impietatum HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote491sym#sdfootnote491sym" 491. Hi sunt, qui segregant semetipsos, anima<SG670, p. 55a>les, <I83, f. 41rb> spiritum non habentes, vos autem, carissimi, superaedificantes vosmetipsos sanctissimae vestrae fidei in spiritu sancto orantes. Ipsos HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote492sym#sdfootnote492sym" 492 vos in dilectione dei servate exspectantes misericordiam domini nostri Iesu Christi in vitam aeternam. Et hos quidem arguite HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote493sym#sdfootnote493sym" 493 iudicatos HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote494sym#sdfootnote494sym" 494, illos vero salvate HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote495sym#sdfootnote495sym" 495 de igne rapientes. Aliis HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote496sym#sdfootnote496sym" 496 autem miseremini in timore odientes eam, quae carnalis est, maculatam tunicam HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote497sym#sdfootnote497sym" 497. Ei autem, qui potens est vos conservare sine peccato et constituere ante conspectum gloriae suae immaculatos in HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote498sym#sdfootnote498sym" 498 exultatione, soli deo salvatori nostro per Iesum Christum dominum nostrum gloria, magnificentia et imperium et potestas ante omnia saecula et nunc et in omnia saecula saeculorum. Amen.
+Anacletus 10 servus Christi Iesu in sede apostolica domino serviens episcopis omnibus et ceteris cunctis fidelibus, qui coaequalem vobiscum 11 sortiti 12 sunt fidem, gratia vobis et pax atque consolatio <I83, f. 35rb> multiplicetur 13 a domino in saecula 14.
+Benedictus deus et pater domini nostri Iesu Christi, qui secundum magnam misericordiam suam regeneravit nos in spem vivam per resurrectionem Christi Iesu ex mortuis in hereditatem <O93, f. 4va> incorruptibilem et incontaminatam 15 et immarcescibilem 16 conservatam in caelis in vobis, qui in virtute dei custodimini 17 per fidem in 18 salutem paratam revelari in tempore <SG670, p. 40 (49)b> novissimo, in quo exultabitis, modicum nunc, si 19 oportet 20 contristari <V630, f. 19ra> in variis 21 temptationibus, ut probatio vestrae fidei multo pretiosior sit auro, quod per ignem probatur, si tamen in tribulationibus experti 22 probati inveniamini. Patientes estote, dilectissimi, quia patientia probationem operatur, probatio 23 vero spem, spes autem non confundit. Ecce agricola exspectat pretiosum fructum 24 terrae patienter ferens, donec accipiat temporaneum 25 et serotinum. Si agricolae haec patienter ferunt pro temporalibus fructibus, quanto magis vos pro aeternis patientes esse debetis? Estote ergo patientes et confirmate corda vestra, ut adveniente <I83, f. 35va> iudice Christo laeti et probati esse valeatis. Nolite ingemiscere in alterutrum, <VD38, f. 32vb> ut non iudicemini. Ecce 26 iudex ante ianuam assistit. Exemplum accipite 27, carissimi, laboris et patientiae prophetas 28, qui locuti sunt <SG670, p. 41 (48)a> in nomine domini. En 29 beatificamus 30, qui sustinuerunt. Sufferentiam 31 Iob audistis et finem domini vidistis, quoniam misericors et miserator est 32 dominus 33.
+Tribulationes vestras audivimus, fratres, tam per vestros quam et per aliorum apocrisiarios 34, super quibus valde dolemus vobisque compatimur et auxilium ferre, prout ipse largitus fuerit, qui pro nobis non solum tribulatus 35, sed etiam passus est, parati sumus. Nolite mirari, carissimi, qui persecutiones patimini, quasi novi vobis aliquid contingat, sed communicantes Christi passionibus gaudete, ut 36 et in revelatione gloriae eius gaudeatis exultantes. <N442, f. 19va> Si exprobramini 37  38 in nomine Christi, beati eritis, quoniam, quod est honoris, gloriae et virtutis dei et 39, quia 40 est eius spiritus, super vos requiescet. Nemo autem vestrum patiatur 41 quasi homicida aut fur aut maledicus aut alienorum appetitor 42, si <I83, f. 35vb> autem ut christianus, non <SG670, p. 41 (48)b> erubescat, glorificet autem deum in isto nomine, quoniam tempus est, ut incipiat 43 iudicium de domo dei. Si autem primum a nobis, quis finis eorum, qui non credunt dei evangelio? Et si iustus vix 44 salvabitur, impius et peccator, ubi parebunt? <VD38, f. 33ra> Itaque et hi, qui patiuntur secundum voluntatem dei, fideli creatori commendant animas suas in benefactis.
+Nam 45, ut ait beatus Clemens praedictus 46 antecessor noster, similis 47  48 est omnis ecclesiae status 49 navi magnae, quae per undosum pelagus 50 diversis e locis et regionibus viros <Bcan4, f. 40r> portat ad unam potentis 51 regni urbem properare cupientes 52. Sit ergo navis auctor 53 huius dominus ipse omnipotens deus, gubernator vero sit 54 Christus, tunc 55 deinde proretae officium episcopus 56 impleat, presbyteri 57 nautarum, <V630, f. 19rb> diaconi dispensatorum locum teneant, hi, qui catecizant 58, naustologis 59 conferuntur 60. Epibatis 61 autem toti<SG670, p. 42a>us fraternitatis multitudo sit similis. Ipsum quoque mare hic mundus habeatur. Ventorum 62 vero varietates et turbinum diversis temptationibus conferantur, <I83, f. 36ra> persecutiones, tribulationes sive pericula fluctibus exaequentur 63. Terreni vero spiritus, qui vel 64 de torrentibus vel convallibus spirant, pseudoprophetarum et seductorum seu pravae doctrinae verba docentur 65, promuntoria vero et loca confragosa hi, qui in potestatibus saeculi 66 sunt iudices et pericula minantur ac mortes 67. Bithalassa vero loca 68, quae duplicibus 69 undae fallacis aestibus 70 verberantur, dubiis mente et repromissionum 71 veritate 72 nutantibus conferantur atque his, <VD38, f. 33rb> qui irrationabili fidem nostram 73 ratione discutiunt 74. Hypocritae vero et dolosi piratis similes habeantur 75. Iam vero rapidus vertex 76 et tartarea carybdis et saxis illisa 77 naufragia ac mortiferae sub<SG670, p. 42b>mersiones, quid aliud aestimanda sunt quam peccata? Restat igitur, ut haec navis cursu 78 prospero tuta possit portum desideratae urbis intrare 79 et ita deo precem fundere, ut navigantes mereantur audiri.
+Audivimus 80, fratres, quod quidam 81 detrahunt et accusant sacerdotes dei cupientes eos damnare 82 non intellegentes forsitan, quod <I83, f. 36rb> iniuria 83 sacerdotum ad Christum pertinet, cuius vice funguntur. Nec 84 hoc aspiciunt, quod beatus princeps apostolorum instructor noster ait: Deponentes igitur omnem maliciam et omnem 85 dolum et simulationes et invi<N442, f. 19vb>dias et omnes detractiones, sicut modo geniti infantes rationabiles 86 sine dolo lac concupiscite, ut in eo <O93, f. 4vb> crescatis in salutem. Et dominus per prophetam inquit: Qui vult vitam diligere et videre dies bonos, coerceat linguam suam a malo, et labia eius ne loquantur dolum, <SG670, p. 43a> et cetera 87. Qui autem ista transgrediuntur, profecto transgressores legis dei et contemptores atque inoboedientes <VD38, f. 33va> eius praeceptis exsistunt. Unde et beatus Iacobus 88 apostolus ait: Si diligitis proximos sicut vosmetipsos 89, bene facitis, si autem personas accipitis, peccatum operamini, redarguti 90  91 a lege quasi transgressores, et cetera. Et beati 92 apostoli ac praedecessor 93 noster Clemens, vir apostolicus et spiritu dei plenus, unacum 94 reliquis 95 sanctis collegis 96  97 suis statuit dicens: Accusandi 98 vel testificandi licentia denegetur, <I83, f. 36va> qui christia<V630, f. 19va>nae religionis et nominis dignitatem et suae legis vel sui propositi 99 normam aut regulariter prohibita neglexerint. Transgressores 100 enim sponte legis suae eiusque violatores apostatae 101  102 nominantur. Omnis enim apostata 103 refutandus 104 est 105 ante reversionem suam, non 106 in accu<SG670, p. 43b>satione recte agentium aut testimonio suscipiendus, quia vir duplex animo inconstans 107  108 est in omnibus viis suis. Quicumque 109 autem, ut ait apostolus 110 Iacobus, totam legem servaverit, offendit autem in uno, factus est omnium reus. Qui enim dixit: Non moechaberis, dixit et: non occides. Quod si non moechaberis, occides 111 autem, factus es transgressor legis. Sic loquimini et sic facite sicut per legem libertatis incipientes iudicari. Iudicium enim sine misericordia illi, qui non fecit 112 misericordiam. Superexaltat 113 autem misericordia 114 iudicio 115, <VD38, f. 33vb> et dominus ait: Nolo mortem peccatoris, <Bcan4, f. 40v> sed ut convertatur et vivat, et multa talia horumque 116 similia. Nemo 117 enim, inquit apostolus, nostrum sibi vivit, et nemo sibi moritur, sive 118 ergo vivimus sive morimur, domini sumus. In <I83, f. 36vb> hoc enim 119 Christus mor<SG670, p. 44a>tuus 120 est 121 et revixit, ut et mortuorum et vivorum dominetur. Tu autem, quid 122 iudicas fratrem tuum, aut tu, quare spernis 123 fratrem tuum? Omnes enim stabimus ante tribunal dei 124. Scriptum est enim: Vivo ego, dicit dominus, quoniam mihi flectetur 125 omne genu, et omnis lingua confitebitur deo 126. Itaque 127 unusquisque nostrum pro se rationem reddet deo. Non ergo amplius invicem iudicemus, sed hoc iudicate magis, ne ponatis offendiculum fratri vel scandalum. Scimus enim, quia multum derogatio praevalet, quando derogator 128 creditur fide dignus. Ideo, fratres, variis detractionibus et 129 accusationibus non oportet labefactari 130 iudices et primates ecclesiae, sed magis apostolorum et doctorum regulis informari et roborari. Unde iustum est omnes 131 in 132 universo Romanorum orbe doctores legis ea, quae legis sunt recte sapere et operari 133, et <SG670, p. 44b> non regulas nascentis <N442, f. 20ra> ecclesiae confundi 134, aut fidem ac 135 doctrinam apostolorum variis maculare doctrinis, nec fratres infestare 136. Si autem omnia in hoc <I83, f. 37ra> saeculo vindicata essent, <VD38, f. 34ra> locum divina iudicia non haberent. Supervacuis 137 enim ad 138 beneficia 139 laborat impendiis, qui 140 solem certat facibus adiuvare 141. Ideo si aliquis putat 142 deo in hoc placere, quod servos suos 143 accusat et, ut meliores fiant, dicit se hoc agere, in vanum laborat <V630, f. 19vb> et plus invidiae 144 stimulis 145 agitatur 146  147 quam caritatis, quoniam gratiae plenitudo adiectione non indiget nec ulla 148 requirit commendationis augmenta. Erigit 149 ergo doctores conscientia 150 sua et, si quando incertis temporum 151 flatibus 152 opponuntur, sustinent mala, quae saeculis 153 magis sunt ascribenda quam meritis. Datam 154 enim scimus 155 satanae potestatem, ut servos <SG670, p. 45a> Christi cribraret 156, ut, quod de tritico inveniri 157 possit 158, horreis iungeretur 159 et, quod de paleis 160, ad ignium 161 alimenta transiret 162.
+Ad vos specialiter dictum est: Nolite timere pusillus 163 grex 164, complacuit 165 patri 166 vestro dare 167 vobis regnum, venit inter vos gladius perfidorum, ut marcida 168 ecclesiae membra resecaret 169 et ad caelestem gloriam sana 170 perduceret. Quos ha<I83, f. 37rb>beat Christus 171 milites, certamen ostendit, qui triumphum mereantur 172, per bella cognoscuntur 173.
+Scimus 174 autem multos ob id infestare 175 doctores, ut eos perdant et propriae voluntatis placita adimpleant. Non propterea tamen doctores, in quantum vires <VD38, f. 34rb> suppetunt 176, a recta aemulatione 177 et bona intentione 178 recedere debent scientes, quia beati, qui persecutionem 179 paciuntur propter iustitiam.
+Nihil 180 autem illo 181 est pastore miserius, qui luporum <SG670, p. 45b> laudibus gloriatur. Quibus si 182 placere voluerit atque ab 183 his amari delegerit, erit 184 hinc 185 ovibus magna pernicies 186. Nullus ergo pastorum 187 placere lupis et gregibus ovium potest. Perdit enim laboris memoriam mens terrenis 188 obligata carceribus. Sicut artium in suo 189 quoque 190 opere 191 invenitur mater instantia, ita noverca eruditionis est neglegentia. Nullus ergo praeiudicium alteri faciat, <O93, f. 5ra> neque, quod sibi fieri non vult, exerceat 192. Nemo dictum de aliquo inveniet 193, quod in eius 194 actibus non agnoscat. Ego autem labefactatam 195 <I83, f. 37va> non solum quietem meam, sed et salutem inimicorum 196 valetudine et rumorum procellis agnosco. Potens est divinitas immensae 197 tempestatis incerta bono serenitatis amovere. Et quid aliud, si 198 Christus passus est pro nobis, vobis relinquens exemplum, <SG670, p. 46a> ut 199 sequamur 200 vestigia eius, <Bcan4, f. 41r> et apostoli passi sunt, sequentes eius exemplum et reliqui patres, nisi ut sequamur tam doctrinam eorum quam et exemplum, et patiamur adversa pro Christo, et cum patribus atque cum fratribus crucem portemus eorumque tribulationibus compatiamur, ut Christi veri discipuli inveniamur, qui dixit: <VD38, f. 34va> Qui vult venire post me, abneget semet<N442, f. 20rb>ipsum et tollat <V630, f. 20ra> crucem suam et sequatur me, et reliqua. Praesumptio 201 est, si dominorum beneficia 202 famuli non sequantur. Obsequium ergo aestimandum 203 puto, quod pariturus 204 impendo. Quid est enim 205, quod plus creditur filii vocabulum 206 valere quam obsequium? Et non quaeritur, quid in 207 amoris lance promoveas 208, sed quale <I83, f. 37vb> ad praeiudicium aestimanti 209 nomen opponas, cum apud prudentes frustra <SG670, p. 46b> sobolem 210 dicimus, nisi exhibeat, quod vocatur 211. Ego vero nolo 212 errore meo alienas culpas asserere 213, ut 214 factum 215, quod 216 doleo, admisisse 217 convincar. Odisti, inquit dominus 218 per prophetam, omnes operantes iniquitatem, perdes loquentes mendacium. Virum sanguinum et dolosum abominabitur dominus, ego autem in multitudine misericordiae tuae 219 introibo in domum tuam adoraboque 220 in templo sancto tuo in timore tuo. Domine 221, deduc me in iustitia tua propter inimicos 222 meos, dirige ante faciem meam viam tuam, non est 223 in ore eorum rectum, interiora eorum insidiae, sepulchrum patens 224 guttur eorum, linguam suam lenificant 225  226. Condemna eos, deus, decidant a consiliis suis, iuxta multitudinem 227 scelerum eorum 228  229 expelle eos, quoniam provocaverunt 230 te 231. Et laetentur omnes, qui sperant in te, in saeculum laudabunt 232. <VD38, f. 34vb> Et proteges eos, et laetabuntur in te, qui diligunt <SG670, p. 47a> nomen tuum, quia 233 tu benedicis 234 iusto. Domine, ut 235 hasta placabilitatis coronabis eum. <I83, f. 38ra> Deo 236 enim perfecte sacrificantes non debent vexari, sed portari 237, consolari atque ab omnibus venerari.
+Ipsi autem, quando domino sacrificant, non soli hoc agere debent, sed testes secum 238 adhibeant, ut domino perfecte in sacratis deo sacrificare locis probentur. Ait namque auctoritas legis divinae: Vide, ne offeras 239 holocausta tua in omni loco, quem videris, sed in loco, quem elegerit 240 dominus deus tuus.
+Episcopus 241  242  243 deo sacrificans testes 244, ut 245 praefixum 246 est, secum habeat et plures quam alius 247 sacerdos. Sicut 248 enim maioris 249 honoris gradu fruitur 250  251, sic maioris testimonii 252 incrementatione 253 indiget. In sollemnioribus quippe diebus aut septem aut quinque aut tres diaconos, qui eius oculi dicuntur, et subdiaconos atque reliquos ministros secum habeat, qui sacris induti ves<SG670, p. 47b>timentis in fronte 254 et a tergo et 255 presbyteri e 256 regione dextra levaque 257, contrito corde <V630, f. 20rb> et humiliato spiritu 258 ac prono 259 stent vultu custodientes eum a malivolis hominibus et consensum eius praebeant sacrificio. Peracta 260 autem consecratione omnes communi<I83, f. 38rb>cent, qui noluerint ecclesiasticis carere liminibus. <VD38, f. 35ra> Sic 261 enim et apostoli statuerunt et 262 sancta Romana tenet ecclesia.
+Servite, inquit dominus 263  264 per prophetam 265 David, in timore et exultate 266 ei in 267 tremore, <N442, f. 20va> adorate pure, ne forte irascatur et pereatis de via. Ille enim non 268 perit 269 de via, qui recte graditur et praecepta custodit maiorum. Doceri 270 ergo omnes oportet, qui domini sacerdotio funguntur, ut et 271 ceteros instruant 272 et sibi proficiant. Scriptum est autem: Qui docti fuerint, fulgebunt quasi splendor firmamenti, et qui ad iustitiam erudiunt multos, quasi stellae in perpetuas aeternitates. Et alibi: <SG670, p. 48a> Populus autem sciens deum suum obtinebit et faciet, et docti in populo docebunt plurimos 273. Ipsa enim <Bcan4, f. 41v> veritas per se infert et dicit: Beatus est, qui non fuerit scandalizatus in me. Ille procul dubio scandalizatus 274 est in deum, qui recte 275 non docet, et qui eius scandalizat episcopum vel sacerdotem. Impie namque agen<I83, f. 38va>tes sunt impii, neque intellegent 276 omnes impii, porro docti intellegent 277. Omnes enim in 278 invicem humilitatem insinuate, quia deus superbis resistit, humilibus 279 dat gratiam. Nolite, inquit Ioannes apostolus, omni 280 spiritui 281 credere, sed probate spiritus, si ex deo sunt, quoniam pseudoprophetae exierunt in mundum. <VD38, f. 35rb> Et idem ipse alibi ait: Vos, quod 282 audistis ab initio, in vobis permaneat, si in vobis permanserit, quod ab initio audistis, et vos in filio et patre manebitis. Et haec est repromissio 283, <O93, f. 5rb> quam ipse pollicitus 284  285 est nobis, vita aeter<SG670, p. 48b>na 286. Haec scripsi vobis de his, qui seducunt 287 vos. Et vos unctionem, quam accepistis ab eo, maneat in vobis. Et non necesse habetis 288, ut aliquis doceat vos, sed sicut unctio eius docet vos de omnibus, et verum est, et 289 non est mendacium, et sicut docuit vos, manete in eo. Et nunc, filioli, manete in eo et 290, cum apparuerit, habemus 291 fiduciam, et 292 non confundamur ab eo in adventu eius. Scitis, quoniam iustus est, scitote, quoniam et omnis 293, qui facit iustitiam 294, <I83, f. 38vb> ex ipso natus est. Videte, qualem caritatem dedit nobis pater, ut filii dei nominemur et simus 295. Propter hoc mundus non novit nos, quia non novit eum. Carissimi, nunc filii dei sumus et nondum apparuit, quid 296 erimus. Scimus, quoniam, cum <V630, f. 20va> apparuerit, similes ei erimus, quoniam videbimus eum, sicuti est. Et omnis, qui habet spem hanc in eo, sanctificat se, sicut et ille sanctus est. Omnis, qui facit peccatum, <SG670, p. 49a> et iniquitatem facit, et peccatum est iniquitas. Et scitis, quia ille apparuit, ut peccata tolleret, et peccatum in eo non est. Omnis, qui in eo 297 <VD38, f. 35va> manet, non peccat 298, et omnis, qui peccat, non vidit eum nec cognovit eum. Filioli, nemo vos seducat. Qui facit iustitiam, iustus est, sicut et ille iustus 299 est. Qui facit peccatum, ex diabolo est, quoniam ab initio diabolus peccat. In hoc apparuit filius dei, ut dissolvat 300 opera diaboli. Omnis, qui natus est ex deo, peccatum non facit, quoniam semen ipsius in eo manet, et non potest peccare, quoniam ex deo natus est. In hoc manifesti sunt filii dei et filii diaboli. Omnis 301, qui non est iustus, <I83, f. 39ra> non est de 302 deo et, qui non diligit fratrem suum, quoniam haec est annuntiatio, quam audistis ab i<N442, f. 20vb>nitio, ut diligamus alterutrum, non sicut Cain, qui ex maligno <SG670, p. 49b> erat et occidit fratrem suum, et propter hoc occidit eum, quoniam opera eius maligna erant 303, fratris autem 304 eius 305 iusta. Nolite mirari, fratres, si odit vos mundus. Nos scimus, quoniam translati sumus de morte in 306 vitam, quoniam diligimus fratres. Qui non diligit, manet in morte. Omnis, qui odit fratrem suum, homicida est. Et scitis, quia 307 omnis homicida non habet vitam aeternam in semetipso 308 manentem. In hoc cognovimus caritatem dei, quoniam 309 ille pro nobis animam suam posuit, et nos debemus pro fratribus animas ponere. Qui habuerit substantiam 310 mundi et viderit fratrem <VD38, f. 35vb> suum 311 necessitatem 312 habere et clauserit viscera sua ab eo, quomodo caritas dei manet in eo? Filioli 313, non diligamus verbo nec 314 lingua, sed opere et veritate. In hoc cognoscimus 315, quoniam ex veritate sumus, et in conspectu eius suademus corda nostra, quoniam, <SG670, p. 50a> si repraehenderit nos cor 316, maior est deus corde nostro, et no<I83, f. 39rb>vit omnia. Carissimi, si cor nostrum 317 repraehenderit nos, fiduciam habemus ad 318 deum, et quicquid petierimus, accipiemus ab eo, quoniam mandata eius custodimus 319 et ea, quae sunt placita coram eo, facimus. Et hoc est mandatum eius 320, ut credamus in nomine filii eius Iesu Christi et diligamus alterutrum, sicut dedit mandatum nobis 321. Et qui servat mandata eius, in illo manet et ipse in eo, et in hoc 322 scimus 323, quoniam <V630, f. 20vb> manet in nobis de spiritu, quem dedit nobis 324.
+<Bcan4, f. 42r> Et 325 sicut deus creator, qui hominem ad 326 similitudinem suam creavit 327, est 328 caritas, est 329 bonus, iustus, patiens atque mitis et misericors, et cetera virtutum sanctarum insignia 330, quae de eo leguntur. Ita homo creatus est, ut caritatem haberet, ut bonus esset 331 et iustus, ut 332 patiens atque mitis 333, mundus et miseri<SG670, p. 50b>cors foret 334. Quas virtutes, quanto plus quisque 335 in seipso habet, tanto pro<VD38, f. 36ra>pius 336 est deo et maior est 337 ac 338 sui conditoris gerit 339  340 similitudinem. Si vero, quod absit, aliquis per devia 341 vitiorum et divortia 342 criminum ab hac nobilissima sui con<I83, f. 39va>ditoris 343 similitudine 344 degener 345  346 oberrat, tunc fiet de eo, quod scriptum est: Et homo, cum in honore esset, non intellexit 347, comparatus est iumentis insipientibus et similis factus est illis. Qui 348 maior honor potuit 349 homini esse, quam ut ad similitudinem sui factoris conderetur 350 et eisdem virtutum vestimentis ornaretur, quibus et conditor, de quo legitur: Dominus regnavit, decore indutus 351 est, id est omnium virtutum splendore et totius bonitatis decore ornatus, vel quod maius homini 352 potest esse dede<SG670, p. 51a>cus 353  354 aut infelicior 355 miseria, quam ut hac similitudinis gloria sui conditoris amissa 356 ad informem 357 et irrationabilem brutorum iumentorum delabitur 358  359 similitudinem? Quapropter quisque diligentius attendat primae condicionis suae excellentiam 360 et venerandam 361 sanctae trinitatis in seipso imaginem 362 agnoscat <O93, f. 5va> honoremque similitudinis divinae, ad <N442, f. 21ra> quem 363 creatus est, nobilitate 364  365 morum 366, exsecratio 367 virtutum, dignitatem 368 <I83, f. 39vb> meritorum habere contendat, ut, quando apparuerit, qualis sit, tunc similis 369 <VD38, f. 36rb>ei appareat, qui se mirabiliter ad similitudinem suam in primo Adam condidit, mirabiliusque in secundo reformavit 370. Omnis igitur homo, qui ad imaginem dei factus est 371, illum debet imitari, cuius ad 372 imaginem conditus est, illius debet sequi vestigia, qui eum ad imaginem sui 373 condidit.
+Consiliarium vero ac protectorem melius 374 repperiri 375  376 non poterit quam illum, qui eum ad imaginem sui 377 condidit, <SG670, p. 51b> qui eum pretioso sanguine suo redemit, et propter eum homo fieri non est dedignatus, quem procul dubio inveniet, si in eum totam spem suam iuxta psalmistae vocem proiecerit. Ait namque: Proice 378 super dominum caritatem 379 tuam, et ipse te enutriet nec dabit in aeternum fluctuationem iusto. Omnis 380 enim homo in 381 sua causa 382 deficiens et in 383 suis hesitans 384  385 consiliis quaerit sibi amicum fidelem, in cuius consiliis confidat, qui in suis 386 diffidebat, et talem <V630, f. 21ra> fiduciam habet in illo, ut omne secretum <I83, f. 40ra> sui pectoris 387 ei pandat et aperiat. Quid dulcius est, quam habeas 388 illum, cum quo omnia possis loqui ut tecum? Si ista cum hominibus fiunt, quanto magis cum deo hoc est agendum, qui 389 omnes 390 vult salvos fieri et neminem 391 perire? Nam si veraciter 392 deum credimus eumque diligi<SG670, p. 52a>mus, ut debemus, <VD38, f. 36va> et proximos sicut nosmetipsos, in eumque totam spem proiecerimus nostram, ipse nos eripiet et consolabitur. Et, sicut per angelum suum Habacuc prophetam cum prandiis in lacum leonum ad Danielem vatem 393 misit, et Philippum, unum de septem diaconibus, ad eunuchum, ita dabit vobis liberationem et consolationem.
+Haec sectamini 394, carissimi, et nulli umquam nocete. Fratres estis 395, invicem vos diligite, ut veri domini discipuli dici 396 et 397 effici mereamini. Nam 398 qui rancida 399 corda virorum 400 inficit 401, maliciam inter homines spargit. Et 402 qui detrahit fratrem 403 suum, homicida est.
+Et qui abstulerit 404 aliquid patri vel matri, dicitque 405 hoc peccatum <Bcan4, f. 42v> non esse 406, homicidae particeps <I83, f. 40rb> est. Pater noster sine dubio deus 407 est, qui nos creavit, mater vero 408 nostra ecclesia, quae nos 409 in baptis<SG670, p. 52b>mo spiritaliter regeneravit. Ergo qui Christi 410 pecunias et ecclesiae rapit, aufert 411 vel fraudat, homicida est, atque homicida ante conspectum 412 iusti 413 iudicis esse deputabitur. Qui rapit pecuniam proximi sui, iniquitatem operatur, qui autem pecuniam 414 vel res ecclesiae abstulerit, sacrilegium facit.
+Privilegia 415 enim ecclesiarum et sacerdotum sancti apostoli iussu salvatoris intemerata 416 et inviolata aevis 417 decreverunt 418 <VD38, f. 36vb> manere temporibus. Leges ecclesiae apostolica firmamus auctoritate et peregrina 419 iudicia submovemus. Unde <N442, f. 21rb> et dominus 420 mentionem faciens Loth per Moysen loquitur dicens: Ingressus es 421, quidam 422 inquiunt, ut advena, numquid ut iudices 423?
+Unaquaeque enim 424 provincia tam iuxta ecclesiasticas quam iuxta saeculi leges suos debet iustos et non iniquos habere iudices, et non externos 425, nisi <SG670, p. 53a> apostolicae huius sedis decreverit auctoritas 426, quatenus, quicumque causam habuerit apud suos 427 iudices iudicetur 428, et non ad 429 alienos causa vagan<I83, f. 40va>di stimulante 430 protervia 431  432  433 suam despiciens patriam transeat, sed ad 434 duodecim eiusdem provinciae iudices, ad quorum iudicium 435 omnes causae civitatum referuntur, deferatur 436 negotium. Si 437 autem fuerit ecclesiasticum apud episcopos interveniente primate, si 438 maior causa fuerit, si 439 vero minor, <V630, f. 21rb> metropolitano. Si vero fuerit saeculare, apud eiusdem ordinis viros 440 iudicio tamen episcoporum, cum apostolus 441 privatorum christianorum causas magis ad 442 ecclesias 443 deferri <VD38, f. 37ra> et ibidem sacerdotali 444 iudicio terminari voluit. Omnis enim oppressus libere sacerdotum, si voluerit, appellet iudicium et a nullo prohibeatur, sed ab 445 his fulciatur 446 et liberetur. Si autem difficiles causae aut maiora negotia orta fuerint, <SG670, p. 53b> ad maiorem sedem referantur, et si illic facile discerni 447 non poterint 448 aut iuste terminari, ubi fuerit 449 summorum congregatio congregata, quod per singulos annos bis 450 fieri solet et debet, iuste et deo placite coram patriarcha aut primate ecclesiastica 451 et coram patri<O93, f. 5vb>cio saecularia 452 iudicentur negotia in commune. Quod 453 si difficiliores ortae fuerint quaestiones aut episcoporum 454 vel maiorum iudicia aut maiores <I83, f. 40vb> causae fuerint, ad 455 sedem apostolicam, si appellatum 456 fuerit, referantur, quoniam hoc apostoli statuerunt 457 iussione salvatoris, ut maiores et difficiliores quaestiones semper ad sedem deferantur 458 apostolicam, super quam Christus universam construxit ecclesiam, dicente 459 ipso ad beatum principem apostolorum Petrum: Tu es, inquit, Petrus, et super hanc petram aedificabo ecclesiam meam, et reliqua.
+Sit ergo, <VD38, f. 37rb> fratres, constantia vestra adversus <SG670, p. 54a> contentiones eorum, qui adversa sapiunt, et non, quae dei sunt 460, et erit fortior petra constantia vestra, sicut scriptum est: Ne timueritis 461 ab eis, neque terreamini a facie eorum, qui corpus occidunt, animam autem non possunt occidere. Quod autem in aure 462 auditis, praedicate in lumine illum timentes, qui potest animam et corpus occidere et mittere <N442, f. 21va> in gehennam. Fratres mei, in carne enim 463 ambulantes non secundum carnem militamus. Arma enim militiae nostrae non carnalia, sed potentia deo ad destructionem munitionum consilia destruentes et omnem exaltationem extollentem se adversus 464 scientiam dei, et in captivitatem redigentes 465 omnem <I83, f. 41ra> cogitationem in obsequium Christo 466 perducentes 467.
+De cetero, fratres, confortamini <Bcan4, f. 43r> in domino et in potentia fortitudinis eius, ut 468 pax vobis multa et gratia 469 a deo et domino nostro Iesu Christo ministretur. Amplectimur 470  471 et osculamur ac, si praesentes cari<SG670, p. 54b>tatem vestram in unitate spiritus 472, in vinculo pacis et caritatis Christi. Propter quod, carissimi, exspectantes satagite 473 immaculati <VD38, f. 37va> et inviolati 474 inveniri in pace et domini nostri longanimitatem 475 salutem arbitramini. Sicut et carissimus frater noster <V630, f. 21va> Paulus secundum datam sibi sapientiam scripsit vobis 476, et 477 sicut in 478 omnibus epistolis loquens in eis de his, in quibus sunt quaedam difficilia intellectu, quae 479 indocti et instabiles depravant 480 sicut 481 et 482 ceteras scripturas 483 ad suam perditionem. Vos autem 484 igitur, fratres, praescientes custodite, ne insipientium errore transducti excidatis 485 a 486 propria firmitate. Crescite vero in gratia et 487 cognitione domini nostri 488 Iesu Christi et salvatoris. Vos autem, carissimi, memores estote verborum, quae praedicta sunt ab apostolis domini nostri Iesu Christi, qui dicebant vobis, quoniam in novissimo tempore venient illusores 489 secundum sua desideria ambulantes 490 impietatum 491. Hi sunt, qui segregant semetipsos, anima<SG670, p. 55a>les, <I83, f. 41rb> spiritum non habentes, vos autem, carissimi, superaedificantes vosmetipsos sanctissimae vestrae fidei in spiritu sancto orantes. Ipsos 492 vos in dilectione dei servate exspectantes misericordiam domini nostri Iesu Christi in vitam aeternam. Et hos quidem arguite 493 iudicatos 494, illos vero salvate 495 de igne rapientes. Aliis 496 autem miseremini in timore odientes eam, quae carnalis est, maculatam tunicam 497. Ei autem, qui potens est vos conservare sine peccato et constituere ante conspectum gloriae suae immaculatos in 498 exultatione, soli deo salvatori nostro per Iesum Christum dominum nostrum gloria, magnificentia et imperium et potestas ante omnia saecula et nunc et in omnia saecula saeculorum. Amen.
 
 O93, f. 5va; N442, f. 21va; V640, f. 21va; I83, f. 41 rb; VD38, f. 37vb; SG670, p. 55a; Bcan4, f. 43r
 
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote1anc#sdfootnote1anc" 1 INCIPIT fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote2anc#sdfootnote2anc" 2 INCIPIT EPISTOLA] DECRETA V630; INCIPIUNT EPISTOLAE VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote3anc#sdfootnote3anc" 3 EPISTOLA] EPISTOLA SANCTI SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote4anc#sdfootnote4anc" 4 DE OPPRESSIONE ET LACERATIONE CHRISTIANORUM ET, QUOD ECCLESIA NAVI COMPARETUR, ATQUE DE CETERIS IBI INSERTIS OMNIBUS EPISCOPIS DIRECTA] QUOD NON SINT VITUPERANDI SACERDOTES et de unitate trinitatis (SACERDOTES et de unitate trinitatis korr. aus SACERDOTES SG670) EX NOVO ET VETERI TESTAMENTO VEL TRADITIONE PATRUM COMPILATA SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote5anc#sdfootnote5anc" 5 ET LACERATIONE fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote6anc#sdfootnote6anc" 6 QUOD ECCLESIA NAVI COMPARETUR, ATQUE DE CETERIS IBI INSERTIS OMNIBUS EPISCOPIS DIRECTA] ET DE ACCUSATIONE EPISCOPI ET DE ORDINATIONE ARCHIEPISCOPORUM ET CETERORUM ET DE PRIMATIBUS ET DE PATRIARCHIS EORUMQUE MINISTERIO V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote7anc#sdfootnote7anc" 7 INIBI VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote8anc#sdfootnote8anc" 8 INSERTI NEGOTIIS I83; INSERTIS NEGOTIIS VD38; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote9anc#sdfootnote9anc" 9 SCRIPTA I83; VD38; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote10anc#sdfootnote10anc" 10 am Rande I Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote11anc#sdfootnote11anc" 11 nobiscum V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote12anc#sdfootnote12anc" 12 sortiti korr. aus sorti I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote13anc#sdfootnote13anc" 13 multiplicentur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote14anc#sdfootnote14anc" 14 aecclesia SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote15anc#sdfootnote15anc" 15 incontaminata I83; incotaminatam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote16anc#sdfootnote16anc" 16 inmarcessibilem SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote17anc#sdfootnote17anc" 17 custodimini korr. aus costodimini SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote18anc#sdfootnote18anc" 18 in korr. aus et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote19anc#sdfootnote19anc" 19 Si korr. aus Sicut SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote20anc#sdfootnote20anc" 20 oportet] oportet in I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote21anc#sdfootnote21anc" 21 variis korr. aus varias V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote22anc#sdfootnote22anc" 22 am Rande cogniti perseverantes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote23anc#sdfootnote23anc" 23 Probati VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote24anc#sdfootnote24anc" 24 fructum terrae] terrae fructum korr. aus terrae N442
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote25anc#sdfootnote25anc" 25 temporivum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote26anc#sdfootnote26anc" 26 Ecce] ecce enim SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote27anc#sdfootnote27anc" 27 accipite] a capite O93; accipite korr. aus a capite N442; capite I83; VD38; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote28anc#sdfootnote28anc" 28 prophetas] a prophetis korr. aus prophetas Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote29anc#sdfootnote29anc" 29 Etenim SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote30anc#sdfootnote30anc" 30 beatificamus] beatificamus eos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote31anc#sdfootnote31anc" 31 am Rande pacientiam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote32anc#sdfootnote32anc" 32 est dominus] dominus est V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote33anc#sdfootnote33anc" 33 dominus fehlt I83; Bcan4; deus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote34anc#sdfootnote34anc" 34 am Rande responsales sive legatos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote35anc#sdfootnote35anc" 35 tribulatio I83; tribulatus korr. aus tribulatio Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote36anc#sdfootnote36anc" 36 ut et korr. aus ut O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote37anc#sdfootnote37anc" 37 am Rande conviciamini VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote38anc#sdfootnote38anc" 38 exprobamini N442; I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote39anc#sdfootnote39anc" 39 am Rande et quieti SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote40anc#sdfootnote40anc" 40 qui V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote41anc#sdfootnote41anc" 41 patitur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote42anc#sdfootnote42anc" 42 am Rande desiderator VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote43anc#sdfootnote43anc" 43 incipiat iudicium korr. aus incipiat N442
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote44anc#sdfootnote44anc" 44 vis Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote45anc#sdfootnote45anc" 45 am Rande II Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote46anc#sdfootnote46anc" 46 praedictus fehlt I83; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote47anc#sdfootnote47anc" 47 am Rande pulchra et utilis comparatio SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote48anc#sdfootnote48anc" 48 Similis korr. aus Similes SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote49anc#sdfootnote49anc" 49 statutus VD38; status korr. aus fretum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote50anc#sdfootnote50anc" 50 pelagum I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote51anc#sdfootnote51anc" 51 potentis regni korr. aus potentis Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote52anc#sdfootnote52anc" 52 cupientis V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote53anc#sdfootnote53anc" 53 auctor korr. aus actor O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote54anc#sdfootnote54anc" 54 sit korr. aus si N442
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote55anc#sdfootnote55anc" 55 tum I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote56anc#sdfootnote56anc" 56 episcopus korr. aus episcopatus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote57anc#sdfootnote57anc" 57 Presbyter O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote58anc#sdfootnote58anc" 58 catecizant korr. aus catezizant SG670; catethicizant Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote59anc#sdfootnote59anc" 59 nautologis korr. aus nautolegis V630; nautologis korr. aus naustolongis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote60anc#sdfootnote60anc" 60 conferantur I83; Bcan4; conferantur korr. aus conferatur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote61anc#sdfootnote61anc" 61 Epibates korr. aus Epibatis V630; Epipatis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote62anc#sdfootnote62anc" 62 Venturum Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote63anc#sdfootnote63anc" 63 exsequentur N442; I83; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote64anc#sdfootnote64anc" 64 vel fehlt N442; I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote65anc#sdfootnote65anc" 65 docentes SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote66anc#sdfootnote66anc" 66 saeculi sunt] sunt sęculi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote67anc#sdfootnote67anc" 67 mortes korr. aus mortales V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote68anc#sdfootnote68anc" 68 loca fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote69anc#sdfootnote69anc" 69 duplicibus korr. aus depi dicibus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote70anc#sdfootnote70anc" 70 testibus I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote71anc#sdfootnote71anc" 71 repromissionum] de promissionum korr. aus repromissionum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote72anc#sdfootnote72anc" 72 veritate fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote73anc#sdfootnote73anc" 73 nostram korr. aus vestram Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote74anc#sdfootnote74anc" 74 discutiunt korr. aus discutiuntur I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote75anc#sdfootnote75anc" 75 habeantur korr. aus habeatur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote76anc#sdfootnote76anc" 76 vortex SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote77anc#sdfootnote77anc" 77 inlixa VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote78anc#sdfootnote78anc" 78 curso I83; cursu korr. aus curso Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote79anc#sdfootnote79anc" 79 intrare et] intrare korr. aus intrare Et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote80anc#sdfootnote80anc" 80 am Rande De accusatoribus episcoporum VD38: am Rande III Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote81anc#sdfootnote81anc" 81 quidam] quidam et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote82anc#sdfootnote82anc" 82 damnari V630; N442; I83; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote83anc#sdfootnote83anc" 83 iniuriam I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote84anc#sdfootnote84anc" 84 Nec korr. aus Ne N442; Bcan4; Ne I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote85anc#sdfootnote85anc" 85 omnem korr. aus omne Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote86anc#sdfootnote86anc" 86 rationabile O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote87anc#sdfootnote87anc" 87 ceterum I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote88anc#sdfootnote88anc" 88 Iacobus fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote89anc#sdfootnote89anc" 89 vosmetipsos korr. aus metipsos V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote90anc#sdfootnote90anc" 90 am Rande reprehensi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote91anc#sdfootnote91anc" 91 redarguo Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote92anc#sdfootnote92anc" 92 beati apostoli] beatus V630; beati apostoli successor korr. aus beati apostoli Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote93anc#sdfootnote93anc" 93 precessor, interlinear successor VD38; precessor SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote94anc#sdfootnote94anc" 94 cum- SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote95anc#sdfootnote95anc" 95 reliquis korr. aus reliquus V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote96anc#sdfootnote96anc" 96 am Rande consociis et fratribus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote97anc#sdfootnote97anc" 97 collegis korr. aus collectis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote98anc#sdfootnote98anc" 98 Accusanti Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote99anc#sdfootnote99anc" 99 praepositi I83; VD38; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote100anc#sdfootnote100anc" 100 am Rande IIII Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote101anc#sdfootnote101anc" 101 am Rande recedens V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote102anc#sdfootnote102anc" 102 testatę Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote103anc#sdfootnote103anc" 103 interlinear refuga VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote104anc#sdfootnote104anc" 104 interlinear resecandus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote105anc#sdfootnote105anc" 105 est] est et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote106anc#sdfootnote106anc" 106 non in korr. aus non SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote107anc#sdfootnote107anc" 107 am Rande instabilis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote108anc#sdfootnote108anc" 108 inconstans korr. aus inconstan O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote109anc#sdfootnote109anc" 109 am Rande V Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote110anc#sdfootnote110anc" 110 apostolus Iacobus] iacobus apostolus V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote111anc#sdfootnote111anc" 111 occidas korr. aus occides N442
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote112anc#sdfootnote112anc" 112 facit Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote113anc#sdfootnote113anc" 113 Superexaltet V630; I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote114anc#sdfootnote114anc" 114 misericordiam V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote115anc#sdfootnote115anc" 115 iudicium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote116anc#sdfootnote116anc" 116 eorumque Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote117anc#sdfootnote117anc" 117 Nemo korr. aus Ne N442
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote118anc#sdfootnote118anc" 118 Sive korr. aus Si Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote119anc#sdfootnote119anc" 119 ergo V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote120anc#sdfootnote120anc" 120 mortuus est korr. aus mortuus Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote121anc#sdfootnote121anc" 121 est fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote122anc#sdfootnote122anc" 122 quid] quis es qui korr. aus qui V630; quid korr. aus qui SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote123anc#sdfootnote123anc" 123 am Rande despicis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote124anc#sdfootnote124anc" 124 christi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote125anc#sdfootnote125anc" 125 flectet O93; N442; I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote126anc#sdfootnote126anc" 126 domino V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote127anc#sdfootnote127anc" 127 Itaque unusquisque nostrum pro se rationem reddet deo fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote128anc#sdfootnote128anc" 128 am Rande detractor VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote129anc#sdfootnote129anc" 129 et accusationibus fehlt I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote130anc#sdfootnote130anc" 130 am Rande corruere infirmari sive corrumpi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote131anc#sdfootnote131anc" 131 omnes korr. aus omnis N442; omnis I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote132anc#sdfootnote132anc" 132 in fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote133anc#sdfootnote133anc" 133 operari korr. aus operare O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote134anc#sdfootnote134anc" 134 confundere, am Rande conturbare VD38; confundere SG670; confundere korr. aus confundi Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote135anc#sdfootnote135anc" 135 aut V630; N442
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote136anc#sdfootnote136anc" 136 am Rande corrumpere sive commovere ad iracundiam concitare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote137anc#sdfootnote137anc" 137 interlinear superfluis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote138anc#sdfootnote138anc" 138 a Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote139anc#sdfootnote139anc" 139 beneficiam I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote140anc#sdfootnote140anc" 140 qui korr. aus quid Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote141anc#sdfootnote141anc" 141 adiuvare korr. aus adiudicare SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote142anc#sdfootnote142anc" 142 putat] putat se korr. aus putat SG670; putat korr. aus utat Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote143anc#sdfootnote143anc" 143 eius korr. aus suos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote144anc#sdfootnote144anc" 144 invidiae stimulis] invidia aestimulis O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote145anc#sdfootnote145anc" 145 am Rande punctionibus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote146anc#sdfootnote146anc" 146 am Rande commovetur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote147anc#sdfootnote147anc" 147 agitur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote148anc#sdfootnote148anc" 148 ullae N442; VD38; ultra Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote149anc#sdfootnote149anc" 149 Erigunt V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote150anc#sdfootnote150anc" 150 conscientia sua] conscientiam suam V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote151anc#sdfootnote151anc" 151 temporum] temporum usque hic VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote152anc#sdfootnote152anc" 152 aetatibus V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote153anc#sdfootnote153anc" 153 sanctis I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote154anc#sdfootnote154anc" 154 am Rande VII Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote155anc#sdfootnote155anc" 155 scimus satanae] satanę scimus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote156anc#sdfootnote156anc" 156 cribraret korr. aus cribaret Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote157anc#sdfootnote157anc" 157 invenire I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote158anc#sdfootnote158anc" 158 posset V630; I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote159anc#sdfootnote159anc" 159 ingereretur V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote160anc#sdfootnote160anc" 160 his SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote161anc#sdfootnote161anc" 161 ignium korr. aus dignium Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote162anc#sdfootnote162anc" 162 transirent SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote163anc#sdfootnote163anc" 163 am Rande parvus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote164anc#sdfootnote164anc" 164 grex] grex quia korr. aus grex V630; Bcan4; grex quoniam korr. aus grex N442; grex] grex quia VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote165anc#sdfootnote165anc" 165 quoniam complacuit korr. aus complacuit N442
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote166anc#sdfootnote166anc" 166 patri korr. aus patre O93; N442
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote167anc#sdfootnote167anc" 167 dare vobis] vobis dare I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote168anc#sdfootnote168anc" 168 marcidae V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote169anc#sdfootnote169anc" 169 am Rande abscideret VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote170anc#sdfootnote170anc" 170 sanam Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote171anc#sdfootnote171anc" 171 Christi I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote172anc#sdfootnote172anc" 172 mereantur korr. aus mereatur V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote173anc#sdfootnote173anc" 173 cognoscuntur korr. aus cognoscantur V630; cognoscunt I83; Bcan4; cognoscuntur fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote174anc#sdfootnote174anc" 174 am Rande abhinc VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote175anc#sdfootnote175anc" 175 am Rande persequi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote176anc#sdfootnote176anc" 176 am Rande opitulantur adiuvant VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote177anc#sdfootnote177anc" 177 interlinear desiderio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote178anc#sdfootnote178anc" 178 intentione korr. aus intentio V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote179anc#sdfootnote179anc" 179 persecutione I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote180anc#sdfootnote180anc" 180 am Rande VIII Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote181anc#sdfootnote181anc" 181 illo est fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote182anc#sdfootnote182anc" 182 sibi I83; si korr. aus sibi Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote183anc#sdfootnote183anc" 183 ab his amari] amari ab his Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote184anc#sdfootnote184anc" 184 erit korr. aus erint V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote185anc#sdfootnote185anc" 185 hic VD38; in Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote186anc#sdfootnote186anc" 186 perneties SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote187anc#sdfootnote187anc" 187 pastori I83; pastor VD38; SG670; pastor korr. aus pastori Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote188anc#sdfootnote188anc" 188 terrenis korr. aus terre O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote189anc#sdfootnote189anc" 189 sua VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote190anc#sdfootnote190anc" 190 quaeque O93; SG670; quaeque korr. aus quaque VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote191anc#sdfootnote191anc" 191 opera VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote192anc#sdfootnote192anc" 192 am Rande agat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote193anc#sdfootnote193anc" 193 inveniat I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote194anc#sdfootnote194anc" 194 suis korr. aus eius O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote195anc#sdfootnote195anc" 195 labefactatam korr. aus labefactam V630; labefactatam] labefacta tamen VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote196anc#sdfootnote196anc" 196 iniquorum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote197anc#sdfootnote197anc" 197 inmensa V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote198anc#sdfootnote198anc" 198 si fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote199anc#sdfootnote199anc" 199 ut sequamur vestigia eius, et apostoli passi sunt, sequentes eius exemplum fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote200anc#sdfootnote200anc" 200 sequamini SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote201anc#sdfootnote201anc" 201 Praesumptior N442
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote202anc#sdfootnote202anc" 202 beneficia korr. aus beneficio Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote203anc#sdfootnote203anc" 203 extimandum Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote204anc#sdfootnote204anc" 204 am Rande oboediturus VD38; am Rande vel modo facturus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote205anc#sdfootnote205anc" 205 hoc SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote206anc#sdfootnote206anc" 206 vocabulum korr. aus vocabulo I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote207anc#sdfootnote207anc" 207 am Rande in amoris pondere sive statera VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote208anc#sdfootnote208anc" 208 promoveas korr. aus promoas SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote209anc#sdfootnote209anc" 209 estimandi Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote210anc#sdfootnote210anc" 210 sobolem korr. aus solem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote211anc#sdfootnote211anc" 211 vocaturi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote212anc#sdfootnote212anc" 212 nolo korr. aus non V630; volo SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote213anc#sdfootnote213anc" 213 am Rande approbare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote214anc#sdfootnote214anc" 214 interlinear vel cum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote215anc#sdfootnote215anc" 215 factum quod korr. aus factum O93; factum quod] quod factum VD38; quod factum korr. aus factum Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote216anc#sdfootnote216anc" 216 quod fehlt N442; I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote217anc#sdfootnote217anc" 217 amisisse, interlinear vel ad SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote218anc#sdfootnote218anc" 218 dominus per korr. aus dominus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote219anc#sdfootnote219anc" 219 tuae introibo in domum tuam adoraboque in templo sancto tuo in timore tuo korr. aus tuę SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote220anc#sdfootnote220anc" 220 adorabo VD38; adoraboque korr. aus adorabo SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote221anc#sdfootnote221anc" 221 Vor Domine Rubrik: DECANTORES, interlinear ibus V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote222anc#sdfootnote222anc" 222 decantatores V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote223anc#sdfootnote223anc" 223 est] est enim V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote224anc#sdfootnote224anc" 224 patens] patens est I83; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote225anc#sdfootnote225anc" 225 am Rande hoc est blande locuntur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote226anc#sdfootnote226anc" 226 laenificam V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote227anc#sdfootnote227anc" 227 multitudine O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote228anc#sdfootnote228anc" 228 ea O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote229anc#sdfootnote229anc" 229 eorum] eorum et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote230anc#sdfootnote230anc" 230 procaverunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote231anc#sdfootnote231anc" 231 te] te domine I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote232anc#sdfootnote232anc" 232 laudabunt] laudabunt te SG670; laudabunt te korr. aus laudabunt Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote233anc#sdfootnote233anc" 233 quoniam V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote234anc#sdfootnote234anc" 234 benedices VD38; benedices korr. aus benedicis Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote235anc#sdfootnote235anc" 235 interlinear vide dissonantiam interpretum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote236anc#sdfootnote236anc" 236 am Rande VIIII Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote237anc#sdfootnote237anc" 237 portare I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote238anc#sdfootnote238anc" 238 secum adhibeant, ut domino perfecte in sacratis deo sacrificare locis fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote239anc#sdfootnote239anc" 239 offeras korr. aus aufferas Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote240anc#sdfootnote240anc" 240 elegit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote241anc#sdfootnote241anc" 241 am Rande X Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote242anc#sdfootnote242anc" 242 Vor Episcopus Rubrik: DE EPISCOPO MISSA CAELEBRANTIBUS EIUSQUE MINISTRIS V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote243anc#sdfootnote243anc" 243 Episcopus] Episcopus veru korr. aus Episcopus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote244anc#sdfootnote244anc" 244 testes fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote245anc#sdfootnote245anc" 245 ut fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote246anc#sdfootnote246anc" 246 am Rande ante confirmatum est VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote247anc#sdfootnote247anc" 247 alius korr. aus alios SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote248anc#sdfootnote248anc" 248 Sicut korr. aus Sic N442
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote249anc#sdfootnote249anc" 249 maioris honoris gradu] maioribus honoris gradibus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote250anc#sdfootnote250anc" 250 am Rande utitur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote251anc#sdfootnote251anc" 251 fungitur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote252anc#sdfootnote252anc" 252 testimonii] testimonio in korr. aus testimonio SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote253anc#sdfootnote253anc" 253 am Rande augmentatione perfectione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote254anc#sdfootnote254anc" 254 fronte] fronte eius korr. aus fronte SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote255anc#sdfootnote255anc" 255 et fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote256anc#sdfootnote256anc" 256 interlinear a latere et contra VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote257anc#sdfootnote257anc" 257 am Rande sinistra VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote258anc#sdfootnote258anc" 258 spiritu fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote259anc#sdfootnote259anc" 259 am Rande inclinato VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote260anc#sdfootnote260anc" 260 am Rande Quod omnes ministri altaris communicare debeant VD38; am Rande XI Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote261anc#sdfootnote261anc" 261 am Rande Mentio canonum apostolorum N442
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote262anc#sdfootnote262anc" 262 ut VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote263anc#sdfootnote263anc" 263 domino VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote264anc#sdfootnote264anc" 264 dominus per prophetam] domino propheta korr. aus domino per proheta SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote265anc#sdfootnote265anc" 265 propheta SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote266anc#sdfootnote266anc" 266 exaltate V630; N442
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote267anc#sdfootnote267anc" 267 cum I83; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote268anc#sdfootnote268anc" 268 am Rande non recedit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote269anc#sdfootnote269anc" 269 praeterit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote270anc#sdfootnote270anc" 270 am Rande XII Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote271anc#sdfootnote271anc" 271 et fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote272anc#sdfootnote272anc" 272 instruant korr. aus instruunt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote273anc#sdfootnote273anc" 273 multos I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote274anc#sdfootnote274anc" 274 scandalizatus est] scandalizatur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote275anc#sdfootnote275anc" 275 recta SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote276anc#sdfootnote276anc" 276 intellegentes VD38; intellegentes korr. aus intellegent Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote277anc#sdfootnote277anc" 277 intellegunt korr. aus intellegent V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote278anc#sdfootnote278anc" 278 in fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote279anc#sdfootnote279anc" 279 humilibus] humilibus autem V630; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote280anc#sdfootnote280anc" 280 omni korr. aus omnis Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote281anc#sdfootnote281anc" 281 spiritui korr. aus spiritu N442
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote282anc#sdfootnote282anc" 282 quod korr. aus qd SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote283anc#sdfootnote283anc" 283 repromissio] ab initio V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote284anc#sdfootnote284anc" 284 am Rande promisit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote285anc#sdfootnote285anc" 285 pollicitus korr. aus pollutus N442
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote286anc#sdfootnote286anc" 286 aeterna korr. aus aena SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote287anc#sdfootnote287anc" 287 am Rande decipiunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote288anc#sdfootnote288anc" 288 habeatis N442
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote289anc#sdfootnote289anc" 289 et fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote290anc#sdfootnote290anc" 290 ut V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote291anc#sdfootnote291anc" 291 habeamus V630; I83; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote292anc#sdfootnote292anc" 292 ut VD38; ut korr. aus et Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote293anc#sdfootnote293anc" 293 omnis korr. aus omnes VD38; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote294anc#sdfootnote294anc" 294 iustitia O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote295anc#sdfootnote295anc" 295 scimus I83; VD38; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote296anc#sdfootnote296anc" 296 quod V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote297anc#sdfootnote297anc" 297 eo] eo non I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote298anc#sdfootnote298anc" 298 peccat et korr. aus peccat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote299anc#sdfootnote299anc" 299 iustus korr. aus iustu SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote300anc#sdfootnote300anc" 300 am Rande disrumpat disperdat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote301anc#sdfootnote301anc" 301 Omnis] Omnis enim VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote302anc#sdfootnote302anc" 302 ex I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote303anc#sdfootnote303anc" 303 erant korr. aus erat Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote304anc#sdfootnote304anc" 304 autem eius korr. aus autem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote305anc#sdfootnote305anc" 305 eius fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote306anc#sdfootnote306anc" 306 ad V630; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote307anc#sdfootnote307anc" 307 quia korr. aus quoa V630; quoniam I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote308anc#sdfootnote308anc" 308 se I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote309anc#sdfootnote309anc" 309 quoniam korr. aus quoniam ut SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote310anc#sdfootnote310anc" 310 suatantia O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote311anc#sdfootnote311anc" 311 suum fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote312anc#sdfootnote312anc" 312 necesse Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote313anc#sdfootnote313anc" 313 Filioli] Filioli mei VD38; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote314anc#sdfootnote314anc" 314 neque V630; I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote315anc#sdfootnote315anc" 315 cognovimus VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote316anc#sdfootnote316anc" 316 cor] cor nostrum V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote317anc#sdfootnote317anc" 317 nostrum] nostrum non SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote318anc#sdfootnote318anc" 318 adi I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote319anc#sdfootnote319anc" 319 custodimus korr. aus custodiamus V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote320anc#sdfootnote320anc" 320 eius fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote321anc#sdfootnote321anc" 321 vobis Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote322anc#sdfootnote322anc" 322 hoc scimus korr. aus hoc VD38; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote323anc#sdfootnote323anc" 323 scimus fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote324anc#sdfootnote324anc" 324 vobis Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote325anc#sdfootnote325anc" 325 am Rande XIII Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote326anc#sdfootnote326anc" 326 ad] ad imaginem et korr. aus ad Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote327anc#sdfootnote327anc" 327 creavit korr. aus creavit et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote328anc#sdfootnote328anc" 328 est caritas] caritas est SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote329anc#sdfootnote329anc" 329 est fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote330anc#sdfootnote330anc" 330 am Rande praeclara VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote331anc#sdfootnote331anc" 331 esset fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote332anc#sdfootnote332anc" 332 et VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote333anc#sdfootnote333anc" 333 mitis mundus korr. aus mitis O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote334anc#sdfootnote334anc" 334 am Rande esset VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote335anc#sdfootnote335anc" 335 quisque fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote336anc#sdfootnote336anc" 336 propius korr. aus proprius N442; proprius I83; propinquior VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote337anc#sdfootnote337anc" 337 est ac] Si vero a V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote338anc#sdfootnote338anc" 338 atque I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote339anc#sdfootnote339anc" 339 am Rande habet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote340anc#sdfootnote340anc" 340 gerit similitudinem. Si vero, quod absit, aliquis per devia vitiorum et divortia criminum ab hac nobilissima sui conditoris fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote341anc#sdfootnote341anc" 341 am Rande errores VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote342anc#sdfootnote342anc" 342 am Rande separationes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote343anc#sdfootnote343anc" 343 conditoris similitudine korr. aus conditoris O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote344anc#sdfootnote344anc" 344 similitudinem I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote345anc#sdfootnote345anc" 345 am Rande declinans a genere suo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote346anc#sdfootnote346anc" 346 degenter O93; N442; degenerans VD38; devius SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote347anc#sdfootnote347anc" 347 intellexit] intellexit et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote348anc#sdfootnote348anc" 348 quis I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote349anc#sdfootnote349anc" 349 potuit homini esse] homini esse potuit Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote350anc#sdfootnote350anc" 350 conderetur korr. aus conderetur Quibus et conditor de quo legitur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote351anc#sdfootnote351anc" 351 inductus Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote352anc#sdfootnote352anc" 352 hominis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote353anc#sdfootnote353anc" 353 am Rande turpitudo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote354anc#sdfootnote354anc" 354 dedecus korr. aus decus O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote355anc#sdfootnote355anc" 355 inferior SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote356anc#sdfootnote356anc" 356 am Rande perdita VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote357anc#sdfootnote357anc" 357 am Rande turpem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote358anc#sdfootnote358anc" 358 am Rande decidat descendat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote359anc#sdfootnote359anc" 359 delabatur V630; I83; SG670; Bcan4; delabatur korr. aus delabitur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote360anc#sdfootnote360anc" 360 am Rande nobilitatem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote361anc#sdfootnote361anc" 361 am Rande honorandam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote362anc#sdfootnote362anc" 362 imaginem korr. aus maginem Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote363anc#sdfootnote363anc" 363 quae V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote364anc#sdfootnote364anc" 364 nobilitatem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote365anc#sdfootnote365anc" 365 nobilitate morum] nobilitatem horum I83; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote366anc#sdfootnote366anc" 366 am Rande conversationum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote367anc#sdfootnote367anc" 367 exsecutione V630; exsecratione I83; Bcan4; exercitacionem VD38; exsecratio] et sacrationem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote368anc#sdfootnote368anc" 368 dignitate V630; I83; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote369anc#sdfootnote369anc" 369 similis ei] ei similis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote370anc#sdfootnote370anc" 370 am Rande recreavit restituit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote371anc#sdfootnote371anc" 371 est, illum debet imitari, cuius ad imaginem conditus est korr. aus est SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote372anc#sdfootnote372anc" 372 ad fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote373anc#sdfootnote373anc" 373 suam N442; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote374anc#sdfootnote374anc" 374 meliorem V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote375anc#sdfootnote375anc" 375 interlinear invenire VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote376anc#sdfootnote376anc" 376 repperire V630; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote377anc#sdfootnote377anc" 377 suam SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote378anc#sdfootnote378anc" 378 Proice korr. aus Proicite Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote379anc#sdfootnote379anc" 379 curam korr. aus caritatem SG670; curam Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote380anc#sdfootnote380anc" 380 Omnis enim korr. aus Omnis O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote381anc#sdfootnote381anc" 381 in fehlt N442; I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote382anc#sdfootnote382anc" 382 causa fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote383anc#sdfootnote383anc" 383 in fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote384anc#sdfootnote384anc" 384 am Rande recidens VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote385anc#sdfootnote385anc" 385 excidens VD38; excidens, am Rande alias hesitans Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote386anc#sdfootnote386anc" 386 suis korr. aus sui SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote387anc#sdfootnote387anc" 387 pectoris korr. aus peccatoris V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote388anc#sdfootnote388anc" 388 haberes I83; habes VD38; habere SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote389anc#sdfootnote389anc" 389 qui korr. aus quia V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote390anc#sdfootnote390anc" 390 omnes] omnes homines Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote391anc#sdfootnote391anc" 391 nemine O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote392anc#sdfootnote392anc" 392 veraciter korr. aus peraciter V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote393anc#sdfootnote393anc" 393 am Rande prophetam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote394anc#sdfootnote394anc" 394 am Rande imitamini VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote395anc#sdfootnote395anc" 395 estis korr. aus estis qui SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote396anc#sdfootnote396anc" 396 dici et fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote397anc#sdfootnote397anc" 397 et fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote398anc#sdfootnote398anc" 398 am Rande XIIII Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote399anc#sdfootnote399anc" 399 am Rande amara VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote400anc#sdfootnote400anc" 400 vivorum V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote401anc#sdfootnote401anc" 401 am Rande corrumpit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote402anc#sdfootnote402anc" 402 am Rande De detractoribus et raptoribus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote403anc#sdfootnote403anc" 403 fratrem suum] fratri suo I83; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote404anc#sdfootnote404anc" 404 abstulerit aliquid korr. aus abstulerit O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote405anc#sdfootnote405anc" 405 dicitq SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote406anc#sdfootnote406anc" 406 est SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote407anc#sdfootnote407anc" 407 deus fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote408anc#sdfootnote408anc" 408 vero nostra] nostra vero V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote409anc#sdfootnote409anc" 409 nos fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote410anc#sdfootnote410anc" 410 christi korr. aus christo SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote411anc#sdfootnote411anc" 411 aufert] aut fert I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote412anc#sdfootnote412anc" 412 conspectu I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote413anc#sdfootnote413anc" 413 iusti fehlt I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote414anc#sdfootnote414anc" 414 pecunia I83; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote415anc#sdfootnote415anc" 415 Vor Privilegia Rubrik DE PEREGRINIS IUDICIIS CUM EXEMPLO LOTH, am Rande De privilegiis ecclesiarum et sacerdotum V630; am Rande XV Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote416anc#sdfootnote416anc" 416 am Rande incorrupta VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote417anc#sdfootnote417anc" 417 eius I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote418anc#sdfootnote418anc" 418 am Rande statuerunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote419anc#sdfootnote419anc" 419 am Rande pergrina aliena VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote420anc#sdfootnote420anc" 420 dominus fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote421anc#sdfootnote421anc" 421 est O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote422anc#sdfootnote422anc" 422 quidem VD38; quidam fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote423anc#sdfootnote423anc" 423 iudices] iudices nos korr. aus iudices SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote424anc#sdfootnote424anc" 424 enim fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote425anc#sdfootnote425anc" 425 am Rande extraneos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote426anc#sdfootnote426anc" 426 auctoritas fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote427anc#sdfootnote427anc" 427 vos I83; suos korr. aus vos Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote428anc#sdfootnote428anc" 428 iudicetur korr. aus iudicentur Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote429anc#sdfootnote429anc" 429 ad fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote430anc#sdfootnote430anc" 430 interlinear incitante VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote431anc#sdfootnote431anc" 431 interlinear perversitate VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote432anc#sdfootnote432anc" 432 propter via VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote433anc#sdfootnote433anc" 433 protervia suam] propter suam viam V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote434anc#sdfootnote434anc" 434 a Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote435anc#sdfootnote435anc" 435 iudicium korr. aus iudicem V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote436anc#sdfootnote436anc" 436 am Rande deducatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote437anc#sdfootnote437anc" 437 am Rande XVI Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote438anc#sdfootnote438anc" 438 si] si quidem korr. aus si qui V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote439anc#sdfootnote439anc" 439 am Rande De iudiciis ecclesiasticis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote440anc#sdfootnote440anc" 440 viros fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote441anc#sdfootnote441anc" 441 apostolis O93; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote442anc#sdfootnote442anc" 442 ad fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote443anc#sdfootnote443anc" 443 ecclesias korr. zu ecclesiis V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote444anc#sdfootnote444anc" 444 sacerdotalem Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote445anc#sdfootnote445anc" 445 ab his korr. aus nullo V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote446anc#sdfootnote446anc" 446 am Rande sustinetur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote447anc#sdfootnote447anc" 447 discerni korr. aus discernit Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote448anc#sdfootnote448anc" 448 poterint korr. aus potuerint O93; potuerint VD38; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote449anc#sdfootnote449anc" 449 fuerint V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote450anc#sdfootnote450anc" 450 bis] bis autem O93; bis aut ter I83; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote451anc#sdfootnote451anc" 451 ęcclesiastico korr. aus ęcclesiastica Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote452anc#sdfootnote452anc" 452 saecularia fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote453anc#sdfootnote453anc" 453 am Rande Quod difficiliores cause apostolica deffiniantur presentia I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote454anc#sdfootnote454anc" 454 temporum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote455anc#sdfootnote455anc" 455 ad korr. aus a O93; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote456anc#sdfootnote456anc" 456 appellata V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote457anc#sdfootnote457anc" 457 statuerint N442
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote458anc#sdfootnote458anc" 458 referantur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote459anc#sdfootnote459anc" 459 dicente] dicente ab I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote460anc#sdfootnote460anc" 460 sapiunt V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote461anc#sdfootnote461anc" 461 timueris VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote462anc#sdfootnote462anc" 462 aure korr. aus ore V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote463anc#sdfootnote463anc" 463 enim fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote464anc#sdfootnote464anc" 464 adversum I83; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote465anc#sdfootnote465anc" 465 redigentes korr. aus redientes V630
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote466anc#sdfootnote466anc" 466 Christi VD38; christi korr. aus christo Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote467anc#sdfootnote467anc" 467 perducente SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote468anc#sdfootnote468anc" 468 Et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote469anc#sdfootnote469anc" 469 gratia korr. aus gratia et I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote470anc#sdfootnote470anc" 470 am Rande constringimur diligimus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote471anc#sdfootnote471anc" 471 Amplectimus Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote472anc#sdfootnote472anc" 472 spiritus] spiritus et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote473anc#sdfootnote473anc" 473 am Rande studete VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote474anc#sdfootnote474anc" 474 am Rande incorrupti VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote475anc#sdfootnote475anc" 475 am Rande pacientiam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote476anc#sdfootnote476anc" 476 vobis] vobis et N442
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote477anc#sdfootnote477anc" 477 et sicut] Sicut et SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote478anc#sdfootnote478anc" 478 in fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote479anc#sdfootnote479anc" 479 q I83; qui korr. aus que SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote480anc#sdfootnote480anc" 480 am Rande corrumpunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote481anc#sdfootnote481anc" 481 sicut et korr. aus sicut Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote482anc#sdfootnote482anc" 482 et fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote483anc#sdfootnote483anc" 483 scripturas fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote484anc#sdfootnote484anc" 484 autem fehlt V630; I83; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote485anc#sdfootnote485anc" 485 am Rande decidatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote486anc#sdfootnote486anc" 486 ad I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote487anc#sdfootnote487anc" 487 et] et in Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote488anc#sdfootnote488anc" 488 nostri fehlt O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote489anc#sdfootnote489anc" 489 am Rande decipientes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote490anc#sdfootnote490anc" 490 ambulantes] ambulantes vias korr. aus ambulantes O93
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote491anc#sdfootnote491anc" 491 impietatum] in impietate V630; in impietate korr. aus impietatum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote492anc#sdfootnote492anc" 492 Ipsos vos] vos ipsos I83
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote493anc#sdfootnote493anc" 493 am Rande repraehendite VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote494anc#sdfootnote494anc" 494 am Rande condempnatos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote495anc#sdfootnote495anc" 495 salutate SG670
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote496anc#sdfootnote496anc" 496 Aliis korr. aus Alios Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote497anc#sdfootnote497anc" 497 am Rande pristinam conversationem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \l "sdfootnote498anc#sdfootnote498anc" 498 am Rande in gaudio VD38
+1 INCIPIT fehlt SG670
+2 INCIPIT EPISTOLA] DECRETA V630; INCIPIUNT EPISTOLAE VD38
+3 EPISTOLA] EPISTOLA SANCTI SG670
+4 DE OPPRESSIONE ET LACERATIONE CHRISTIANORUM ET, QUOD ECCLESIA NAVI COMPARETUR, ATQUE DE CETERIS IBI INSERTIS OMNIBUS EPISCOPIS DIRECTA] QUOD NON SINT VITUPERANDI SACERDOTES et de unitate trinitatis (SACERDOTES et de unitate trinitatis korr. aus SACERDOTES SG670) EX NOVO ET VETERI TESTAMENTO VEL TRADITIONE PATRUM COMPILATA SG670
+5 ET LACERATIONE fehlt V630
+6 QUOD ECCLESIA NAVI COMPARETUR, ATQUE DE CETERIS IBI INSERTIS OMNIBUS EPISCOPIS DIRECTA] ET DE ACCUSATIONE EPISCOPI ET DE ORDINATIONE ARCHIEPISCOPORUM ET CETERORUM ET DE PRIMATIBUS ET DE PATRIARCHIS EORUMQUE MINISTERIO V630
+7 INIBI VD38
+8 INSERTI NEGOTIIS I83; INSERTIS NEGOTIIS VD38; Bcan4
+9 SCRIPTA I83; VD38; Bcan4
+10 am Rande I Bcan4
+11 nobiscum V630; SG670
+12 sortiti korr. aus sorti I83
+13 multiplicentur SG670
+14 aecclesia SG670
+15 incontaminata I83; incotaminatam VD38
+16 inmarcessibilem SG670; Bcan4
+17 custodimini korr. aus costodimini SG670
+18 in korr. aus et SG670
+19 Si korr. aus Sicut SG670
+20 oportet] oportet in I83
+21 variis korr. aus varias V630
+22 am Rande cogniti perseverantes VD38
+23 Probati VD38
+24 fructum terrae] terrae fructum korr. aus terrae N442
+25 temporivum SG670
+26 Ecce] ecce enim SG670
+27 accipite] a capite O93; accipite korr. aus a capite N442; capite I83; VD38; Bcan4
+28 prophetas] a prophetis korr. aus prophetas Bcan4
+29 Etenim SG670
+30 beatificamus] beatificamus eos SG670
+31 am Rande pacientiam VD38
+32 est dominus] dominus est V630
+33 dominus fehlt I83; Bcan4; deus SG670
+34 am Rande responsales sive legatos VD38
+35 tribulatio I83; tribulatus korr. aus tribulatio Bcan4
+36 ut et korr. aus ut O93
+37 am Rande conviciamini VD38
+38 exprobamini N442; I83
+39 am Rande et quieti SG670
+40 qui V630; SG670
+41 patitur SG670
+42 am Rande desiderator VD38
+43 incipiat iudicium korr. aus incipiat N442
+44 vis Bcan4
+45 am Rande II Bcan4
+46 praedictus fehlt I83; SG670; Bcan4
+47 am Rande pulchra et utilis comparatio SG670
+48 Similis korr. aus Similes SG670
+49 statutus VD38; status korr. aus fretum SG670
+50 pelagum I83
+51 potentis regni korr. aus potentis Bcan4
+52 cupientis V630
+53 auctor korr. aus actor O93
+54 sit korr. aus si N442
+55 tum I83; VD38; SG670; Bcan4
+56 episcopus korr. aus episcopatus SG670
+57 Presbyter O93
+58 catecizant korr. aus catezizant SG670; catethicizant Bcan4
+59 nautologis korr. aus nautolegis V630; nautologis korr. aus naustolongis SG670
+60 conferantur I83; Bcan4; conferantur korr. aus conferatur SG670
+61 Epibates korr. aus Epibatis V630; Epipatis SG670
+62 Venturum Bcan4
+63 exsequentur N442; I83; Bcan4
+64 vel fehlt N442; I83; VD38; SG670; Bcan4
+65 docentes SG670
+66 saeculi sunt] sunt sęculi SG670
+67 mortes korr. aus mortales V630
+68 loca fehlt SG670
+69 duplicibus korr. aus depi dicibus SG670
+70 testibus I83
+71 repromissionum] de promissionum korr. aus repromissionum SG670
+72 veritate fehlt V630
+73 nostram korr. aus vestram Bcan4
+74 discutiunt korr. aus discutiuntur I83
+75 habeantur korr. aus habeatur SG670
+76 vortex SG670
+77 inlixa VD38
+78 curso I83; cursu korr. aus curso Bcan4
+79 intrare et] intrare korr. aus intrare Et SG670
+80 am Rande De accusatoribus episcoporum VD38: am Rande III Bcan4
+81 quidam] quidam et SG670
+82 damnari V630; N442; I83; SG670; Bcan4
+83 iniuriam I83
+84 Nec korr. aus Ne N442; Bcan4; Ne I83
+85 omnem korr. aus omne Bcan4
+86 rationabile O93
+87 ceterum I83
+88 Iacobus fehlt SG670
+89 vosmetipsos korr. aus metipsos V630
+90 am Rande reprehensi VD38
+91 redarguo Bcan4
+92 beati apostoli] beatus V630; beati apostoli successor korr. aus beati apostoli Bcan4
+93 precessor, interlinear successor VD38; precessor SG670
+94 cum- SG670
+95 reliquis korr. aus reliquus V630
+96 am Rande consociis et fratribus VD38
+97 collegis korr. aus collectis SG670
+98 Accusanti Bcan4
+99 praepositi I83; VD38; Bcan4
+100 am Rande IIII Bcan4
+101 am Rande recedens V630
+102 testatę Bcan4
+103 interlinear refuga VD38
+104 interlinear resecandus VD38
+105 est] est et SG670
+106 non in korr. aus non SG670
+107 am Rande instabilis VD38
+108 inconstans korr. aus inconstan O93
+109 am Rande V Bcan4
+110 apostolus Iacobus] iacobus apostolus V630
+111 occidas korr. aus occides N442
+112 facit Bcan4
+113 Superexaltet V630; I83; VD38; SG670; Bcan4
+114 misericordiam V630; SG670
+115 iudicium VD38
+116 eorumque Bcan4
+117 Nemo korr. aus Ne N442
+118 Sive korr. aus Si Bcan4
+119 ergo V630
+120 mortuus est korr. aus mortuus Bcan4
+121 est fehlt I83
+122 quid] quis es qui korr. aus qui V630; quid korr. aus qui SG670
+123 am Rande despicis VD38
+124 christi SG670
+125 flectet O93; N442; I83
+126 domino V630
+127 Itaque unusquisque nostrum pro se rationem reddet deo fehlt SG670
+128 am Rande detractor VD38
+129 et accusationibus fehlt I83; VD38; SG670; Bcan4
+130 am Rande corruere infirmari sive corrumpi VD38
+131 omnes korr. aus omnis N442; omnis I83
+132 in fehlt VD38
+133 operari korr. aus operare O93
+134 confundere, am Rande conturbare VD38; confundere SG670; confundere korr. aus confundi Bcan4
+135 aut V630; N442
+136 am Rande corrumpere sive commovere ad iracundiam concitare VD38
+137 interlinear superfluis VD38
+138 a Bcan4
+139 beneficiam I83
+140 qui korr. aus quid Bcan4
+141 adiuvare korr. aus adiudicare SG670
+142 putat] putat se korr. aus putat SG670; putat korr. aus utat Bcan4
+143 eius korr. aus suos SG670
+144 invidiae stimulis] invidia aestimulis O93
+145 am Rande punctionibus VD38
+146 am Rande commovetur VD38
+147 agitur SG670
+148 ullae N442; VD38; ultra Bcan4
+149 Erigunt V630
+150 conscientia sua] conscientiam suam V630
+151 temporum] temporum usque hic VD38
+152 aetatibus V630
+153 sanctis I83; VD38; SG670; Bcan4
+154 am Rande VII Bcan4
+155 scimus satanae] satanę scimus SG670
+156 cribraret korr. aus cribaret Bcan4
+157 invenire I83; VD38
+158 posset V630; I83
+159 ingereretur V630
+160 his SG670
+161 ignium korr. aus dignium Bcan4
+162 transirent SG670
+163 am Rande parvus VD38
+164 grex] grex quia korr. aus grex V630; Bcan4; grex quoniam korr. aus grex N442; grex] grex quia VD38; SG670
+165 quoniam complacuit korr. aus complacuit N442
+166 patri korr. aus patre O93; N442
+167 dare vobis] vobis dare I83
+168 marcidae V630
+169 am Rande abscideret VD38
+170 sanam Bcan4
+171 Christi I83
+172 mereantur korr. aus mereatur V630
+173 cognoscuntur korr. aus cognoscantur V630; cognoscunt I83; Bcan4; cognoscuntur fehlt SG670
+174 am Rande abhinc VD38
+175 am Rande persequi VD38
+176 am Rande opitulantur adiuvant VD38
+177 interlinear desiderio VD38
+178 intentione korr. aus intentio V630
+179 persecutione I83
+180 am Rande VIII Bcan4
+181 illo est fehlt SG670
+182 sibi I83; si korr. aus sibi Bcan4
+183 ab his amari] amari ab his Bcan4
+184 erit korr. aus erint V630
+185 hic VD38; in Bcan4
+186 perneties SG670
+187 pastori I83; pastor VD38; SG670; pastor korr. aus pastori Bcan4
+188 terrenis korr. aus terre O93
+189 sua VD38
+190 quaeque O93; SG670; quaeque korr. aus quaque VD38
+191 opera VD38
+192 am Rande agat VD38
+193 inveniat I83; SG670
+194 suis korr. aus eius O93
+195 labefactatam korr. aus labefactam V630; labefactatam] labefacta tamen VD38
+196 iniquorum SG670
+197 inmensa V630
+198 si fehlt SG670
+199 ut sequamur vestigia eius, et apostoli passi sunt, sequentes eius exemplum fehlt VD38
+200 sequamini SG670
+201 Praesumptior N442
+202 beneficia korr. aus beneficio Bcan4
+203 extimandum Bcan4
+204 am Rande oboediturus VD38; am Rande vel modo facturus SG670
+205 hoc SG670
+206 vocabulum korr. aus vocabulo I83
+207 am Rande in amoris pondere sive statera VD38
+208 promoveas korr. aus promoas SG670
+209 estimandi Bcan4
+210 sobolem korr. aus solem SG670
+211 vocaturi VD38
+212 nolo korr. aus non V630; volo SG670
+213 am Rande approbare VD38
+214 interlinear vel cum SG670
+215 factum quod korr. aus factum O93; factum quod] quod factum VD38; quod factum korr. aus factum Bcan4
+216 quod fehlt N442; I83
+217 amisisse, interlinear vel ad SG670
+218 dominus per korr. aus dominus SG670
+219 tuae introibo in domum tuam adoraboque in templo sancto tuo in timore tuo korr. aus tuę SG670
+220 adorabo VD38; adoraboque korr. aus adorabo SG670
+221 Vor Domine Rubrik: DECANTORES, interlinear ibus V630
+222 decantatores V630
+223 est] est enim V630
+224 patens] patens est I83; SG670; Bcan4
+225 am Rande hoc est blande locuntur VD38
+226 laenificam V630
+227 multitudine O93
+228 ea O93
+229 eorum] eorum et SG670
+230 procaverunt VD38
+231 te] te domine I83
+232 laudabunt] laudabunt te SG670; laudabunt te korr. aus laudabunt Bcan4
+233 quoniam V630
+234 benedices VD38; benedices korr. aus benedicis Bcan4
+235 interlinear vide dissonantiam interpretum SG670
+236 am Rande VIIII Bcan4
+237 portare I83
+238 secum adhibeant, ut domino perfecte in sacratis deo sacrificare locis fehlt I83
+239 offeras korr. aus aufferas Bcan4
+240 elegit SG670
+241 am Rande X Bcan4
+242 Vor Episcopus Rubrik: DE EPISCOPO MISSA CAELEBRANTIBUS EIUSQUE MINISTRIS V630
+243 Episcopus] Episcopus veru korr. aus Episcopus SG670
+244 testes fehlt VD38
+245 ut fehlt I83
+246 am Rande ante confirmatum est VD38
+247 alius korr. aus alios SG670
+248 Sicut korr. aus Sic N442
+249 maioris honoris gradu] maioribus honoris gradibus SG670
+250 am Rande utitur VD38
+251 fungitur SG670
+252 testimonii] testimonio in korr. aus testimonio SG670
+253 am Rande augmentatione perfectione VD38
+254 fronte] fronte eius korr. aus fronte SG670
+255 et fehlt I83
+256 interlinear a latere et contra VD38
+257 am Rande sinistra VD38
+258 spiritu fehlt SG670
+259 am Rande inclinato VD38
+260 am Rande Quod omnes ministri altaris communicare debeant VD38; am Rande XI Bcan4
+261 am Rande Mentio canonum apostolorum N442
+262 ut VD38
+263 domino VD38
+264 dominus per prophetam] domino propheta korr. aus domino per proheta SG670
+265 propheta SG670
+266 exaltate V630; N442
+267 cum I83; SG670; Bcan4
+268 am Rande non recedit VD38
+269 praeterit VD38
+270 am Rande XII Bcan4
+271 et fehlt V630
+272 instruant korr. aus instruunt SG670
+273 multos I83; VD38; SG670; Bcan4
+274 scandalizatus est] scandalizatur SG670
+275 recta SG670
+276 intellegentes VD38; intellegentes korr. aus intellegent Bcan4
+277 intellegunt korr. aus intellegent V630
+278 in fehlt V630
+279 humilibus] humilibus autem V630; SG670; Bcan4
+280 omni korr. aus omnis Bcan4
+281 spiritui korr. aus spiritu N442
+282 quod korr. aus qd SG670
+283 repromissio] ab initio V630
+284 am Rande promisit VD38
+285 pollicitus korr. aus pollutus N442
+286 aeterna korr. aus aena SG670
+287 am Rande decipiunt VD38
+288 habeatis N442
+289 et fehlt V630
+290 ut V630; SG670
+291 habeamus V630; I83; SG670; Bcan4
+292 ut VD38; ut korr. aus et Bcan4
+293 omnis korr. aus omnes VD38; Bcan4
+294 iustitia O93
+295 scimus I83; VD38; Bcan4
+296 quod V630
+297 eo] eo non I83
+298 peccat et korr. aus peccat VD38
+299 iustus korr. aus iustu SG670
+300 am Rande disrumpat disperdat VD38
+301 Omnis] Omnis enim VD38
+302 ex I83; VD38; SG670; Bcan4
+303 erant korr. aus erat Bcan4
+304 autem eius korr. aus autem SG670
+305 eius fehlt V630
+306 ad V630; Bcan4
+307 quia korr. aus quoa V630; quoniam I83; VD38; SG670; Bcan4
+308 se I83; VD38; SG670; Bcan4
+309 quoniam korr. aus quoniam ut SG670
+310 suatantia O93
+311 suum fehlt VD38
+312 necesse Bcan4
+313 Filioli] Filioli mei VD38; Bcan4
+314 neque V630; I83; VD38; SG670; Bcan4
+315 cognovimus VD38; SG670
+316 cor] cor nostrum V630; SG670
+317 nostrum] nostrum non SG670
+318 adi I83
+319 custodimus korr. aus custodiamus V630; SG670
+320 eius fehlt SG670
+321 vobis Bcan4
+322 hoc scimus korr. aus hoc VD38; Bcan4
+323 scimus fehlt I83
+324 vobis Bcan4
+325 am Rande XIII Bcan4
+326 ad] ad imaginem et korr. aus ad Bcan4
+327 creavit korr. aus creavit et SG670
+328 est caritas] caritas est SG670
+329 est fehlt SG670
+330 am Rande praeclara VD38
+331 esset fehlt SG670
+332 et VD38
+333 mitis mundus korr. aus mitis O93
+334 am Rande esset VD38
+335 quisque fehlt V630
+336 propius korr. aus proprius N442; proprius I83; propinquior VD38
+337 est ac] Si vero a V630
+338 atque I83; VD38; SG670; Bcan4
+339 am Rande habet VD38
+340 gerit similitudinem. Si vero, quod absit, aliquis per devia vitiorum et divortia criminum ab hac nobilissima sui conditoris fehlt V630
+341 am Rande errores VD38
+342 am Rande separationes VD38
+343 conditoris similitudine korr. aus conditoris O93
+344 similitudinem I83
+345 am Rande declinans a genere suo VD38
+346 degenter O93; N442; degenerans VD38; devius SG670
+347 intellexit] intellexit et SG670
+348 quis I83; VD38; SG670; Bcan4
+349 potuit homini esse] homini esse potuit Bcan4
+350 conderetur korr. aus conderetur Quibus et conditor de quo legitur SG670
+351 inductus Bcan4
+352 hominis SG670
+353 am Rande turpitudo VD38
+354 dedecus korr. aus decus O93
+355 inferior SG670
+356 am Rande perdita VD38
+357 am Rande turpem VD38
+358 am Rande decidat descendat VD38
+359 delabatur V630; I83; SG670; Bcan4; delabatur korr. aus delabitur VD38
+360 am Rande nobilitatem VD38
+361 am Rande honorandam VD38
+362 imaginem korr. aus maginem Bcan4
+363 quae V630
+364 nobilitatem SG670
+365 nobilitate morum] nobilitatem horum I83; Bcan4
+366 am Rande conversationum VD38
+367 exsecutione V630; exsecratione I83; Bcan4; exercitacionem VD38; exsecratio] et sacrationem SG670
+368 dignitate V630; I83; Bcan4
+369 similis ei] ei similis SG670
+370 am Rande recreavit restituit VD38
+371 est, illum debet imitari, cuius ad imaginem conditus est korr. aus est SG670
+372 ad fehlt I83
+373 suam N442; I83; VD38; SG670
+374 meliorem V630; SG670
+375 interlinear invenire VD38
+376 repperire V630; I83; VD38; SG670
+377 suam SG670; Bcan4
+378 Proice korr. aus Proicite Bcan4
+379 curam korr. aus caritatem SG670; curam Bcan4
+380 Omnis enim korr. aus Omnis O93
+381 in fehlt N442; I83; VD38
+382 causa fehlt VD38
+383 in fehlt VD38
+384 am Rande recidens VD38
+385 excidens VD38; excidens, am Rande alias hesitans Bcan4
+386 suis korr. aus sui SG670
+387 pectoris korr. aus peccatoris V630
+388 haberes I83; habes VD38; habere SG670; Bcan4
+389 qui korr. aus quia V630
+390 omnes] omnes homines Bcan4
+391 nemine O93
+392 veraciter korr. aus peraciter V630
+393 am Rande prophetam VD38
+394 am Rande imitamini VD38
+395 estis korr. aus estis qui SG670
+396 dici et fehlt V630
+397 et fehlt VD38
+398 am Rande XIIII Bcan4
+399 am Rande amara VD38
+400 vivorum V630; SG670
+401 am Rande corrumpit VD38
+402 am Rande De detractoribus et raptoribus VD38
+403 fratrem suum] fratri suo I83; SG670; Bcan4
+404 abstulerit aliquid korr. aus abstulerit O93
+405 dicitq SG670
+406 est SG670
+407 deus fehlt V630
+408 vero nostra] nostra vero V630
+409 nos fehlt I83
+410 christi korr. aus christo SG670
+411 aufert] aut fert I83
+412 conspectu I83
+413 iusti fehlt I83; VD38; SG670; Bcan4
+414 pecunia I83; Bcan4
+415 Vor Privilegia Rubrik DE PEREGRINIS IUDICIIS CUM EXEMPLO LOTH, am Rande De privilegiis ecclesiarum et sacerdotum V630; am Rande XV Bcan4
+416 am Rande incorrupta VD38
+417 eius I83; VD38; SG670; Bcan4
+418 am Rande statuerunt VD38
+419 am Rande pergrina aliena VD38
+420 dominus fehlt SG670
+421 est O93
+422 quidem VD38; quidam fehlt SG670
+423 iudices] iudices nos korr. aus iudices SG670
+424 enim fehlt V630
+425 am Rande extraneos VD38
+426 auctoritas fehlt V630
+427 vos I83; suos korr. aus vos Bcan4
+428 iudicetur korr. aus iudicentur Bcan4
+429 ad fehlt V630
+430 interlinear incitante VD38
+431 interlinear perversitate VD38
+432 propter via VD38
+433 protervia suam] propter suam viam V630
+434 a Bcan4
+435 iudicium korr. aus iudicem V630
+436 am Rande deducatur VD38
+437 am Rande XVI Bcan4
+438 si] si quidem korr. aus si qui V630
+439 am Rande De iudiciis ecclesiasticis VD38
+440 viros fehlt V630
+441 apostolis O93; Bcan4
+442 ad fehlt V630
+443 ecclesias korr. zu ecclesiis V630
+444 sacerdotalem Bcan4
+445 ab his korr. aus nullo V630
+446 am Rande sustinetur VD38
+447 discerni korr. aus discernit Bcan4
+448 poterint korr. aus potuerint O93; potuerint VD38; Bcan4
+449 fuerint V630
+450 bis] bis autem O93; bis aut ter I83; SG670; Bcan4
+451 ęcclesiastico korr. aus ęcclesiastica Bcan4
+452 saecularia fehlt I83
+453 am Rande Quod difficiliores cause apostolica deffiniantur presentia I83
+454 temporum SG670
+455 ad korr. aus a O93; VD38
+456 appellata V630
+457 statuerint N442
+458 referantur SG670
+459 dicente] dicente ab I83
+460 sapiunt V630
+461 timueris VD38
+462 aure korr. aus ore V630
+463 enim fehlt V630
+464 adversum I83; SG670; Bcan4
+465 redigentes korr. aus redientes V630
+466 Christi VD38; christi korr. aus christo Bcan4
+467 perducente SG670
+468 Et SG670
+469 gratia korr. aus gratia et I83
+470 am Rande constringimur diligimus VD38
+471 Amplectimus Bcan4
+472 spiritus] spiritus et SG670
+473 am Rande studete VD38
+474 am Rande incorrupti VD38
+475 am Rande pacientiam VD38
+476 vobis] vobis et N442
+477 et sicut] Sicut et SG670; Bcan4
+478 in fehlt I83
+479 q I83; qui korr. aus que SG670
+480 am Rande corrumpunt VD38
+481 sicut et korr. aus sicut Bcan4
+482 et fehlt I83
+483 scripturas fehlt VD38
+484 autem fehlt V630; I83; SG670; Bcan4
+485 am Rande decidatis VD38
+486 ad I83
+487 et] et in Bcan4
+488 nostri fehlt O93
+489 am Rande decipientes VD38
+490 ambulantes] ambulantes vias korr. aus ambulantes O93
+491 impietatum] in impietate V630; in impietate korr. aus impietatum SG670
+492 Ipsos vos] vos ipsos I83
+493 am Rande repraehendite VD38
+494 am Rande condempnatos VD38
+495 salutate SG670
+496 Aliis korr. aus Alios Bcan4
+497 am Rande pristinam conversationem VD38
+498 am Rande in gaudio VD38
 
 
 
@@ -549,4 +549,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/012_anacletus_benedictus_deus..htm" \
 
 
 
-PAGE  1

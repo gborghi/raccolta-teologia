@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum plura Nobis (10 Iulii 1898)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/hf-l-xiii-motu-proprio-18980710-cum-plura-nobis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/hf-l-xiii-motu-proprio-18980710-cum-plura-nobis" data-author="Leone XIII" data-workhref="works/leone_xiii/hf-l-xiii-motu-proprio-18980710-cum-plura-nobis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum plura Nobis (10 Iulii 1898)" data-chapter="" data-kind="intro"></span>
 
 
 SANCTISSIMUS D. N. LEO XIII MOTU PROPRIO CONSTITUIT

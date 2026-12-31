@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decreto Del S. Uffizio"
 author: "Alexander VIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/alexander_viii/atomized/decreto-del-s-uffizio" data-author="Alexander VIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decreto Del S. Uffizio" data-chapter="" data-kind="intro"></span>
 
 
 Decreto del S. Uffizio, 7 dicembre 1690
@@ -49,4 +49,3 @@ Vana e ripetutamente contraddetta è l’affermazione relativa all’autorità d
 Quando si trova una dottrina chiaramente fondata in Agostino, la si può tenere per ferma e insegnare in modo assoluto, senza darsi pensiero di nessuna bolla del pontefice.
 La bolla di Urbano VIII In eminenti è stata ottenuta con l’inganno. 
 [Censura: Sono condannate e proibite in quanto] rispettivamente temerarie, scandalose, risuonanti male, ingiuriose, prossime all’eresia, in odore di eresia, erronee, scismatiche ed eretiche
-PAGE  2

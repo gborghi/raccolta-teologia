@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Mater et magistra, Litterae Encyclicae de rerum socialium processibus ad christiana praecepta componendis, d. 15 maii 1961, Ioannes PP. XXIII"
 author: "Giovanni XXIII"
 unitType: work
 parentWork: "works/giovanni_xxiii/mater"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_xxiii/atomized/mater" data-author="Giovanni XXIII" data-workhref="works/giovanni_xxiii/mater"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Mater et magistra, Litterae Encyclicae de rerum socialium processibus ad christiana praecepta componendis, d. 15 maii 1961, Ioannes PP. XXIII" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni XXIII, enciclica, 1961-05-15.

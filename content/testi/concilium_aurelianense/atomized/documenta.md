@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Aurelianense — Documenta"
 author: "Concilium Aurelianense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_aurelianense/atomized/documenta" data-author="Concilium Aurelianense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Aurelianense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0533-0533- Concilium Aurelianense - Documenta
@@ -150,4 +150,3 @@ Prosedonius presbiter pro artemio episcopo subscripsit.
 
 
 
-PAGE  1

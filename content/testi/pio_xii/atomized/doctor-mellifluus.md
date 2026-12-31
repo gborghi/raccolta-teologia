@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Doctor Mellifluus, Litterae Encyclicae octavo exeunte saeculo a piissimo S. Bernardi obitu (d. 24 m. Maii a. 1953)"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/doctor-mellifluus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/doctor-mellifluus" data-author="Pio XII" data-workhref="works/pio_xii/doctor-mellifluus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Doctor Mellifluus, Litterae Encyclicae octavo exeunte saeculo a piissimo S. Bernardi obitu (d. 24 m. Maii a. 1953)" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 1953-05-24.

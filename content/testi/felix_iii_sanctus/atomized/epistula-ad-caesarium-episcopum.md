@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistula ad Caesarium Episcopum"
 author: "Felix III Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/felix_iii_sanctus/atomized/epistula-ad-caesarium-episcopum" data-author="Felix III Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistula ad Caesarium Episcopum" data-chapter="" data-kind="intro"></span>
 
 
 0483-0492- SS Felix III - Epistula ad Caesarium Episcopum
@@ -54,4 +54,3 @@ Data iii nonas februarias post consulatum mauortii uiri clarissimi.
 
 
 
-PAGE  1

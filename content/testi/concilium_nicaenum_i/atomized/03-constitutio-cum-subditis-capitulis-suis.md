@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "03 Constitutio Cum Subditis Capitulis Suis"
 author: "Concilium Nicaenum I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_nicaenum_i/atomized/03-constitutio-cum-subditis-capitulis-suis" data-author="Concilium Nicaenum I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="03 Constitutio Cum Subditis Capitulis Suis" data-chapter="" data-kind="intro"></span>
 
 
 0325- Concilium Nicænum I - 03 - Constitutio cum Subditis Capitulis Suis
@@ -465,4 +465,3 @@ O93, f. 37rb; V630, f. 79va; W411, f. 8v, f. 1341, f. 10vb; E97, f. 248ra
 
 
 
-PAGE  1

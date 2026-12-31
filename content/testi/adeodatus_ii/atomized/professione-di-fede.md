@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Professione di Fede"
 author: "Adeodatus II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/adeodatus_ii/atomized/professione-di-fede" data-author="Adeodatus II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Professione di Fede" data-chapter="" data-kind="intro"></span>
 
 
 Professione di fede
@@ -97,4 +97,3 @@ La sorte dell'uomo dopo la morte
 
 
 
-PAGE  1

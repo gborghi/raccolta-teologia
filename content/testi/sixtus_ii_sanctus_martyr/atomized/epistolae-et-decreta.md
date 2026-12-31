@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistolae et Decreta"
 author: "Sixtus II Sanctus Martyr"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/sixtus_ii_sanctus_martyr/atomized/epistolae-et-decreta" data-author="Sixtus II Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistolae et Decreta" data-chapter="" data-kind="intro"></span>
 
 
 SS Sixtus II – Epistolae et Decreta
@@ -226,4 +226,3 @@ II. Pontius in Vita S. Cypriani haec habet: «Jam de Sixto bono et pacifico sace
 
 
 
-PAGE  11

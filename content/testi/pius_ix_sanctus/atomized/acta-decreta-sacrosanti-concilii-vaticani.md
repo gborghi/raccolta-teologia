@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Acta Decreta Sacrosanti Concilii Vaticani"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/acta-decreta-sacrosanti-concilii-vaticani" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Acta Decreta Sacrosanti Concilii Vaticani" data-chapter="" data-kind="intro"></span>
 
 
 Pius IX Sanctus, Acta Decreta Sacrosanti Concilii Vaticani. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

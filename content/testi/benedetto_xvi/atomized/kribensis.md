@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Kribensis, d. XIX m. Iunii, A.D. MMVIII - Constitutio Apostolica, Benedictus XVI"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/kribensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/kribensis" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/kribensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Kribensis, d. XIX m. Iunii, A.D. MMVIII - Constitutio Apostolica, Benedictus XVI" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2008-06-19.

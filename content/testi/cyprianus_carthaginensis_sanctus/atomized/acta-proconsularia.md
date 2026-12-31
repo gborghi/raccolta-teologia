@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Acta Proconsularia"
 author: "Cyprianus Carthaginensis Sanctus"
 unitType: work
 parentWork: "works/cyprianus_carthaginensis_sanctus/acta-proconsularia"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/cyprianus_carthaginensis_sanctus/atomized/acta-proconsularia" data-author="Cyprianus Carthaginensis Sanctus" data-workhref="works/cyprianus_carthaginensis_sanctus/acta-proconsularia"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Acta Proconsularia" data-chapter="" data-kind="intro"></span>
 
 
 ACTA MARTYRUM 
@@ -46,7 +46,7 @@ Notae:
 (16) Hanc largitionem librariis debitam innuit Oxon. editor. Favet Augustin. loco laudato, ubi ait extrema Martyris verba fuisse, Deo gratias, quae statim post recitatam sententiam pronuntiavit. Omnes tamen mss. quos videre licuit, hanc Cypriani liberalitatem commemorant. Maximilianus, cujus Acta ad ann. 295. proferemus, vestem sibi paratam a patre, rogavit dari spiculatori. 
 (17) al. codd. diaconus. 
 (18) Hunc locum ex compluribus mss. sic restituimus. In editis et aliquot mss. pro Candidiani habetur Candidi. Baronius Scholacium nomine designari putat scholas cleri cum cereis etc. Rigaltius vero faces ad arcendas noctis tenebras. Ejusmodi funalia scholaces a plerisque appellata esse observat Cangius in Glossario. Coemeteria autem Christianorum appellata fuisse Arenarias seu Areas patet ex Actis SS. Montani etc. inferius exhibendi; et ex Tertulliano ad Scapulam cap. 3. Videsis Baronium ad diem 3. Januar. in notis ad Martyrolog. Roman. 
-(a) Vide: Andreas Retke,  HYPERLINK "http://www.ultramontes.pl/cyprianus.htm" Patrologiae Compendium. S. Cyprianus. 
+(a) Vide: Andreas Retke,  Patrologiae Compendium. S. Cyprianus. 
 (b) Vita et passio Sancti Caecilii Cypriani Episcopi Carthaginensis et Martyris per Pontium ejus diaconum scripta, p. 252-261 
 (Notae (a) (b) ab red. Ultra montes). 
 
@@ -61,4 +61,3 @@ Notae:
 
 
 
-PAGE  1

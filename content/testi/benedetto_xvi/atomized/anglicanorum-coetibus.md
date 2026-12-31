@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Anglicanorum coetibus, d. 4 m. Novembris a. MMIX - Constitutio Apostolica, Benedictus XVI"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/anglicanorum-coetibus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/anglicanorum-coetibus" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/anglicanorum-coetibus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Anglicanorum coetibus, d. 4 m. Novembris a. MMIX - Constitutio Apostolica, Benedictus XVI" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2009-11-04.

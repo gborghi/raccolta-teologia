@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ex Omnibus Christiani"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/ex-omnibus-christiani" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ex Omnibus Christiani" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Ex omnibus christiani
@@ -28,4 +28,3 @@ tags:
 Il giudizio da Noi dato intorno alle controversie presenti si appoggia alle regole ecclesiastiche, ai Decreti dei Concili tenuti altre volte in codesti paesi della Francia; è sostenuto pure da gravi Teologi della stessa vostra Nazione. Siccome adunque è stata per voi non piccola lode, seguendo gli esempi dei vostri maggiori, deferire a Noi e alla Sede Apostolica le controversie nate costì e i dubbi insorti, domandando una regola certa per richiamare e conservare la pace delle Chiese Vostre, così adesso vieppiù adempirete alle parti del vostro ministero, e maggior merito acquisterete innanzi a Dio e alla Chiesa se farete di tutto, perché la prescritta regola si osservi onninamente negli occorrenti casi. Il che con tanta maggior fiducia aspettiamo da voi, e ce lo auguriamo, in quanto siamo certi di non aver omesso alcuna diligenza e studio, sia nel considerare ed esaminare gli articoli, che i Vescovi adunati nei predetti comizi del Clero, sebbene non concordemente, Ci proposero, prendendo Noi lume, e ricavando dalla stessa loro discrepanza le nozioni opportune ed atte ad intendere a fondo il punto, e a definirlo con retto giudizio; sia ancora nel leggere e pesare i voti scritti dai nostri Venerabili Fratelli Cardinali di questa S. R. C., i consigli dei quali su questa materia abbiamo Noi richiesti; sia finalmente nell’eseguire e fare quel di più che ci potesse meritare l’assistenza del divin lume, che non abbiamo mai tralasciato d’implorare ardentemente.
 11.	Né dubitiamo, che il carissimo Nostro Figlio, il Re Cristianissimo, dopo aver non solamente approvato la risoluzione da voi presa, ma ancora, come abbiamo accennato di sopra, nelle lettere a Noi indirizzate, non ha mostrato difficoltà alcuna di promuoverla e spalleggiarla; attesa la sua nota religione e pietà verso Iddio e la S. Chiesa, avrà a cuore di aiutarvi, perché possiate voi, e gli altri inferiori ministri Ecclesiastici nell’amministrazione dei Sacrosanti Misteri, regolarvi a tenore di quanto è stato prescritto. Appoggiati pertanto a questa fiducia non abbiamo giudicato opportuno trattare qui degli altri articoli da voi trasmessici, e concernenti i diritti Episcopali intorno al concedersi, o negarsi, l’uso dei medesimi Sacramenti, e intorno a varie controversie insorte su questo punto; ma abbiamo giudicato piuttosto discuterne in altre lettere col Re Cristianissimo, perché egli, con la grandezza dell’animo suo e con la sua eccellente virtù, difenda i sacri diritti dei Vescovi. Il che certamente speriamo che egli sia per fare, stimolato dalla pratica già da lui tenuta, come pure da quella dei suoi maggiori; affinché le nobilissime Chiese di Francia, secondando i nostri voti e i vostri, si rallegrino di aver conservato con il suo regio favore il loro antico decoro, e la tranquillità turbata per qualche tempo e subitamente recuperata. E per dar principio a questo desiderabilissimo successo, con tutto il nostro amore concediamo a voi e a tutti i popoli soggetti alla vostra cura l’Apostolica Benedizione.
 Dato a Roma, presso Santa Maria Maggiore, il 16 ottobre 1756, diciassettesimo anno del Nostro Pontificato.
-PAGE  3

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Placere Nobis (18 Ianuarii 1880)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/hf-l-xiii-motu-proprio-18800118-placere-nobis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/hf-l-xiii-motu-proprio-18800118-placere-nobis" data-author="Leone XIII" data-workhref="works/leone_xiii/hf-l-xiii-motu-proprio-18800118-placere-nobis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Placere Nobis (18 Ianuarii 1880)" data-chapter="" data-kind="intro"></span>
 
 
 LEO PP. XIII

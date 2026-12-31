@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Constitutio 'Quo Primum'"
 author: "Pius V Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_v_sanctus/atomized/constitutio-quo-primum" data-author="Pius V Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Constitutio 'Quo Primum'" data-chapter="" data-kind="intro"></span>
 
 
 1570-06-14- SS Pius V - Apostolica Consitutio ‘Quo Primum’
@@ -43,4 +43,3 @@ Given at St. Peter's in the year of the Lord's Incarnation, 1570, on the 14th of
 
 
 
-PAGE  2

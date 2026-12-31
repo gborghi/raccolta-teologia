@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Tametsi Futura Prospicientibus (die 1 Novembris 1900)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/tametsi-futura-prospicientibus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/tametsi-futura-prospicientibus" data-author="Leone XIII" data-workhref="works/leone_xiii/tametsi-futura-prospicientibus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Tametsi Futura Prospicientibus (die 1 Novembris 1900)" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA ENCYCLICA

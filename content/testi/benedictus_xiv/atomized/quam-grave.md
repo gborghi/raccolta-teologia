@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quam Grave"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/quam-grave" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quam Grave" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Quam grave
@@ -38,4 +38,3 @@ Fra le due c’è solo questa differenza: nei riguardi dei Chierici che hanno ri
 20.	Decretiamo quindi che dai Giudici competenti e dati Tribunali si proceda secondo le norme fin qui descritte contro coloro dei quali risulta fino ad oggi che hanno celebrato la Messa o hanno ricevuto la Confessione Sacramentale senza essere stati ammessi al Sacro Ordine del Presbiterato. Ma poiché siamo convinti che questo delitto, gravissimo in sé e ogni giorno più frequente, con ogni mezzo deve essere impedito e, per quanto possibile, eliminato ed estirpato dalle Nazioni Cristiane, decretiamo che la nuova legge in materia determinata mediante una Costituzione Apostolica (di cui la Tua Fraternità riceverà un esemplare annesso a questa Lettera) in futuro, passati cioè tre mesi dalla data della medesima Costituzione, sia rigorosamente osservata e messa in atto.
 Frattanto a te, Venerabile Fratello, con molto affetto impartiamo la Benedizione Apostolica.
 Dato a Roma, presso Santa Maria Maggiore, il 2 agosto 1757, nell’anno diciassettesimo del Nostro Pontificato.
-PAGE  4

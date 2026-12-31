@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Nei Giorni"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/nei-giorni" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Nei Giorni" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Nei giorni
@@ -35,4 +35,3 @@ Noi vogliamo avere fiducia che quelli che useranno della Nostra clemenza saprann
 
 
 
-PAGE  1

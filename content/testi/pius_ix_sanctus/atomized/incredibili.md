@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Incredibili"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/incredibili" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Incredibili" data-chapter="" data-kind="intro"></span>
 
 
 1863-09-17- SS Pius IX - Incredibili
@@ -61,4 +61,3 @@ REFERENCES:
 
 
 
-PAGE  2

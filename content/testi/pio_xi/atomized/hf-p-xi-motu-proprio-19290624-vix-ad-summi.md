@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Vix ad summi Pontificatus, Motu Proprio, Pontificium opus « A S. Petro apostolo » pro cleri indigenae institutione propriis et definitis statutis donatur, d. 24 m. Iunii a. 1929, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/hf-p-xi-motu-proprio-19290624-vix-ad-summi"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/hf-p-xi-motu-proprio-19290624-vix-ad-summi" data-author="Pio XI" data-workhref="works/pio_xi/hf-p-xi-motu-proprio-19290624-vix-ad-summi"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Vix ad summi Pontificatus, Motu Proprio, Pontificium opus « A S. Petro apostolo » pro cleri indigenae institutione propriis et definitis statutis donatur, d. 24 m. Iunii a. 1929, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. XI

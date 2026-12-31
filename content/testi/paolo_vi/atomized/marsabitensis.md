@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Nyeriensis (Marsabitensis), Constitutio Apostolica, Quibusdam territoriis e dioecesi Nyeriensi detractis, nova conditur Sedes cathedralis, «Marsabitensis» cognominanda, d. 25 m. Novembris a. 1964, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/marsabitensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/marsabitensis" data-author="Paolo VI" data-workhref="works/paolo_vi/marsabitensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Nyeriensis (Marsabitensis), Constitutio Apostolica, Quibusdam territoriis e dioecesi Nyeriensi detractis, nova conditur Sedes cathedralis, «Marsabitensis» cognominanda, d. 25 m. Novembris a. 1964, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1964-11-25.

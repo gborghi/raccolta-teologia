@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Aeterni Patris"
 author: "Pius IX Sanctus"
 unitType: work
 parentWork: "works/leone_xiii/aeterni-patris"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/aeterni-patris" data-author="Pius IX Sanctus" data-workhref="works/leone_xiii/aeterni-patris"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Aeterni Patris" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Aeterni Patris
@@ -36,4 +36,3 @@ Dato a Roma, presso San Pietro, l’anno dell’Incarnazione 1868, il 29 giugno,
 
 
 
-PAGE  3

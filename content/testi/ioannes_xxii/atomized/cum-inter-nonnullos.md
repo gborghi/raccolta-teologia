@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Inter Nonnullos"
 author: "Ioannes XXII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/ioannes_xxii/atomized/cum-inter-nonnullos" data-author="Ioannes XXII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Inter Nonnullos" data-chapter="" data-kind="intro"></span>
 
 
 Costituzione "Cum inter nonnullos"
@@ -24,4 +24,3 @@ Dal momento che presso non pochi maestri della scuola, capita spesso che venga m
 
 Nota: (1) L’affermazione respinta in questa bolla fu dapprima designata eretica dall’inquisitore Giovanni de Berna O.P. nel 1231. Contro la sua censura i francescani spirituali si appellarono al papa, richiamandosi soprattutto al decreto Exiit qui seminai di Niccolò III del 14 agosto 1279, dove si legge: "Affermiamo che una tale rinuncia, sia privata che comunitaria, per amore di Dio alla proprietà di tutte le cose è meritoria e santa: anche Cristo l’insegnò con la sua parola e la confermò col suo esempio, mostrando la via della perfezione". Il capitolo generale dell’ordine dei frati minori tenuto a Perugia nel 1322 difese questa affermazione. L’aspra discussione circa la povertà evangelica e perfetta di Cristo e dei frati minori indusse numerose dichiarazioni di Giovanni XXII, tra le quali quella della bolla qui riportata emerge per l’obbligatorietà del suo ammaestramento. La violenta contesa proseguì. Giovanni XXII difese nelle bolle Quia quorundam del 10 novembre 1324 e Quia vir reprobus del 16 novembre 1329 la sua concezione contro il rimprovero di eresia.
 
-PAGE  1

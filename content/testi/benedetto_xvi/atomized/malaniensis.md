@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Malaniensis, d. XII m. Aprilis, A.D. MMXI - Constitutio Apostolica, Benedictus XVI"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/malaniensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/malaniensis" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/malaniensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Malaniensis, d. XII m. Aprilis, A.D. MMXI - Constitutio Apostolica, Benedictus XVI" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2011-04-12.

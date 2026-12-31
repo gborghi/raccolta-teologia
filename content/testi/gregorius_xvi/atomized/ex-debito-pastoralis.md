@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ex Debito Pastoralis"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/ex-debito-pastoralis" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ex Debito Pastoralis" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Ex debito pastoralis
@@ -34,4 +34,3 @@ Dato a Roma, presso Santa Maria Maggiore, sotto l’anello del Pescatore, il 9 s
 
 
 
-PAGE  1

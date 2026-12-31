@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Documenta [Altera Lectio]"
 author: "Concilium Cartaginense VII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_cartaginense_vii/atomized/documenta" data-author="Concilium Cartaginense VII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Documenta [Altera Lectio]" data-chapter="" data-kind="intro"></span>
 
 
 0402-0402- Concilium Carthaginense VII - Documenta [Altera Lectio]
@@ -121,4 +121,3 @@ Taluni autori suggeriscono il 418 come data più precisa.
 
 
 
-PAGE  1

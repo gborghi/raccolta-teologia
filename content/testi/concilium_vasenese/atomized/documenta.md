@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Documenta [Altera Lectio]"
 author: "Concilium Vasenese"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_vasenese/atomized/documenta" data-author="Concilium Vasenese"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Documenta [Altera Lectio]" data-chapter="" data-kind="intro"></span>
 
 
 0442-0442- Concilium Uasense - Documenta
@@ -56,4 +56,3 @@ Sane si quis post hanc diligentissimam sanctionem expositorum hoc ordine collect
 
 
 
-PAGE  1

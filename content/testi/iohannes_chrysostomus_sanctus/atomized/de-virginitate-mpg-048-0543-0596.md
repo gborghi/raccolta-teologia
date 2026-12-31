@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Virginitate (MPG 048 0543 0596)"
 author: "Iohannes Chrysostomus Sanctus"
 unitType: work
 parentWork: "works/iohannes_chrysostomus_sanctus/de-virginitate-mpg-048-0543-0596"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_chrysostomus_sanctus/atomized/de-virginitate-mpg-048-0543-0596" data-author="Iohannes Chrysostomus Sanctus" data-workhref="works/iohannes_chrysostomus_sanctus/de-virginitate-mpg-048-0543-0596"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Virginitate (MPG 048 0543 0596)" data-chapter="" data-kind="intro"></span>
 
 
 0345-0407- Iohannes Chrysostomus, Sanctus, De Virginitate (MPG 048 0543 0596). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

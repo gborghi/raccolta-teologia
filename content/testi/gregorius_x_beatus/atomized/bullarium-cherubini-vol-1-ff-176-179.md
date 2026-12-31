@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 1 ff 176-179)"
 author: "Gregorius X Beatus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_x_beatus/atomized/bullarium-cherubini-vol-1-ff-176-179" data-author="Gregorius X Beatus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 1 ff 176-179)" data-chapter="" data-kind="intro"></span>
 
 
 Gregorius X Beatus, Bullarium (Cherubini vol 1 ff 176-179). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

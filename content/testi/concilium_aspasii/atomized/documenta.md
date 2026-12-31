@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Aspasii — Documenta"
 author: "Concilium Aspasii"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_aspasii/atomized/documenta" data-author="Concilium Aspasii"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Aspasii — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0551-0551- Concilium Aspasii - Documenta
@@ -68,4 +68,3 @@ Flauius in christi nomine presbyter ad uicem domni mei thomasi episcopi subscrip
 
 
 
-PAGE  1

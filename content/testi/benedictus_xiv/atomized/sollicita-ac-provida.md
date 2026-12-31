@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sollicita ac Provida"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,10 +10,10 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/sollicita-ac-provida" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sollicita ac Provida" data-chapter="" data-kind="intro"></span>
 
 
-1753-07-09- SS Benedictus XIV -  HYPERLINK "http://users.pandora.be/leopold.winckelmans/bull/sollicit.htm" Sollicita ac provida
+1753-07-09- SS Benedictus XIV -  Sollicita ac provida
 
 SOLLICITA AC PROVIDA Romanorum Pontificum Praedecessorum Nostrorum vigilantia in eam semper curam incubuit, ut Christifideles ab eorum Librorum lectione averteret, ex quibus incauti ac simplices detrimenti quidpiam capere possent, imbuique opinionibus ac doctrinis, quae vel morum integritati, vel Catholicae Religionis Dogmatibus adversantur.
 Nam ut vetustissimum mittamus Sancti Gelasii I. Decretum, quaeque jam pridem a Gregorio IX. aliisque Pontificibus hac de re statuta fuerunt; ignorare neminem arbitramur, quae fuerint a Praedecessoribus Nostris Pio IV. Sancto Pio V. et Clemente VIII. diligentissime praestita, ut saluberrimum opus a Sacrosanctae Tridentinae Synodi Patribus susceptum, mature discussum, ac pene ad exitum perductum, de vetitae lectionis Librorum Indice conficiendo, atque vulgando, non absolverent solum atque perficerent, sed sapientissimis etiam decretis ac regulis communirent.
@@ -163,4 +163,3 @@ D. Card. Passioneus
 
 
 
-PAGE  1

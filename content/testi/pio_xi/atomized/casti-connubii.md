@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Casti connubii, Litterae Encyclicae de matrimonio christiano, d. 31 m. Decembris a. 1930, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/casti-connubii"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/casti-connubii" data-author="Pio XI" data-workhref="works/pio_xi/casti-connubii"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Casti connubii, Litterae Encyclicae de matrimonio christiano, d. 31 m. Decembris a. 1930, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 Pio XI, enciclica, 1930-12-31.

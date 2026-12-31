@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Motu Proprio Quo civium iura, die XXI mensis Novembris, anno MCMLXRXVII"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/hf-jp-ii-motu-proprio-21111987-quo-civium-iura"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/hf-jp-ii-motu-proprio-21111987-quo-civium-iura" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/hf-jp-ii-motu-proprio-21111987-quo-civium-iura"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Motu Proprio Quo civium iura, die XXI mensis Novembris, anno MCMLXRXVII" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, motu proprio, 1987-11-21.

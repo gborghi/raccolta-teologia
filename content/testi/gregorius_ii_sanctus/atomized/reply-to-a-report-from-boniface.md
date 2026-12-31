@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Reply To A Report From Boniface"
 author: "Gregorius II Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_ii_sanctus/atomized/reply-to-a-report-from-boniface" data-author="Gregorius II Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Reply To A Report From Boniface" data-chapter="" data-kind="intro"></span>
 
 
 0723-12-04- SS Gregorius II - Reply to a Report From Boniface
@@ -38,4 +38,3 @@ May God preserve you.
 
 
 
-PAGE  1

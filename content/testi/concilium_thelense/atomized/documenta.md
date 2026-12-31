@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Thelense — Documenta"
 author: "Concilium Thelense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_thelense/atomized/documenta" data-author="Concilium Thelense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Thelense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0418-0418- Concilium Thelense - Documenta
@@ -88,4 +88,3 @@ Si quis sane inflatus mente carnis suae ab hac canonis ratione uoluerit euagari,
 
 
 
-PAGE  1

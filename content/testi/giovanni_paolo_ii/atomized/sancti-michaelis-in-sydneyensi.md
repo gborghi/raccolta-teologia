@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "SANCTI MICHAËLIS IN SYDNEYENSI, die sexta et vicesima mensis Martii, anno Domini Millesimo nongentesimo octogesimo septimo - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/sancti-michaelis-in-sydneyensi"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/sancti-michaelis-in-sydneyensi" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/sancti-michaelis-in-sydneyensi"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="SANCTI MICHAËLIS IN SYDNEYENSI, die sexta et vicesima mensis Martii, anno Domini Millesimo nongentesimo octogesimo septimo - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1987-03-26.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De socorro et De San Gil, Translationis sedis episcopalis (d. 19 m. Ianuarii a. 1928)"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/apostolici-officii"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/apostolici-officii" data-author="Pio XI" data-workhref="works/pio_xi/apostolici-officii"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De socorro et De San Gil, Translationis sedis episcopalis (d. 19 m. Ianuarii a. 1928)" data-chapter="" data-kind="intro"></span>
 
 
 PIUS EPISCOPUS

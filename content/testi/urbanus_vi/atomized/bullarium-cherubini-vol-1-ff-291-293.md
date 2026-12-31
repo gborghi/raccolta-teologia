@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 1 ff 291-293)"
 author: "Urbanus VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/urbanus_vi/atomized/bullarium-cherubini-vol-1-ff-291-293" data-author="Urbanus VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 1 ff 291-293)" data-chapter="" data-kind="intro"></span>
 
 
 Urbanus VI, Bullarium (Cherubini vol 1 ff 291-293). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

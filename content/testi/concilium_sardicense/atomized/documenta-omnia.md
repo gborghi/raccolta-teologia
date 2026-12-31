@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Sardicense — Documenta Omnia"
 author: "Concilium Sardicense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_sardicense/atomized/documenta-omnia" data-author="Concilium Sardicense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Sardicense — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0342-0343- Concilium Sardicense - Documenta Omnia
@@ -466,4 +466,3 @@ O93, f. 40va; V630, f. 84vb; W411, f. 18r; V1341, f. 16va; E97, f. 254ra
 
 
 
-PAGE  9

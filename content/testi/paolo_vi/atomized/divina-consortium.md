@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Divina consortium naturae - Constitutio apostolica, die XV mensis Augusti anno MCMLXXI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/divina-consortium"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/divina-consortium" data-author="Paolo VI" data-workhref="works/paolo_vi/divina-consortium"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Divina consortium naturae - Constitutio apostolica, die XV mensis Augusti anno MCMLXXI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1971-08-15.

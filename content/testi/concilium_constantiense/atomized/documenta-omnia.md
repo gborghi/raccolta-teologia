@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Documenta Omnia [Tanner Translation]"
 author: "Concilium Constantiense"
 unitType: work
 tags:
@@ -10,12 +10,12 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_constantiense/atomized/documenta-omnia" data-author="Concilium Constantiense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Documenta Omnia [Tanner Translation]" data-chapter="" data-kind="intro"></span>
 
 
 1414- Concilium Constantiense - Documenta Omnia [Tanner Translation]
 
-HYPERLINK "http://abbey.apana.org.au/Home_Pages/St_Michaels_Depot.htm"St Michael's Depot 
+St Michael's Depot 
 Council of Constance 1414-18
 INTRODUCTION 1
 [This is the introduction given by Tanner in Decrees of the Ecumenical Councils] 

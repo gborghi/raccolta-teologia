@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Synodum Aquisgranense — Documenta"
 author: "Synodum Aquisgranense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/synodum_aquisgranense/atomized/documenta" data-author="Synodum Aquisgranense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Synodum Aquisgranense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0813-0813- Synodum Aquisgranense -Documenta
@@ -81,4 +81,3 @@ Exsultet Galliae tellus, et Anianensis spatii templo nobilitata laetetur: in quo
 
 
 
-PAGE  5

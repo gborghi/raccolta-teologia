@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Rerum omnium perturbationem, Litterae Encyclicae de Sancto Francisco Salesio tertio pleno Saeculo ab eius obitu, d. 26 m. Ianuarii a. 1923, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/rerum-omnium-perturbationem"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/rerum-omnium-perturbationem" data-author="Pio XI" data-workhref="works/pio_xi/rerum-omnium-perturbationem"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Rerum omnium perturbationem, Litterae Encyclicae de Sancto Francisco Salesio tertio pleno Saeculo ab eius obitu, d. 26 m. Ianuarii a. 1923, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. XI

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Paedagogus (MPG 008 0247 0684)"
 author: "Clemens Alexandrinus Sanctus"
 unitType: work
 parentWork: "works/clemens_alexandrinus_sanctus/paedagogus-mpg-008-0247-0684"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_alexandrinus_sanctus/atomized/paedagogus-mpg-008-0247-0684" data-author="Clemens Alexandrinus Sanctus" data-workhref="works/clemens_alexandrinus_sanctus/paedagogus-mpg-008-0247-0684"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Paedagogus (MPG 008 0247 0684)" data-chapter="" data-kind="intro"></span>
 
 
 0150-0207- Clemens Alexandrinus, Sanctus, Paedagogus (MPG 008 0247 0684). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Constitutio 'Pastorale Officium'"
 author: "Clemens XII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_xii/atomized/constitutio-pastorale-officium" data-author="Clemens XII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Constitutio 'Pastorale Officium'" data-chapter="" data-kind="intro"></span>
 
 
 Clemens XII, Constitutio 'Pastorale Officium'. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

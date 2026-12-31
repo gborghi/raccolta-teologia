@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sollicitudo rei socialis (XXX Decembris MCMLXXXVII)"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/sollicitudo-rei-socialis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/sollicitudo-rei-socialis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/sollicitudo-rei-socialis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sollicitudo rei socialis (XXX Decembris MCMLXXXVII)" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, enciclica, 1987-12-30.

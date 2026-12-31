@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Certiores Effecti"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/certiores-effecti" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Certiores Effecti" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Certiores effecti
@@ -25,4 +25,3 @@ E volesse il cielo che anche gli uomini del nostro tempo fossero infiammati dall
 Infatti se l’antica usanza esigeva che in ciascuna Chiesa si celebrasse una sola Messa, alla quale i fedeli assistevano e partecipavano (e anzi volevano ricevere l’Eucaristia e gli altri Sacramenti soltanto dai loro Pastori), in questi tempi, invece, dato il gran numero di Sacerdoti officianti, di luoghi e di Altari ove il rito viene celebrato pubblicamente, a chiunque riesce facile l’accesso alla Sacra Mensa e l’ammissione al Sacro Convito. Se poi quegli stessi fedeli, malgrado le ammonizioni, insistessero in modo inopportuno per ricevere l’Eucaristia in circostanze di tempo, di luogo e di persone che il Vescovo avesse contestato, basandosi sull’autorità del Rituale Romano, allora tale loro richiesta, né giusta né ragionevole, rivelerebbe un animo indocile e refrattario, bramoso di disordine e perciò per nulla preparato a ricevere l’Eucaristia con la dovuta devozione.
 6.	Fino a quando i Pastori si comporteranno così verso i Fedeli e finché i Fedeli presteranno orecchie così accondiscendenti alle parole dei Pastori, nasceranno senza dubbio quella pace perfetta e quella concordia con le quali devono essere congiunti saldamente i capi e le membra; e si esauriranno quelle inopportune controversie che tendono soltanto a suscitare turbolenze e scandali, a detrimento del vero frutto delle anime, di cui nulla deve essere più caro al Pastore. Ricorriamo perciò alle parole dell’Apostolo Paolo ai Corinzi: "Vi supplico, Fratelli, nel nome di Nostro Signore Gesù Cristo, di usare tutti lo stesso linguaggio e di evitare discordie tra voi; e di essere inoltre unanimi nel pensiero e nel sentimento" (2Cor 13,11). Venerabili Fratelli, mentre vogliamo che tali parole vi giungano per mezzo di questo scritto Apostolico, come auspicio di felicità e come pegno di paterno amore Vi impartiamo l’Apostolica Benedizione.
 Dato a Roma, presso Santa Maria Maggiore, il 13 novembre 1742, anno terzo del Nostro Pontificato.
-PAGE  1

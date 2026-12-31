@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Lugdunense II — Documenta"
 author: "Concilium Lugdunense II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_lugdunense_ii/atomized/documenta" data-author="Concilium Lugdunense II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Lugdunense II — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 1274-1274- Concilium Lugdunense II - Documenta
@@ -409,4 +409,3 @@ Qui autem in eadem sententia permanserint duorum mensium spatio extunc ab ea non
 
 
 
-PAGE  1

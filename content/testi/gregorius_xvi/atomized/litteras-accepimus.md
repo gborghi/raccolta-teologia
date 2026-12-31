@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Litteras Accepimus"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/litteras-accepimus" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Litteras Accepimus" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Litteras accepimus
@@ -35,4 +35,3 @@ Dato a Roma, presso Santa Maria Maggiore, il 5 ottobre 1833, anno terzo del Nost
 
 
 
-PAGE  2

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Camarunia nova dioecesis constituitur Bafangensis appellanda (die vicesimo sexto mensis Maii, anno Domini bis millesimo duodecimo)"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/bafangesis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/bafangesis" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/bafangesis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Camarunia nova dioecesis constituitur Bafangensis appellanda (die vicesimo sexto mensis Maii, anno Domini bis millesimo duodecimo)" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2012-05-26.

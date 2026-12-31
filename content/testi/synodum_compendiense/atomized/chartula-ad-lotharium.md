@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Chartula ad Lotharium"
 author: "Synodum Compendiense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/synodum_compendiense/atomized/chartula-ad-lotharium" data-author="Synodum Compendiense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Chartula ad Lotharium" data-chapter="" data-kind="intro"></span>
 
 
 0779-0841- Agobardus Lugdunensis - Chartula ad Lotharium
@@ -53,4 +53,3 @@ In nomine Dei ac Domini nostri Jesu Christi. Anno incarnationis ejus octingentes
 
 
 
-PAGE  1

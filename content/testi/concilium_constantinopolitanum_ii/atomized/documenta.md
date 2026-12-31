@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Constantinopolitanum II — Documenta"
 author: "Concilium Constantinopolitanum II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_constantinopolitanum_ii/atomized/documenta" data-author="Concilium Constantinopolitanum II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Constantinopolitanum II — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0553-0553- Concilium Constantinopolitanum II - Documenta
@@ -238,4 +238,3 @@ Cum igitur haec ita recte confessi sumus, quae tradita nobis sunt tam a divinis 
 
 
 
-PAGE  1

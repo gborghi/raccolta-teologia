@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Acta Decretaque"
 author: "Concilium Ravennatense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_ravennatense/atomized/acta-decretaque" data-author="Concilium Ravennatense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Acta Decretaque" data-chapter="" data-kind="intro"></span>
 
 
 0997-0997- Concilium Ravennatense - Acta Decretaque 
@@ -56,4 +56,3 @@ Anastasius, et Deus dedit, Paulus, et Leo.
 
 
 
-PAGE  1

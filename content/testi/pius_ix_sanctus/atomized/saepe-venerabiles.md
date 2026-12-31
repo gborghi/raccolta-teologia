@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Saepe. Venerabiles"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/saepe-venerabiles" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Saepe. Venerabiles" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Saepe, Venerabiles
@@ -32,4 +32,3 @@ Dato a Roma, presso San Pietro, il 5 agosto 1871, festa di Santa Maria all’Esq
 
 
 
-PAGE  2

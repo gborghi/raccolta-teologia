@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Kwangiuensis (Cheiudoensis), Constitutio Apostolica, Quibusdam detractis territoriis ab archidioecesi Kwangiuensi nova praefectura apostolica constituitur, nomine «Cheiudoensis», d. 28 m. Iunii a. 1971, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/cheiudoensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/cheiudoensis" data-author="Paolo VI" data-workhref="works/paolo_vi/cheiudoensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Kwangiuensis (Cheiudoensis), Constitutio Apostolica, Quibusdam detractis territoriis ab archidioecesi Kwangiuensi nova praefectura apostolica constituitur, nomine «Cheiudoensis», d. 28 m. Iunii a. 1971, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1971-06-28.

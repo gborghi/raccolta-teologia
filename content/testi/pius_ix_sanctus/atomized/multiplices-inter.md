@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Multiplices Inter"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/multiplices-inter" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Multiplices Inter" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Multiplices inter
@@ -35,4 +35,3 @@ Col favore e con l’aiuto di essi, Noi confidiamo che più facilmente otterremo
 
 
 
-PAGE  2

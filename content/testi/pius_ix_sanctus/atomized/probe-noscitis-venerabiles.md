@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Probe Noscitis Venerabiles"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/probe-noscitis-venerabiles" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Probe Noscitis Venerabiles" data-chapter="" data-kind="intro"></span>
 
 
 1852-05-17- SS Pius IX - Probe Noscitis Venerabiles
@@ -45,4 +45,3 @@ Given at Rome at St. Peter's, May 17, 1852, in the sixth year of Our Pontificate
 
 
 
-PAGE  1

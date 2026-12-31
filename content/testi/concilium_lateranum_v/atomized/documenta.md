@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Lateranum V — Documenta"
 author: "Concilium Lateranum V"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_lateranum_v/atomized/documenta" data-author="Concilium Lateranum V"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Lateranum V — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 1512-1517- Concilium Lateranense V - Documenta
@@ -795,4 +795,3 @@ Si quis autem ....
 
 
 
-PAGE  1

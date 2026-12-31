@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Burkinae Fasanae et Nigris, d. XII m. Iunii, A.D. MMVII - Constitutio Apostolica, Benedictus XVI"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/burkinae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/burkinae" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/burkinae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Burkinae Fasanae et Nigris, d. XII m. Iunii, A.D. MMVII - Constitutio Apostolica, Benedictus XVI" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2007-06-12.

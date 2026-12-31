@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Laetamur admodum, die I m. Novembris, A.D. MCMLVI - Pius PP. XII, Litterae Encyclicae"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/laetamur-admodum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/laetamur-admodum" data-author="Pio XII" data-workhref="works/pio_xii/laetamur-admodum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Laetamur admodum, die I m. Novembris, A.D. MCMLVI - Pius PP. XII, Litterae Encyclicae" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 1956-11-01.

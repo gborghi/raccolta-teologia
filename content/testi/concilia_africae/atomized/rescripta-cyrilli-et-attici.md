@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Rescripta Cyrilli et Attici"
 author: "Concilia Africae"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilia_africae/atomized/rescripta-cyrilli-et-attici" data-author="Concilia Africae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Rescripta Cyrilli et Attici" data-chapter="" data-kind="intro"></span>
 
 
 0345-0525- Concilia Africae - Rescripta Cyrilli et Attici
@@ -56,4 +56,3 @@ Et alia manu: deus noster sanctitatem uestram custodiat, [quod optamus], carissi
 
 
 
-PAGE  1

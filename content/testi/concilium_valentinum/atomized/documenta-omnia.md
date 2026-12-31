@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Valentinum — Documenta Omnia"
 author: "Concilium Valentinum"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_valentinum/atomized/documenta-omnia" data-author="Concilium Valentinum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Valentinum — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0374-0374- Concilium Valentinum - Documenta Omnia
@@ -167,4 +167,3 @@ O93, f. 59rb; V630, f. 116va; W411, f. 72v; V1341, f. 47va
 
 
 
-PAGE  4

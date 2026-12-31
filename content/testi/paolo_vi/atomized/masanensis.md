@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Pusanensis (Masanensis), Constitutio Apostolica, Quibusdam detractis territoriis a dioecesi Pusanensi, in Corea, nova dioecesis constituitur, nomine «Masanensis», d. 15 m. Februarii a. 1966, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/masanensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/masanensis" data-author="Paolo VI" data-workhref="works/paolo_vi/masanensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Pusanensis (Masanensis), Constitutio Apostolica, Quibusdam detractis territoriis a dioecesi Pusanensi, in Corea, nova dioecesis constituitur, nomine «Masanensis», d. 15 m. Februarii a. 1966, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1966-02-15.

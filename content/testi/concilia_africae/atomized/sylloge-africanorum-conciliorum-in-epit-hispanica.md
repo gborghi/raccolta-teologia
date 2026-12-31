@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sylloge Africanorum Conciliorum in Epit Hispanica"
 author: "Concilia Africae"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilia_africae/atomized/sylloge-africanorum-conciliorum-in-epit-hispanica" data-author="Concilia Africae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sylloge Africanorum Conciliorum in Epit Hispanica" data-chapter="" data-kind="intro"></span>
 
 
 0345-0525- Concilia Africae - Sylloge Africanorum Conciliorum in Epit Hispanica
@@ -176,4 +176,3 @@ Absque concilio non uendat episcopus rem ecclesiae, uel reliqui clericorum absqu
 
 
 
-PAGE  1

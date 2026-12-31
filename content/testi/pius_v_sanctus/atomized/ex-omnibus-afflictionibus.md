@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ex Omnibus Afflictionibus"
 author: "Pius V Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_v_sanctus/atomized/ex-omnibus-afflictionibus" data-author="Pius V Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ex Omnibus Afflictionibus" data-chapter="" data-kind="intro"></span>
 
 
 Dalla Bolla "Ex omnibus afflictionibus"
@@ -98,4 +98,3 @@ Errori di Michele Baio sulla natura umana e sulla grazia
 79.[76.] È falsa l’opinione dei dottori, che il primo uomo avrebbe potuto essere creato e formato da Dio, senza la giustizia naturale.
 [Censura:] Queste proposizioni, che sono state valutate con un rigoroso esame in Nostra presenza, sebbene alcune da un certo punto di vista possano anche essere sostenute, nel senso proprio e rigoroso delle parole inteso da coloro che le propongono, Noi, con l’autorità del presente (scritto), le condanniamo, le rifiutiamo e le rigettiamo, come eretiche, erronee, sospette, temerarie, scandalose e in quanto introducono un danno nelle orecchie pie, come anche tutte le cose formulate con parole o con scritti a loro riguardo.
 
-PAGE  3

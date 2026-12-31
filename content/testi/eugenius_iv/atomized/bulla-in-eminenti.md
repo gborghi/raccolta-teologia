@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bulla 'In Eminenti'"
 author: "Eugenius IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/eugenius_iv/atomized/bulla-in-eminenti" data-author="Eugenius IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bulla 'In Eminenti'" data-chapter="" data-kind="intro"></span>
 
 
 Eugenius IV, Bulla 'In Eminenti'. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

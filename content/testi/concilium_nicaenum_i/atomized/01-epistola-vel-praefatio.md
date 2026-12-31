@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "01 Epistola Vel Praefatio"
 author: "Concilium Nicaenum I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_nicaenum_i/atomized/01-epistola-vel-praefatio" data-author="Concilium Nicaenum I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="01 Epistola Vel Praefatio" data-chapter="" data-kind="intro"></span>
 
 
 0325- Concilium Nicænum I - Epistola vel Praefatio
@@ -164,4 +164,3 @@ O93, f. 36rb; V630, f. 77va; P9629, f. 51ra; E97, f. 86va
 
 
 
-PAGE  1

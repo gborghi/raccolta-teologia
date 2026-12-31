@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Sancta Mater Ecclesia"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/cum-sancta-mater-ecclesia" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Sancta Mater Ecclesia" data-chapter="" data-kind="intro"></span>
 
 
 1859-04-27- SS Pius IX - Cum Sancta Mater Ecclesia
@@ -45,4 +45,3 @@ Given in Rome at St. Peter's, 27 April, 1859, in the 13th year of Our Pontificat
 
 
 
-PAGE  1

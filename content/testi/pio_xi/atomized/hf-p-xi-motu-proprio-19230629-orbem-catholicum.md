@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Orbem catholicum, Motu Proprio, De christianae doctrinae institutione toto orbe catholico ordinanda, d. 29 m. Iunii a. 1923, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/hf-p-xi-motu-proprio-19230629-orbem-catholicum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/hf-p-xi-motu-proprio-19230629-orbem-catholicum" data-author="Pio XI" data-workhref="works/pio_xi/hf-p-xi-motu-proprio-19230629-orbem-catholicum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Orbem catholicum, Motu Proprio, De christianae doctrinae institutione toto orbe catholico ordinanda, d. 29 m. Iunii a. 1923, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. XI

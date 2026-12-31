@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Acta Decretaque"
 author: "Concilium Causeinenses"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_causeinenses/atomized/acta-decretaque" data-author="Concilium Causeinenses"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Acta Decretaque" data-chapter="" data-kind="intro"></span>
 
 
 0995-0995- Concilium Causeienses - Acta Decretaque 

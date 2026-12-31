@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistula Johanni Lauterbach [1444-11-13]"
 author: "Pius II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ii/atomized/epistula-johanni-lauterbach" data-author="Pius II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistula Johanni Lauterbach [1444-11-13]" data-chapter="" data-kind="intro"></span>
 
 
 1444-11-13- Piccolominus Enea [postea Pius II] - Epistula Johanni Lauterbach
@@ -29,4 +29,3 @@ ex opido Prugk, die 13. novembris 1444.
 
 
 
-PAGE  1

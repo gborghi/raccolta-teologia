@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Dignum Arbitramur et Congruum"
 author: "Alexander IV"
 unitType: work
 tags:
@@ -10,10 +10,10 @@ tags:
 <div class="atom-reader" data-work="testi/alexander_iv/atomized/dignum-arbitramur-et-congruum" data-author="Alexander IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Dignum Arbitramur et Congruum" data-chapter="" data-kind="intro"></span>
 
 
-1255-09-22- SS Alexandrus IV -  HYPERLINK "http://www3.usal.es/alfonsoix/historia/salamanca/coleccion/colec_8.htm" \t "_blank" Dignum arbitramur et congruum 
+1255-09-22- SS Alexandrus IV -  Dignum arbitramur et congruum 
 
 
 
@@ -34,4 +34,3 @@ AUS:	Bulas Pontificias, orig. perg.; cops.:. ms. 210 fols. 33v-34r.  AVR: Reg. 2
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Vultum Dei quaerere, sulla vita contemplativa femminile (29 giugno 2016)"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/papa-francesco-costituzione-ap-20160629-vultum-dei-quaerere"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/papa-francesco-costituzione-ap-20160629-vultum-dei-quaerere" data-author="Francesco" data-workhref="works/francesco/papa-francesco-costituzione-ap-20160629-vultum-dei-quaerere"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Vultum Dei quaerere, sulla vita contemplativa femminile (29 giugno 2016)" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, costituzione apostolica, 2016-06-29.

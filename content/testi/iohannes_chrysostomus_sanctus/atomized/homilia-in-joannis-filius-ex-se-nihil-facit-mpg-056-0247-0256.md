@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Homilia in Joannis Filius ex-se Nihil Facit (MPG 056 0247 0256)"
 author: "Iohannes Chrysostomus Sanctus"
 unitType: work
 parentWork: "works/iohannes_chrysostomus_sanctus/homilia-in-joannis-filius-ex-se-nihil-facit-mpg-056-0247-0256"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_chrysostomus_sanctus/atomized/homilia-in-joannis-filius-ex-se-nihil-facit-mpg-056-0247-0256" data-author="Iohannes Chrysostomus Sanctus" data-workhref="works/iohannes_chrysostomus_sanctus/homilia-in-joannis-filius-ex-se-nihil-facit-mpg-056-0247-0256"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Homilia in Joannis Filius ex-se Nihil Facit (MPG 056 0247 0256)" data-chapter="" data-kind="intro"></span>
 
 
 0345-0407- Iohannes Chrysostomus, Sanctus, Homilia in Joannis Filius ex-se Nihil Facit (MPG 056 0247 0256). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Non Semel"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/non-semel" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Non Semel" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Non semel
@@ -39,4 +39,3 @@ Queste cose, Venerabili Fratelli, oggi abbiamo creduto opportuno comunicarvi. Re
 
 
 
-PAGE  2

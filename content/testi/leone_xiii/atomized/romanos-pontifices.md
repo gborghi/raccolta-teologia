@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Romanos Pontifices (13 Maii 1881)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/romanos-pontifices"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/romanos-pontifices" data-author="Leone XIII" data-workhref="works/leone_xiii/romanos-pontifices"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Romanos Pontifices (13 Maii 1881)" data-chapter="" data-kind="intro"></span>
 
 
 LEO PP. XIII

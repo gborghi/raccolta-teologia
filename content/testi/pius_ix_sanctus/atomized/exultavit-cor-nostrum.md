@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Exultavit Cor Nostrum"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/exultavit-cor-nostrum" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Exultavit Cor Nostrum" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Exultavit cor nostrum
@@ -34,4 +34,3 @@ Dato a Roma, presso San Pietro, il 21 novembre 1851, nell’anno sesto del Nostr
 
 
 
-PAGE  2

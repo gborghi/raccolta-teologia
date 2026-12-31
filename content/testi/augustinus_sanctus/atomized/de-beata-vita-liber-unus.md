@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Beata Vita Liber Unus"
 author: "Augustinus Sanctus"
 unitType: work
 parentWork: "works/augustinus_sanctus/de-beata-vita-liber-unus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/augustinus_sanctus/atomized/de-beata-vita-liber-unus" data-author="Augustinus Sanctus" data-workhref="works/augustinus_sanctus/de-beata-vita-liber-unus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Beata Vita Liber Unus" data-chapter="" data-kind="intro"></span>
 
 
 DE BEATA VITA
@@ -104,4 +104,3 @@ laeta effudit, atque subiecit: Haec est nullo ambigente beata vita, quae vita pe
 Convivas laudat et dimittit.
 4. 36. Ergo, inquam, quoniam modus ipse nos admonet et convivium aliquo intervallo dierum distinguere, quantas pro viribus possum gratias ago summo et vero Deo Patri, Domino liberatori animarum: deinde vobis qui concorditer invitati, multis etiam me cumulastis muneribus. Nam tantum in nostrum sermonem contulistis, ut me negare non possim, ab invitatis meis esse satiatum. Hic omnibus gaudentibus et laudantibus Deum: Quam vellem, inquit Trygetius, hoc modo nos quotidie pasceres. Modus, inquam, ille ubique servandus est, ubique amandus, si vobis cordi est ad Deum reditus noster. His dictis, facto disputationis fine, discessimus.
 
-PAGE  11

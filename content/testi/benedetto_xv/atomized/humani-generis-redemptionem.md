@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Humani generis Redemptionem, Litterae Encyclicae, d. 15 m. Iunii a. 1917, Benedicti PP. XV"
 author: "Benedetto XV"
 unitType: work
 parentWork: "works/benedetto_xv/humani-generis-redemptionem"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xv/atomized/humani-generis-redemptionem" data-author="Benedetto XV" data-workhref="works/benedetto_xv/humani-generis-redemptionem"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Humani generis Redemptionem, Litterae Encyclicae, d. 15 m. Iunii a. 1917, Benedicti PP. XV" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA ENCYCLICA

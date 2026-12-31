@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilia Africana Sec Trad Coll Hispanae"
 author: "Concilia Africae"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilia_africae/atomized/concilia-africana-sec-trad-coll-hispanae" data-author="Concilia Africae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilia Africana Sec Trad Coll Hispanae" data-chapter="" data-kind="intro"></span>
 
 
 0345-0525- Concilia Africae - Concilia Africana sec trad coll Hispanae
@@ -1002,4 +1002,3 @@ Similiter et omnes episcopi subscripserunt.
 
 
 
-PAGE  1

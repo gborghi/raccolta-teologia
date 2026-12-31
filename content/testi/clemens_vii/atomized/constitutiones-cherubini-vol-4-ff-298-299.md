@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Constitutiones (Cherubini vol 4 ff 298-299)"
 author: "Clemens VII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_vii/atomized/constitutiones-cherubini-vol-4-ff-298-299" data-author="Clemens VII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Constitutiones (Cherubini vol 4 ff 298-299)" data-chapter="" data-kind="intro"></span>
 
 
 Clemens VII, Constitutiones (Cherubini vol 4 ff 298-299). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

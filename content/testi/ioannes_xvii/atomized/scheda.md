@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ioannes XVII"
 author: "Ioannes XVII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/ioannes_xvii/atomized/scheda" data-author="Ioannes XVII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ioannes XVII" data-chapter="" data-kind="intro"></span>
 
 
 Ioannes XVII. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

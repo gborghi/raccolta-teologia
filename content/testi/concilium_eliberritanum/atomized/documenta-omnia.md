@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Eliberritanum — Documenta Omnia"
 author: "Concilium Eliberritanum"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_eliberritanum/atomized/documenta-omnia" data-author="Concilium Eliberritanum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Eliberritanum — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0314-0314- Concilium Eliberritanum - DocumentaOmnia
@@ -853,4 +853,3 @@ O93, f. 66ra; V630, f. 126ra; W411, f. 92r; V1341, f. 58va
 
 
 
-PAGE  17

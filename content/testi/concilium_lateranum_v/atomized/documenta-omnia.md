@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Documenta Omnia [Tanner Translation]"
 author: "Concilium Lateranum V"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_lateranum_v/atomized/documenta-omnia" data-author="Concilium Lateranum V"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Documenta Omnia [Tanner Translation]" data-chapter="" data-kind="intro"></span>
 
 
 1512-1517- Concilium Lateranum V - Documenta Omnia [Tanner Translation]

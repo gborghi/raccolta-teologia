@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Arausicanum II — Documenta"
 author: "Concilium Arausicanum II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_arausicanum_ii/atomized/documenta" data-author="Concilium Arausicanum II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Arausicanum II — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0529-0529- Concilium Arausicanum -Documenta
@@ -397,4 +397,3 @@ Et ad commendandam dei gratiam talium ac tantorum patrum quae suprascriptae sunt
 
 
 
-PAGE  1

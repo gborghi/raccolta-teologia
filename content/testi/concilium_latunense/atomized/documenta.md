@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Latunense — Documenta"
 author: "Concilium Latunense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_latunense/atomized/documenta" data-author="Concilium Latunense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Latunense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0673-0675- Concilium Latunense - Documenta
@@ -80,4 +80,3 @@ Constituimus uero, ut canonicae ministerium sibi comissum deuotae impleat.
 
 
 
-PAGE  1

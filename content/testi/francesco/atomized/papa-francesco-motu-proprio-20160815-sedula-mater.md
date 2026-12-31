@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sedula Mater (die XV mensis Augusti, anno MMXVI)"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/papa-francesco-motu-proprio-20160815-sedula-mater"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/papa-francesco-motu-proprio-20160815-sedula-mater" data-author="Francesco" data-workhref="works/francesco/papa-francesco-motu-proprio-20160815-sedula-mater"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sedula Mater (die XV mensis Augusti, anno MMXVI)" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, motu proprio, 2016-08-15.

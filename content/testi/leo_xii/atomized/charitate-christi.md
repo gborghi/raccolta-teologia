@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Charitate Christi"
 author: "Leo XII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_xii/atomized/charitate-christi" data-author="Leo XII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Charitate Christi" data-chapter="" data-kind="intro"></span>
 
 
 + Leone XII Charitate Christi
@@ -81,4 +81,3 @@ I diplomatisti potranno osservare che questo documento presenta una singolarità
 
 
 
-PAGE  6

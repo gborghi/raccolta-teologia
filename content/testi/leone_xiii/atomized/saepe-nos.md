@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Saepe Nos (die 24 Iunii 1888)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/saepe-nos"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/saepe-nos" data-author="Leone XIII" data-workhref="works/leone_xiii/saepe-nos"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Saepe Nos (die 24 Iunii 1888)" data-chapter="" data-kind="intro"></span>
 
 
 LITTERAE

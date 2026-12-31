@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Licet Iuxta Doctrinam"
 author: "Ioannes XXII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/ioannes_xxii/atomized/licet-iuxta-doctrinam" data-author="Ioannes XXII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Licet Iuxta Doctrinam" data-chapter="" data-kind="intro"></span>
 
 
 Bolla "Licet iuxta doctrinam"
@@ -26,4 +26,3 @@ Errori di Marsilio da Padova sulla costituzione della chiesa
 ♣	Il papa o anche tutta la chiesa presa nel suo insieme, non può punire con punizione costrittiva nessun uomo, scellerato quanto si voglia, salvo che l’Imperatore non ne dia loro l’autorità.
 [Censura: Gli articoli suddetti]... Noi dichiariamo, in forma di sentenza, in quanto contrari alla sacra Scrittura e nemici della fede cattolica, eretici, cioè conformi a eresia ed erronei, e così anche che i suddetti Marsilio e Giovanni sono eretici, o meglio manifesti e notori eresiarchi. 
 
-PAGE  1

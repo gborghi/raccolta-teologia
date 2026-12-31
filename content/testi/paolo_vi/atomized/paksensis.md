@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Paksensis, Constitutio Apostolica, In Laotiana regione novus vicariatus apostolicus conditur, «Paksensis» nomine, d. 12 m. Iunii a. 1967, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/paksensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/paksensis" data-author="Paolo VI" data-workhref="works/paolo_vi/paksensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Paksensis, Constitutio Apostolica, In Laotiana regione novus vicariatus apostolicus conditur, «Paksensis» nomine, d. 12 m. Iunii a. 1967, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1967-06-12.

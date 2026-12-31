@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ordinem Vestrum"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/ordinem-vestrum" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ordinem Vestrum" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Ordinem vestrum
@@ -31,4 +31,3 @@ A Noi frattanto, Venerabili Fratelli, conviene rivolgere gli occhi e i voti del 
 
 
 
-PAGE  2

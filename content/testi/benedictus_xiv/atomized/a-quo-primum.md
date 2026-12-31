@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "A Quo Primum"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/a-quo-primum" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="A Quo Primum" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV A quo primum

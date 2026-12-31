@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Si e Compiuto"
 author: "Gregorius I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_i_magnus_sanctus/atomized/si-e-compiuto" data-author="Gregorius I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Si e Compiuto" data-chapter="" data-kind="intro"></span>
 
 
 + Leone XIII Si è compiuto
@@ -33,4 +33,3 @@ Con questa speranza ripetiamo al Sacro Collegio il gradimento dei suoi voti; e a
 
 
 
-PAGE  2

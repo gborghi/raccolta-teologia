@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Gonayvesensis-Capitis Haitiani (Hinchensis), Constitutio Apostolica, Detractis quibusdam territoriis a dioecesibus Gonayvesensi et Capitis Haitiani nova efficitur dioecesis, nomine «Hinchensis», d. 20 m. Aprilis a. 1972, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/hinchensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/hinchensis" data-author="Paolo VI" data-workhref="works/paolo_vi/hinchensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Gonayvesensis-Capitis Haitiani (Hinchensis), Constitutio Apostolica, Detractis quibusdam territoriis a dioecesibus Gonayvesensi et Capitis Haitiani nova efficitur dioecesis, nomine «Hinchensis», d. 20 m. Aprilis a. 1972, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1972-04-20.

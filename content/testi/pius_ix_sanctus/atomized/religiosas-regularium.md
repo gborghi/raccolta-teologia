@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Religiosas Regularium"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/religiosas-regularium" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Religiosas Regularium" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Religiosas regularium
@@ -34,4 +34,3 @@ Dato a Roma, presso San Pietro, il 23 febbraio 1870, nell’anno ventesimoquarto
 
 
 
-PAGE  2

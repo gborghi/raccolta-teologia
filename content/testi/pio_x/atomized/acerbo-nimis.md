@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Acerbo nimis (15 Aprilis 1905)"
 author: "Pio X"
 unitType: work
 parentWork: "works/pio_x/acerbo-nimis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_x/atomized/acerbo-nimis" data-author="Pio X" data-workhref="works/pio_x/acerbo-nimis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Acerbo nimis (15 Aprilis 1905)" data-chapter="" data-kind="intro"></span>
 
 
 SANCTISSIMI DOMINI NOSTRI

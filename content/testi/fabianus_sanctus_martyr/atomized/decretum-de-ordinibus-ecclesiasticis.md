@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decretum de Ordinibus Ecclesiasticis"
 author: "Fabianus Sanctus Martyr"
 unitType: work
 tags:
@@ -10,290 +10,291 @@ tags:
 <div class="atom-reader" data-work="testi/fabianus_sanctus_martyr/atomized/decretum-de-ordinibus-ecclesiasticis" data-author="Fabianus Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decretum de Ordinibus Ecclesiasticis" data-chapter="" data-kind="intro"></span>
 
 
 0236-0250- SS Fabianus - Decretum de Ordinibus Ecclesiasticis
 
 O93, f. 18vb; N442, f. 43vb; V630, f. 45va; I83, f. 94ra; VD38, f. 85rb; SG670, p. 177b; P9629, f. 20r
 
-INCIPIUNT HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn1#_ftn1" \o ""   HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn2#_ftn2" \o ""  DECRETA FABIANI PAPAE.
+INCIPIUNT DECRETA FABIANI PAPAE.
 
 Dilectissimis ubique catholicae ecclesiae comministris Fabianus salutem in domino.
-Divinis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn3#_ftn3" \o "" [3] praeceptis et apostolicis monemur HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn4#_ftn4" \o "" [4] institutis, ut pro cunctarum ecclesiarum statu impigro HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn5#_ftn5" \o "" [5] vigilemus effectu HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn6#_ftn6" \o "" [6], unde consequens HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn7#_ftn7" \o "" [7] est debere vos scire, quae apud Romanam in sacro aguntur ritu HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn8#_ftn8" \o "" [8] ecclesiam HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn9#_ftn9" \o "" [9], ut eius sequentes exempla eius veri HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn10#_ftn10" \o "" [10] filii inveniamini, quae vestra est mater voca<I83, f. 94rb>ta HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn11#_ftn11" \o "" [11].
-Septem HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn12#_ftn12" \o "" [12] ergo HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn13#_ftn13" \o "" [13] diaconos HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn14#_ftn14" \o "" [14] in urbe Roma per septem regiones civitatis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn15#_ftn15" \o "" [15], sicut a patribus accepimus, qui per singulas ebdomadas et dominicos HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn16#_ftn16" \o "" [16]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn17#_ftn17" \o "" [17] dies atque festivitatum HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn18#_ftn18" \o "" [18] sollemnia cum subdiaconibus et acolitis ac se<SG670, p. 178a>quentium ordinum ministros HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn19#_ftn19" \o "" [19] iniuncta HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn20#_ftn20" \o "" [20] sibi observent HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn21#_ftn21" \o "" [21] ministeria HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn22#_ftn22" \o "" [22] et parati omni hora sint HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn23#_ftn23" \o "" [23] ad divinum officium et, quicquid eis iniungitur HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn24#_ftn24" \o "" [24], peragendum. Similiter HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn25#_ftn25" \o "" [25] et vos HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn26#_ftn26" \o "" [26], prout oportunum HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn27#_ftn27" \o "" [27] fuerit, per singulas civitates est faciendum, ut HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn28#_ftn28" \o "" [28] divinum HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn29#_ftn29" \o "" [29] absque HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn30#_ftn30" \o "" [30] ulla mora <VD38, f. 85va> et HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn31#_ftn31" \o "" [31] neglegentia studiose ac sollemniter HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn32#_ftn32" \o "" [32] agatur HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn33#_ftn33" \o "" [33] officium. Denique HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn34#_ftn34" \o "" [34] septem similiter HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn35#_ftn35" \o "" [35] subdiacones HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn36#_ftn36" \o "" [36] ordinavimus HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn37#_ftn37" \o "" [37], qui septem HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn38#_ftn38" \o "" [38] notariis imminerent et gesta martyrum veraciter in integro colligerent nobisque rimanda HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn39#_ftn39" \o "" [39] manifestarent, quod etiam omnes vos agere monemus HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn40#_ftn40" \o "" [40], ne HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn41#_ftn41" \o "" [41] in pos<N442, f. 44ra>terum HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn42#_ftn42" \o "" [42] aliqua ex his dubitatio fiat quaestioque oriatur, quoniam HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn43#_ftn43" \o "" [43] omnia HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn44#_ftn44" \o "" [44], quae scripta sunt, ad nostram doctrinam scripta sunt, et HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn45#_ftn45" \o "" [45], quae nostris HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn46#_ftn46" \o "" [46] temporibus veraciter scribuntur, ad futurorum doctrinam diriguntur HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn47#_ftn47" \o "" [47]. Et ideo fidelissimis haec HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn48#_ftn48" \o "" [48] negotia committi praecipimus, ne aliqua in eis illusio HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn49#_ftn49" \o "" [49] inveniatur, ex qua fidelibus scandalum, quod absit, oriatur. Unde et cari<SG670, p. 178a>tatem vestram paterna dulcedine petimus HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn50#_ftn50" \o "" [50], ut in cunctis affectum HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn51#_ftn51" \o "" [51] vestrae caritatis <I83, f. 94va> sancta ecclesia inveniat et HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn52#_ftn52" \o "" [52] favoris vestri solaciis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn53#_ftn53" \o "" [53], quocumque HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn54#_ftn54" \o "" [54] necesse fuerit, potiatur HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn55#_ftn55" \o "" [55]. Et sicut bonitas HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn56#_ftn56" \o "" [56] studii vestri de se nobis certitudinem HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn57#_ftn57" \o "" [57] praebet, ut in nullo de ea diffidere HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn58#_ftn58" \o "" [58], sed magis ut sapientibus filiis ecclesiae nostrae haec fiducialiter HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn59#_ftn59" \o "" [59] commendamus, ita postpositas HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn60#_ftn60" \o "" [60] opportunitatis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn61#_ftn61" \o "" [61] occasiones HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn62#_ftn62" \o "" [62] vestra efficacia HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn63#_ftn63" \o "" [63] elaborare HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn64#_ftn64" \o "" [64] enixius HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn65#_ftn65" \o "" [65] debeatis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn66#_ftn66" \o "" [66] atque id modis, quibus possibile fuerit, omni studio agere HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn67#_ftn67" \o "" [67] contendatis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn68#_ftn68" \o "" [68]. <V630, f. 45vb> Hortamur <VD38, f. 85vb> etiam vos iuxta dictum apostoli stabiles esse et immobiles, abundantes in opera HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn69#_ftn69" \o "" [69] domini semper scientes, quod labor vester non est inanis in domino. Et alibi: Vigilate et orate et state in fide, viriliter agite et confortamini, omnia vestra in HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn70#_ftn70" \o "" [70] caritate fiant.
-Insuper HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn71#_ftn71" \o "" [71] et illud vos scire desideramus, quia HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn72#_ftn72" \o "" [72] nostris temporibus praepedientibus quidem HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn73#_ftn73" \o "" [73] nostris peccatis, suadente antiquo hoste, qui semper ut leo rugiens circuit quaerens, quem devoret, supervenit Novatus ex Africa et <SG670, p. 179a> separavit de ecclesia Christi Novatianum HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn74#_ftn74" \o "" [74] et quosdam alios Christi confessores et convertit in pravam HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn75#_ftn75" \o "" [75] doctrinam. A quibus vos, fratres, avertite et cavete HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn76#_ftn76" \o "" [76] et HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn77#_ftn77" \o "" [77] ab HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn78#_ftn78" \o "" [78] omnibus HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn79#_ftn79" \o "" [79], qui alteram fidem et doctrinam tenent, quam apostoli et successores eorum tenuerunt et docuerunt, ne, quod absit, post eos abeuntes HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn80#_ftn80" \o "" [80] in laqueum satanae cadatis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn81#_ftn81" \o "" [81] et compedi<I83, f. 94vb>bus eius detineamini. Unde fraternitatis vestrae caritatem intimis obsecramus precibus, ut nostrae parvitatis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn82#_ftn82" \o "" [82] in vestris sacris orationibus memores esse dignemini, orantes ac HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn83#_ftn83" \o "" [83] deprecantes deum HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn84#_ftn84" \o "" [84]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn85#_ftn85" \o "" [85] caeli, ut tam nos quam sancta mater ecclesia Christi pretioso sanguine redempta a laqueis venantis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn86#_ftn86" \o "" [86] <O93, f. 19ra> satanae <VD38, f. 86ra> et ab importunis et malis hominibus liberemur, et sermo dei HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn87#_ftn87" \o "" [87] currat HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn88#_ftn88" \o "" [88] et clarificetur HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn89#_ftn89" \o "" [89], et prava eorum et omnium perversa HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn90#_ftn90" \o "" [90] docentium corruat doctrina atque deficiat HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn91#_ftn91" \o "" [91]. Precamur etiam, ut pietatis vestrae precibus impetrare studeatis, ut deus et dominus noster Iesus Christus, qui vult omnes homines salvos HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn92#_ftn92" \o "" [92] fieri HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn93#_ftn93" \o "" [93] et neminem perire, ut HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn94#_ftn94" \o "" [94] sua <SG670, p. 179b> ingenti HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn95#_ftn95" \o "" [95] omnipo<N442, f. 44rb>tentia reverti faciat corda eorum ad sanam HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn96#_ftn96" \o "" [96] doctrinam et catholicam fidem, quatenus resipiscant HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn97#_ftn97" \o "" [97]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn98#_ftn98" \o "" [98] a diaboli laqueis, quibus capti <P9629, f. 20v> tenentur HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn99#_ftn99" \o "" [99], et aggregentur filiis matris ecclesiae reminiscentes HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn100#_ftn100" \o "" [100] quoque fratrum vestrorum, miseremini HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn101#_ftn101" \o "" [101] illorum, quibus potestis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn102#_ftn102" \o "" [102] bonis studiis vestris, ne perdantur, sed precibus et aliis bonitatis vestrae studiis domino salventur. Ita ergo ex HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn103#_ftn103" \o "" [103] his agite, ut oboedientes filii et fideles sanctae dei ecclesiae appareatis et ut mercedis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn104#_ftn104" \o "" [104] praemia HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn105#_ftn105" \o "" [105] percipiatis.
-Hi HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn106#_ftn106" \o "" [106]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn107#_ftn107" \o "" [107] enim et omnes, qui rectam <I83, f. 95ra> non docent doctrinam vel rectam non tenent fidem, accusatores HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn108#_ftn108" \o "" [108] neminem recte credentium accusare possunt, quia infamia sunt notati HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn109#_ftn109" \o "" [109] et a sinu sanctae HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn110#_ftn110" \o "" [110] matris ecclesiae apostolico <VD38, f. 86rb> mucrone HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn111#_ftn111" \o "" [111] usque ad rectam <V630, f. 46ra> conversionem HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn112#_ftn112" \o "" [112] et reversionem eorum abscisi, unde apostolica auctoritate cum omnibus eiusdem apostolicae atque HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn113#_ftn113" \o "" [113] universalis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn114#_ftn114" \o "" [114] ecclesiae filiis statuentes HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn115#_ftn115" \o "" [115] sancimus HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn116#_ftn116" \o "" [116]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn117#_ftn117" \o "" [117], ut omnes, qui in catholica <SG670, p. 180a> fide suspecti sunt, in accusatione HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn118#_ftn118" \o "" [118] recte credentium non suscipiantur, quia suspecti HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn119#_ftn119" \o "" [119] omnes semper sunt amovendi HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn120#_ftn120" \o "" [120]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn121#_ftn121" \o "" [121]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn122#_ftn122" \o "" [122] et HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn123#_ftn123" \o "" [123] non recipiendi. Merito ergo eorum reprobatur accusatio, qui in HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn124#_ftn124" \o "" [124] recta fide suspecti sunt, nec eis omnino esse HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn125#_ftn125" \o "" [125] credendum, qui HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn126#_ftn126" \o "" [126] veritatis fidem HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn127#_ftn127" \o "" [127]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn128#_ftn128" \o "" [128] ignorant. Similiter HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn129#_ftn129" \o "" [129] omnes, quos sanctorum patrum statuta HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn130#_ftn130" \o "" [130], tam HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn131#_ftn131" \o "" [131] praeteritis quamque futuris temporibus anathematizant HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn132#_ftn132" \o "" [132], submovemus HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn133#_ftn133" \o "" [133] et ab HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn134#_ftn134" \o "" [134] omni accusatione fidelium alienamus. Discreti ergo debent semper HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn135#_ftn135" \o "" [135] esse fideles ab infidelibus et iusti HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn136#_ftn136" \o "" [136] ab iniustis, quoniam HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn137#_ftn137" \o "" [137] infideles et malivoli modis, quibus possunt HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn138#_ftn138" \o "" [138], semper infestant HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn139#_ftn139" \o "" [139]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn140#_ftn140" \o "" [140] fideles et perdere nituntur HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn141#_ftn141" \o "" [141], et ideo non sunt suscipiendi, sed repellendi et HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn142#_ftn142" \o "" [142] procul abiciendi, ne perdere fideles aut infamari HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn143#_ftn143" \o "" [143]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn144#_ftn144" \o "" [144] possint.
-Quapropter, carissimi HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn145#_ftn145" \o "" [145], cavete talium HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn146#_ftn146" \o "" [146] foveam HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn147#_ftn147" \o "" [147], in quam multos recidisse cognovimus, cavete iacula talium et antiqui hostis temptamenta HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn148#_ftn148" \o "" [148], per quem HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn149#_ftn149" \o "" [149] etiam <I83, f. 95rb> proprios propinquos coram nobis vulneratos cadere vidimus HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn150#_ftn150" \o "" [150]. Attendite laqueos insidiantium, <VD38, f. 86va> quibus notos HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn151#_ftn151" \o "" [151] et commilitones HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn152#_ftn152" \o "" [152] strangulare solent. Nolite tales sequi, sed procul repellite eos. Estote iuxta HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn153#_ftn153" \o "" [153] veritatis vocem prudentes HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn154#_ftn154" \o "" [154] <SG670, p. 180b> ut serpentes et simplices sicut columbae. Videte quoque, ne in vacuum curratis aut laboretis, sed HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn155#_ftn155" \o "" [155] alterutrum HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn156#_ftn156" \o "" [156] fulti precibus HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn157#_ftn157" \o "" [157] et orationibus voluntatem dei facere contendite HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn158#_ftn158" \o "" [158] et a memoratis, si incorrigibiles HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn159#_ftn159" \o "" [159] apparuerint HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn160#_ftn160" \o "" [160], <N442, f. 44va> vos in omnibus separate. Similiter et ab omnibus HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn161#_ftn161" \o "" [161], quos apostolus commemorat HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn162#_ftn162" \o "" [162] dicens, cum his nec cibum sumere, quia HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn163#_ftn163" \o "" [163] illi HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn164#_ftn164" \o "" [164] sicut et isti sunt pellendi et ante satisfactionem ecclesiae non sunt suscipiendi, quoniam HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn165#_ftn165" \o "" [165] illi HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn166#_ftn166" \o "" [166], cum quibus cibum sumere non licet, manifeste apparent sequestrati HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn167#_ftn167" \o "" [167] usque ad satisfactionem a reliquis fidelibus. Quamobrem HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn168#_ftn168" \o "" [168] non debent nec possunt in accusationem HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn169#_ftn169" \o "" [169] fidelium HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn170#_ftn170" \o "" [170] suscipi HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn171#_ftn171" \o "" [171], sed etiam HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn172#_ftn172" \o "" [172] ab eorum consortio usque ad iam dictam satisfactionem repelli, ne similes eis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn173#_ftn173" \o "" [173] efficiantur aut eorum excommunicationi HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn174#_ftn174" \o "" [174] subiaceant, quoniam sic HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn175#_ftn175" \o "" [175] apostoli HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn176#_ftn176" \o "" [176] statuerunt dicentes: Cum excommunicatis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn177#_ftn177" \o "" [177] non est communicandum, et HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn178#_ftn178" \o "" [178] si quis cum excommunicatis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn179#_ftn179" \o "" [179] avertendo HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn180#_ftn180" \o "" [180]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn181#_ftn181" \o "" [181] regulas <SG670, p. 181a> scienter HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn182#_ftn182" \o "" [182] saltim HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn183#_ftn183" \o "" [183] in domo HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn184#_ftn184" \o "" [184] simul lo<I83, f. 95va>cutus fuerit vel oraverit, ille communione <VD38, f. 86vb> privetur. <V630, f. 46rb> Tales ergo HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn185#_ftn185" \o "" [185] in omnibus HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn186#_ftn186" \o "" [186] sunt cavendi et non suscipiendi, quia iuxta apostolum non solum, qui faciunt, damnantur, sed qui consentiunt facientibus. Unde HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn187#_ftn187" \o "" [187] et beatus apostolorum HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn188#_ftn188" \o "" [188] princeps Petrus in ordinatione Clementis alloquens populo HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn189#_ftn189" \o "" [189] inter cetera ait: Si inimicus est iste Clemens HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn190#_ftn190" \o "" [190] alicui pro actibus suis, vos nolite exspectare, ut ipse vobis dicat, cum illo nolite amici esse, sed prudenter observare debetis et voluntati eius absque communicatione HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn191#_ftn191" \o "" [191] obsecundare et avertere vos ab eo, cui HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn192#_ftn192" \o "" [192] ipsum sentitis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn193#_ftn193" \o "" [193] aversum HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn194#_ftn194" \o "" [194]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn195#_ftn195" \o "" [195], sed nec loqui his, quibus ipse non loquitur, ut unusquisque, qui in culpa est, dum cupit omnium vestrum amicitias ferre, festinet citius reconciliare HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn196#_ftn196" \o "" [196] ei, qui omnibus praeest, et HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn197#_ftn197" \o "" [197] per hoc redeat ad salutem, cum oboedire coeperit HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn198#_ftn198" \o "" [198] monitis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn199#_ftn199" \o "" [199] praesidentis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn200#_ftn200" \o "" [200]. Si vero quis amicus fuerit his, quibus ipse non loquitur, unus est et ipse <SG670, p. 181b> ex illis, qui exterminare HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn201#_ftn201" \o "" [201] dei HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn202#_ftn202" \o "" [202] ecclesiam volunt, et cum corpore vobiscum esse videatur, mente et animo contra vos est, et est multo nequior HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn203#_ftn203" \o "" [203] hostis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn204#_ftn204" \o "" [204] hic quam illi, qui foris HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn205#_ftn205" \o "" [205] sunt <VD38, f. 87ra> et evidenter inimici sunt. Hic enim per amicitiarum speciem, quae HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn206#_ftn206" \o "" [206] inimica sunt, gerit HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn207#_ftn207" \o "" [207] et ecclesiam dispergit ac vastat.
-<I83, f. 95vb> Ideoque, carissimi, his apostolicis institutis vos monentes instruimus, ut effecta HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn208#_ftn208" \o "" [208]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn209#_ftn209" \o "" [209] certior caritas vestra sollicitius HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn210#_ftn210" \o "" [210] deinceps HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn211#_ftn211" \o "" [211] agere studeat et cautius HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn212#_ftn212" \o "" [212], ne perversi et infideles homines laedendi HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn213#_ftn213" \o "" [213] fideles ac benivolos habeant facultatem, quoniam spes talium et omnium impiorum tamquam lanugo HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn214#_ftn214" \o "" [214] est, quae a vento tollitur, et tamquam spuma gracilis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn215#_ftn215" \o "" [215], quae a procella HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn216#_ftn216" \o "" [216] dispergitur, et tamquam HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn217#_ftn217" \o "" [217] fumus, qui a vento diffusus est, et tamquam me<N442, f. 44vb>moria hospitis <O93, f. 19rb> unius diei praetereuntis. Summopere, carissimi, tales cavendi et HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn218#_ftn218" \o "" [218] avertendi atque reiciendi HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn219#_ftn219" \o "" [219] sunt, si nocentes apparuerint, quia non solum ecclesiasticae HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn220#_ftn220" \o "" [220], sed etiam saeculi leges HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn221#_ftn221" \o "" [221] nocentes HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn222#_ftn222" \o "" [222] non suscipiunt, sed repellunt. Unde scriptum est: <SG670, p. 182a> Os impiorum devorat iniquitatem. Et dominus per prophetam loquitur dicens: Cum sancto sanctus eris, et cum viro innocente innocens HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn223#_ftn223" \o "" [223] eris HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn224#_ftn224" \o "" [224] et HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn225#_ftn225" \o "" [225] cum electo electus eris HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn226#_ftn226" \o "" [226], <VD38, f. 87rb> cum perverso HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn227#_ftn227" \o "" [227] subverteris HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn228#_ftn228" \o "" [228]. Et apostolus HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn229#_ftn229" \o "" [229] inquit: <P9629, f. 21r> Pervertunt HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn230#_ftn230" \o "" [230]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn231#_ftn231" \o "" [231] mores bonos colloquia mala. Idcirco, ut iam praelibatum HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn232#_ftn232" \o "" [232] est, mali sunt semper cavendi et bonis atque benevolis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn233#_ftn233" \o "" [233] est inhaerendum HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn234#_ftn234" \o "" [234], ut periculum desidiae HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn235#_ftn235" \o "" [235]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn236#_ftn236" \o "" [236], quan<I83, f. 96ra>tum possumus, <V630, f. 46va> declinemus. Et ne pestis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn237#_ftn237" \o "" [237] latius HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn238#_ftn238" \o "" [238] haec divulgetur, severitate HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn239#_ftn239" \o "" [239], qua possumus, abscidamus, quoniam non temeritas HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn240#_ftn240" \o "" [240] intervenit HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn241#_ftn241" \o "" [241] praesumptionis, ubi est diligentia pietatis. Agat HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn242#_ftn242" \o "" [242] semper HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn243#_ftn243" \o "" [243] unusquisque vestrum hac informatione HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn244#_ftn244" \o "" [244] apostolica HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn245#_ftn245" \o "" [245]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn246#_ftn246" \o "" [246] fultus iuxta HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn247#_ftn247" \o "" [247] vires suas HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn248#_ftn248" \o "" [248], et HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn249#_ftn249" \o "" [249] fraterna dilectione et sancta HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn250#_ftn250" \o "" [250] religione mores proprios conservare et in commune HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn251#_ftn251" \o "" [251]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn252#_ftn252" \o "" [252] alterutrum adiuvare et in caritate permanere et in dei voluntate indesinenter HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn253#_ftn253" \o "" [253]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn254#_ftn254" \o "" [254] studeat inhaerere, ut simul laudantes dominum indefessas HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn255#_ftn255" \o "" [255]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn256#_ftn256" \o "" [256] illi semper gratias agamus.
-Valete in Christo, carissimi, et praedicta, prout HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn257#_ftn257" \o "" [257] melius potestis HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn258#_ftn258" \o "" [258], <SG670, p. 182b> domino opem HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn259#_ftn259" \o "" [259] ferente HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn260#_ftn260" \o "" [260]  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn261#_ftn261" \o "" [261] adimplere studete.
+Divinis [3] praeceptis et apostolicis monemur [4] institutis, ut pro cunctarum ecclesiarum statu impigro [5] vigilemus effectu [6], unde consequens [7] est debere vos scire, quae apud Romanam in sacro aguntur ritu [8] ecclesiam [9], ut eius sequentes exempla eius veri [10] filii inveniamini, quae vestra est mater voca<I83, f. 94rb>ta [11].
+Septem [12] ergo [13] diaconos [14] in urbe Roma per septem regiones civitatis [15], sicut a patribus accepimus, qui per singulas ebdomadas et dominicos [16]  [17] dies atque festivitatum [18] sollemnia cum subdiaconibus et acolitis ac se<SG670, p. 178a>quentium ordinum ministros [19] iniuncta [20] sibi observent [21] ministeria [22] et parati omni hora sint [23] ad divinum officium et, quicquid eis iniungitur [24], peragendum. Similiter [25] et vos [26], prout oportunum [27] fuerit, per singulas civitates est faciendum, ut [28] divinum [29] absque [30] ulla mora <VD38, f. 85va> et [31] neglegentia studiose ac sollemniter [32] agatur [33] officium. Denique [34] septem similiter [35] subdiacones [36] ordinavimus [37], qui septem [38] notariis imminerent et gesta martyrum veraciter in integro colligerent nobisque rimanda [39] manifestarent, quod etiam omnes vos agere monemus [40], ne [41] in pos<N442, f. 44ra>terum [42] aliqua ex his dubitatio fiat quaestioque oriatur, quoniam [43] omnia [44], quae scripta sunt, ad nostram doctrinam scripta sunt, et [45], quae nostris [46] temporibus veraciter scribuntur, ad futurorum doctrinam diriguntur [47]. Et ideo fidelissimis haec [48] negotia committi praecipimus, ne aliqua in eis illusio [49] inveniatur, ex qua fidelibus scandalum, quod absit, oriatur. Unde et cari<SG670, p. 178a>tatem vestram paterna dulcedine petimus [50], ut in cunctis affectum [51] vestrae caritatis <I83, f. 94va> sancta ecclesia inveniat et [52] favoris vestri solaciis [53], quocumque [54] necesse fuerit, potiatur [55]. Et sicut bonitas [56] studii vestri de se nobis certitudinem [57] praebet, ut in nullo de ea diffidere [58], sed magis ut sapientibus filiis ecclesiae nostrae haec fiducialiter [59] commendamus, ita postpositas [60] opportunitatis [61] occasiones [62] vestra efficacia [63] elaborare [64] enixius [65] debeatis [66] atque id modis, quibus possibile fuerit, omni studio agere [67] contendatis [68]. <V630, f. 45vb> Hortamur <VD38, f. 85vb> etiam vos iuxta dictum apostoli stabiles esse et immobiles, abundantes in opera [69] domini semper scientes, quod labor vester non est inanis in domino. Et alibi: Vigilate et orate et state in fide, viriliter agite et confortamini, omnia vestra in [70] caritate fiant.
+Insuper [71] et illud vos scire desideramus, quia [72] nostris temporibus praepedientibus quidem [73] nostris peccatis, suadente antiquo hoste, qui semper ut leo rugiens circuit quaerens, quem devoret, supervenit Novatus ex Africa et <SG670, p. 179a> separavit de ecclesia Christi Novatianum [74] et quosdam alios Christi confessores et convertit in pravam [75] doctrinam. A quibus vos, fratres, avertite et cavete [76] et [77] ab [78] omnibus [79], qui alteram fidem et doctrinam tenent, quam apostoli et successores eorum tenuerunt et docuerunt, ne, quod absit, post eos abeuntes [80] in laqueum satanae cadatis [81] et compedi<I83, f. 94vb>bus eius detineamini. Unde fraternitatis vestrae caritatem intimis obsecramus precibus, ut nostrae parvitatis [82] in vestris sacris orationibus memores esse dignemini, orantes ac [83] deprecantes deum [84]  [85] caeli, ut tam nos quam sancta mater ecclesia Christi pretioso sanguine redempta a laqueis venantis [86] <O93, f. 19ra> satanae <VD38, f. 86ra> et ab importunis et malis hominibus liberemur, et sermo dei [87] currat [88] et clarificetur [89], et prava eorum et omnium perversa [90] docentium corruat doctrina atque deficiat [91]. Precamur etiam, ut pietatis vestrae precibus impetrare studeatis, ut deus et dominus noster Iesus Christus, qui vult omnes homines salvos [92] fieri [93] et neminem perire, ut [94] sua <SG670, p. 179b> ingenti [95] omnipo<N442, f. 44rb>tentia reverti faciat corda eorum ad sanam [96] doctrinam et catholicam fidem, quatenus resipiscant [97]  [98] a diaboli laqueis, quibus capti <P9629, f. 20v> tenentur [99], et aggregentur filiis matris ecclesiae reminiscentes [100] quoque fratrum vestrorum, miseremini [101] illorum, quibus potestis [102] bonis studiis vestris, ne perdantur, sed precibus et aliis bonitatis vestrae studiis domino salventur. Ita ergo ex [103] his agite, ut oboedientes filii et fideles sanctae dei ecclesiae appareatis et ut mercedis [104] praemia [105] percipiatis.
+Hi [106]  [107] enim et omnes, qui rectam <I83, f. 95ra> non docent doctrinam vel rectam non tenent fidem, accusatores [108] neminem recte credentium accusare possunt, quia infamia sunt notati [109] et a sinu sanctae [110] matris ecclesiae apostolico <VD38, f. 86rb> mucrone [111] usque ad rectam <V630, f. 46ra> conversionem [112] et reversionem eorum abscisi, unde apostolica auctoritate cum omnibus eiusdem apostolicae atque [113] universalis [114] ecclesiae filiis statuentes [115] sancimus [116]  [117], ut omnes, qui in catholica <SG670, p. 180a> fide suspecti sunt, in accusatione [118] recte credentium non suscipiantur, quia suspecti [119] omnes semper sunt amovendi [120]  [121]  [122] et [123] non recipiendi. Merito ergo eorum reprobatur accusatio, qui in [124] recta fide suspecti sunt, nec eis omnino esse [125] credendum, qui [126] veritatis fidem [127]  [128] ignorant. Similiter [129] omnes, quos sanctorum patrum statuta [130], tam [131] praeteritis quamque futuris temporibus anathematizant [132], submovemus [133] et ab [134] omni accusatione fidelium alienamus. Discreti ergo debent semper [135] esse fideles ab infidelibus et iusti [136] ab iniustis, quoniam [137] infideles et malivoli modis, quibus possunt [138], semper infestant [139]  [140] fideles et perdere nituntur [141], et ideo non sunt suscipiendi, sed repellendi et [142] procul abiciendi, ne perdere fideles aut infamari [143]  [144] possint.
+Quapropter, carissimi [145], cavete talium [146] foveam [147], in quam multos recidisse cognovimus, cavete iacula talium et antiqui hostis temptamenta [148], per quem [149] etiam <I83, f. 95rb> proprios propinquos coram nobis vulneratos cadere vidimus [150]. Attendite laqueos insidiantium, <VD38, f. 86va> quibus notos [151] et commilitones [152] strangulare solent. Nolite tales sequi, sed procul repellite eos. Estote iuxta [153] veritatis vocem prudentes [154] <SG670, p. 180b> ut serpentes et simplices sicut columbae. Videte quoque, ne in vacuum curratis aut laboretis, sed [155] alterutrum [156] fulti precibus [157] et orationibus voluntatem dei facere contendite [158] et a memoratis, si incorrigibiles [159] apparuerint [160], <N442, f. 44va> vos in omnibus separate. Similiter et ab omnibus [161], quos apostolus commemorat [162] dicens, cum his nec cibum sumere, quia [163] illi [164] sicut et isti sunt pellendi et ante satisfactionem ecclesiae non sunt suscipiendi, quoniam [165] illi [166], cum quibus cibum sumere non licet, manifeste apparent sequestrati [167] usque ad satisfactionem a reliquis fidelibus. Quamobrem [168] non debent nec possunt in accusationem [169] fidelium [170] suscipi [171], sed etiam [172] ab eorum consortio usque ad iam dictam satisfactionem repelli, ne similes eis [173] efficiantur aut eorum excommunicationi [174] subiaceant, quoniam sic [175] apostoli [176] statuerunt dicentes: Cum excommunicatis [177] non est communicandum, et [178] si quis cum excommunicatis [179] avertendo [180]  [181] regulas <SG670, p. 181a> scienter [182] saltim [183] in domo [184] simul lo<I83, f. 95va>cutus fuerit vel oraverit, ille communione <VD38, f. 86vb> privetur. <V630, f. 46rb> Tales ergo [185] in omnibus [186] sunt cavendi et non suscipiendi, quia iuxta apostolum non solum, qui faciunt, damnantur, sed qui consentiunt facientibus. Unde [187] et beatus apostolorum [188] princeps Petrus in ordinatione Clementis alloquens populo [189] inter cetera ait: Si inimicus est iste Clemens [190] alicui pro actibus suis, vos nolite exspectare, ut ipse vobis dicat, cum illo nolite amici esse, sed prudenter observare debetis et voluntati eius absque communicatione [191] obsecundare et avertere vos ab eo, cui [192] ipsum sentitis [193] aversum [194]  [195], sed nec loqui his, quibus ipse non loquitur, ut unusquisque, qui in culpa est, dum cupit omnium vestrum amicitias ferre, festinet citius reconciliare [196] ei, qui omnibus praeest, et [197] per hoc redeat ad salutem, cum oboedire coeperit [198] monitis [199] praesidentis [200]. Si vero quis amicus fuerit his, quibus ipse non loquitur, unus est et ipse <SG670, p. 181b> ex illis, qui exterminare [201] dei [202] ecclesiam volunt, et cum corpore vobiscum esse videatur, mente et animo contra vos est, et est multo nequior [203] hostis [204] hic quam illi, qui foris [205] sunt <VD38, f. 87ra> et evidenter inimici sunt. Hic enim per amicitiarum speciem, quae [206] inimica sunt, gerit [207] et ecclesiam dispergit ac vastat.
+<I83, f. 95vb> Ideoque, carissimi, his apostolicis institutis vos monentes instruimus, ut effecta [208]  [209] certior caritas vestra sollicitius [210] deinceps [211] agere studeat et cautius [212], ne perversi et infideles homines laedendi [213] fideles ac benivolos habeant facultatem, quoniam spes talium et omnium impiorum tamquam lanugo [214] est, quae a vento tollitur, et tamquam spuma gracilis [215], quae a procella [216] dispergitur, et tamquam [217] fumus, qui a vento diffusus est, et tamquam me<N442, f. 44vb>moria hospitis <O93, f. 19rb> unius diei praetereuntis. Summopere, carissimi, tales cavendi et [218] avertendi atque reiciendi [219] sunt, si nocentes apparuerint, quia non solum ecclesiasticae [220], sed etiam saeculi leges [221] nocentes [222] non suscipiunt, sed repellunt. Unde scriptum est: <SG670, p. 182a> Os impiorum devorat iniquitatem. Et dominus per prophetam loquitur dicens: Cum sancto sanctus eris, et cum viro innocente innocens [223] eris [224] et [225] cum electo electus eris [226], <VD38, f. 87rb> cum perverso [227] subverteris [228]. Et apostolus [229] inquit: <P9629, f. 21r> Pervertunt [230]  [231] mores bonos colloquia mala. Idcirco, ut iam praelibatum [232] est, mali sunt semper cavendi et bonis atque benevolis [233] est inhaerendum [234], ut periculum desidiae [235]  [236], quan<I83, f. 96ra>tum possumus, <V630, f. 46va> declinemus. Et ne pestis [237] latius [238] haec divulgetur, severitate [239], qua possumus, abscidamus, quoniam non temeritas [240] intervenit [241] praesumptionis, ubi est diligentia pietatis. Agat [242] semper [243] unusquisque vestrum hac informatione [244] apostolica [245]  [246] fultus iuxta [247] vires suas [248], et [249] fraterna dilectione et sancta [250] religione mores proprios conservare et in commune [251]  [252] alterutrum adiuvare et in caritate permanere et in dei voluntate indesinenter [253]  [254] studeat inhaerere, ut simul laudantes dominum indefessas [255]  [256] illi semper gratias agamus.
+Valete in Christo, carissimi, et praedicta, prout [257] melius potestis [258], <SG670, p. 182b> domino opem [259] ferente [260]  [261] adimplere studete.
 
-Data Kal. Iulii HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn262#_ftn262" \o "" [262] Maximo et Africano HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftn263#_ftn263" \o "" [263] vv. cc. conss.
+Data Kal. Iulii [262] Maximo et Africano [263] vv. cc. conss.
 
 O93, f. 19rb; N442, f. 44vb; V630, f. 46va; I83, f. 96ra; VD38, f. 87rb; SG670, p. 182b; P9629, f. 21r
-[1] HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref1#_ftnref1" \o ""  HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref2#_ftnref2" \o ""  Überschrift] EPISTOLA SANCTI FABIANI PAPAE DE ORDINIBUS ECCLESIASTICIS 
+
+[1] Überschrift] EPISTOLA SANCTI FABIANI PAPAE DE ORDINIBUS ECCLESIASTICIS 
 [2] SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref3#_ftnref3" \o "" [3] Divinis korr. aus Divi N442
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref4#_ftnref4" \o "" [4] monemur korr. aus monemus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref5#_ftnref5" \o "" [5] am Rande studiosos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref6#_ftnref6" \o "" [6] affectu SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref7#_ftnref7" \o "" [7] am Rande Conveniens VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref8#_ftnref8" \o "" [8] am Rande Ordine consuetudine VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref9#_ftnref9" \o "" [9] ecclesiarum I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref10#_ftnref10" \o "" [10] viri P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref11#_ftnref11" \o "" [11] voca I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref12#_ftnref12" \o "" [12] am Rande De septem diaconis V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref13#_ftnref13" \o "" [13] ergo] ergo constituimus N442; ergo fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref14#_ftnref14" \o "" [14] diaconos] diaconi sunt I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref15#_ftnref15" \o "" [15] civitatis korr. aus civitates V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref16#_ftnref16" \o "" [16] dominicos korr. aus dominices O93
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref17#_ftnref17" \o "" [17] dominicos dies] dominicis diebus N442; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref18#_ftnref18" \o "" [18] festivitates V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref19#_ftnref19" \o "" [19] ministris korr. aus ministros P9629; mistris I83; ministris VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref20#_ftnref20" \o "" [20] invicta O93; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref21#_ftnref21" \o "" [21] observant SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref22#_ftnref22" \o "" [22] mysteria V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref23#_ftnref23" \o "" [23] sint fehlt V630; sunt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref24#_ftnref24" \o "" [24] iniunguntur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref25#_ftnref25" \o "" [25] am Rande De VII diaconibus ecclesie P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref26#_ftnref26" \o "" [26] vobis P9629; N442; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref27#_ftnref27" \o "" [27] oportunum korr. aus opotunum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref28#_ftnref28" \o "" [28] et P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref29#_ftnref29" \o "" [29] divinum korr. aus dinum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref30#_ftnref30" \o "" [30] absque korr. aus abque SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref31#_ftnref31" \o "" [31] et] aut N442; VD38; aut nulla I83; aut ulla SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref32#_ftnref32" \o "" [32] am Rande festive honorifice VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref33#_ftnref33" \o "" [33] agitetur V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref34#_ftnref34" \o "" [34] am Rande De septem subdiaconis V630; De semptem diaconibus et regionibus urbis romae atque notariis I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref35#_ftnref35" \o "" [35] similiter korr. aus similiter septem V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref36#_ftnref36" \o "" [36] subdiacones korr. aus septem diacones V630; subdiaconos P9629; diacones I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref37#_ftnref37" \o "" [37] ordinavimus korr. aus ordivimus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref38#_ftnref38" \o "" [38] semptem I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref39#_ftnref39" \o "" [39] am Rande Inquirenda investiganda VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref40#_ftnref40" \o "" [40] monemur I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref41#_ftnref41" \o "" [41] ne korr. aus non V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref42#_ftnref42" \o "" [42] posterium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref43#_ftnref43" \o "" [43] cum V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref44#_ftnref44" \o "" [44] omnia korr. aus omni V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref45#_ftnref45" \o "" [45] Ut SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref46#_ftnref46" \o "" [46] vestris I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref47#_ftnref47" \o "" [47] dirigantur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref48#_ftnref48" \o "" [48] hęc negotia korr. aus negotia hęc SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref49#_ftnref49" \o "" [49] am Rande deceptio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref50#_ftnref50" \o "" [50] perimus O93
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref51#_ftnref51" \o "" [51] am Rande benivolentiam devotionem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref52#_ftnref52" \o "" [52] ut I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref53#_ftnref53" \o "" [53] solatii I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref54#_ftnref54" \o "" [54] Ubicumque SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref55#_ftnref55" \o "" [55] am Rande fruatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref56#_ftnref56" \o "" [56] boni korr. aus bonitas O93
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref57#_ftnref57" \o "" [57] certitudine P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref58#_ftnref58" \o "" [58] diffidere] diffidere debeamus V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref59#_ftnref59" \o "" [59] fiducialiter korr. aus fiduciliter SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref60#_ftnref60" \o "" [60] pro SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref61#_ftnref61" \o "" [61] oportunitatis korr. aus oportunitates O93
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref62#_ftnref62" \o "" [62] occasione VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref63#_ftnref63" \o "" [63] am Rande perfectione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref64#_ftnref64" \o "" [64] laborare N442
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref65#_ftnref65" \o "" [65] am Rande diligentius studiosius VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref66#_ftnref66" \o "" [66] debet V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref67#_ftnref67" \o "" [67] abigere korr. aus agereV630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref68#_ftnref68" \o "" [68] contumelias V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref69#_ftnref69" \o "" [69] opere P9629; N442; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref70#_ftnref70" \o "" [70] cum O93; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref71#_ftnref71" \o "" [71] am Rande De novato et novatiano V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref72#_ftnref72" \o "" [72] quae I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref73#_ftnref73" \o "" [73] quidem korr. aus quidem de P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref74#_ftnref74" \o "" [74] novationum V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref75#_ftnref75" \o "" [75] pravam korr. aus parvam V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref76#_ftnref76" \o "" [76] cavete et korr. aus cavete N442
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref77#_ftnref77" \o "" [77] et fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref78#_ftnref78" \o "" [78] ab] ab aliis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref79#_ftnref79" \o "" [79] omnibus korr. aus hominibus N442
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref80#_ftnref80" \o "" [80] abeuntes korr. aus abientes O93; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref81#_ftnref81" \o "" [81] cadatis korr. aus cadeatis V630; cadeatis P9629; incidatis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref82#_ftnref82" \o "" [82] parvitatis in vestris korr. aus parvitatis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref83#_ftnref83" \o "" [83] et I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref84#_ftnref84" \o "" [84] dominum I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref85#_ftnref85" \o "" [85] deum caeli] dominum de celis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref86#_ftnref86" \o "" [86] am Rande decipientis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref87#_ftnref87" \o "" [87] domini SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref88#_ftnref88" \o "" [88] currat korr. aus curat V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref89#_ftnref89" \o "" [89] glarificetur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref90#_ftnref90" \o "" [90] perverse VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref91#_ftnref91" \o "" [91] deffitiat korr. aus diffitiat P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref92#_ftnref92" \o "" [92] solvos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref93#_ftnref93" \o "" [93] fierii VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref94#_ftnref94" \o "" [94] ut fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref95#_ftnref95" \o "" [95] am Rande Magna VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref96#_ftnref96" \o "" [96] suam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref97#_ftnref97" \o "" [97] am Rande revertant VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref98#_ftnref98" \o "" [98] resipiscant korr. aus repiscant P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref99#_ftnref99" \o "" [99] tenentur korr. aus tentur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref100#_ftnref100" \o "" [100] reminiscentis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref101#_ftnref101" \o "" [101] miseremini korr. aus misere in V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref102#_ftnref102" \o "" [102] potestis korr. aus potestas V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref103#_ftnref103" \o "" [103] de SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref104#_ftnref104" \o "" [104] mercedem N442; mercedum I83; mercedem et korr. aus mercedam et VD38; mercede, interlinear is SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref105#_ftnref105" \o "" [105] pręmii korr. aus pręmia SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref106#_ftnref106" \o "" [106] am Rande De accusatoribus V630; I83; am Rande Scismaticos acusare non posse P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref107#_ftnref107" \o "" [107] Hi enim korr. aus Hi O93
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref108#_ftnref108" \o "" [108] accusatores] accusatores esse nequeunt et korr. aus accusatores P9629; accusatores esse nequeunt et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref109#_ftnref109" \o "" [109] am Rande Designati VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref110#_ftnref110" \o "" [110] sanctae fehlt I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref111#_ftnref111" \o "" [111] am Rande gladio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref112#_ftnref112" \o "" [112] conversationem V630; I83; SG670; conversionem korr. aus conversationem N442
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref113#_ftnref113" \o "" [113] atque] atque et V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref114#_ftnref114" \o "" [114] universali V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref115#_ftnref115" \o "" [115] statuentes sancimus] statuimus korr aus statuentes V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref116#_ftnref116" \o "" [116] am Rande Decernimus statuimus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref117#_ftnref117" \o "" [117] sanctinus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref118#_ftnref118" \o "" [118] accusationem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref119#_ftnref119" \o "" [119] suspecti omnes] suspiciones korr. aus suspectione V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref120#_ftnref120" \o "" [120] am Rande Repellendi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref121#_ftnref121" \o "" [121] movende korr. aus movendi V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref122#_ftnref122" \o "" [122] amovendi et non recipiendi] admovendi et non recipiendi korr. aus admovendi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref123#_ftnref123" \o "" [123] et non recipiendi fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref124#_ftnref124" \o "" [124] in korr. aus n VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref125#_ftnref125" \o "" [125] est VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref126#_ftnref126" \o "" [126] qui] qui in VD38; quia SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref127#_ftnref127" \o "" [127] fidem ignorant. Similiter omnes, quos sanctorum patrum statuta, tam praeteritis fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref128#_ftnref128" \o "" [128] fidem ignorant. Similiter omnes, quos sanctorum patrum statuta, tam praeteritis quamque] inimicos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref129#_ftnref129" \o "" [129] am Rande De anatematismo sanctorum patrum V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref130#_ftnref130" \o "" [130] statu O93
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref131#_ftnref131" \o "" [131] tam praeteritis quamque] praeteritis quamcumque fehlt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref132#_ftnref132" \o "" [132] anathematizantes SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref133#_ftnref133" \o "" [133] submovemus et korr. aus submovemus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref134#_ftnref134" \o "" [134] ex P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref135#_ftnref135" \o "" [135] semper esse korr. aus superesse P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref136#_ftnref136" \o "" [136] ti O93
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref137#_ftnref137" \o "" [137] quoniam infideles et korr. aus quoniam
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref138#_ftnref138" \o "" [138] possunt korr. aus psunt O93
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref139#_ftnref139" \o "" [139] am Rande oprimunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref140#_ftnref140" \o "" [140] infestant fideles] eos infestant korr. aus infestant SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref141#_ftnref141" \o "" [141] am Rande laborant VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref142#_ftnref142" \o "" [142] et procul abiciendi fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref143#_ftnref143" \o "" [143] am Rande accusare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref144#_ftnref144" \o "" [144] infamare V630; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref145#_ftnref145" \o "" [145] carissimi] omni studio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref146#_ftnref146" \o "" [146] talium foveam, in quam multos recidisse cognovimus, cavete iacula talium fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref147#_ftnref147" \o "" [147] foveam, in quam multos recidisse cognovimus, cavete iacula talium fehlt I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref148#_ftnref148" \o "" [148] temptamen I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref149#_ftnref149" \o "" [149] quae V630; P9629; N442
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref150#_ftnref150" \o "" [150] vidimus korr. aus videmus V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref151#_ftnref151" \o "" [151] am Rande propinquos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref152#_ftnref152" \o "" [152] am Rande socios VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref153#_ftnref153" \o "" [153] iusta I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref154#_ftnref154" \o "" [154] prudentes korr. aus prudentes ut SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref155#_ftnref155" \o "" [155] sed] si ad korr. aus si V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref156#_ftnref156" \o "" [156] alteruturum korr. aus aterutrum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref157#_ftnref157" \o "" [157] pcibus O93
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref158#_ftnref158" \o "" [158] condite I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref159#_ftnref159" \o "" [159] incorrigibiles korr. aus incorrigibilis I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref160#_ftnref160" \o "" [160] apparuerint korr. aus apparuerunt V630; apparuerunt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref161#_ftnref161" \o "" [161] hominibus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref162#_ftnref162" \o "" [162] commememorat I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref163#_ftnref163" \o "" [163] quia illi korr. aus quia V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref164#_ftnref164" \o "" [164] illi sicut et isti sunt] illis sicut et istis O93
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref165#_ftnref165" \o "" [165] am Rande De excommunicatis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref166#_ftnref166" \o "" [166] illic P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref167#_ftnref167" \o "" [167] am Rande Separati VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref168#_ftnref168" \o "" [168] am Rande De excommunicatis I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref169#_ftnref169" \o "" [169] accusatione O93; P9629; I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref170#_ftnref170" \o "" [170] fidelium fehlt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref171#_ftnref171" \o "" [171] suscipi set korr. aus suscipi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref172#_ftnref172" \o "" [172] iam V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref173#_ftnref173" \o "" [173] ei V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref174#_ftnref174" \o "" [174] excommunicatione O93; excommunicationi korr. aus excommunicatione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref175#_ftnref175" \o "" [175] sicut SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref176#_ftnref176" \o "" [176] am Rande Mentio canonum apostolorum N442
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref177#_ftnref177" \o "" [177] excommunicatis korr. aus excommunacatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref178#_ftnref178" \o "" [178] am Rande Qui cum excommunicato locutus fuerit excommunicetur I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref179#_ftnref179" \o "" [179] excommunicatis] excommunicatis cum quibus non est communicandum I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref180#_ftnref180" \o "" [180] am Rande Spernendo repellendo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref181#_ftnref181" \o "" [181] vertendo SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref182#_ftnref182" \o "" [182] scienter] scienter post O93
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref183#_ftnref183" \o "" [183] psallat V630; saltem korr. aus psallat P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref184#_ftnref184" \o "" [184] domo aut korr. aus domo V630; domo aut N442
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref185#_ftnref185" \o "" [185] enim SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref186#_ftnref186" \o "" [186] omnibus korr. aus hominibus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref187#_ftnref187" \o "" [187] Unde et korr. aus Unde I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref188#_ftnref188" \o "" [188] apostorum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref189#_ftnref189" \o "" [189] populum V630; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref190#_ftnref190" \o "" [190] Clemens alicui korr. aus clemens N442; Clemens fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref191#_ftnref191" \o "" [191] commonitione SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref192#_ftnref192" \o "" [192] cui korr. aus cum P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref193#_ftnref193" \o "" [193] sententis korr. aus sententiis O93; sentintis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref194#_ftnref194" \o "" [194] am Rande Contrarium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref195#_ftnref195" \o "" [195] aversum korr. aus adversum O93; adversum P9629; N442; I83, VD38; SG670; aversum korr. aus usum V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref196#_ftnref196" \o "" [196] reconciliari VD38; reconciliari korr. aus reconciliare SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref197#_ftnref197" \o "" [197] et korr. aus ut P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref198#_ftnref198" \o "" [198] cepit P9629; coepit N442
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref199#_ftnref199" \o "" [199] monititis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref200#_ftnref200" \o "" [200] am Rande praepositi episcopi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref201#_ftnref201" \o "" [201] exterminare korr. aus interminare P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref202#_ftnref202" \o "" [202] dei fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref203#_ftnref203" \o "" [203] am Rande peior VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref204#_ftnref204" \o "" [204] am Rande adversarius VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref205#_ftnref205" \o "" [205] fori I83
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref206#_ftnref206" \o "" [206] quae inimica sunt gerit] inimica suggerit V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref207#_ftnref207" \o "" [207] am Rande agit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref208#_ftnref208" \o "" [208] effecti N442
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref209#_ftnref209" \o "" [209] effecta certior] efficacior P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref210#_ftnref210" \o "" [210] sollicitius korr. aus sollitius V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref211#_ftnref211" \o "" [211] deinceps korr. aus deinces VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref212#_ftnref212" \o "" [212] am Rande prudentius VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref213#_ftnref213" \o "" [213] lędendi fideles korr. aus lędendi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref214#_ftnref214" \o "" [214] am Rande similis filo lane quę fertur per aerem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref215#_ftnref215" \o "" [215] am Rande levis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref216#_ftnref216" \o "" [216] am Rande Ventosa sive grandi nos a pluvia dicta eo quod cellat id est percutiat aures VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref217#_ftnref217" \o "" [217] tamquam fumus] tamquam aer korr. aus tamquam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref218#_ftnref218" \o "" [218] et avertendi atque reiciendi sunt] sunt et avertendi atque reiciendi P9629; V630; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref219#_ftnref219" \o "" [219] reiciendi sunt si nocentes] reciendis innocentes O93
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref220#_ftnref220" \o "" [220] ecclesiastice korr aus ecclesiatice N442
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref221#_ftnref221" \o "" [221] leges] leges si V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref222#_ftnref222" \o "" [222] nocentes non korr. aus nocentes V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref223#_ftnref223" \o "" [223] innocens eris et] innocenter ages V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref224#_ftnref224" \o "" [224] eris] eris vel agis O93
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref225#_ftnref225" \o "" [225] et fehlt O93; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref226#_ftnref226" \o "" [226] eris] eris et korr. aus eris P9629; eris et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref227#_ftnref227" \o "" [227] perverso subverteris] viro nocenti nocens eris V630; viro nocente nocens eris P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref228#_ftnref228" \o "" [228] perverteris I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref229#_ftnref229" \o "" [229] postulans P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref230#_ftnref230" \o "" [230] am Rande corrumpunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref231#_ftnref231" \o "" [231] Pervertunt korr. aus Pertunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref232#_ftnref232" \o "" [232] am Rande praedictum est VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref233#_ftnref233" \o "" [233] benivolis korr. aus malivolis V630; bonivolis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref234#_ftnref234" \o "" [234] am Rande coniungendum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref235#_ftnref235" \o "" [235] am Rande discordie VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref236#_ftnref236" \o "" [236] dissidiae VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref237#_ftnref237" \o "" [237] pestis korr. aus petis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref238#_ftnref238" \o "" [238] latius haec] hęc latius V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref239#_ftnref239" \o "" [239] am Rande asperitate VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref240#_ftnref240" \o "" [240] am Rande audatia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref241#_ftnref241" \o "" [241] inter VD38; intervenit] intervenit et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref242#_ftnref242" \o "" [242] am Rande studeat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref243#_ftnref243" \o "" [243] enim SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref244#_ftnref244" \o "" [244] am Rande doctrina VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref245#_ftnref245" \o "" [245] apostilica SG670
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref246#_ftnref246" \o "" [246] apostolica fultus korr. aus apostolica P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref247#_ftnref247" \o "" [247] iusta VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref248#_ftnref248" \o "" [248] suos P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref249#_ftnref249" \o "" [249] et] et in VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref250#_ftnref250" \o "" [250] sanctae V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref251#_ftnref251" \o "" [251] am Rande pariter VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref252#_ftnref252" \o "" [252] commune] commune alter P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref253#_ftnref253" \o "" [253] am Rande incessanter VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref254#_ftnref254" \o "" [254] indesinenter korr. aus desinenter P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref255#_ftnref255" \o "" [255] am Rande infatigabiles VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref256#_ftnref256" \o "" [256] indefessa O93; indefessas korr. aus indefessa V630
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref257#_ftnref257" \o "" [257] prout korr aus ut VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref258#_ftnref258" \o "" [258] potestatis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref259#_ftnref259" \o "" [259] am Rande auxilium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref260#_ftnref260" \o "" [260] am Rande tribuere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref261#_ftnref261" \o "" [261] ferentem korr. aus ferente P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref262#_ftnref262" \o "" [262] IUN. P9629
-HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \l "_ftnref263#_ftnref263" \o "" [263] africo V630; P9629
+[3] Divinis korr. aus Divi N442
+[4] monemur korr. aus monemus VD38
+[5] am Rande studiosos VD38
+[6] affectu SG670
+[7] am Rande Conveniens VD38
+[8] am Rande Ordine consuetudine VD38
+[9] ecclesiarum I83
+[10] viri P9629
+[11] voca I83
+[12] am Rande De septem diaconis V630
+[13] ergo] ergo constituimus N442; ergo fehlt SG670
+[14] diaconos] diaconi sunt I83; SG670
+[15] civitatis korr. aus civitates V630
+[16] dominicos korr. aus dominices O93
+[17] dominicos dies] dominicis diebus N442; VD38
+[18] festivitates V630
+[19] ministris korr. aus ministros P9629; mistris I83; ministris VD38; SG670
+[20] invicta O93; P9629
+[21] observant SG670
+[22] mysteria V630; P9629
+[23] sint fehlt V630; sunt SG670
+[24] iniunguntur P9629
+[25] am Rande De VII diaconibus ecclesie P9629
+[26] vobis P9629; N442; VD38; SG670
+[27] oportunum korr. aus opotunum VD38
+[28] et P9629
+[29] divinum korr. aus dinum VD38
+[30] absque korr. aus abque SG670
+[31] et] aut N442; VD38; aut nulla I83; aut ulla SG670
+[32] am Rande festive honorifice VD38
+[33] agitetur V630
+[34] am Rande De septem subdiaconis V630; De semptem diaconibus et regionibus urbis romae atque notariis I83
+[35] similiter korr. aus similiter septem V630
+[36] subdiacones korr. aus septem diacones V630; subdiaconos P9629; diacones I83
+[37] ordinavimus korr. aus ordivimus SG670
+[38] semptem I83
+[39] am Rande Inquirenda investiganda VD38
+[40] monemur I83
+[41] ne korr. aus non V630
+[42] posterium VD38
+[43] cum V630
+[44] omnia korr. aus omni V630
+[45] Ut SG670
+[46] vestris I83; VD38; SG670
+[47] dirigantur SG670
+[48] hęc negotia korr. aus negotia hęc SG670
+[49] am Rande deceptio VD38
+[50] perimus O93
+[51] am Rande benivolentiam devotionem VD38
+[52] ut I83; SG670
+[53] solatii I83
+[54] Ubicumque SG670
+[55] am Rande fruatur VD38
+[56] boni korr. aus bonitas O93
+[57] certitudine P9629
+[58] diffidere] diffidere debeamus V630
+[59] fiducialiter korr. aus fiduciliter SG670
+[60] pro SG670
+[61] oportunitatis korr. aus oportunitates O93
+[62] occasione VD38; SG670
+[63] am Rande perfectione VD38
+[64] laborare N442
+[65] am Rande diligentius studiosius VD38
+[66] debet V630
+[67] abigere korr. aus agereV630
+[68] contumelias V630
+[69] opere P9629; N442; VD38; SG670
+[70] cum O93; P9629
+[71] am Rande De novato et novatiano V630
+[72] quae I83
+[73] quidem korr. aus quidem de P9629
+[74] novationum V630
+[75] pravam korr. aus parvam V630
+[76] cavete et korr. aus cavete N442
+[77] et fehlt SG670
+[78] ab] ab aliis P9629
+[79] omnibus korr. aus hominibus N442
+[80] abeuntes korr. aus abientes O93; P9629
+[81] cadatis korr. aus cadeatis V630; cadeatis P9629; incidatis SG670
+[82] parvitatis in vestris korr. aus parvitatis SG670
+[83] et I83; SG670
+[84] dominum I83; VD38; SG670
+[85] deum caeli] dominum de celis VD38
+[86] am Rande decipientis VD38
+[87] domini SG670
+[88] currat korr. aus curat V630
+[89] glarificetur SG670
+[90] perverse VD38; SG670
+[91] deffitiat korr. aus diffitiat P9629
+[92] solvos SG670
+[93] fierii VD38
+[94] ut fehlt VD38
+[95] am Rande Magna VD38
+[96] suam SG670
+[97] am Rande revertant VD38
+[98] resipiscant korr. aus repiscant P9629
+[99] tenentur korr. aus tentur VD38
+[100] reminiscentis P9629
+[101] miseremini korr. aus misere in V630
+[102] potestis korr. aus potestas V630
+[103] de SG670
+[104] mercedem N442; mercedum I83; mercedem et korr. aus mercedam et VD38; mercede, interlinear is SG670
+[105] pręmii korr. aus pręmia SG670
+[106] am Rande De accusatoribus V630; I83; am Rande Scismaticos acusare non posse P9629
+[107] Hi enim korr. aus Hi O93
+[108] accusatores] accusatores esse nequeunt et korr. aus accusatores P9629; accusatores esse nequeunt et SG670
+[109] am Rande Designati VD38
+[110] sanctae fehlt I83; SG670
+[111] am Rande gladio VD38
+[112] conversationem V630; I83; SG670; conversionem korr. aus conversationem N442
+[113] atque] atque et V630; P9629
+[114] universali V630
+[115] statuentes sancimus] statuimus korr aus statuentes V630
+[116] am Rande Decernimus statuimus VD38
+[117] sanctinus VD38
+[118] accusationem VD38
+[119] suspecti omnes] suspiciones korr. aus suspectione V630
+[120] am Rande Repellendi VD38
+[121] movende korr. aus movendi V630
+[122] amovendi et non recipiendi] admovendi et non recipiendi korr. aus admovendi P9629
+[123] et non recipiendi fehlt V630
+[124] in korr. aus n VD38
+[125] est VD38
+[126] qui] qui in VD38; quia SG670
+[127] fidem ignorant. Similiter omnes, quos sanctorum patrum statuta, tam praeteritis fehlt I83
+[128] fidem ignorant. Similiter omnes, quos sanctorum patrum statuta, tam praeteritis quamque] inimicos SG670
+[129] am Rande De anatematismo sanctorum patrum V630
+[130] statu O93
+[131] tam praeteritis quamque] praeteritis quamcumque fehlt P9629
+[132] anathematizantes SG670
+[133] submovemus et korr. aus submovemus P9629
+[134] ex P9629
+[135] semper esse korr. aus superesse P9629
+[136] ti O93
+[137] quoniam infideles et korr. aus quoniam
+[138] possunt korr. aus psunt O93
+[139] am Rande oprimunt VD38
+[140] infestant fideles] eos infestant korr. aus infestant SG670
+[141] am Rande laborant VD38
+[142] et procul abiciendi fehlt SG670
+[143] am Rande accusare VD38
+[144] infamare V630; I83; VD38; SG670
+[145] carissimi] omni studio VD38
+[146] talium foveam, in quam multos recidisse cognovimus, cavete iacula talium fehlt SG670
+[147] foveam, in quam multos recidisse cognovimus, cavete iacula talium fehlt I83; VD38
+[148] temptamen I83
+[149] quae V630; P9629; N442
+[150] vidimus korr. aus videmus V630
+[151] am Rande propinquos VD38
+[152] am Rande socios VD38
+[153] iusta I83
+[154] prudentes korr. aus prudentes ut SG670
+[155] sed] si ad korr. aus si V630
+[156] alteruturum korr. aus aterutrum VD38
+[157] pcibus O93
+[158] condite I83
+[159] incorrigibiles korr. aus incorrigibilis I83
+[160] apparuerint korr. aus apparuerunt V630; apparuerunt P9629
+[161] hominibus P9629
+[162] commememorat I83
+[163] quia illi korr. aus quia V630
+[164] illi sicut et isti sunt] illis sicut et istis O93
+[165] am Rande De excommunicatis P9629
+[166] illic P9629
+[167] am Rande Separati VD38
+[168] am Rande De excommunicatis I83
+[169] accusatione O93; P9629; I83; SG670
+[170] fidelium fehlt P9629
+[171] suscipi set korr. aus suscipi P9629
+[172] iam V630
+[173] ei V630
+[174] excommunicatione O93; excommunicationi korr. aus excommunicatione VD38
+[175] sicut SG670
+[176] am Rande Mentio canonum apostolorum N442
+[177] excommunicatis korr. aus excommunacatis VD38
+[178] am Rande Qui cum excommunicato locutus fuerit excommunicetur I83
+[179] excommunicatis] excommunicatis cum quibus non est communicandum I83
+[180] am Rande Spernendo repellendo VD38
+[181] vertendo SG670
+[182] scienter] scienter post O93
+[183] psallat V630; saltem korr. aus psallat P9629
+[184] domo aut korr. aus domo V630; domo aut N442
+[185] enim SG670
+[186] omnibus korr. aus hominibus P9629
+[187] Unde et korr. aus Unde I83
+[188] apostorum VD38
+[189] populum V630; VD38; SG670
+[190] Clemens alicui korr. aus clemens N442; Clemens fehlt I83
+[191] commonitione SG670
+[192] cui korr. aus cum P9629
+[193] sententis korr. aus sententiis O93; sentintis VD38
+[194] am Rande Contrarium VD38
+[195] aversum korr. aus adversum O93; adversum P9629; N442; I83, VD38; SG670; aversum korr. aus usum V630
+[196] reconciliari VD38; reconciliari korr. aus reconciliare SG670
+[197] et korr. aus ut P9629
+[198] cepit P9629; coepit N442
+[199] monititis VD38
+[200] am Rande praepositi episcopi VD38
+[201] exterminare korr. aus interminare P9629
+[202] dei fehlt I83
+[203] am Rande peior VD38
+[204] am Rande adversarius VD38
+[205] fori I83
+[206] quae inimica sunt gerit] inimica suggerit V630
+[207] am Rande agit VD38
+[208] effecti N442
+[209] effecta certior] efficacior P9629
+[210] sollicitius korr. aus sollitius V630
+[211] deinceps korr. aus deinces VD38
+[212] am Rande prudentius VD38
+[213] lędendi fideles korr. aus lędendi SG670
+[214] am Rande similis filo lane quę fertur per aerem VD38
+[215] am Rande levis VD38
+[216] am Rande Ventosa sive grandi nos a pluvia dicta eo quod cellat id est percutiat aures VD38
+[217] tamquam fumus] tamquam aer korr. aus tamquam SG670
+[218] et avertendi atque reiciendi sunt] sunt et avertendi atque reiciendi P9629; V630; VD38
+[219] reiciendi sunt si nocentes] reciendis innocentes O93
+[220] ecclesiastice korr aus ecclesiatice N442
+[221] leges] leges si V630
+[222] nocentes non korr. aus nocentes V630
+[223] innocens eris et] innocenter ages V630
+[224] eris] eris vel agis O93
+[225] et fehlt O93; P9629
+[226] eris] eris et korr. aus eris P9629; eris et SG670
+[227] perverso subverteris] viro nocenti nocens eris V630; viro nocente nocens eris P9629
+[228] perverteris I83; SG670
+[229] postulans P9629
+[230] am Rande corrumpunt VD38
+[231] Pervertunt korr. aus Pertunt VD38
+[232] am Rande praedictum est VD38
+[233] benivolis korr. aus malivolis V630; bonivolis SG670
+[234] am Rande coniungendum VD38
+[235] am Rande discordie VD38
+[236] dissidiae VD38
+[237] pestis korr. aus petis P9629
+[238] latius haec] hęc latius V630; P9629
+[239] am Rande asperitate VD38
+[240] am Rande audatia VD38
+[241] inter VD38; intervenit] intervenit et SG670
+[242] am Rande studeat VD38
+[243] enim SG670
+[244] am Rande doctrina VD38
+[245] apostilica SG670
+[246] apostolica fultus korr. aus apostolica P9629
+[247] iusta VD38
+[248] suos P9629
+[249] et] et in VD38
+[250] sanctae V630
+[251] am Rande pariter VD38
+[252] commune] commune alter P9629
+[253] am Rande incessanter VD38
+[254] indesinenter korr. aus desinenter P9629
+[255] am Rande infatigabiles VD38
+[256] indefessa O93; indefessas korr. aus indefessa V630
+[257] prout korr aus ut VD38
+[258] potestatis P9629
+[259] am Rande auxilium VD38
+[260] am Rande tribuere VD38
+[261] ferentem korr. aus ferente P9629
+[262] IUN. P9629
+[263] africo V630; P9629
 
 
 
@@ -302,4 +303,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/041_fabianus_divinis_praecepti.htm" \
 
 
 
-PAGE  1

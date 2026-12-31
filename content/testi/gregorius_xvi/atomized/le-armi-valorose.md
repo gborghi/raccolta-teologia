@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Le Armi Valorose"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/le-armi-valorose" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Le Armi Valorose" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Le armi valorose
@@ -30,4 +30,3 @@ Dato dal Nostro palazzo apostolico Quirinale, il 12 luglio 1831.
 
 
 
-PAGE  1

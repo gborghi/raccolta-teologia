@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Dives in Misericordia Deus"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/dives-in-misericordia-deus" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Dives in Misericordia Deus" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Dives in misericordia
@@ -38,4 +38,3 @@ Dato in Roma, presso San Pietro, sotto l’anello del Pescatore, il 16 novembre 
 
 
 
-PAGE  4

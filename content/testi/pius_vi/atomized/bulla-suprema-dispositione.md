@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bulla 'Suprema Dispositione'"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/bulla-suprema-dispositione" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bulla 'Suprema Dispositione'" data-chapter="" data-kind="intro"></span>
 
 
 1777- SS Pius VI – Bulla ‘Suprema Dispositione’
@@ -41,4 +41,3 @@ Ph. Frigerius Cap: A. Belloti
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Inter Gravissimas"
 author: "Gregorius XIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xiii/atomized/inter-gravissimas" data-author="Gregorius XIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Inter Gravissimas" data-chapter="" data-kind="intro"></span>
 
 
 1584-02-24- SS Gregorius XIII - Inter Gravissimas
@@ -49,4 +49,3 @@ Datum Tusculi, anno Incarnationis dominicæ MDLXXXI, sexto Kalendas Martii, pont
 
 
 
-PAGE  2

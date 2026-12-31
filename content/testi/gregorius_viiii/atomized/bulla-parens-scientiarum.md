@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bulla 'Parens Scientiarum'"
 author: "Gregorius VIIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_viiii/atomized/bulla-parens-scientiarum" data-author="Gregorius VIIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bulla 'Parens Scientiarum'" data-chapter="" data-kind="intro"></span>
 
 
 1127-1241- SS Gregorius IX -  Bulla ‘Parens scientiarum’
@@ -59,4 +59,3 @@ Göttingen 1973,
 
 
 
-PAGE  1

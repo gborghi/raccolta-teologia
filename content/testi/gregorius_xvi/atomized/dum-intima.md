@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Dum Intima"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/dum-intima" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Dum Intima" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Dum intima
@@ -28,4 +28,3 @@ Nessun indugio, come era naturale; egli si oppose e le cose si svolsero come fin
 
 
 
-PAGE  2

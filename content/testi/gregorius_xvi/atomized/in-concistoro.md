@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Concistoro"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/in-concistoro" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Concistoro" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI In Concistoro
@@ -29,4 +29,3 @@ Dato a Roma, presso San Pietro, il 6 aprile 1843, anno decimoterzo del Nostro Po
 
 
 
-PAGE  1

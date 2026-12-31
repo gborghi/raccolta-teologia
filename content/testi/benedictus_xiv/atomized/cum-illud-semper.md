@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Illud Semper"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/cum-illud-semper" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Illud Semper" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Cum illud semper
@@ -70,4 +70,3 @@ Se poi il Vescovo avrà dei sospetti sulla coscienziosità del giudice al quale 
 20.	Terminato il concorso, se si tratta di Benefici Curati, "che sono riservati solo per ragione di mesi", il Vescovo elegga tra gli approvati il più idoneo e lo comunichi alla Dataria senza trasmettere gli atti, a meno che la Dataria non giudichi opportuno richiederli. Se invece i detti Benefici a cui è annessa la cura delle anime sono riservati alla Santa Sede per altro motivo che non sia quello "dei mesi apostolici", in questo caso, senza cambiare il vecchio uso, il Vescovo si astenga dal pronunciare il giudizio del più degno e presenti spontaneamente alla Dataria gli atti del concorso.
 21.	Sarà lecito tuttavia agli Ordinari, a loro arbitrio, con lettere indirizzate al Datario notificargli la persona che giudicano più idonea a governare la Chiesa, e avvertirlo se ci fosse qualche motivo occulto, e giustamente taciuto negli atti, che sia di impedimento a qualcuno di ottenere un Beneficio Curato. Noi stessi in seguito da questa Sede, Guida e Maestra di tutti, insegneremo con un luminoso esempio come si deve stimare il giudizio episcopale e come onorare Voi, chiamati a far parte della Nostra sollecitudine, Venerabili Fratelli, ai quali intanto impartiamo con grande affetto l’Apostolica Benedizione.
 Dato a Roma, presso Santa Maria Maggiore, il 14 dicembre 1742, terzo anno del Nostro Pontificato.
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Victoriensis de Conquista, die decimo sexto mensis Ianuarii, anno Domini bis millesimo secundo - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/victoriensis-de-conquista"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/victoriensis-de-conquista" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/victoriensis-de-conquista"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Victoriensis de Conquista, die decimo sexto mensis Ianuarii, anno Domini bis millesimo secundo - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2002-01-16.

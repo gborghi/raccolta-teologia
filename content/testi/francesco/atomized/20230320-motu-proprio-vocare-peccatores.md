@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Litterae Apostolicae Motu Proprio datae Vocare peccatores, quibus nonnulli canones tituli XXVII et canon 1152 Codicis Canonum Ecclesiarum Orientalium immutantur (die XX mensis Martii, anno Domini MMXXIII)"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/20230320-motu-proprio-vocare-peccatores"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/20230320-motu-proprio-vocare-peccatores" data-author="Francesco" data-workhref="works/francesco/20230320-motu-proprio-vocare-peccatores"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Litterae Apostolicae Motu Proprio datae Vocare peccatores, quibus nonnulli canones tituli XXVII et canon 1152 Codicis Canonum Ecclesiarum Orientalium immutantur (die XX mensis Martii, anno Domini MMXXIII)" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, motu proprio, data non letta nell'url.

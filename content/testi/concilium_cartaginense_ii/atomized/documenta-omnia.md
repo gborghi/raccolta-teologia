@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Cartaginense II — Documenta Omnia"
 author: "Concilium Cartaginense II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_cartaginense_ii/atomized/documenta-omnia" data-author="Concilium Cartaginense II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Cartaginense II — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0397-0397- Concilium Carthaginensis II - Documenta Omnia
@@ -79,7 +79,8 @@ O93, f. 49vb; V630, f. 99vb, W411, f. 45r; V1341, f. 31rb; B132, f. 53ra; E97, f
 
 2 CARTAGINIENSIS korr. aus CARTAGINENSIS E97
 
-3 SECUNDA W411
+3 SECUNDA W411
+
 
 4 CCCCXXVIII V630, W411; V1341; E97; CCCXXVIII B132
 
@@ -113,7 +114,8 @@ O93, f. 49vb; V630, f. 99vb, W411, f. 45r; V1341, f. 31rb; B132, f. 53ra; E97, f
 
 19 venerit in concilio] in concilio habito verit W411
 
-20 deponatur] deponatur EXPLICIUNT CAPITULa korr. aus deponatur EXPLICIUNT CAPITULO V630; 
+20 deponatur] deponatur EXPLICIUNT CAPITULa korr. aus deponatur EXPLICIUNT CAPITULO V630; 
+
 
 deponatur EXPLICIUNT CAPITULA V1341; deponatur Expliciunt capitula PROLOGUS E97
 
@@ -143,7 +145,8 @@ XVII Ut de tripoli unus episcopus in legationem veniat et ut presbyter ibidem a 
 
 31 Genecleus E97
 
-32 PUPINIANENSE V630; W411; B132; V1341; puppinianensi E97
+32 PUPINIANENSE V630; W411; B132; V1341; puppinianensi E97
+
 
 33 CONSEDISSENT W411
 
@@ -177,7 +180,8 @@ XVII Ut de tripoli unus episcopus in legationem veniat et ut presbyter ibidem a 
 
 48 interlinear vel inde demum E97
 
-49 unde nunc] Tum demum korr. aus Dum demum W411
+49 unde nunc] Tum demum korr. aus Dum demum W411
+
 
 50 et W411
 
@@ -211,7 +215,8 @@ XVII Ut de tripoli unus episcopus in legationem veniat et ut presbyter ibidem a 
 
 65 differentiam] differentiam etiam korr. aus differenti etiam W411
 
-66 didicimus] didicimus id W411
+66 didicimus] didicimus id W411
+
 
 67 populis korr. aus populus W411
 
@@ -245,7 +250,8 @@ XVII Ut de tripoli unus episcopus in legationem veniat et ut presbyter ibidem a 
 
 82 episcopos inquam presbyteros et diaconos] episcopus inquam presbyter et diaconus W411
 
-83 diacones V630; V1341; B132
+83 diacones V630; V1341; B132
+
 
 84 ut fehlt B132
 
@@ -279,7 +285,8 @@ XVII Ut de tripoli unus episcopus in legationem veniat et ut presbyter ibidem a 
 
 99 Numidius W411
 
-100 episcopus] episcopus maxilitanus W411
+100 episcopus] episcopus maxilitanus W411
+
 
 101 confirmatio B132
 
@@ -313,7 +320,8 @@ XVII Ut de tripoli unus episcopus in legationem veniat et ut presbyter ibidem a 
 
 116 praecepto] precepto liceat korr. aus precepto W411
 
-117 reconciliari V630
+117 reconciliari V630
+
 
 118 rem fehlt W411
 
@@ -345,7 +353,8 @@ XVII Ut de tripoli unus episcopus in legationem veniat et ut presbyter ibidem a 
 
 132 quod B132
 
-133 Genecleus E97
+133 Genecleus E97
+
 
 134 coepiscopis E97
 
@@ -377,7 +386,8 @@ XVII Ut de tripoli unus episcopus in legationem veniat et ut presbyter ibidem a 
 
 148 igitur fehlt E97
 
-149 aliquibus korr. aus alibus V630; aliquibus sceleribus] aliquibus criminibus korr. aus aliquibus W411
+149 aliquibus korr. aus alibus V630; aliquibus sceleribus] aliquibus criminibus korr. aus aliquibus W411
+
 
 150 adversum W411
 
@@ -411,7 +421,8 @@ XVII Ut de tripoli unus episcopus in legationem veniat et ut presbyter ibidem a 
 
 165 quid korr. aus quod W411; qui B132
 
-166 censetis korr. aus cessetis W411
+166 censetis korr. aus cessetis W411
+
 
 167 regionum dixit korr. aus regionum W411
 
@@ -445,7 +456,8 @@ XVII Ut de tripoli unus episcopus in legationem veniat et ut presbyter ibidem a 
 
 182 ipsi W411
 
-183 eis V630; V1341; B132; E97
+183 eis V630; V1341; B132; E97
+
 
 184 crimine fehlt W411
 
@@ -477,7 +489,8 @@ XVII Ut de tripoli unus episcopus in legationem veniat et ut presbyter ibidem a 
 
 198 separatim se] a se separatim W411
 
-199 elegendum W411
+199 elegendum W411
+
 
 200 contra fehlt W411
 
@@ -511,7 +524,8 @@ XVII Ut de tripoli unus episcopus in legationem veniat et ut presbyter ibidem a 
 
 215 ammittat O93
 
-216 et congregatione in fehlt W411
+216 et congregatione in fehlt W411
+
 
 217 Quo V1341
 
@@ -543,7 +557,8 @@ XVII Ut de tripoli unus episcopus in legationem veniat et ut presbyter ibidem a 
 
 231 suggestioni E97
 
-232 respondere non moremur] responderent non moretur W411
+232 respondere non moremur] responderent non moretur W411
+
 
 233 agenda V630
 
@@ -577,7 +592,8 @@ XVII Ut de tripoli unus episcopus in legationem veniat et ut presbyter ibidem a 
 
 248 nobis veterum] nobis h•c korr. aus nobis cetera W411
 
-249 debent servari korr. aus debere servare W411
+249 debent servari korr. aus debere servare W411
+
 
 250 Vor Victor] UT NULLUS PARROCHIAM ALIENAM PRESUMAT W411; V1341; E97
 
@@ -611,7 +627,8 @@ XVII Ut de tripoli unus episcopus in legationem veniat et ut presbyter ibidem a 
 
 265 divinae legis] divinam korr. aus divine E97
 
-266 et sancti evangelii fehlt W411
+266 et sancti evangelii fehlt W411
+
 
 267 nostrum korr. aus nostram W411
 
@@ -645,7 +662,8 @@ XVII Ut de tripoli unus episcopus in legationem veniat et ut presbyter ibidem a 
 
 282 oportet fehlt W411
 
-283 et ipsum] de hoc ipso W411; E97
+283 et ipsum] de hoc ipso W411; E97
+
 
 284 fratrem korr. aus fratrum V1341; favorem E97
 
@@ -677,7 +695,8 @@ XVII Ut de tripoli unus episcopus in legationem veniat et ut presbyter ibidem a 
 
 298 coetu korr. aus coetu et V630
 
-299 placet] placet ut korr. aus placet W411
+299 placet] placet ut korr. aus placet W411
+
 
 300 custodiantur korr. aus custodiatur
 
@@ -735,4 +754,3 @@ Zuletzt geändert am 9.1.2006
 
 
 
-PAGE  16

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola ad Philippenses (MPG 005 0995 1016)"
 author: "Policarpus Sanctus"
 unitType: work
 parentWork: "works/policarpus_sanctus/epistola-ad-philippenses-mpg-005-0995-1016"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/policarpus_sanctus/atomized/epistola-ad-philippenses-mpg-005-0995-1016" data-author="Policarpus Sanctus" data-workhref="works/policarpus_sanctus/epistola-ad-philippenses-mpg-005-0995-1016"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola ad Philippenses (MPG 005 0995 1016)" data-chapter="" data-kind="intro"></span>
 
 
 0069-0155- Policarpus, Sanctus, Epistola ad Philippenses (MPG 005 0995 1016). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

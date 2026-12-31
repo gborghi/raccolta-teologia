@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Nicaenum II"
 author: "Concilium Nicaenum II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_nicaenum_ii/atomized/concilium-nicaenum-ii" data-author="Concilium Nicaenum II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Nicaenum II" data-chapter="" data-kind="intro"></span>
 
 
 Secondo Concilio di Nicea
@@ -131,4 +131,3 @@ Note
 
 
 
-PAGE  10

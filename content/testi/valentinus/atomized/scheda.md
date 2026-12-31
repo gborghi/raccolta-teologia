@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Valentinus"
 author: "Valentinus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/valentinus/atomized/scheda" data-author="Valentinus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Valentinus" data-chapter="" data-kind="intro"></span>
 
 
 Valentinus. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

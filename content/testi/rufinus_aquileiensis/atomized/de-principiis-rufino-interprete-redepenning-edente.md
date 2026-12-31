@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De principiis (Rufino interprete) (Redepenning edente)"
 author: "Rufinus Aquileiensis"
 unitType: work
 parentWork: "works/rufinus_aquileiensis/de-principiis-rufino-interprete-redepenning-edente"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/rufinus_aquileiensis/atomized/de-principiis-rufino-interprete-redepenning-edente" data-author="Rufinus Aquileiensis" data-workhref="works/rufinus_aquileiensis/de-principiis-rufino-interprete-redepenning-edente"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De principiis (Rufino interprete) (Redepenning edente)" data-chapter="" data-kind="intro"></span>
 
 
 0345-0410- Rufinus Aquileiensis, De principiis (Rufino interprete) (Redepenning edente). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

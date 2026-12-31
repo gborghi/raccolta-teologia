@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Constantiam Vestram"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/constantiam-vestram" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Constantiam Vestram" data-chapter="" data-kind="intro"></span>
 
 
 + Pio VI Constantiam vestram
@@ -49,4 +49,3 @@ Dato dalla Certosa di San Cassiano, presso Firenze, sotto l’anello del Pescato
 
 
 
-PAGE  4

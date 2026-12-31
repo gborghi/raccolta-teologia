@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 1 ff 067 073 )"
 author: "Alexander III"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/alexander_iii/atomized/bullarium-cherubini-vol-1-ff-067-073" data-author="Alexander III"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 1 ff 067 073 )" data-chapter="" data-kind="intro"></span>
 
 
 Alexander III, Bullarium (Cherubini vol 1 ff 067 073 ). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

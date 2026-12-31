@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Paterno iam diu, d. XXIV m. Novembris a. MCMXX - Benedictus PP. XV, Litterae Encyclicae"
 author: "Benedetto XV"
 unitType: work
 parentWork: "works/benedetto_xv/paterno-iam-diu"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xv/atomized/paterno-iam-diu" data-author="Benedetto XV" data-workhref="works/benedetto_xv/paterno-iam-diu"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Paterno iam diu, d. XXIV m. Novembris a. MCMXX - Benedictus PP. XV, Litterae Encyclicae" data-chapter="" data-kind="intro"></span>
 
 
 BENEDICTUS PP. XV

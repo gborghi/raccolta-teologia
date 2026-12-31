@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ad universam, qua fundatur Dioecesis Luganensis in Helvetia (die 7 Septembris 1888)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/hf-l-xiii-bulls-18880907-ad-universam"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/hf-l-xiii-bulls-18880907-ad-universam" data-author="Leone XIII" data-workhref="works/leone_xiii/hf-l-xiii-bulls-18880907-ad-universam"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ad universam, qua fundatur Dioecesis Luganensis in Helvetia (die 7 Septembris 1888)" data-chapter="" data-kind="intro"></span>
 
 
 BULLA

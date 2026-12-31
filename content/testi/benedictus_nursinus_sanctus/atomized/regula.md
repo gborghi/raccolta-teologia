@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Regula"
 author: "Benedictus Nursinus Sanctus"
 unitType: work
 parentWork: "works/benedictus_nursinus_sanctus/regula"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_nursinus_sanctus/atomized/regula" data-author="Benedictus Nursinus Sanctus" data-workhref="works/benedictus_nursinus_sanctus/regula"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Regula" data-chapter="" data-kind="intro"></span>
 
 
 REGULA S.P.N. BENEDICTI
@@ -220,4 +220,3 @@ Regulam autem hanc descripsimus, Regulam autem hanc descripsimus, ut hanc observ
 
 
 
-PAGE  1

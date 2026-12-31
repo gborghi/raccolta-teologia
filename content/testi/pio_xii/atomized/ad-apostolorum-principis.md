@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ad Apostolorum Principis, die XXIX m. Iunii, A.D. MDCCCCLVIII - Pius PP. XII, Epistula Encyclica"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/ad-apostolorum-principis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/ad-apostolorum-principis" data-author="Pio XII" data-workhref="works/pio_xii/ad-apostolorum-principis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ad Apostolorum Principis, die XXIX m. Iunii, A.D. MDCCCCLVIII - Pius PP. XII, Epistula Encyclica" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 1958-06-29.

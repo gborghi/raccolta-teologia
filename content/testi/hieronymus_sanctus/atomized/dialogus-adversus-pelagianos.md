@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Dialogus Adversus Pelagianos"
 author: "Hieronymus Sanctus"
 unitType: work
 parentWork: "works/hieronymus_sanctus/dialogus-adversus-pelagianos"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/hieronymus_sanctus/atomized/dialogus-adversus-pelagianos" data-author="Hieronymus Sanctus" data-workhref="works/hieronymus_sanctus/dialogus-adversus-pelagianos"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Dialogus Adversus Pelagianos" data-chapter="" data-kind="intro"></span>
 
 
 0347-0420- Hieronymus, Sanctus, Dialogus Adversus Pelagianos. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

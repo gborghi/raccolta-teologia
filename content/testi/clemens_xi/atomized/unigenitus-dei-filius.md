@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Unigenitus Dei Filius"
 author: "Clemens XI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_xi/atomized/unigenitus-dei-filius" data-author="Clemens XI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Unigenitus Dei Filius" data-chapter="" data-kind="intro"></span>
 
 
 Unigenitus Dei Filius
@@ -125,4 +125,3 @@ Errori giansenisti di Pasquier Quesnel – Proposizioni condannate
 INNOCENZO XIII: 8 maggio 1721 - 7 marzo 1724
 BENEDETTO XIII: 29 maggio 1724 - 21 febbr. 1730
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sermo Cum Presbyter Fuit Ordinatus (MPG 048 0693 0700)"
 author: "Iohannes Chrysostomus Sanctus"
 unitType: work
 parentWork: "works/iohannes_chrysostomus_sanctus/sermo-cum-presbyter-fuit-ordinatus-mpg-048-0693-0700"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_chrysostomus_sanctus/atomized/sermo-cum-presbyter-fuit-ordinatus-mpg-048-0693-0700" data-author="Iohannes Chrysostomus Sanctus" data-workhref="works/iohannes_chrysostomus_sanctus/sermo-cum-presbyter-fuit-ordinatus-mpg-048-0693-0700"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sermo Cum Presbyter Fuit Ordinatus (MPG 048 0693 0700)" data-chapter="" data-kind="intro"></span>
 
 
 0345-0407- Iohannes Chrysostomus, Sanctus, Sermo Cum Presbyter Fuit Ordinatus (MPG 048 0693 0700). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

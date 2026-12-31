@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Nicaenum II — Documenta"
 author: "Concilium Nicaenum II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_nicaenum_ii/atomized/documenta" data-author="Concilium Nicaenum II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Nicaenum II — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0787-0787- Concilium Nicaenum II - Documenta
@@ -319,4 +319,3 @@ Rursus que si contigerit in itinere monachum vel sacratum virum non circumferre 
 
 
 
-PAGE  1

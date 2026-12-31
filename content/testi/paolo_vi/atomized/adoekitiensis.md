@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ondoënsis (Adoëkitiensis), Constitutio Apostolica, Detractis quibusdam territoriis ab Ecclesia Ondoënsi, nova dioecesis conditur nomine «Adoëkitiensis», d. 30 m. Iulii a. 1972, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/adoekitiensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/adoekitiensis" data-author="Paolo VI" data-workhref="works/paolo_vi/adoekitiensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ondoënsis (Adoëkitiensis), Constitutio Apostolica, Detractis quibusdam territoriis ab Ecclesia Ondoënsi, nova dioecesis conditur nomine «Adoëkitiensis», d. 30 m. Iulii a. 1972, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1972-07-30.

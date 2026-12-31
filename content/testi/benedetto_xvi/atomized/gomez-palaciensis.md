@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Mexico nova conditur dioecesis Gomez-Palaciensis (die vicesimo quinto mensis Novembris, anno Domini bis millesimo octavo)"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/gomez-palaciensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/gomez-palaciensis" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/gomez-palaciensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Mexico nova conditur dioecesis Gomez-Palaciensis (die vicesimo quinto mensis Novembris, anno Domini bis millesimo octavo)" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2008-11-25.

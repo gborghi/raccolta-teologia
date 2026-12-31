@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Beata Hedvigis - Litterae apostolicae motu proprio datae"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/hf-jp-ii-motu-proprio-19811208-beata-hedvigis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/hf-jp-ii-motu-proprio-19811208-beata-hedvigis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/hf-jp-ii-motu-proprio-19811208-beata-hedvigis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Beata Hedvigis - Litterae apostolicae motu proprio datae" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, motu proprio, 1981-12-08.

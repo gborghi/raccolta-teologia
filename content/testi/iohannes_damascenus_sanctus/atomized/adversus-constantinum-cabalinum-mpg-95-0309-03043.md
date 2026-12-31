@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Adversus Constantinum Cabalinum (MPG 95 0309 03043)"
 author: "Iohannes Damascenus Sanctus"
 unitType: work
 parentWork: "works/iohannes_damascenus_sanctus/adversus-constantinum-cabalinum-mpg-95-0309-03043"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_damascenus_sanctus/atomized/adversus-constantinum-cabalinum-mpg-95-0309-03043" data-author="Iohannes Damascenus Sanctus" data-workhref="works/iohannes_damascenus_sanctus/adversus-constantinum-cabalinum-mpg-95-0309-03043"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Adversus Constantinum Cabalinum (MPG 95 0309 03043)" data-chapter="" data-kind="intro"></span>
 
 
 0675-0749- Iohannes Damascenus, Sanctus, Adversus Constantinum Cabalinum (MPG 95 0309 03043). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Caelestinus I Sanctus"
 author: "Caelestinus I Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/caelestinus_i_sanctus/atomized/scheda" data-author="Caelestinus I Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Caelestinus I Sanctus" data-chapter="" data-kind="intro"></span>
 
 
 Caelestinus I Sanctus. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

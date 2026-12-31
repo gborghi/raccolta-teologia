@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ad Sinarum gentem, die VII m. Octobris, A.D. MCMLIV - Pius PP. XII, Epistula Encyclica"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/ad-sinarum-gentem"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/ad-sinarum-gentem" data-author="Pio XII" data-workhref="works/pio_xii/ad-sinarum-gentem"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ad Sinarum gentem, die VII m. Octobris, A.D. MCMLIV - Pius PP. XII, Epistula Encyclica" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 1954-10-07.

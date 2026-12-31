@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Motu Proprio Quod Maxime, de Pontificiis Institutis Biblico et Orientali cum Athenaeo Gregoriano consociandi (30 Septembris 1928)"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/hf-p-xi-motu-proprio-19280914-motuproprio-quod-maxime"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/hf-p-xi-motu-proprio-19280914-motuproprio-quod-maxime" data-author="Pio XI" data-workhref="works/pio_xi/hf-p-xi-motu-proprio-19280914-motuproprio-quod-maxime"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Motu Proprio Quod Maxime, de Pontificiis Institutis Biblico et Orientali cum Athenaeo Gregoriano consociandi (30 Septembris 1928)" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. XI

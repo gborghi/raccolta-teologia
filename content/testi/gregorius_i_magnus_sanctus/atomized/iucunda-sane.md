@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Iucunda Sane"
 author: "Gregorius I Magnus Sanctus"
 unitType: work
 parentWork: "works/pio_x/iucunda-sane"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_i_magnus_sanctus/atomized/iucunda-sane" data-author="Gregorius I Magnus Sanctus" data-workhref="works/pio_x/iucunda-sane"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Iucunda Sane" data-chapter="" data-kind="intro"></span>
 
 
 + san Pio X Iucunda sane
@@ -72,4 +72,3 @@ Roma, presso S. Pietro, 12 marzo 1904, festa di S. Gregorio I, papa e dottore de
 
 
 
-PAGE  7

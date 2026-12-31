@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "ODESENSIS-SYMPHEROPOLITANA, die quarto mensis Maii, anno Domini bismillesimo et altero - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/odesensis-sympheropolitana"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/odesensis-sympheropolitana" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/odesensis-sympheropolitana"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="ODESENSIS-SYMPHEROPOLITANA, die quarto mensis Maii, anno Domini bismillesimo et altero - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2002-05-04.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Nemausense — Documenta"
 author: "Concilium Nemausense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_nemausense/atomized/documenta" data-author="Concilium Nemausense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Nemausense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0394-0396- Concilium Nemausense - Documenta
@@ -88,4 +88,3 @@ Expl. episcopi numero xxi.
 
 
 
-PAGE  1

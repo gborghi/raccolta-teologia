@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Hipponense — Documenta"
 author: "Concilium Hipponense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_hipponense/atomized/documenta" data-author="Concilium Hipponense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Hipponense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0393-0393- Concilium Hipponense - Documenta
@@ -54,4 +54,3 @@ Ab uniuersis episcopis dictum est: sanctitatis uestrae prosecutio omnibus placet
 
 
 
-PAGE  1

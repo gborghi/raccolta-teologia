@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Tulancingo, Dismembrationis diocesis Huejutlensis (d. 24 m. Novembris a. 1922)"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/de-tulancingo"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/de-tulancingo" data-author="Pio XI" data-workhref="works/pio_xi/de-tulancingo"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Tulancingo, Dismembrationis diocesis Huejutlensis (d. 24 m. Novembris a. 1922)" data-chapter="" data-kind="intro"></span>
 
 
 PIUS EPISCOPUS

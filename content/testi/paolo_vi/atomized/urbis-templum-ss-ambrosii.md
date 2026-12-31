@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Urbis (Templum SS. Ambrosii et Caroli), Constitutio Apostolica, Templum SS. Ambrosii et Caroli ad viam Latam Cardinalicio Titulo Presbyterali honestatur, d. 7 m. Iunii a. 1967, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/urbis-templum-ss-ambrosii"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/urbis-templum-ss-ambrosii" data-author="Paolo VI" data-workhref="works/paolo_vi/urbis-templum-ss-ambrosii"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Urbis (Templum SS. Ambrosii et Caroli), Constitutio Apostolica, Templum SS. Ambrosii et Caroli ad viam Latam Cardinalicio Titulo Presbyterali honestatur, d. 7 m. Iunii a. 1967, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1967-06-07.

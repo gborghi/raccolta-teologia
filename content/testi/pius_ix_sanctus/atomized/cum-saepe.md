@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Saepe"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/cum-saepe" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Saepe" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Cum saepe
@@ -37,4 +37,3 @@ Frattanto, Venerabili Fratelli, non tralasciamo, notte e giorno, di pregare e di
 
 
 
-PAGE  3

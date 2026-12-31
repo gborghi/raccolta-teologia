@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decretalium [Lectio 1]"
 author: "Gregorius VIIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_viiii/atomized/decretalium" data-author="Gregorius VIIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decretalium [Lectio 1]" data-chapter="" data-kind="intro"></span>
 
 
 1227-1241- Gregorius IX - Decretalium
@@ -21,7 +21,8 @@ _______________________________________________
 
 GREGORIUS, Episcopus servus servorum Dei, dilectis filiis doctoribus et scholaribus universis Bononiae commorantibus salutem  et apostolicam benedictionem.  
 Rex pacificus pia miseratione disposuit sibi subditos fore pudicos, pacificos et honestos. Sed effrenata cupiditas, sui prodiga, pacis aemula, mater litium, materia iurgiorum, tot quotidie nova litigia generat, ut, nisi iustitia conatus eius sua virtute reprimeret, et quaestiones ipsius implicitas explicaret, ius humani foederis litigatorum abusus exstingueret, et dato libello repudii concordia extra mundi terminos exsularet. Ideoque lex proditur, ut appetitus noxius sub iuris regula limitetur, per quam genus humanum, ut honeste vivat, alterum non laedat, ius suum unicuique tribuat, informatur. Sane diversas constitutiones et decretales epistolas praedecessorum nostrorum, in diversa dispersas volumina, quarum aliquae propter nimiam similitudinem, et quaedam propter contrarietatem, nonnullae etiam propter sui prolixitatem, confusionem inducere videbantur, aliquae vero vagabantur extra volumina supradicta, quae tanquam incertae frequenter in iudiciis vacillabant, ad communem, et maxime studentium, utilitatem per dilectum filium fratrem Raymundum, capellanum et poenitentiarum nostrum, illas in unum volumen resecatis superfluis providimus redigendas, adiicientes constitutiones nostras et decretales epistolas, per quas nonnulla, quae in prioribus erant dubia, declarantur. Volentes igitur, ut hac tantum compilatione universi utantur in iudiciis et in scholis, districtius prohibemus, ne quis praesumat aliam facere absque auctoritate sedis apostolicae speciali.
-Decretalium Gregorii papae IX compilationis
+
+Decretalium Gregorii papae IX compilationis
 
 Liber   I
 
@@ -1409,7 +1410,8 @@ F I N I S   L I B R I   P R I M I .
 
 
 
-
+
+
 L i b e r   I I
 
 Titulus  I .  De iudiciis.  
@@ -2346,7 +2348,8 @@ Idem universis Abbatibus et Praelatis ac Conventibus et Clericis in Constantinop
 F I N I S   L I B R I   S E C U N D I .
 
 
-
+
+
 Incipit Liber III
 
 Titulus  I .  De vita et honestate clericorum.  
@@ -3484,7 +3487,8 @@ Honorius III.  Super specula (Et infra: [cf. c. 5. de mag. V. 5.]) Sane, licet f
 F I N I S   L I B R I   T E R T I I .
 
 
-Titulus  I .  De sponsalibus et matrimoniis.  
+
+Titulus  I .  De sponsalibus et matrimoniis.  
 _______________________________________________   
 Capitulum I. Matrimonium solo consensu contrahitur, nec invalidatur,  si consuetudo patriae non servetur.  
 Ex concilio Triburiensi.  De Francia nobilis quidam homo nobilem mulierem de Saxonia lege Saxonum duxit in uxorem, tenuitque eam multis annis, et ex ea, filios procreavit. Verum quia non eisdem utuntur legibus Saxones et. Francigenae, causatus est, quod eam non sua, id est Francorum lege desponsaverat, vel acceperat, vel dotaverat, dimissaque illa aliam superduxit. Diffinivit super hoc sancta synodus, ut ille transgressor evangelicae legis subiiciatur poenitentiae, et a secunda coniuge separetur, et ad priorem redire cogatur.   
@@ -3882,7 +3886,8 @@ Innocentius III. P. nobili mulieri.  Quum secundum Apostolum mulier, mortuo viro
 F I N I S   L I B R I   Q U A R T I .
 
 
-Incipit Liber V
+
+Incipit Liber V
 
 Titulus  I .  De accusationibus, inquisitionibus  et denunciationibus.  
 _______________________________________________   

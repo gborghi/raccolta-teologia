@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Romani Pontificis, Motu Proprio, Gratiae et privilegia clericis conclavistis concessa, d. 12 m. Martii a. 1922, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/hf-p-xi-motu-proprio-19220312-romani-pontificis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/hf-p-xi-motu-proprio-19220312-romani-pontificis" data-author="Pio XI" data-workhref="works/pio_xi/hf-p-xi-motu-proprio-19220312-romani-pontificis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Romani Pontificis, Motu Proprio, Gratiae et privilegia clericis conclavistis concessa, d. 12 m. Martii a. 1922, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. XI

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quandoquidem in iis, Motu proprio, Quaenam indulgentiarum concessiones S. Congregationi S. Officii sint exhibendae, d. 16 m. Septembris a. 1915, Benedictus PP. XV"
 author: "Benedetto XV"
 unitType: work
 parentWork: "works/benedetto_xv/hf-ben-xv-motu-proprio-19150916-quandoquidem-in-iis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xv/atomized/hf-ben-xv-motu-proprio-19150916-quandoquidem-in-iis" data-author="Benedetto XV" data-workhref="works/benedetto_xv/hf-ben-xv-motu-proprio-19150916-quandoquidem-in-iis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quandoquidem in iis, Motu proprio, Quaenam indulgentiarum concessiones S. Congregationi S. Officii sint exhibendae, d. 16 m. Septembris a. 1915, Benedictus PP. XV" data-chapter="" data-kind="intro"></span>
 
 
 BENEDICTUS PP. XV

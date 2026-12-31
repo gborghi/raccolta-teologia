@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epitre Aux Corinthiens"
 author: "Clemens I Sanctus Martyr"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_i_sanctus_martyr/atomized/epitre-aux-corinthiens" data-author="Clemens I Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epitre Aux Corinthiens" data-chapter="" data-kind="intro"></span>
 
 
 Clemens I Sanctus Martyr, Epitre Aux Corinthiens. Sul sito questa opera è segnata in FR.

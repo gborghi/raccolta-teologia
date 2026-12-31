@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Exivi de Paradiso"
 author: "Clemens V"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_v/atomized/exivi-de-paradiso" data-author="Clemens V"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Exivi de Paradiso" data-chapter="" data-kind="intro"></span>
 
 
 Clemens V
@@ -66,4 +66,3 @@ Nulli igitur omnino hominum liceat hanc paginam nostrarum delarationum, dictorum
 
 
 
-PAGE  1

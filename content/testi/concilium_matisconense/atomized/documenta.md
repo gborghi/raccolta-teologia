@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Matisconense — Documenta"
 author: "Concilium Matisconense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_matisconense/atomized/documenta" data-author="Concilium Matisconense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Matisconense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0581-0583- Concilium Matisconense - Documenta
@@ -135,4 +135,3 @@ Marcianus episcopus Darantasiensis suscripsi.
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Libri de Spectaculis [Schaff]"
 author: "Cyprianus Carthaginensis Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/cyprianus_carthaginensis_sanctus/atomized/libri-de-spectaculis" data-author="Cyprianus Carthaginensis Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Libri de Spectaculis [Schaff]" data-chapter="" data-kind="intro"></span>
 
 
 0200-0258- Cyprianus Carthaginensis, Sanctus. Su Documenta Catholica Omnia questa opera c'è in EN, non nella lingua originale.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistula Encyclica, Mense maio, die XXIX mensis Aprilis, anno MCMLXV - Paulus VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/mense-maio"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/mense-maio" data-author="Paolo VI" data-workhref="works/paolo_vi/mense-maio"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistula Encyclica, Mense maio, die XXIX mensis Aprilis, anno MCMLXV - Paulus VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, enciclica, 1965-04-29.

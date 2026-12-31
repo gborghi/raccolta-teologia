@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Suprema Universalis"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/in-suprema-universalis" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Suprema Universalis" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV In suprema Universalis
@@ -21,4 +21,3 @@ Noi, benché senza alcun merito, per l’ineffabile ricchezza della bontà divin
 3.	Perciò preghiamo e scongiuriamo nel Signore le Vostre Fraternità ad ammonire premurosamente e paternamente i popoli affidati alle Vostre cure, esortandoli a prendere con sollecitudine la medicina del santo digiuno così adatta a sanare quelle ferite, di cui per umana debolezza ogni uomo è colpito. Avvertiteli che non si tratta di una cosa di poco conto, ma di estrema gravità, cioè di osservare e mantenere il digiuno adatto a purificare anime e corpi. Rianimateli, dunque, con la speranza dei beni celesti, a conseguire i quali le sofferenze del momento presente non sono paragonabili; anzi il momentaneo e leggero incomodo non di tribolazione, ma di una piccola astinenza procura una quantità smisurata di gloria in cielo. Gli atleti che gareggiano sono temperanti in tutto pur di ottenere una corona corruttibile: si vergognino i soldati dell’esercito cristiano così inetti e delicati se rifuggono dalla comunione con la croce di Cristo, il quale fa sperare una corona incorruttibile, preparata per coloro che lottano a dovere. Come auspicio e pegno di tale corona, con grande affetto elargiamo alle Vostre Fraternità l’Apostolica Benedizione da impartirsi, a nome Nostro, anche ai vostri popoli.
 4.	Vogliamo poi che agli estratti, o agli esemplari della presente Lettera, anche stampati, firmati a mano da un notaio pubblico e muniti del sigillo di una persona costituita in dignità ecclesiastica, si presti ovunque la stessa fede che si darebbe e si potrebbe dare alla presente Lettera se fosse esibita o mostrata.
 Dato a Roma, presso Santa Maria Maggiore, sotto l’anello del Pescatore, il giorno 22 agosto 1741, nel secondo anno del Nostro Pontificato.
-PAGE  1

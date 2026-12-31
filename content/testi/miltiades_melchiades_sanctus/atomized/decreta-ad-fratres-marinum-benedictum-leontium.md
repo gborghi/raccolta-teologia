@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decreta ad Fratres Marinum. Benedictum. Leontium"
 author: "Miltiades Melchiades Sanctus"
 unitType: work
 tags:
@@ -10,459 +10,459 @@ tags:
 <div class="atom-reader" data-work="testi/miltiades_melchiades_sanctus/atomized/decreta-ad-fratres-marinum-benedictum-leontium" data-author="Miltiades Melchiades Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decreta ad Fratres Marinum. Benedictum. Leontium" data-chapter="" data-kind="intro"></span>
 
 
 0311-0314- Miltiades [Melchiades] - Decreta ad Fratres Marinum, Benedictum, Leontium
 
 O93, f. 32vb; N442, f. 70rb; V630, f. 71vb; I83, f. 152ra; VD38, f. 144va; P9629, f. 46r; SG670, p. 308a
 
-INCIPIUNT HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote1sym#sdfootnote1sym" 1 DECRETA MELCHIADIS PAPAE.
+INCIPIUNT 1 DECRETA MELCHIADIS PAPAE.
 
-Dilectissimis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote2sym#sdfootnote2sym" 2 fratribus Marino, Benedicto, Leontio et ceteris Hispaniarum ac illis in partibus constitutis episcopis Melchiades HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote3sym#sdfootnote3sym" 3.
+Dilectissimis 2 fratribus Marino, Benedicto, Leontio et ceteris Hispaniarum ac illis in partibus constitutis episcopis Melchiades 3.
 
-Apostolici HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote4sym#sdfootnote4sym" 4 verba HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote5sym#sdfootnote5sym" 5 praecepti HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote6sym#sdfootnote6sym" 6 sunt apud Iudaeos atque gentiles sine offensione HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote7sym#sdfootnote7sym" 7 nos esse debere. Hoc, quisquis christianus est, tota animi virtute custodit HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote8sym#sdfootnote8sym" 8. Quod cum ita sit, non parum periculi illi manere poterit ante deum, qui hoc detrectat HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote9sym#sdfootnote9sym" 9 etiam fidelibus exhibere.
-Nam HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote10sym#sdfootnote10sym" 10 qualiter nos, qui neminem perire volumus, ista contristent HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote11sym#sdfootnote11sym" 11, quae auctoribus christianis percellunt <I83, f. 152rb> animos christianos, dominicus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote12sym#sdfootnote12sym" 12 in evangelio HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote13sym#sdfootnote13sym" 13 sermo testatur. Ait enim ipse salvator, quod expediat HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote14sym#sdfootnote14sym" 14 scandalizanti unum de pusillis in maris profundum demergi. Ideo quae sit eius iam poena HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote15sym#sdfootnote15sym" 15 quaeramus, cui tale <VD38, f. 144vb> supplicium <SG670, p. 308b> legimus expedire. Quapropter HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote16sym#sdfootnote16sym" 16 ista, carissimi, valde sunt verba ponderanda HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote17sym#sdfootnote17sym" 17 et cavenda HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote18sym#sdfootnote18sym" 18, ne pro temporalibus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote19sym#sdfootnote19sym" 19 aeterna HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote20sym#sdfootnote20sym" 20 et pro caducis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote21sym#sdfootnote21sym" 21 mansura HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote22sym#sdfootnote22sym" 22 et pro parvissi<N442, f. 79va>mis temporibus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote23sym#sdfootnote23sym" 23 perdantur, quod absit, perpetua gaudia. Unde vos rogamus et obsecramus, ut nullus alteri noceat neque infestus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote24sym#sdfootnote24sym" 24 aut nocens exsistat, sed iuxta apostolum alter alterius HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote25sym#sdfootnote25sym" 25 onera portet HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote26sym#sdfootnote26sym" 26, ut legem Christi adimpleat. Et nolite iudicare HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote27sym#sdfootnote27sym" 27 in invicem, sed iuxta eundem apostolum hoc iudicate magis, ne ponatis offendiculum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote28sym#sdfootnote28sym" 28 fratri vel scandalum.
-Primo semper omnia diligenter HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote29sym#sdfootnote29sym" 29 inquirite, ut cum iustitia et caritate HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote30sym#sdfootnote30sym" 30 definiatis. Neminem condemnetis ante verum et iustum iudicium. Nullum iudicetis suspicionis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote31sym#sdfootnote31sym" 31 ar<I83, f. 152va>bitrio, sed primum proba<V630, f. 72ra>te, et postea caritativam HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote32sym#sdfootnote32sym" 32  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote33sym#sdfootnote33sym" 33 proferte HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote34sym#sdfootnote34sym" 34 sententiam HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote35sym#sdfootnote35sym" 35. Et quod HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote36sym#sdfootnote36sym" 36 vobis non vultis fieri, alteri <SG670, p. 309a> facere HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote37sym#sdfootnote37sym" 37 nolite. Mementote semper HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote38sym#sdfootnote38sym" 38 sermonis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote39sym#sdfootnote39sym" 39 domini, qui ait: Nolite iudicare, ut HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote40sym#sdfootnote40sym" 40 non iudicemini HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote41sym#sdfootnote41sym" 41, nolite HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote42sym#sdfootnote42sym" 42 condemnare, ut HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote43sym#sdfootnote43sym" 43 non condemnemini HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote44sym#sdfootnote44sym" 44. In quo enim iudicio iudicaveritis, iudicabimini.
-<VD38, f. 145ra> Episcopos HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote45sym#sdfootnote45sym" 45  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote46sym#sdfootnote46sym" 46 nolite iudicare, nolite condemnare absque sedis huius auctoritate. Quod si feceritis, irrita erunt vestra iudicia et vos condemnabimini. Hoc enim privilegium HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote47sym#sdfootnote47sym" 47 huic sanctae sedi a temporibus apostolorum statutum est servare HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote48sym#sdfootnote48sym" 48, quod illaesum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote49sym#sdfootnote49sym" 49  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote50sym#sdfootnote50sym" 50 manet usque in hodiernum diem. Episcopos ergo HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote51sym#sdfootnote51sym" 51, quos HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote52sym#sdfootnote52sym" 52 sibi dominus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote53sym#sdfootnote53sym" 53 oculos elegit et columnas ecclesiae esse voluit, quibus etiam ligandi et solvendi potestatem dedit, suo iudicio reservavit HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote54sym#sdfootnote54sym" 54 atque hoc privilegium beato clavigero HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote55sym#sdfootnote55sym" 55 Petro sua vice solummodo HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote56sym#sdfootnote56sym" 56 commisit. Quod eius iuste praerogativum successit sedi, futuris hereditandum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote57sym#sdfootnote57sym" 57 atque tenendum temporibus, quoniam et inter beatissimos apostolos fuit quaedam discre<I83, f. 152vb>tio HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote58sym#sdfootnote58sym" 58 <SG670, p. 309b> potestatis, et licet cunctorum par HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote59sym#sdfootnote59sym" 59 electio foret, beato tamen HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote60sym#sdfootnote60sym" 60 Petro concessum est, ut aliis praemineret HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote61sym#sdfootnote61sym" 61 eorumque HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote62sym#sdfootnote62sym" 62, quae HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote63sym#sdfootnote63sym" 63 ad querelam HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote64sym#sdfootnote64sym" 64 venirent HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote65sym#sdfootnote65sym" 65 causas et interrogationes, prudenter disponeret HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote66sym#sdfootnote66sym" 66. Quod dei ordinatione HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote67sym#sdfootnote67sym" 67 taliter ordinatum esse HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote68sym#sdfootnote68sym" 68 credimus, ne omnes posteriorum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote69sym#sdfootnote69sym" 69 cuncta sibi vindicarent, <VD38, f. 145rb> sed semper maiores causae, sicut sunt episcoporum et potiorum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote70sym#sdfootnote70sym" 70 curae negotiorum ad unam beati HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote71sym#sdfootnote71sym" 71 principis apostolorum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote72sym#sdfootnote72sym" 72 Petri sedem confluerent HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote73sym#sdfootnote73sym" 73  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote74sym#sdfootnote74sym" 74, ut inde suscipiant finem <O93, f. 33ra> iudiciorum, unde acceperunt initium institutionum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote75sym#sdfootnote75sym" 75, ne quandoque HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote76sym#sdfootnote76sym" 76 a suo discreparent HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote77sym#sdfootnote77sym" 77 capite.
-Si HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote78sym#sdfootnote78sym" 78 vero se viderit quisquam vestrum praegravari HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote79sym#sdfootnote79sym" 79  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote80sym#sdfootnote80sym" 80, hanc sedem appellet, huc HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote81sym#sdfootnote81sym" 81 recurrat, ut semper instituta fuit consuetudo, quia et voluntarie HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote82sym#sdfootnote82sym" 82 eis compatiemur et libenter, prout dominus dederit HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote83sym#sdfootnote83sym" 83 adminiculum ferimus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote84sym#sdfootnote84sym" 84  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote85sym#sdfootnote85sym" 85. Nec a quoquam, fratres, inhibeatur aut obiurgetur HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote86sym#sdfootnote86sym" 86  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote87sym#sdfootnote87sym" 87, qui HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote88sym#sdfootnote88sym" 88 nostrae HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote89sym#sdfootnote89sym" 89 consors communioni HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote90sym#sdfootnote90sym" 90 esse voluerit, <N442, f. 70vb> <SG670, p. 310a> sed magis ei veniendi auxilium praestet, quia sufficit unicuique obiurgatio HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote91sym#sdfootnote91sym" 91, quae fit a plu<I83, f. 153ra>rimis, ut iuxta HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote92sym#sdfootnote92sym" 92 apostolum magis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote93sym#sdfootnote93sym" 93 donetis et consolemini HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote94sym#sdfootnote94sym" 94, ne forte abundantiori HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote95sym#sdfootnote95sym" 95 tristitia absorbeatur, qui in angustia HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote96sym#sdfootnote96sym" 96 est. Propter HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote97sym#sdfootnote97sym" 97 quod obsecro vos, sicut ait HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote98sym#sdfootnote98sym" 98 ipse, ut confirmetis in illo caritatem. Eorum enim os accusandi sacerdotes vel testificandi in eos obstruimus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote99sym#sdfootnote99sym" 99, quos non HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote100sym#sdfootnote100sym" 100 humanis, sed divinis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote101sym#sdfootnote101sym" 101 <VD38, f. 145va> vocibus mortuos esse HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote102sym#sdfootnote102sym" 102 scimus, quoniam infidelis homo mortuus est HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote103sym#sdfootnote103sym" 103 in corpore vivente HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote104sym#sdfootnote104sym" 104, nec HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote105sym#sdfootnote105sym" 105 in HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote106sym#sdfootnote106sym" 106 suspicionem HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote107sym#sdfootnote107sym" 107 veniat homo fidelis, ut HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote108sym#sdfootnote108sym" 108 dicat aut faciat ea, quae pati non vult.
-<V630, f. 72rb> Si quis fidelis est, videat ne falsa HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote109sym#sdfootnote109sym" 109 loquatur HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote110sym#sdfootnote110sym" 110 aut cuiquam insidias ponat. Facile est ergo fallere HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote111sym#sdfootnote111sym" 111 hominem, non tamen deum. Sapiens non est, qui nocet, et nihil mali vult, qui est fidelis. In his enim fidelem HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote112sym#sdfootnote112sym" 112 et infidelem hominem cognoscere possumus in nocendo et adiuvando, ut ipsa veritas ait: Bonus homo ex bono thesauro <SG670, p. 310b> cordis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote113sym#sdfootnote113sym" 113 sui profert bona, et malus homo ex malo thesauro HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote114sym#sdfootnote114sym" 114 cordis sui profert mala, ex abundantia enim cordis os loquitur. Pro nobis enim <I83, f. 153rb> dicit dominus per prophetam: Eos vero, qui iudicant HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote115sym#sdfootnote115sym" 115  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote116sym#sdfootnote116sym" 116 vos, ego iudicabo. Et iterum ad servos HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote117sym#sdfootnote117sym" 117 dicit: Nolite timere opprobrium HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote118sym#sdfootnote118sym" 118 hominum, et blasphemias eorum ne metuatis. De talibus quoque et HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote119sym#sdfootnote119sym" 119 propheta canit dicens: <P9629, f. 46v> Non sic impii HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote120sym#sdfootnote120sym" 120, sed tamquam pulvis, quem proiecit HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote121sym#sdfootnote121sym" 121 ventus, propterea non resurgent impii in iudicio neque peccatores in congregatione iustorum, quoniam novit dominus viam iustorum, et iter HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote122sym#sdfootnote122sym" 122 impiorum peribit HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote123sym#sdfootnote123sym" 123. Quare turbatae HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote124sym#sdfootnote124sym" 124 sunt <VD38, f. 145vb> gentes et plebes meditabuntur HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote125sym#sdfootnote125sym" 125  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote126sym#sdfootnote126sym" 126 inania HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote127sym#sdfootnote127sym" 127? Consurgent reges terrae, et principes tractabunt HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote128sym#sdfootnote128sym" 128 pariter adversus dominum et adversus christum eius. Disrumpamus vincula eorum, et proiciamus a nobis laqueos eorum. Habitator caeli ridebit HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote129sym#sdfootnote129sym" 129, dominus subsannabit HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote130sym#sdfootnote130sym" 130 eos. Tunc HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote131sym#sdfootnote131sym" 131 loquetur ad eos in ira sua, et in furore HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote132sym#sdfootnote132sym" 132 suo conturbabit HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote133sym#sdfootnote133sym" 133 eos. Et <SG670, p. 311a> alibi dixit: Scelus impii in medio cordis eius, non est timor dei ante oculos eius. Quoniam dolose egit adversum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote134sym#sdfootnote134sym" 134 eum <I83, f. 153va> in oculis suis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote135sym#sdfootnote135sym" 135, ut inveniret HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote136sym#sdfootnote136sym" 136 iniquitatem eius ad HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote137sym#sdfootnote137sym" 137 odium. Verba oris HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote138sym#sdfootnote138sym" 138 eius iniquitas et dolus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote139sym#sdfootnote139sym" 139, cessavit cogitare, ut benefaceret. Iniquitatem cogitat in cubili suo, stabit in via non bona, malum non abiciet HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote140sym#sdfootnote140sym" 140. Domine HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote141sym#sdfootnote141sym" 141 in caelo, misericordia tua, fides tua usque ad nubes, iustitia tua quasi HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote142sym#sdfootnote142sym" 142 montes deus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote143sym#sdfootnote143sym" 143, iudicium HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote144sym#sdfootnote144sym" 144  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote145sym#sdfootnote145sym" 145 tuum abyssus multa. Homines et iumenta salvos facies, domine, quam pretiosa misericordia tua, deus. <N442, f. 71ra> Et filii Adam in umbra alarum tuarum sperabunt. Inebriabuntur de pinguedine domus tuae et torrente HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote146sym#sdfootnote146sym" 146 deliciarum tuarum potabis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote147sym#sdfootnote147sym" 147 eos. Quoniam tecum est fons vitae HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote148sym#sdfootnote148sym" 148, in lumine tuo videbimus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote149sym#sdfootnote149sym" 149 lumen. Attrahe HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote150sym#sdfootnote150sym" 150 misericordiam tuam scientibus te et iustitiam <VD38, f. 146ra> tuam rectis corde. Ne HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote151sym#sdfootnote151sym" 151 veniat mihi pes HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote152sym#sdfootnote152sym" 152 superbiae et manus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote153sym#sdfootnote153sym" 153 impiorum non me commoveat HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote154sym#sdfootnote154sym" 154, ibi ceciderunt operantes iniquita<V630, f. 72va>tem, <SG670, p. 311b> expulsi sunt et HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote155sym#sdfootnote155sym" 155 non potuerunt surgere.
-Audivimus a quibusdam fratribus, quibus infesti eratis nimis, quod iurgia HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote156sym#sdfootnote156sym" 156  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote157sym#sdfootnote157sym" 157 et discordias HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote158sym#sdfootnote158sym" 158 sint HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote159sym#sdfootnote159sym" 159 inter vos. Propterea ista scripsimus vobis mandantes HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote160sym#sdfootnote160sym" 160, ut ita tenea<I83, f. 153vb>tis, sicut ab apostolica sede vobis tenenda mandantur. Unde et dominus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote161sym#sdfootnote161sym" 161 in evangelio militibus interrogantibus respondit dicens: Neminem concutiatis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote162sym#sdfootnote162sym" 162 neque calumniam HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote163sym#sdfootnote163sym" 163  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote164sym#sdfootnote164sym" 164 faciatis, sed contenti HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote165sym#sdfootnote165sym" 165 estote HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote166sym#sdfootnote166sym" 166 stipendiis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote167sym#sdfootnote167sym" 167 vestris. Concutit enim hominem, qui illum iniuste conturbat. De his haec vobis interdum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote168sym#sdfootnote168sym" 168 sufficiant, si autem maioribus indigueritis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote169sym#sdfootnote169sym" 169  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote170sym#sdfootnote170sym" 170, vice HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote171sym#sdfootnote171sym" 171 a HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote172sym#sdfootnote172sym" 172 comite HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote173sym#sdfootnote173sym" 173  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote174sym#sdfootnote174sym" 174 mittite, et mittentur HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote175sym#sdfootnote175sym" 175 vobis.
-De HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote176sym#sdfootnote176sym" 176 his HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote177sym#sdfootnote177sym" 177 vero, super quibus rogitastis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote178sym#sdfootnote178sym" 178 vos HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote179sym#sdfootnote179sym" 179 informari HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote180sym#sdfootnote180sym" 180, id est HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote181sym#sdfootnote181sym" 181, utrum maius HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote182sym#sdfootnote182sym" 182 esset sacramentum manus impositio episcoporum aut baptismus, scitote HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote183sym#sdfootnote183sym" 183 utrumque magnum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote184sym#sdfootnote184sym" 184 esse HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote185sym#sdfootnote185sym" 185 sacramentum. Et sicut unum a maioribus fit, id est HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote186sym#sdfootnote186sym" 186 a summis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote187sym#sdfootnote187sym" 187 pontificibus, quod a minoribus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote188sym#sdfootnote188sym" 188 perfici non potest, ita et ma<SG670, p. 312a>iori veneratione HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote189sym#sdfootnote189sym" 189 veneran<VD38, f. 146rb>dum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote190sym#sdfootnote190sym" 190 et HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote191sym#sdfootnote191sym" 191 tenendum est, sed HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote192sym#sdfootnote192sym" 192 ita coniuncta sunt haec duo sacramenta, ut ab invicem nisi morte HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote193sym#sdfootnote193sym" 193 praeveniente nullatenus possint segregari, et unum sine HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote194sym#sdfootnote194sym" 194 altero rite perfici non potest. Nam unum praeveni<O93, f. 33rb>ente morte HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote195sym#sdfootnote195sym" 195 sine altero potest, aliud autem non potest. Unde scriptum est: <I83, f. 154ra> In diebus illis dicit HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote196sym#sdfootnote196sym" 196 dominus: Effundam de spiritu meo super omnem carnem. Advertamus summas divitias HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote197sym#sdfootnote197sym" 197 bonitatis. Quod in HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote198sym#sdfootnote198sym" 198 confirmandis neofitis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote199sym#sdfootnote199sym" 199 manus impositio tribuit singulis, hoc tunc HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote200sym#sdfootnote200sym" 200 spiritus sancti descensio in credentium populo HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote201sym#sdfootnote201sym" 201 donavit universis. Sed HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote202sym#sdfootnote202sym" 202 quia HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote203sym#sdfootnote203sym" 203 diximus, quod manus impositio et confirmatio HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote204sym#sdfootnote204sym" 204 et HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote205sym#sdfootnote205sym" 205 qui iam regnaturus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote206sym#sdfootnote206sym" 206  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote207sym#sdfootnote207sym" 207 in Christo est, confirmare HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote208sym#sdfootnote208sym" 208 aliquid possit, forte cogitet HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote209sym#sdfootnote209sym" 209 sibi aliquis: Quid HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote210sym#sdfootnote210sym" 210 mihi prodest post mysterium baptismatis ministerium HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote211sym#sdfootnote211sym" 211 confirmantis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote212sym#sdfootnote212sym" 212? Aut quantum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote213sym#sdfootnote213sym" 213 video, non totum de fonte suscepimus, <SG670, p. 312b> si post fontem adiectione HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote214sym#sdfootnote214sym" 214 novi generis indigemus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote215sym#sdfootnote215sym" 215. Non ita, dilectissimi, attendat <N442, f. 71rb> caritas vestra. Sicut exigit HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote216sym#sdfootnote216sym" 216 militaris ordo, ut, cum imperator quemcumque HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote217sym#sdfootnote217sym" 217 in militum receperit numerum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote218sym#sdfootnote218sym" 218, non solum signet receptum, sed etiam armis competen<VD38, f. 146va>tibus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote219sym#sdfootnote219sym" 219 instruat pugnatorum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote220sym#sdfootnote220sym" 220, ita in baptizato benedictio illa munitio HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote221sym#sdfootnote221sym" 221  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote222sym#sdfootnote222sym" 222 est. Dedisti HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote223sym#sdfootnote223sym" 223 militem HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote224sym#sdfootnote224sym" 224, da HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote225sym#sdfootnote225sym" 225 ei HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote226sym#sdfootnote226sym" 226 <I83, f. 154rb> adiu<V630, f. 72vb>menta HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote227sym#sdfootnote227sym" 227  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote228sym#sdfootnote228sym" 228 militiae. Numquid prodest, si quisquam parentum magnam HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote229sym#sdfootnote229sym" 229 parvulo conferat salutem, nisi providere studeat HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote230sym#sdfootnote230sym" 230 et tutorem HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote231sym#sdfootnote231sym" 231? Ita paraclitus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote232sym#sdfootnote232sym" 232 regeneratis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote233sym#sdfootnote233sym" 233 in Christo custos et consolator et tutor est. Ideo dicit sermo divinus: Nisi dominus custodierit civitatem, in vanum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote234sym#sdfootnote234sym" 234 vigilant HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote235sym#sdfootnote235sym" 235, qui custodiunt eam. Ergo spiritus sanctus, qui super aquas baptismi salutifero descendit in lapsu HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote236sym#sdfootnote236sym" 236 in fontem HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote237sym#sdfootnote237sym" 237 plenitudinem tribuit HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote238sym#sdfootnote238sym" 238  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote239sym#sdfootnote239sym" 239 ad innocentiam, infirmationis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote240sym#sdfootnote240sym" 240 augmentum praestat ad gratiam. Quia HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote241sym#sdfootnote241sym" 241 in hunc HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote242sym#sdfootnote242sym" 242  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote243sym#sdfootnote243sym" 243 mundum tota aetate victurus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote244sym#sdfootnote244sym" 244 inter invisibiles HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote245sym#sdfootnote245sym" 245 hostes HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote246sym#sdfootnote246sym" 246 et pericula gradiendum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote247sym#sdfootnote247sym" 247 est, <SG670, p. 313a> in HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote248sym#sdfootnote248sym" 248 baptismo regeneramur HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote249sym#sdfootnote249sym" 249 ad vitam, post baptismum confirmamur ad pugnam. In baptismo abluimur HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote250sym#sdfootnote250sym" 250  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote251sym#sdfootnote251sym" 251, post baptismum roboramur HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote252sym#sdfootnote252sym" 252  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote253sym#sdfootnote253sym" 253, ac si continuo transituris sufficiant regenerationis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote254sym#sdfootnote254sym" 254 beneficia HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote255sym#sdfootnote255sym" 255, victuris HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote256sym#sdfootnote256sym" 256 autem necessaria HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote257sym#sdfootnote257sym" 257 sunt confirmationis auxilia. Regeneratio HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote258sym#sdfootnote258sym" 258 per se salvat mox in pace beati saeculi recipiendos HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote259sym#sdfootnote259sym" 259, confirmatio armat HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote260sym#sdfootnote260sym" 260 et instruit HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote261sym#sdfootnote261sym" 261 <I83, f. 154va> agones HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote262sym#sdfootnote262sym" 262 <VD38, f. 146vb> mundi huius et proelia reservandos HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote263sym#sdfootnote263sym" 263. <P9629, f. 47r> Qui autem post baptismum cum acquisita innocentia immaculatus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote264sym#sdfootnote264sym" 264 pervenit ad mortem, confirmatur HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote265sym#sdfootnote265sym" 265 morte, qui HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote266sym#sdfootnote266sym" 266 iam HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote267sym#sdfootnote267sym" 267 non potest peccare post mortem. Hic si forte illud etiam requirere velimus, post passionem et resurrectionem Christi, quid apostolis profuerit HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote268sym#sdfootnote268sym" 268 adventus spiritus sancti, ipse dominus eis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote269sym#sdfootnote269sym" 269 hoc evidenter exponit. Quae dico, inquit HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote270sym#sdfootnote270sym" 270, vobis, non potestis ea portare modo, cum autem venerit ille spiritus veritatis, ipse vos docebit omnem veritatem HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote271sym#sdfootnote271sym" 271.
-Vides, quia cum spiritus sanctus infunditur HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote272sym#sdfootnote272sym" 272, cor HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote273sym#sdfootnote273sym" 273 fidele ad HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote274sym#sdfootnote274sym" 274 prudentiam et constantiam HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote275sym#sdfootnote275sym" 275 dilata<SG670, p. 313b>tur HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote276sym#sdfootnote276sym" 276. Itaque ante descensionem HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote277sym#sdfootnote277sym" 277 spiritus sancti usque ad negationem apostoli deterrentur HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote278sym#sdfootnote278sym" 278, post visitationem vero eius usque ad martyrium HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote279sym#sdfootnote279sym" 279 contemptu HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote280sym#sdfootnote280sym" 280 salutis armantur, secundum haec HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote281sym#sdfootnote281sym" 281 per Christum redimimur HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote282sym#sdfootnote282sym" 282, per spiritum vero sanctum dono sapientiae spiritalis illuminamur HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote283sym#sdfootnote283sym" 283, aedificamur, erudimur, <I83, f. 154vb> instruimur, consumamur HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote284sym#sdfootnote284sym" 284, ut illam HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote285sym#sdfootnote285sym" 285 sancti spiritus vocem HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote286sym#sdfootnote286sym" 286 audire HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote287sym#sdfootnote287sym" 287 possimus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote288sym#sdfootnote288sym" 288: Intellectum dabo HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote289sym#sdfootnote289sym" 289 tibi et instruam te in via hac, quam HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote290sym#sdfootnote290sym" 290 ingredieris HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote291sym#sdfootnote291sym" 291  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote292sym#sdfootnote292sym" 292. De spiritu sancto accipimus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote293sym#sdfootnote293sym" 293, ut spiritales efficiamur, quia animalis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote294sym#sdfootnote294sym" 294 homo non percipit <VD38, f. 147ra> ea, quae sunt spiritus dei. De spiritu sancto accipimus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote295sym#sdfootnote295sym" 295, ut sapiamus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote296sym#sdfootnote296sym" 296 inter bonum malumque discernere, iusta diligere, iniusta HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote297sym#sdfootnote297sym" 297 <V630, f. 73ra> respuere, <N442, f. 71va> ut maliciae ac superbiae repugnemus, ut luxuriae HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote298sym#sdfootnote298sym" 298 ac HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote299sym#sdfootnote299sym" 299  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote300sym#sdfootnote300sym" 300 diversis illecebris HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote301sym#sdfootnote301sym" 301  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote302sym#sdfootnote302sym" 302 et foedis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote303sym#sdfootnote303sym" 303 indignisque HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote304sym#sdfootnote304sym" 304 cupiditatibus resistamus. De spiritu sancto accipimus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote305sym#sdfootnote305sym" 305 vitae amore HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote306sym#sdfootnote306sym" 306 et gloriae ardore HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote307sym#sdfootnote307sym" 307 succensi, ut erigere a terrenis mentem ad HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote308sym#sdfootnote308sym" 308 superna et divina valeamus.
-Ieiunium HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote309sym#sdfootnote309sym" 309 ergo HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote310sym#sdfootnote310sym" 310 dominici diei HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote311sym#sdfootnote311sym" 311 et quintae feriae nemo celebrare debet, ut inter ieiunium christianorum et gentilium <SG670, p. 314a> et HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote312sym#sdfootnote312sym" 312 veraciter credentium et infidelium atque hereticorum vera et non falsa discretio HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote313sym#sdfootnote313sym" 313 habeatur, unde scriptum est: Quae pars HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote314sym#sdfootnote314sym" 314 Christi ad Belial HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote315sym#sdfootnote315sym" 315 aut quae pars HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote316sym#sdfootnote316sym" 316 fideli HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote317sym#sdfootnote317sym" 317 cum infidele HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote318sym#sdfootnote318sym" 318  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote319sym#sdfootnote319sym" 319? Quae autem participatio iustitiae cum iniquitate? Et iterum: <I83, f. 155ra> Nolite iugum ducere cum infidelibus.
-De cetero, fratres, videte HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote320sym#sdfootnote320sym" 320, ne quis vos decipiat inanibus verbis neque per philosophiam HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote321sym#sdfootnote321sym" 321 et inanem HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote322sym#sdfootnote322sym" 322 fallaciam secundum <O93, f. 33va> traditionem HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote323sym#sdfootnote323sym" 323 hominum, secundum elementa mundi et non secundum Christum, quia in ipso habitat HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote324sym#sdfootnote324sym" 324 omnis plenitudo divinitatis corporaliter HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote325sym#sdfootnote325sym" 325, et estis in illo repleti, qui est caput <VD38, f. 147rb> omnis principatus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote326sym#sdfootnote326sym" 326 et potestatis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote327sym#sdfootnote327sym" 327, in quo et circumcisi HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote328sym#sdfootnote328sym" 328  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote329sym#sdfootnote329sym" 329 estis circumcisione HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote330sym#sdfootnote330sym" 330  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote331sym#sdfootnote331sym" 331 non manufacta in exspoliatione HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote332sym#sdfootnote332sym" 332  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote333sym#sdfootnote333sym" 333 corporis carnis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote334sym#sdfootnote334sym" 334, in circumcisione Christi, consepulti ei HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote335sym#sdfootnote335sym" 335 in baptismo, in quo et resurrexistis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote336sym#sdfootnote336sym" 336 per fidem operationis dei, qui suscitavit illum a mortuis et vos, cum mortui essetis in delictis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote337sym#sdfootnote337sym" 337 et HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote338sym#sdfootnote338sym" 338 praeputio HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote339sym#sdfootnote339sym" 339 carnis vestrae, convivificavit HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote340sym#sdfootnote340sym" 340 cum illo, donans vobis omnia delicta, delens, quod adversus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote341sym#sdfootnote341sym" 341 nos erat in HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote342sym#sdfootnote342sym" 342 cyrographum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote343sym#sdfootnote343sym" 343 decretis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote344sym#sdfootnote344sym" 344  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote345sym#sdfootnote345sym" 345, quod erat <SG670, p. 314b> contrarium nobis, et ipsum tulit de medio affigens illud cruci, exspolians HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote346sym#sdfootnote346sym" 346 principatus et potestates HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote347sym#sdfootnote347sym" 347, traduxit confidenter, palam triumphans HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote348sym#sdfootnote348sym" 348 illos in semetipso. Nemo ergo vos iudicet in cibo <I83, f. 155rb> et in potu aut in parte diei festi HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote349sym#sdfootnote349sym" 349 aut neomeniae HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote350sym#sdfootnote350sym" 350 aut sabbatorum, quae sunt umbra futurorum, corpus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote351sym#sdfootnote351sym" 351 autem Christi. Nemo vos seducat volens in humilitate et religione HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote352sym#sdfootnote352sym" 352  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote353sym#sdfootnote353sym" 353 angelorum, quae non vidit, ambulans frustra HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote354sym#sdfootnote354sym" 354 inflatus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote355sym#sdfootnote355sym" 355 sensu HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote356sym#sdfootnote356sym" 356 carnis suae et non tenens caput HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote357sym#sdfootnote357sym" 357, ex quo totum corpus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote358sym#sdfootnote358sym" 358 per nexum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote359sym#sdfootnote359sym" 359 et HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote360sym#sdfootnote360sym" 360 coniunctionem HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote361sym#sdfootnote361sym" 361 subministratum et constructum <VD38, f. 147va> crescit in augmentum dei.
-Si mortui estis cum Christo ab elementis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote362sym#sdfootnote362sym" 362 huius mundi, quid HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote363sym#sdfootnote363sym" 363 adhuc HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote364sym#sdfootnote364sym" 364 tamquam viventes in mundo HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote365sym#sdfootnote365sym" 365 decernitis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote366sym#sdfootnote366sym" 366  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote367sym#sdfootnote367sym" 367? Ne HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote368sym#sdfootnote368sym" 368 tetigeritis neque gustaveritis neque contrectaveritis, quae sunt omnia in HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote369sym#sdfootnote369sym" 369 interitu HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote370sym#sdfootnote370sym" 370 ipso usu secundum praecepta et doctrinas hominum, quae sunt rationem quidem <V630, f. 73rb> habentia sapientiae in HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote371sym#sdfootnote371sym" 371 superstitione HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote372sym#sdfootnote372sym" 372  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote373sym#sdfootnote373sym" 373 et humilitate HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote374sym#sdfootnote374sym" 374, et ad HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote375sym#sdfootnote375sym" 375 non parcendum corpori, non in honore HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote376sym#sdfootnote376sym" 376 aliquo ad saturitatem <SG670, p. 315a> carnis. Igitur, si HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote377sym#sdfootnote377sym" 377 consurrexistis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote378sym#sdfootnote378sym" 378 cum Christo, quae sursum sunt, quaerite, ubi Christus est in dextera HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote379sym#sdfootnote379sym" 379 dei sedens, quae sursum sunt, <N442, f. 71vb> <I83, f. 155va> sapite, non quae super terram. Mortui enim estis, et vita vestra abscondita est cum Christo in deo. Cum Christus apparuerit vita vestra, tunc et vos apparebitis cum ipso HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote380sym#sdfootnote380sym" 380 in gloria. Mortificate HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote381sym#sdfootnote381sym" 381  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote382sym#sdfootnote382sym" 382 ergo membra HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote383sym#sdfootnote383sym" 383 vestra, quae sunt super terram, fornicationem, immundiciam, libidinem, concupiscentiam malam HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote384sym#sdfootnote384sym" 384 et avaritiam, quae est simulacrorum servitus, propter quae venit ira dei super HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote385sym#sdfootnote385sym" 385 filios incredulitatis. In quibus et vos ambulastis aliquando cum viveretis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote386sym#sdfootnote386sym" 386 in illis. Nunc autem deponite et HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote387sym#sdfootnote387sym" 387 vos omnia HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote388sym#sdfootnote388sym" 388, iram, indignationem, maliciam, <VD38, f. 147vb> blasphemiam HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote389sym#sdfootnote389sym" 389, turpem HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote390sym#sdfootnote390sym" 390 sermonem de ore vestro HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote391sym#sdfootnote391sym" 391. Nolite mentiri HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote392sym#sdfootnote392sym" 392 invicem, exspoliantes HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote393sym#sdfootnote393sym" 393 vos veterem HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote394sym#sdfootnote394sym" 394 hominem cum actibus eius et induentes novum eum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote395sym#sdfootnote395sym" 395, qui renovatur in agnitionem HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote396sym#sdfootnote396sym" 396  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote397sym#sdfootnote397sym" 397 secundum imaginem eius, qui creavit eum, ubi non HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote398sym#sdfootnote398sym" 398 est gentilis HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote399sym#sdfootnote399sym" 399 et Iudaeus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote400sym#sdfootnote400sym" 400, circumcisio HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote401sym#sdfootnote401sym" 401  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote402sym#sdfootnote402sym" 402 et praeputium, barbarus et Scytha HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote403sym#sdfootnote403sym" 403, servus et liber, sed omnia <I83, f. 155vb> et in omnibus Christus. Induite ergo <SG670, p. 315b> vos, sicut electi dei, sancti et dilecti, viscera misericordiae, benignitatem, humilitatem, modestiam, patientiam, supportantes invicem et donantes vobismetipsis, si quis adversus HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote404sym#sdfootnote404sym" 404 aliquem habet querelam. Sicut et Christus donavit vobis, ita et vos, super omnia autem haec caritatem habentes HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote405sym#sdfootnote405sym" 405, quod est vinculum perfectionis. Et pax Christi vigeat in cordibus vestris, in qua et HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote406sym#sdfootnote406sym" 406 vocati estis in uno corpore, et grati HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote407sym#sdfootnote407sym" 407 estote. Verbum dei habitet in vobis abundanter in omni sapientia, docentes et commonentes vosmetipsos HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote408sym#sdfootnote408sym" 408 psalmis, hymnis, <P9629, f. 47v> canticis spiritalibus in gratia cantantes in cordibus vestris deo HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote409sym#sdfootnote409sym" 409. Omne, quodcumque facitis in verbo aut in opere, omnia in nomine domini nostri Iesu Christi HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote410sym#sdfootnote410sym" 410, gratias HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote411sym#sdfootnote411sym" 411 <VD38, f. 148ra> agentes HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote412sym#sdfootnote412sym" 412 deo HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote413sym#sdfootnote413sym" 413 et patri per ipsum. Vos HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote414sym#sdfootnote414sym" 414, carissimi, nolite deficere benefacientes. Quod si aliquis fuerit, qui non oboedierit <I83, f. 156ra> verbis apostolicis, hunc notate HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote415sym#sdfootnote415sym" 415 et non commisceamini cum illo, <SG670, p. 316a> ut HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote416sym#sdfootnote416sym" 416 confundatur HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote417sym#sdfootnote417sym" 417. Et nolite HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote418sym#sdfootnote418sym" 418 qua<V630, f. 73va>si inimicum HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote419sym#sdfootnote419sym" 419 aestimare HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote420sym#sdfootnote420sym" 420  HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote421sym#sdfootnote421sym" 421, sed corripite ut fratrem.
-Deus autem pacis det vobis idipsum sapere in alterutrum et in omnes, et ipse sit semper vobiscum in omni loco. Amen HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote422sym#sdfootnote422sym" 422.
+Apostolici 4 verba 5 praecepti 6 sunt apud Iudaeos atque gentiles sine offensione 7 nos esse debere. Hoc, quisquis christianus est, tota animi virtute custodit 8. Quod cum ita sit, non parum periculi illi manere poterit ante deum, qui hoc detrectat 9 etiam fidelibus exhibere.
+Nam 10 qualiter nos, qui neminem perire volumus, ista contristent 11, quae auctoribus christianis percellunt <I83, f. 152rb> animos christianos, dominicus 12 in evangelio 13 sermo testatur. Ait enim ipse salvator, quod expediat 14 scandalizanti unum de pusillis in maris profundum demergi. Ideo quae sit eius iam poena 15 quaeramus, cui tale <VD38, f. 144vb> supplicium <SG670, p. 308b> legimus expedire. Quapropter 16 ista, carissimi, valde sunt verba ponderanda 17 et cavenda 18, ne pro temporalibus 19 aeterna 20 et pro caducis 21 mansura 22 et pro parvissi<N442, f. 79va>mis temporibus 23 perdantur, quod absit, perpetua gaudia. Unde vos rogamus et obsecramus, ut nullus alteri noceat neque infestus 24 aut nocens exsistat, sed iuxta apostolum alter alterius 25 onera portet 26, ut legem Christi adimpleat. Et nolite iudicare 27 in invicem, sed iuxta eundem apostolum hoc iudicate magis, ne ponatis offendiculum 28 fratri vel scandalum.
+Primo semper omnia diligenter 29 inquirite, ut cum iustitia et caritate 30 definiatis. Neminem condemnetis ante verum et iustum iudicium. Nullum iudicetis suspicionis 31 ar<I83, f. 152va>bitrio, sed primum proba<V630, f. 72ra>te, et postea caritativam 32  33 proferte 34 sententiam 35. Et quod 36 vobis non vultis fieri, alteri <SG670, p. 309a> facere 37 nolite. Mementote semper 38 sermonis 39 domini, qui ait: Nolite iudicare, ut 40 non iudicemini 41, nolite 42 condemnare, ut 43 non condemnemini 44. In quo enim iudicio iudicaveritis, iudicabimini.
+<VD38, f. 145ra> Episcopos 45  46 nolite iudicare, nolite condemnare absque sedis huius auctoritate. Quod si feceritis, irrita erunt vestra iudicia et vos condemnabimini. Hoc enim privilegium 47 huic sanctae sedi a temporibus apostolorum statutum est servare 48, quod illaesum 49  50 manet usque in hodiernum diem. Episcopos ergo 51, quos 52 sibi dominus 53 oculos elegit et columnas ecclesiae esse voluit, quibus etiam ligandi et solvendi potestatem dedit, suo iudicio reservavit 54 atque hoc privilegium beato clavigero 55 Petro sua vice solummodo 56 commisit. Quod eius iuste praerogativum successit sedi, futuris hereditandum 57 atque tenendum temporibus, quoniam et inter beatissimos apostolos fuit quaedam discre<I83, f. 152vb>tio 58 <SG670, p. 309b> potestatis, et licet cunctorum par 59 electio foret, beato tamen 60 Petro concessum est, ut aliis praemineret 61 eorumque 62, quae 63 ad querelam 64 venirent 65 causas et interrogationes, prudenter disponeret 66. Quod dei ordinatione 67 taliter ordinatum esse 68 credimus, ne omnes posteriorum 69 cuncta sibi vindicarent, <VD38, f. 145rb> sed semper maiores causae, sicut sunt episcoporum et potiorum 70 curae negotiorum ad unam beati 71 principis apostolorum 72 Petri sedem confluerent 73  74, ut inde suscipiant finem <O93, f. 33ra> iudiciorum, unde acceperunt initium institutionum 75, ne quandoque 76 a suo discreparent 77 capite.
+Si 78 vero se viderit quisquam vestrum praegravari 79  80, hanc sedem appellet, huc 81 recurrat, ut semper instituta fuit consuetudo, quia et voluntarie 82 eis compatiemur et libenter, prout dominus dederit 83 adminiculum ferimus 84  85. Nec a quoquam, fratres, inhibeatur aut obiurgetur 86  87, qui 88 nostrae 89 consors communioni 90 esse voluerit, <N442, f. 70vb> <SG670, p. 310a> sed magis ei veniendi auxilium praestet, quia sufficit unicuique obiurgatio 91, quae fit a plu<I83, f. 153ra>rimis, ut iuxta 92 apostolum magis 93 donetis et consolemini 94, ne forte abundantiori 95 tristitia absorbeatur, qui in angustia 96 est. Propter 97 quod obsecro vos, sicut ait 98 ipse, ut confirmetis in illo caritatem. Eorum enim os accusandi sacerdotes vel testificandi in eos obstruimus 99, quos non 100 humanis, sed divinis 101 <VD38, f. 145va> vocibus mortuos esse 102 scimus, quoniam infidelis homo mortuus est 103 in corpore vivente 104, nec 105 in 106 suspicionem 107 veniat homo fidelis, ut 108 dicat aut faciat ea, quae pati non vult.
+<V630, f. 72rb> Si quis fidelis est, videat ne falsa 109 loquatur 110 aut cuiquam insidias ponat. Facile est ergo fallere 111 hominem, non tamen deum. Sapiens non est, qui nocet, et nihil mali vult, qui est fidelis. In his enim fidelem 112 et infidelem hominem cognoscere possumus in nocendo et adiuvando, ut ipsa veritas ait: Bonus homo ex bono thesauro <SG670, p. 310b> cordis 113 sui profert bona, et malus homo ex malo thesauro 114 cordis sui profert mala, ex abundantia enim cordis os loquitur. Pro nobis enim <I83, f. 153rb> dicit dominus per prophetam: Eos vero, qui iudicant 115  116 vos, ego iudicabo. Et iterum ad servos 117 dicit: Nolite timere opprobrium 118 hominum, et blasphemias eorum ne metuatis. De talibus quoque et 119 propheta canit dicens: <P9629, f. 46v> Non sic impii 120, sed tamquam pulvis, quem proiecit 121 ventus, propterea non resurgent impii in iudicio neque peccatores in congregatione iustorum, quoniam novit dominus viam iustorum, et iter 122 impiorum peribit 123. Quare turbatae 124 sunt <VD38, f. 145vb> gentes et plebes meditabuntur 125  126 inania 127? Consurgent reges terrae, et principes tractabunt 128 pariter adversus dominum et adversus christum eius. Disrumpamus vincula eorum, et proiciamus a nobis laqueos eorum. Habitator caeli ridebit 129, dominus subsannabit 130 eos. Tunc 131 loquetur ad eos in ira sua, et in furore 132 suo conturbabit 133 eos. Et <SG670, p. 311a> alibi dixit: Scelus impii in medio cordis eius, non est timor dei ante oculos eius. Quoniam dolose egit adversum 134 eum <I83, f. 153va> in oculis suis 135, ut inveniret 136 iniquitatem eius ad 137 odium. Verba oris 138 eius iniquitas et dolus 139, cessavit cogitare, ut benefaceret. Iniquitatem cogitat in cubili suo, stabit in via non bona, malum non abiciet 140. Domine 141 in caelo, misericordia tua, fides tua usque ad nubes, iustitia tua quasi 142 montes deus 143, iudicium 144  145 tuum abyssus multa. Homines et iumenta salvos facies, domine, quam pretiosa misericordia tua, deus. <N442, f. 71ra> Et filii Adam in umbra alarum tuarum sperabunt. Inebriabuntur de pinguedine domus tuae et torrente 146 deliciarum tuarum potabis 147 eos. Quoniam tecum est fons vitae 148, in lumine tuo videbimus 149 lumen. Attrahe 150 misericordiam tuam scientibus te et iustitiam <VD38, f. 146ra> tuam rectis corde. Ne 151 veniat mihi pes 152 superbiae et manus 153 impiorum non me commoveat 154, ibi ceciderunt operantes iniquita<V630, f. 72va>tem, <SG670, p. 311b> expulsi sunt et 155 non potuerunt surgere.
+Audivimus a quibusdam fratribus, quibus infesti eratis nimis, quod iurgia 156  157 et discordias 158 sint 159 inter vos. Propterea ista scripsimus vobis mandantes 160, ut ita tenea<I83, f. 153vb>tis, sicut ab apostolica sede vobis tenenda mandantur. Unde et dominus 161 in evangelio militibus interrogantibus respondit dicens: Neminem concutiatis 162 neque calumniam 163  164 faciatis, sed contenti 165 estote 166 stipendiis 167 vestris. Concutit enim hominem, qui illum iniuste conturbat. De his haec vobis interdum 168 sufficiant, si autem maioribus indigueritis 169  170, vice 171 a 172 comite 173  174 mittite, et mittentur 175 vobis.
+De 176 his 177 vero, super quibus rogitastis 178 vos 179 informari 180, id est 181, utrum maius 182 esset sacramentum manus impositio episcoporum aut baptismus, scitote 183 utrumque magnum 184 esse 185 sacramentum. Et sicut unum a maioribus fit, id est 186 a summis 187 pontificibus, quod a minoribus 188 perfici non potest, ita et ma<SG670, p. 312a>iori veneratione 189 veneran<VD38, f. 146rb>dum 190 et 191 tenendum est, sed 192 ita coniuncta sunt haec duo sacramenta, ut ab invicem nisi morte 193 praeveniente nullatenus possint segregari, et unum sine 194 altero rite perfici non potest. Nam unum praeveni<O93, f. 33rb>ente morte 195 sine altero potest, aliud autem non potest. Unde scriptum est: <I83, f. 154ra> In diebus illis dicit 196 dominus: Effundam de spiritu meo super omnem carnem. Advertamus summas divitias 197 bonitatis. Quod in 198 confirmandis neofitis 199 manus impositio tribuit singulis, hoc tunc 200 spiritus sancti descensio in credentium populo 201 donavit universis. Sed 202 quia 203 diximus, quod manus impositio et confirmatio 204 et 205 qui iam regnaturus 206  207 in Christo est, confirmare 208 aliquid possit, forte cogitet 209 sibi aliquis: Quid 210 mihi prodest post mysterium baptismatis ministerium 211 confirmantis 212? Aut quantum 213 video, non totum de fonte suscepimus, <SG670, p. 312b> si post fontem adiectione 214 novi generis indigemus 215. Non ita, dilectissimi, attendat <N442, f. 71rb> caritas vestra. Sicut exigit 216 militaris ordo, ut, cum imperator quemcumque 217 in militum receperit numerum 218, non solum signet receptum, sed etiam armis competen<VD38, f. 146va>tibus 219 instruat pugnatorum 220, ita in baptizato benedictio illa munitio 221  222 est. Dedisti 223 militem 224, da 225 ei 226 <I83, f. 154rb> adiu<V630, f. 72vb>menta 227  228 militiae. Numquid prodest, si quisquam parentum magnam 229 parvulo conferat salutem, nisi providere studeat 230 et tutorem 231? Ita paraclitus 232 regeneratis 233 in Christo custos et consolator et tutor est. Ideo dicit sermo divinus: Nisi dominus custodierit civitatem, in vanum 234 vigilant 235, qui custodiunt eam. Ergo spiritus sanctus, qui super aquas baptismi salutifero descendit in lapsu 236 in fontem 237 plenitudinem tribuit 238  239 ad innocentiam, infirmationis 240 augmentum praestat ad gratiam. Quia 241 in hunc 242  243 mundum tota aetate victurus 244 inter invisibiles 245 hostes 246 et pericula gradiendum 247 est, <SG670, p. 313a> in 248 baptismo regeneramur 249 ad vitam, post baptismum confirmamur ad pugnam. In baptismo abluimur 250  251, post baptismum roboramur 252  253, ac si continuo transituris sufficiant regenerationis 254 beneficia 255, victuris 256 autem necessaria 257 sunt confirmationis auxilia. Regeneratio 258 per se salvat mox in pace beati saeculi recipiendos 259, confirmatio armat 260 et instruit 261 <I83, f. 154va> agones 262 <VD38, f. 146vb> mundi huius et proelia reservandos 263. <P9629, f. 47r> Qui autem post baptismum cum acquisita innocentia immaculatus 264 pervenit ad mortem, confirmatur 265 morte, qui 266 iam 267 non potest peccare post mortem. Hic si forte illud etiam requirere velimus, post passionem et resurrectionem Christi, quid apostolis profuerit 268 adventus spiritus sancti, ipse dominus eis 269 hoc evidenter exponit. Quae dico, inquit 270, vobis, non potestis ea portare modo, cum autem venerit ille spiritus veritatis, ipse vos docebit omnem veritatem 271.
+Vides, quia cum spiritus sanctus infunditur 272, cor 273 fidele ad 274 prudentiam et constantiam 275 dilata<SG670, p. 313b>tur 276. Itaque ante descensionem 277 spiritus sancti usque ad negationem apostoli deterrentur 278, post visitationem vero eius usque ad martyrium 279 contemptu 280 salutis armantur, secundum haec 281 per Christum redimimur 282, per spiritum vero sanctum dono sapientiae spiritalis illuminamur 283, aedificamur, erudimur, <I83, f. 154vb> instruimur, consumamur 284, ut illam 285 sancti spiritus vocem 286 audire 287 possimus 288: Intellectum dabo 289 tibi et instruam te in via hac, quam 290 ingredieris 291  292. De spiritu sancto accipimus 293, ut spiritales efficiamur, quia animalis 294 homo non percipit <VD38, f. 147ra> ea, quae sunt spiritus dei. De spiritu sancto accipimus 295, ut sapiamus 296 inter bonum malumque discernere, iusta diligere, iniusta 297 <V630, f. 73ra> respuere, <N442, f. 71va> ut maliciae ac superbiae repugnemus, ut luxuriae 298 ac 299  300 diversis illecebris 301  302 et foedis 303 indignisque 304 cupiditatibus resistamus. De spiritu sancto accipimus 305 vitae amore 306 et gloriae ardore 307 succensi, ut erigere a terrenis mentem ad 308 superna et divina valeamus.
+Ieiunium 309 ergo 310 dominici diei 311 et quintae feriae nemo celebrare debet, ut inter ieiunium christianorum et gentilium <SG670, p. 314a> et 312 veraciter credentium et infidelium atque hereticorum vera et non falsa discretio 313 habeatur, unde scriptum est: Quae pars 314 Christi ad Belial 315 aut quae pars 316 fideli 317 cum infidele 318  319? Quae autem participatio iustitiae cum iniquitate? Et iterum: <I83, f. 155ra> Nolite iugum ducere cum infidelibus.
+De cetero, fratres, videte 320, ne quis vos decipiat inanibus verbis neque per philosophiam 321 et inanem 322 fallaciam secundum <O93, f. 33va> traditionem 323 hominum, secundum elementa mundi et non secundum Christum, quia in ipso habitat 324 omnis plenitudo divinitatis corporaliter 325, et estis in illo repleti, qui est caput <VD38, f. 147rb> omnis principatus 326 et potestatis 327, in quo et circumcisi 328  329 estis circumcisione 330  331 non manufacta in exspoliatione 332  333 corporis carnis 334, in circumcisione Christi, consepulti ei 335 in baptismo, in quo et resurrexistis 336 per fidem operationis dei, qui suscitavit illum a mortuis et vos, cum mortui essetis in delictis 337 et 338 praeputio 339 carnis vestrae, convivificavit 340 cum illo, donans vobis omnia delicta, delens, quod adversus 341 nos erat in 342 cyrographum 343 decretis 344  345, quod erat <SG670, p. 314b> contrarium nobis, et ipsum tulit de medio affigens illud cruci, exspolians 346 principatus et potestates 347, traduxit confidenter, palam triumphans 348 illos in semetipso. Nemo ergo vos iudicet in cibo <I83, f. 155rb> et in potu aut in parte diei festi 349 aut neomeniae 350 aut sabbatorum, quae sunt umbra futurorum, corpus 351 autem Christi. Nemo vos seducat volens in humilitate et religione 352  353 angelorum, quae non vidit, ambulans frustra 354 inflatus 355 sensu 356 carnis suae et non tenens caput 357, ex quo totum corpus 358 per nexum 359 et 360 coniunctionem 361 subministratum et constructum <VD38, f. 147va> crescit in augmentum dei.
+Si mortui estis cum Christo ab elementis 362 huius mundi, quid 363 adhuc 364 tamquam viventes in mundo 365 decernitis 366  367? Ne 368 tetigeritis neque gustaveritis neque contrectaveritis, quae sunt omnia in 369 interitu 370 ipso usu secundum praecepta et doctrinas hominum, quae sunt rationem quidem <V630, f. 73rb> habentia sapientiae in 371 superstitione 372  373 et humilitate 374, et ad 375 non parcendum corpori, non in honore 376 aliquo ad saturitatem <SG670, p. 315a> carnis. Igitur, si 377 consurrexistis 378 cum Christo, quae sursum sunt, quaerite, ubi Christus est in dextera 379 dei sedens, quae sursum sunt, <N442, f. 71vb> <I83, f. 155va> sapite, non quae super terram. Mortui enim estis, et vita vestra abscondita est cum Christo in deo. Cum Christus apparuerit vita vestra, tunc et vos apparebitis cum ipso 380 in gloria. Mortificate 381  382 ergo membra 383 vestra, quae sunt super terram, fornicationem, immundiciam, libidinem, concupiscentiam malam 384 et avaritiam, quae est simulacrorum servitus, propter quae venit ira dei super 385 filios incredulitatis. In quibus et vos ambulastis aliquando cum viveretis 386 in illis. Nunc autem deponite et 387 vos omnia 388, iram, indignationem, maliciam, <VD38, f. 147vb> blasphemiam 389, turpem 390 sermonem de ore vestro 391. Nolite mentiri 392 invicem, exspoliantes 393 vos veterem 394 hominem cum actibus eius et induentes novum eum 395, qui renovatur in agnitionem 396  397 secundum imaginem eius, qui creavit eum, ubi non 398 est gentilis 399 et Iudaeus 400, circumcisio 401  402 et praeputium, barbarus et Scytha 403, servus et liber, sed omnia <I83, f. 155vb> et in omnibus Christus. Induite ergo <SG670, p. 315b> vos, sicut electi dei, sancti et dilecti, viscera misericordiae, benignitatem, humilitatem, modestiam, patientiam, supportantes invicem et donantes vobismetipsis, si quis adversus 404 aliquem habet querelam. Sicut et Christus donavit vobis, ita et vos, super omnia autem haec caritatem habentes 405, quod est vinculum perfectionis. Et pax Christi vigeat in cordibus vestris, in qua et 406 vocati estis in uno corpore, et grati 407 estote. Verbum dei habitet in vobis abundanter in omni sapientia, docentes et commonentes vosmetipsos 408 psalmis, hymnis, <P9629, f. 47v> canticis spiritalibus in gratia cantantes in cordibus vestris deo 409. Omne, quodcumque facitis in verbo aut in opere, omnia in nomine domini nostri Iesu Christi 410, gratias 411 <VD38, f. 148ra> agentes 412 deo 413 et patri per ipsum. Vos 414, carissimi, nolite deficere benefacientes. Quod si aliquis fuerit, qui non oboedierit <I83, f. 156ra> verbis apostolicis, hunc notate 415 et non commisceamini cum illo, <SG670, p. 316a> ut 416 confundatur 417. Et nolite 418 qua<V630, f. 73va>si inimicum 419 aestimare 420  421, sed corripite ut fratrem.
+Deus autem pacis det vobis idipsum sapere in alterutrum et in omnes, et ipse sit semper vobiscum in omni loco. Amen 422.
 
-Data Kal. Mart. Volusiano et Rufino vv. cc. conss. HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote423sym#sdfootnote423sym" 423 EXPLICIT HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote424sym#sdfootnote424sym" 424.
+Data Kal. Mart. Volusiano et Rufino vv. cc. conss. 423 EXPLICIT 424.
 
 O93, f. 33vb; N442, f. 72rb; V630, f. 73va; I83, f. 156ra; VD38, f. 147va; P9629, f. 47v; SG670, p. 316a
 
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote1anc#sdfootnote1anc" 1 INCIPIUNT DECRETA] EPISTOLA SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote2anc#sdfootnote2anc" 2 Dilectissimis korr. aus Dilectissimi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote3anc#sdfootnote3anc" 3 meltiadis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote4anc#sdfootnote4anc" 4 Apostolico korr. aus Apostolici P9629; apostoli SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote5anc#sdfootnote5anc" 5 vero SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote6anc#sdfootnote6anc" 6 praecepta I83; precepta korr. aus preapta SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote7anc#sdfootnote7anc" 7 am Rande Scandalum repraehensione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote8anc#sdfootnote8anc" 8 custodiat V630; custodiat korr. aus custodit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote9anc#sdfootnote9anc" 9 detrectat korr. aus detretat V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote10anc#sdfootnote10anc" 10 quam I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote11anc#sdfootnote11anc" 11 contristant VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote12anc#sdfootnote12anc" 12 dominicus korr. aus domicus N442
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote13anc#sdfootnote13anc" 13 evangelio sermo korr. aus evangelio SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote14anc#sdfootnote14anc" 14 am Rande Necesse sit expediat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote15anc#sdfootnote15anc" 15 pęna korr. aus pęnea V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote16anc#sdfootnote16anc" 16 Quapropter ista korr. aus Quapropter P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote17anc#sdfootnote17anc" 17 am Rande Consideranda VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote18anc#sdfootnote18anc" 18 vallenda VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote19anc#sdfootnote19anc" 19 temporalibus korr. aus tempolalibus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote20anc#sdfootnote20anc" 20 aeterna et pro caducis mansura et pro parvissimis temporibus fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote21anc#sdfootnote21anc" 21 am Rande vans transitoriis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote22anc#sdfootnote22anc" 22 mansura korr. aus mensura O93
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote23anc#sdfootnote23anc" 23 temporalibus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote24anc#sdfootnote24anc" 24 am Rande Iratus indignatus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote25anc#sdfootnote25anc" 25 alterium P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote26anc#sdfootnote26anc" 26 portet korr. aus portat V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote27anc#sdfootnote27anc" 27 am Rande Condemnare alterum de occultis remere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote28anc#sdfootnote28anc" 28 am Rande Lesionem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote29anc#sdfootnote29anc" 29 diligent N442
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote30anc#sdfootnote30anc" 30 caritate korr. aus castitate SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote31anc#sdfootnote31anc" 31 suspitionis korr. aus suspitaonis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote32anc#sdfootnote32anc" 32 am Rande plenam caritatem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote33anc#sdfootnote33anc" 33 caritativae I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote34anc#sdfootnote34anc" 34 proferte korr. aus proferii SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote35anc#sdfootnote35anc" 35 am Rande Iudicium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote36anc#sdfootnote36anc" 36 quod korr. aus quo I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote37anc#sdfootnote37anc" 37 facere nolite] nolite facere N442
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote38anc#sdfootnote38anc" 38 semper sermonis domini] sermonis domini semper V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote39anc#sdfootnote39anc" 39 sermonis korr. aus sermones V630; sermones I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote40anc#sdfootnote40anc" 40 et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote41anc#sdfootnote41anc" 41 iudicabimini SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote42anc#sdfootnote42anc" 42 nolite condemnare, ut non condemnemini fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote43anc#sdfootnote43anc" 43 ut korr. aus et P9629; et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote44anc#sdfootnote44anc" 44 condemnabimini SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote45anc#sdfootnote45anc" 45 am Rande Quod episcopi non debeant iudicari nec condempnari absque auctoritate sedis romanę V630; am Rande Episcopos non iudicandos absque auctoritate romane sedis P9629; am Rande Quod non sint episcopi condempnandi sine apostolica presentia I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote46anc#sdfootnote46anc" 46 Episcopos fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote47anc#sdfootnote47anc" 47 am Rande specialem legem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote48anc#sdfootnote48anc" 48 servari korr. aus servare SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote49anc#sdfootnote49anc" 49 am Rande ininterruptum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote50anc#sdfootnote50anc" 50 illaesum manet] illi manet korr. aus ille remanet SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote51anc#sdfootnote51anc" 51 ergo fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote52anc#sdfootnote52anc" 52 quos korr. aus quas SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote53anc#sdfootnote53anc" 53 dominus] dominus tamquam I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote54anc#sdfootnote54anc" 54 reservabit I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote55anc#sdfootnote55anc" 55 am Rande Clavem geranti hoc est portanti VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote56anc#sdfootnote56anc" 56 solummodo korr. aus modo V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote57anc#sdfootnote57anc" 57 am Rande In hereditate habendum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote58anc#sdfootnote58anc" 58 am Rande Divisione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote59anc#sdfootnote59anc" 59 am Rande Equalis similis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote60anc#sdfootnote60anc" 60 tamen Petro] petro tamen SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote61anc#sdfootnote61anc" 61 am Rande precelleret praeesset VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote62anc#sdfootnote62anc" 62 eorumque korr. aus eromque VD38; eorumque korr. aus eorum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote63anc#sdfootnote63anc" 63 quę korr. aus quęque SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote64anc#sdfootnote64anc" 64 querelam korr. aus quelam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote65anc#sdfootnote65anc" 65 venirent korr. aus veniret P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote66anc#sdfootnote66anc" 66 am Rande Ordinaret VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote67anc#sdfootnote67anc" 67 ordinatione taliter ordinatum esse] ordinatione actum korr. aus ordinatione SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote68anc#sdfootnote68anc" 68 est I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote69anc#sdfootnote69anc" 69 posteriorum] posteri eorum N442; VD38; posterorum korr. aus posteriorum V630; posteriorum korr. aus posteriores SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote70anc#sdfootnote70anc" 70 am Rande Maiorum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote71anc#sdfootnote71anc" 71 beatis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote72anc#sdfootnote72anc" 72 apostolorum petri korr. aus apostolorum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote73anc#sdfootnote73anc" 73 am Rande Concurrerent VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote74anc#sdfootnote74anc" 74 confluerent korr. aus conflueret P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote75anc#sdfootnote75anc" 75 am Rande Doctrinarum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote76anc#sdfootnote76anc" 76 am Rande Aliquando VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote77anc#sdfootnote77anc" 77 am Rande Dissentirent VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote78anc#sdfootnote78anc" 78 am Rande Si quis episcopus se viderit pregravari sicut semper fuit consuetudo sedem appellet romanam V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote79anc#sdfootnote79anc" 79 am Rande Valde affligi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote80anc#sdfootnote80anc" 80 praegavari P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote81anc#sdfootnote81anc" 81 am Rande valde utilis I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote82anc#sdfootnote82anc" 82 voluntarie korr. aus voluntari SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote83anc#sdfootnote83anc" 83 dederit fehlt N442; I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote84anc#sdfootnote84anc" 84 am Rande Tribuemus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote85anc#sdfootnote85anc" 85 feremus V630; P9629; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote86anc#sdfootnote86anc" 86 am Rande Increpetur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote87anc#sdfootnote87anc" 87 obgurgetur korr. aus obgurgitur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote88anc#sdfootnote88anc" 88 quoniam V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote89anc#sdfootnote89anc" 89 nostra P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote90anc#sdfootnote90anc" 90 communionis I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote91anc#sdfootnote91anc" 91 obgurgatio P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote92anc#sdfootnote92anc" 92 iuxta korr. aus iusta SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote93anc#sdfootnote93anc" 93 magis fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote94anc#sdfootnote94anc" 94 consolemini korr. aus consoletis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote95anc#sdfootnote95anc" 95 abundanciori korr. aus abunciori I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote96anc#sdfootnote96anc" 96 agustia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote97anc#sdfootnote97anc" 97 Propter korr. aus Prop N442
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote98anc#sdfootnote98anc" 98 ait ipse] ipse ait V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote99anc#sdfootnote99anc" 99 am Rande Claudimus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote100anc#sdfootnote100anc" 100 non humanis] humanis non I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote101anc#sdfootnote101anc" 101 divinis korr. aus humanis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote102anc#sdfootnote102anc" 102 esse fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote103anc#sdfootnote103anc" 103 est fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote104anc#sdfootnote104anc" 104 vivens VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote105anc#sdfootnote105anc" 105 ne I83; Nec korr. aus Ne SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote106anc#sdfootnote106anc" 106 interlinear in suspitionem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote107anc#sdfootnote107anc" 107 suspitionem korr. aus supitionem P9629; suspectionem N442; susceptionem
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote108anc#sdfootnote108anc" 108 aut korr. aus ut SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote109anc#sdfootnote109anc" 109 falso VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote110anc#sdfootnote110anc" 110 loquatur korr. aus loquitur V630; loquat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote111anc#sdfootnote111anc" 111 am Rande Decipere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote112anc#sdfootnote112anc" 112 fidelem korr. aus fidelem fidelem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote113anc#sdfootnote113anc" 113 cordis sui fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote114anc#sdfootnote114anc" 114 tehsauro P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote115anc#sdfootnote115anc" 115 iudicant korr. aus iudicat SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote116anc#sdfootnote116anc" 116 iudicant vos korr. aus iudicantes P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote117anc#sdfootnote117anc" 117 servos] servos suos korr. aus servos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote118anc#sdfootnote118anc" 118 am Rande Despeccione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote119anc#sdfootnote119anc" 119 et fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote120anc#sdfootnote120anc" 120 impii] impii non sic I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote121anc#sdfootnote121anc" 121 proicit V630; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote122anc#sdfootnote122anc" 122 iter korr. aus it N442
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote123anc#sdfootnote123anc" 123 perit I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote124anc#sdfootnote124anc" 124 turbatę korr. aus turbati V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote125anc#sdfootnote125anc" 125 am Rande Meditabuntur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote126anc#sdfootnote126anc" 126 meditabantur I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote127anc#sdfootnote127anc" 127 inania korr. aus in ea P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote128anc#sdfootnote128anc" 128 tractabant I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote129anc#sdfootnote129anc" 129 ridebit] ridebit et I83; deridebit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote130anc#sdfootnote130anc" 130 am Rande Exprobrabit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote131anc#sdfootnote131anc" 131 Tunc loquetur ad eos in ira sua et in furore suo conturbabit eos fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote132anc#sdfootnote132anc" 132 furore korr. aus fure V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote133anc#sdfootnote133anc" 133 conturbavit V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote134anc#sdfootnote134anc" 134 adversus I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote135anc#sdfootnote135anc" 135 eius V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote136anc#sdfootnote136anc" 136 veniret I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote137anc#sdfootnote137anc" 137 et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote138anc#sdfootnote138anc" 138 oris eius korr. aus eius N442
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote139anc#sdfootnote139anc" 139 am Rande Fraus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote140anc#sdfootnote140anc" 140 am Rande Proiciet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote141anc#sdfootnote141anc" 141 domine korr. aus D SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote142anc#sdfootnote142anc" 142 sicut V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote143anc#sdfootnote143anc" 143 dei V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote144anc#sdfootnote144anc" 144 am Rande Iudicium dei ideo abyssus multa dicitur quia compraehendi non potest sicut nec abyssus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote145anc#sdfootnote145anc" 145 iudicium tuum] iudicia tua V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote146anc#sdfootnote146anc" 146 am Rande Flumine VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote147anc#sdfootnote147anc" 147 potabis korr. aus portabis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote148anc#sdfootnote148anc" 148 vitae] vite et VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote149anc#sdfootnote149anc" 149 videbimus korr. aus videbis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote150anc#sdfootnote150anc" 150 am Rande Adduc tribue VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote151anc#sdfootnote151anc" 151 Non V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote152anc#sdfootnote152anc" 152 am Rande Incessus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote153anc#sdfootnote153anc" 153 am Rande Opus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote154anc#sdfootnote154anc" 154 am Rande Conturbet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote155anc#sdfootnote155anc" 155 et non] nec SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote156anc#sdfootnote156anc" 156 am Rande Contenciones pugne VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote157anc#sdfootnote157anc" 157 gurgia P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote158anc#sdfootnote158anc" 158 discordia V630; P9629; discordiae N442; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote159anc#sdfootnote159anc" 159 sunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote160anc#sdfootnote160anc" 160 mandantes korr. aus mandatis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote161anc#sdfootnote161anc" 161 iohannes korr. aus dominus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote162anc#sdfootnote162anc" 162 am Rande Conturbetis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote163anc#sdfootnote163anc" 163 am Rande Falsam accusacionem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote164anc#sdfootnote164anc" 164 calumnia V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote165anc#sdfootnote165anc" 165 contenti korr. aus conteti P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote166anc#sdfootnote166anc" 166 estote korr. aus stote SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote167anc#sdfootnote167anc" 167 am Rande Anonis expensis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote168anc#sdfootnote168anc" 168 interim korr. aus interdum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote169anc#sdfootnote169anc" 169 am Rande Necesse habueritis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote170anc#sdfootnote170anc" 170 indigeritis O93; P9629; indigueritis korr. aus indigeritis N442; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote171anc#sdfootnote171anc" 171 vice a] vita N442; V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote172anc#sdfootnote172anc" 172 vestra VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote173anc#sdfootnote173anc" 173 am Rande Socium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote174anc#sdfootnote174anc" 174 comitem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote175anc#sdfootnote175anc" 175 mittentur korr. aus mittetur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote176anc#sdfootnote176anc" 176 am Rande Utrum maius sit sacramentum manus impositio episcoporum aut babtismus V630; am Rande De manus inpositione episcoporum P9629; am Rande Utrum sit maius sacramentum impositio manus episcoporum quam baptismum I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote177anc#sdfootnote177anc" 177 his vero korr. aus his SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote178anc#sdfootnote178anc" 178 recitastis I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote179anc#sdfootnote179anc" 179 vos korr. aus vo P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote180anc#sdfootnote180anc" 180 am Rande Doceri instrui VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote181anc#sdfootnote181anc" 181 es P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote182anc#sdfootnote182anc" 182 magis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote183anc#sdfootnote183anc" 183 scitote korr. aus stote P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote184anc#sdfootnote184anc" 184 manum P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote185anc#sdfootnote185anc" 185 esset I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote186anc#sdfootnote186anc" 186 id est korr. aus Idus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote187anc#sdfootnote187anc" 187 am Rande Episcopis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote188anc#sdfootnote188anc" 188 am Rande Sacerdotibus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote189anc#sdfootnote189anc" 189 am Rande Honore VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote190anc#sdfootnote190anc" 190 am Rande Colendum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote191anc#sdfootnote191anc" 191 et tenendum fehlt N442
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote192anc#sdfootnote192anc" 192 am Rande DE DUOBUS SACRAMENTIS BAPTISMO SCILICET ET MANUS IMPOSICIONE VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote193anc#sdfootnote193anc" 193 morte praeveniente nullatenus possint segregari, et unum sine altero rite korr. aus morte I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote194anc#sdfootnote194anc" 194 sine korr. aus si V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote195anc#sdfootnote195anc" 195 morte] morte salvare V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote196anc#sdfootnote196anc" 196 ait VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote197anc#sdfootnote197anc" 197 divitias] divitias eius korr. aus divitias SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote198anc#sdfootnote198anc" 198 in fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote199anc#sdfootnote199anc" 199 am Rande Neofitus dicitur novellus hoc est qui recente tempore baptizatus est VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote200anc#sdfootnote200anc" 200 tunc spiritus sancti] spiritus sancti tunc I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote201anc#sdfootnote201anc" 201 populos V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote202anc#sdfootnote202anc" 202 am Rande De pabtisma et confirmatione P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote203anc#sdfootnote203anc" 203 quia korr. aus quia ut V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote204anc#sdfootnote204anc" 204 confirmatio et korr. aus confirmatio O93
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote205anc#sdfootnote205anc" 205 et fehlt V630; ei korr. aus et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote206anc#sdfootnote206anc" 206 regeneratus V630; renatus korr. aus regnaturus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote207anc#sdfootnote207anc" 207 regnaturus in Christo] in christo regnaturus I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote208anc#sdfootnote208anc" 208 conferre korr. aus confirmare SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote209anc#sdfootnote209anc" 209 cogitat N442
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote210anc#sdfootnote210anc" 210 Quid korr. aus Quod V630; Quod P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote211anc#sdfootnote211anc" 211 ministerum P9629; mysterium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote212anc#sdfootnote212anc" 212 confirmantis korr. aus conformantis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote213anc#sdfootnote213anc" 213 quantum korr. aus quantis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote214anc#sdfootnote214anc" 214 adiectione korr. aus adiectio P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote215anc#sdfootnote215anc" 215 am Rande Necessarium habemus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote216anc#sdfootnote216anc" 216 exegit O93; I83; eget SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote217anc#sdfootnote217anc" 217 quecumque P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote218anc#sdfootnote218anc" 218 numero N442
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote219anc#sdfootnote219anc" 219 am Rande Congruentibus aptis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote220anc#sdfootnote220anc" 220 pugnaturum P9629; SG670; pugnaturum korr. aus pugnaturam I83; pugnatorem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote221anc#sdfootnote221anc" 221 am Rande Defensio tuitio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote222anc#sdfootnote222anc" 222 munitio korr. aus minutio SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote223anc#sdfootnote223anc" 223 Dedistis korr. aus Dedisti SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote224anc#sdfootnote224anc" 224 militem da ei] militi dei SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote225anc#sdfootnote225anc" 225 da ei] dedi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote226anc#sdfootnote226anc" 226 ei fehlt N442; I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote227anc#sdfootnote227anc" 227 am Rande Adiutoria VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote228anc#sdfootnote228anc" 228 adiumentum V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote229anc#sdfootnote229anc" 229 magnam korr. aus magnum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote230anc#sdfootnote230anc" 230 studeat et korr. aus studeat O93
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote231anc#sdfootnote231anc" 231 tuturarem P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote232anc#sdfootnote232anc" 232 am Rande Advocatus consolator VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote233anc#sdfootnote233anc" 233 generatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote234anc#sdfootnote234anc" 234 vanum korr. aus vano SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote235anc#sdfootnote235anc" 235 vigilant korr. aus vigilat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote236anc#sdfootnote236anc" 236 lapsu korr. aus lapsum V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote237anc#sdfootnote237anc" 237 fontem] fontem ut korr. aus fontem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote238anc#sdfootnote238anc" 238 interlinear at SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote239anc#sdfootnote239anc" 239 tribuit ad korr. aus tribuit V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote240anc#sdfootnote240anc" 240 infirmationis] in confirmatione V630; P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote241anc#sdfootnote241anc" 241 Qui VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote242anc#sdfootnote242anc" 242 hunc korr. aus huc N442
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote243anc#sdfootnote243anc" 243 hunc mundum] hoc mundo korr. aus huc mundum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote244anc#sdfootnote244anc" 244 victuris V630; P9629; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote245anc#sdfootnote245anc" 245 invisibiles korr. aus visibiles O93
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote246anc#sdfootnote246anc" 246 am Rande Adversarios demones VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote247anc#sdfootnote247anc" 247 am Rande Ambulandum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote248anc#sdfootnote248anc" 248 am Rande Quid baptismum quid manus imposicio faciat I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote249anc#sdfootnote249anc" 249 generamur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote250anc#sdfootnote250anc" 250 am Rande Purgamur luamur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote251anc#sdfootnote251anc" 251 abludimus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote252anc#sdfootnote252anc" 252 am Rande Confirmamur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote253anc#sdfootnote253anc" 253 renovamur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote254anc#sdfootnote254anc" 254 am Rande renovacionis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote255anc#sdfootnote255anc" 255 am Rande Dona VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote256anc#sdfootnote256anc" 256 victuris korr. aus victoris V630; victoris P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote257anc#sdfootnote257anc" 257 necessaria sunt korr. aus necssaria N442
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote258anc#sdfootnote258anc" 258 Regenerationis I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote259anc#sdfootnote259anc" 259 am Rande Animas subaudiendum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote260anc#sdfootnote260anc" 260 am Rande Munit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote261anc#sdfootnote261anc" 261 instruit] instruit ad V630; P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote262anc#sdfootnote262anc" 262 am Rande certamina VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote263anc#sdfootnote263anc" 263 servandos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote264anc#sdfootnote264anc" 264 am Rande Sine macula peccati VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote265anc#sdfootnote265anc" 265 confirmante I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote266anc#sdfootnote266anc" 266 quia V630; P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote267anc#sdfootnote267anc" 267 iam fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote268anc#sdfootnote268anc" 268 profuerit korr. aus profue P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote269anc#sdfootnote269anc" 269 eius O93; I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote270anc#sdfootnote270anc" 270 inquit vobis] vobis inquid I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote271anc#sdfootnote271anc" 271 veritatem korr. aus verita I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote272anc#sdfootnote272anc" 272 am Rande Aspergitur tribuit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote273anc#sdfootnote273anc" 273 cor fidele] tunc fides SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote274anc#sdfootnote274anc" 274 a O93; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote275anc#sdfootnote275anc" 275 substantiam I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote276anc#sdfootnote276anc" 276 am Rande Asmplificatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote277anc#sdfootnote277anc" 277 descensionem korr. aus discensionem P9629; dispensationem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote278anc#sdfootnote278anc" 278 am Rande Timore concuciuntur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote279anc#sdfootnote279anc" 279 martirum I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote280anc#sdfootnote280anc" 280 am Rande Dispectu VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote281anc#sdfootnote281anc" 281 haec per korr. aus haec V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote282anc#sdfootnote282anc" 282 redimimur korr. aus redimur V630; credimus I83; SG670; reddimus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote283anc#sdfootnote283anc" 283 illuminatur I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote284anc#sdfootnote284anc" 284 am Rande perficimur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote285anc#sdfootnote285anc" 285 illa O93; P9629; I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote286anc#sdfootnote286anc" 286 voce O93; P9629; I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote287anc#sdfootnote287anc" 287 audire korr. aus adire O93
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote288anc#sdfootnote288anc" 288 possimus korr. aus possumus I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote289anc#sdfootnote289anc" 289 dabo tibi] tibi dabo I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote290anc#sdfootnote290anc" 290 qua SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote291anc#sdfootnote291anc" 291 igredieris korr. aus ingredieris SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote292anc#sdfootnote292anc" 292 ingredieris. De spiritu sancto accipimus, ut spiritales efficiamur, quia animalis] ingredieris. De spiritu sancto accepimus, ut spiritales efficiamur, quia animalis korr. aus ingredieris P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote293anc#sdfootnote293anc" 293 accepimus I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote294anc#sdfootnote294anc" 294 am Rande Animalis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote295anc#sdfootnote295anc" 295 accepimus P9629; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote296anc#sdfootnote296anc" 296 sapiemus, interlinear a SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote297anc#sdfootnote297anc" 297 iniuste I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote298anc#sdfootnote298anc" 298 luxoriae P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote299anc#sdfootnote299anc" 299 ac korr. aus a P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote300anc#sdfootnote300anc" 300 ac diversis] adversus I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote301anc#sdfootnote301anc" 301 am Rande Carnis delectacionibus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote302anc#sdfootnote302anc" 302 lecebris I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote303anc#sdfootnote303anc" 303 am Rande Turpibus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote304anc#sdfootnote304anc" 304 indigensque I83; indigenisque SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote305anc#sdfootnote305anc" 305 accepimus I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote306anc#sdfootnote306anc" 306 amorem V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote307anc#sdfootnote307anc" 307 amore I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote308anc#sdfootnote308anc" 308 ad korr. aus a SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote309anc#sdfootnote309anc" 309 am Rande Dominico et V feria non ieiunandum P9629; am Rande De ieiunia dominicae et quintae feriae I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote310anc#sdfootnote310anc" 310 interlinear autem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote311anc#sdfootnote311anc" 311 diei korr. aus die V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote312anc#sdfootnote312anc" 312 et fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote313anc#sdfootnote313anc" 313 am Rande Divisio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote314anc#sdfootnote314anc" 314 pras P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote315anc#sdfootnote315anc" 315 Belial aut quae pars fideli cum infidele] belial aut quae pars fideli cum infideli korr. aus belial SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote316anc#sdfootnote316anc" 316 pras P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote317anc#sdfootnote317anc" 317 fidelium V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote318anc#sdfootnote318anc" 318 infideli VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote319anc#sdfootnote319anc" 319 infidele? Quae autem participatio iustitiae cum iniquitate korr. aus infidele I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote320anc#sdfootnote320anc" 320 vite VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote321anc#sdfootnote321anc" 321 am Rande Amorem sapientie carnalis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote322anc#sdfootnote322anc" 322 inanam V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote323anc#sdfootnote323anc" 323 tradicionum P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote324anc#sdfootnote324anc" 324 inhabitat V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote325anc#sdfootnote325anc" 325 am Rande Veraciter quia christus est verus est perfectus deus et homo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote326anc#sdfootnote326anc" 326 pricipatus N442
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote327anc#sdfootnote327anc" 327 potestatis korr. aus potestates V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote328anc#sdfootnote328anc" 328 circumcisi estis fehlt I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote329anc#sdfootnote329anc" 329 circumcisi estis circumcisione korr. aus circumcisio SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote330anc#sdfootnote330anc" 330 circumcisionem P9629; circumcisio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote331anc#sdfootnote331anc" 331 circumcisione non manufacta in expoliatione corporis carnis, in circumcisione Christi korr. aus circumsisione O93
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote332anc#sdfootnote332anc" 332 am Rande Expurgationem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote333anc#sdfootnote333anc" 333 expoliationem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote334anc#sdfootnote334anc" 334 carni I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote335anc#sdfootnote335anc" 335 ei in baptismo] in baptismo ei V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote336anc#sdfootnote336anc" 336 resurrexisti I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote337anc#sdfootnote337anc" 337 dilectis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote338anc#sdfootnote338anc" 338 ut I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote339anc#sdfootnote339anc" 339 am Rande Sorditate inquinamento VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote340anc#sdfootnote340anc" 340 convivificavit korr. aus convificavit I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote341anc#sdfootnote341anc" 341 aversus O93; adversum V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote342anc#sdfootnote342anc" 342 in fehlt V630; P9629; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote343anc#sdfootnote343anc" 343 am Rande Originale peccatum per quod primus homo tam quam per scripturam manus se diabolo subiugavit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote344anc#sdfootnote344anc" 344 am Rande Quia primus homo magis decrevit consentire diabolo quam oboedire deo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote345anc#sdfootnote345anc" 345 decreti korr. aus decretis V630; decreti VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote346anc#sdfootnote346anc" 346 exspolians] espolians O93; et spolians I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote347anc#sdfootnote347anc" 347 am Rande principatus et potestates demones appellat quos tunc expolliavit cum homines ab eorum iugo liberavit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote348anc#sdfootnote348anc" 348 am Rande nota triumphans illos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote349anc#sdfootnote349anc" 349 festi korr. aus feste SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote350anc#sdfootnote350anc" 350 am Rande Novae lunae VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote351anc#sdfootnote351anc" 351 am Rande veritas VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote352anc#sdfootnote352anc" 352 am Rande Cultu VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote353anc#sdfootnote353anc" 353 religiome O93; regione P9629; religione korr. aus religionem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote354anc#sdfootnote354anc" 354 am Rande In vanu inaniter VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote355anc#sdfootnote355anc" 355 inflatus] inflatu I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote356anc#sdfootnote356anc" 356 sensu korr. aus sensus V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote357anc#sdfootnote357anc" 357 am Rande christumVD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote358anc#sdfootnote358anc" 358 am Rande Societas ecclesie VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote359anc#sdfootnote359anc" 359 am Rande Conligacione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote360anc#sdfootnote360anc" 360 et korr. aus ex SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote361anc#sdfootnote361anc" 361 coniunctione O93; P9629; N442; I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote362anc#sdfootnote362anc" 362 elementis korr. aus ementis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote363anc#sdfootnote363anc" 363 qui I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote364anc#sdfootnote364anc" 364 adhuc fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote365anc#sdfootnote365anc" 365 mundo korr. aus mun SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote366anc#sdfootnote366anc" 366 am Rande Iudicatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote367anc#sdfootnote367anc" 367 discernitis N442; I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote368anc#sdfootnote368anc" 368 neque SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote369anc#sdfootnote369anc" 369 in fehlt N442
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote370anc#sdfootnote370anc" 370 interitum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote371anc#sdfootnote371anc" 371 in fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote372anc#sdfootnote372anc" 372 am Rande Superficionem institutio contrarię christianę doctrinę VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote373anc#sdfootnote373anc" 373 superstitionem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote374anc#sdfootnote374anc" 374 humilitate korr. aus huminitate SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote375anc#sdfootnote375anc" 375 ad non] non ad V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote376anc#sdfootnote376anc" 376 honore korr. aus hono N442
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote377anc#sdfootnote377anc" 377 sicut VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote378anc#sdfootnote378anc" 378 consurrexistis cum korr. aus consurrexistis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote379anc#sdfootnote379anc" 379 dexteram P9629; I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote380anc#sdfootnote380anc" 380 christo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote381anc#sdfootnote381anc" 381 Mortificate korr. aus Morficate VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote382anc#sdfootnote382anc" 382 Mortificate ergo korr. aus Mortificate I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote383anc#sdfootnote383anc" 383 am Rande Peccata quae ideo membra vocantur quia sicut membra ita diliguntur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote384anc#sdfootnote384anc" 384 mala P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote385anc#sdfootnote385anc" 385 in V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote386anc#sdfootnote386anc" 386 viveretis korr. aus viveritis V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote387anc#sdfootnote387anc" 387 et fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote388anc#sdfootnote388anc" 388 omnem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote389anc#sdfootnote389anc" 389 blasphemiam korr. aus blaphemiam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote390anc#sdfootnote390anc" 390 am Rande Turpis sermo est qui non legitur in sacris scripturis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote391anc#sdfootnote391anc" 391 vestro] vestro Et VD38; vestro] vestro ne emiseritis korr. aus vestro SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote392anc#sdfootnote392anc" 392 mentiri] mentiri in SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote393anc#sdfootnote393anc" 393 expoliantes vos korr. aus expoliantes SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote394anc#sdfootnote394anc" 394 vetere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote395anc#sdfootnote395anc" 395 eius P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote396anc#sdfootnote396anc" 396 agnitione SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote397anc#sdfootnote397anc" 397 agnitionem secundum imaginem korr. aus agnitionem O93
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote398anc#sdfootnote398anc" 398 non est korr. aus non I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote399anc#sdfootnote399anc" 399 gentilis korr. aus gentiles I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote400anc#sdfootnote400anc" 400 iudaeus korr. aus iudaeos I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote401anc#sdfootnote401anc" 401 circumcisio korr. aus circumsio P9629
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote402anc#sdfootnote402anc" 402 circumcisio et praeputium korr. aus circumcisio SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote403anc#sdfootnote403anc" 403 am Rande Scita gens est in aliquilonali parte sub yperboreis montibus habitans que erius fuit et sapiens et mitis postea facta est stulta et crudelis et ad tantam dementiam pervenit ut carnem humanam manducet et sanguinem bibat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote404anc#sdfootnote404anc" 404 adversum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote405anc#sdfootnote405anc" 405 habete VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote406anc#sdfootnote406anc" 406 et fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote407anc#sdfootnote407anc" 407 am Rande perfecti apti VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote408anc#sdfootnote408anc" 408 vosmetipsos] vosmetipsos in I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote409anc#sdfootnote409anc" 409 domino I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote410anc#sdfootnote410anc" 410 Christi] christi facite N442
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote411anc#sdfootnote411anc" 411 am Rande laudes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote412anc#sdfootnote412anc" 412 am Rande Dicentes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote413anc#sdfootnote413anc" 413 deo fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote414anc#sdfootnote414anc" 414 Vos] Vos autem I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote415anc#sdfootnote415anc" 415 am Rande Designate VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote416anc#sdfootnote416anc" 416 ut korr. aus ut non SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote417anc#sdfootnote417anc" 417 am Rande Erubescat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote418anc#sdfootnote418anc" 418 nolite quasi korr. aus nolite SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote419anc#sdfootnote419anc" 419 inimicum korr. aus inimcum I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote420anc#sdfootnote420anc" 420 am Rande Deputare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote421anc#sdfootnote421anc" 421 existimare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote422anc#sdfootnote422anc" 422 Amen fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote423anc#sdfootnote423anc" 423 EXPLICIT fehlt N442; I83
-HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \l "sdfootnote424anc#sdfootnote424anc" 424 EXPLICIT fehlt P9629; SG670
+1 INCIPIUNT DECRETA] EPISTOLA SG670
+2 Dilectissimis korr. aus Dilectissimi P9629
+3 meltiadis P9629
+4 Apostolico korr. aus Apostolici P9629; apostoli SG670
+5 vero SG670
+6 praecepta I83; precepta korr. aus preapta SG670
+7 am Rande Scandalum repraehensione VD38
+8 custodiat V630; custodiat korr. aus custodit SG670
+9 detrectat korr. aus detretat V630
+10 quam I83
+11 contristant VD38
+12 dominicus korr. aus domicus N442
+13 evangelio sermo korr. aus evangelio SG670
+14 am Rande Necesse sit expediat VD38
+15 pęna korr. aus pęnea V630
+16 Quapropter ista korr. aus Quapropter P9629
+17 am Rande Consideranda VD38
+18 vallenda VD38
+19 temporalibus korr. aus tempolalibus P9629
+20 aeterna et pro caducis mansura et pro parvissimis temporibus fehlt V630
+21 am Rande vans transitoriis VD38
+22 mansura korr. aus mensura O93
+23 temporalibus VD38
+24 am Rande Iratus indignatus VD38
+25 alterium P9629
+26 portet korr. aus portat V630
+27 am Rande Condemnare alterum de occultis remere VD38
+28 am Rande Lesionem VD38
+29 diligent N442
+30 caritate korr. aus castitate SG670
+31 suspitionis korr. aus suspitaonis SG670
+32 am Rande plenam caritatem VD38
+33 caritativae I83
+34 proferte korr. aus proferii SG670
+35 am Rande Iudicium VD38
+36 quod korr. aus quo I83
+37 facere nolite] nolite facere N442
+38 semper sermonis domini] sermonis domini semper V630; P9629
+39 sermonis korr. aus sermones V630; sermones I83
+40 et SG670
+41 iudicabimini SG670
+42 nolite condemnare, ut non condemnemini fehlt V630
+43 ut korr. aus et P9629; et SG670
+44 condemnabimini SG670
+45 am Rande Quod episcopi non debeant iudicari nec condempnari absque auctoritate sedis romanę V630; am Rande Episcopos non iudicandos absque auctoritate romane sedis P9629; am Rande Quod non sint episcopi condempnandi sine apostolica presentia I83
+46 Episcopos fehlt VD38
+47 am Rande specialem legem VD38
+48 servari korr. aus servare SG670
+49 am Rande ininterruptum VD38
+50 illaesum manet] illi manet korr. aus ille remanet SG670
+51 ergo fehlt SG670
+52 quos korr. aus quas SG670
+53 dominus] dominus tamquam I83; SG670
+54 reservabit I83; SG670
+55 am Rande Clavem geranti hoc est portanti VD38
+56 solummodo korr. aus modo V630
+57 am Rande In hereditate habendum VD38
+58 am Rande Divisione VD38
+59 am Rande Equalis similis VD38
+60 tamen Petro] petro tamen SG670
+61 am Rande precelleret praeesset VD38
+62 eorumque korr. aus eromque VD38; eorumque korr. aus eorum SG670
+63 quę korr. aus quęque SG670
+64 querelam korr. aus quelam VD38
+65 venirent korr. aus veniret P9629
+66 am Rande Ordinaret VD38
+67 ordinatione taliter ordinatum esse] ordinatione actum korr. aus ordinatione SG670
+68 est I83
+69 posteriorum] posteri eorum N442; VD38; posterorum korr. aus posteriorum V630; posteriorum korr. aus posteriores SG670
+70 am Rande Maiorum VD38
+71 beatis P9629
+72 apostolorum petri korr. aus apostolorum SG670
+73 am Rande Concurrerent VD38
+74 confluerent korr. aus conflueret P9629
+75 am Rande Doctrinarum VD38
+76 am Rande Aliquando VD38
+77 am Rande Dissentirent VD38
+78 am Rande Si quis episcopus se viderit pregravari sicut semper fuit consuetudo sedem appellet romanam V630
+79 am Rande Valde affligi VD38
+80 praegavari P9629
+81 am Rande valde utilis I83
+82 voluntarie korr. aus voluntari SG670
+83 dederit fehlt N442; I83
+84 am Rande Tribuemus VD38
+85 feremus V630; P9629; VD38; SG670
+86 am Rande Increpetur VD38
+87 obgurgetur korr. aus obgurgitur P9629
+88 quoniam V630
+89 nostra P9629
+90 communionis I83; SG670
+91 obgurgatio P9629
+92 iuxta korr. aus iusta SG670
+93 magis fehlt V630
+94 consolemini korr. aus consoletis SG670
+95 abundanciori korr. aus abunciori I83
+96 agustia VD38
+97 Propter korr. aus Prop N442
+98 ait ipse] ipse ait V630
+99 am Rande Claudimus VD38
+100 non humanis] humanis non I83
+101 divinis korr. aus humanis VD38
+102 esse fehlt I83
+103 est fehlt V630
+104 vivens VD38
+105 ne I83; Nec korr. aus Ne SG670
+106 interlinear in suspitionem SG670
+107 suspitionem korr. aus supitionem P9629; suspectionem N442; susceptionem
+108 aut korr. aus ut SG670
+109 falso VD38
+110 loquatur korr. aus loquitur V630; loquat VD38
+111 am Rande Decipere VD38
+112 fidelem korr. aus fidelem fidelem SG670
+113 cordis sui fehlt V630
+114 tehsauro P9629
+115 iudicant korr. aus iudicat SG670
+116 iudicant vos korr. aus iudicantes P9629
+117 servos] servos suos korr. aus servos SG670
+118 am Rande Despeccione VD38
+119 et fehlt I83
+120 impii] impii non sic I83
+121 proicit V630; I83; VD38; SG670
+122 iter korr. aus it N442
+123 perit I83
+124 turbatę korr. aus turbati V630
+125 am Rande Meditabuntur VD38
+126 meditabantur I83
+127 inania korr. aus in ea P9629
+128 tractabant I83
+129 ridebit] ridebit et I83; deridebit SG670
+130 am Rande Exprobrabit VD38
+131 Tunc loquetur ad eos in ira sua et in furore suo conturbabit eos fehlt SG670
+132 furore korr. aus fure V630
+133 conturbavit V630
+134 adversus I83; SG670
+135 eius V630
+136 veniret I83
+137 et SG670
+138 oris eius korr. aus eius N442
+139 am Rande Fraus VD38
+140 am Rande Proiciet VD38
+141 domine korr. aus D SG670
+142 sicut V630; P9629
+143 dei V630
+144 am Rande Iudicium dei ideo abyssus multa dicitur quia compraehendi non potest sicut nec abyssus VD38
+145 iudicium tuum] iudicia tua V630
+146 am Rande Flumine VD38
+147 potabis korr. aus portabis SG670
+148 vitae] vite et VD38
+149 videbimus korr. aus videbis SG670
+150 am Rande Adduc tribue VD38
+151 Non V630; P9629
+152 am Rande Incessus VD38
+153 am Rande Opus VD38
+154 am Rande Conturbet VD38
+155 et non] nec SG670
+156 am Rande Contenciones pugne VD38
+157 gurgia P9629
+158 discordia V630; P9629; discordiae N442; VD38; SG670
+159 sunt VD38
+160 mandantes korr. aus mandatis P9629
+161 iohannes korr. aus dominus SG670
+162 am Rande Conturbetis VD38
+163 am Rande Falsam accusacionem VD38
+164 calumnia V630
+165 contenti korr. aus conteti P9629
+166 estote korr. aus stote SG670
+167 am Rande Anonis expensis VD38
+168 interim korr. aus interdum SG670
+169 am Rande Necesse habueritis VD38
+170 indigeritis O93; P9629; indigueritis korr. aus indigeritis N442; SG670
+171 vice a] vita N442; V630; SG670
+172 vestra VD38
+173 am Rande Socium VD38
+174 comitem VD38
+175 mittentur korr. aus mittetur SG670
+176 am Rande Utrum maius sit sacramentum manus impositio episcoporum aut babtismus V630; am Rande De manus inpositione episcoporum P9629; am Rande Utrum sit maius sacramentum impositio manus episcoporum quam baptismum I83
+177 his vero korr. aus his SG670
+178 recitastis I83; SG670
+179 vos korr. aus vo P9629
+180 am Rande Doceri instrui VD38
+181 es P9629
+182 magis VD38
+183 scitote korr. aus stote P9629
+184 manum P9629
+185 esset I83
+186 id est korr. aus Idus P9629
+187 am Rande Episcopis VD38
+188 am Rande Sacerdotibus VD38
+189 am Rande Honore VD38
+190 am Rande Colendum VD38
+191 et tenendum fehlt N442
+192 am Rande DE DUOBUS SACRAMENTIS BAPTISMO SCILICET ET MANUS IMPOSICIONE VD38
+193 morte praeveniente nullatenus possint segregari, et unum sine altero rite korr. aus morte I83
+194 sine korr. aus si V630
+195 morte] morte salvare V630; P9629
+196 ait VD38
+197 divitias] divitias eius korr. aus divitias SG670
+198 in fehlt V630
+199 am Rande Neofitus dicitur novellus hoc est qui recente tempore baptizatus est VD38
+200 tunc spiritus sancti] spiritus sancti tunc I83
+201 populos V630
+202 am Rande De pabtisma et confirmatione P9629
+203 quia korr. aus quia ut V630
+204 confirmatio et korr. aus confirmatio O93
+205 et fehlt V630; ei korr. aus et SG670
+206 regeneratus V630; renatus korr. aus regnaturus SG670
+207 regnaturus in Christo] in christo regnaturus I83
+208 conferre korr. aus confirmare SG670
+209 cogitat N442
+210 Quid korr. aus Quod V630; Quod P9629
+211 ministerum P9629; mysterium VD38
+212 confirmantis korr. aus conformantis SG670
+213 quantum korr. aus quantis P9629
+214 adiectione korr. aus adiectio P9629
+215 am Rande Necessarium habemus VD38
+216 exegit O93; I83; eget SG670
+217 quecumque P9629
+218 numero N442
+219 am Rande Congruentibus aptis VD38
+220 pugnaturum P9629; SG670; pugnaturum korr. aus pugnaturam I83; pugnatorem VD38
+221 am Rande Defensio tuitio VD38
+222 munitio korr. aus minutio SG670
+223 Dedistis korr. aus Dedisti SG670
+224 militem da ei] militi dei SG670
+225 da ei] dedi VD38
+226 ei fehlt N442; I83
+227 am Rande Adiutoria VD38
+228 adiumentum V630; SG670
+229 magnam korr. aus magnum SG670
+230 studeat et korr. aus studeat O93
+231 tuturarem P9629
+232 am Rande Advocatus consolator VD38
+233 generatis VD38
+234 vanum korr. aus vano SG670
+235 vigilant korr. aus vigilat VD38
+236 lapsu korr. aus lapsum V630
+237 fontem] fontem ut korr. aus fontem SG670
+238 interlinear at SG670
+239 tribuit ad korr. aus tribuit V630
+240 infirmationis] in confirmatione V630; P9629; SG670
+241 Qui VD38
+242 hunc korr. aus huc N442
+243 hunc mundum] hoc mundo korr. aus huc mundum SG670
+244 victuris V630; P9629; I83; VD38; SG670
+245 invisibiles korr. aus visibiles O93
+246 am Rande Adversarios demones VD38
+247 am Rande Ambulandum VD38
+248 am Rande Quid baptismum quid manus imposicio faciat I83
+249 generamur VD38
+250 am Rande Purgamur luamur VD38
+251 abludimus P9629
+252 am Rande Confirmamur VD38
+253 renovamur SG670
+254 am Rande renovacionis VD38
+255 am Rande Dona VD38
+256 victuris korr. aus victoris V630; victoris P9629
+257 necessaria sunt korr. aus necssaria N442
+258 Regenerationis I83
+259 am Rande Animas subaudiendum VD38
+260 am Rande Munit VD38
+261 instruit] instruit ad V630; P9629; SG670
+262 am Rande certamina VD38
+263 servandos VD38
+264 am Rande Sine macula peccati VD38
+265 confirmante I83
+266 quia V630; P9629; SG670
+267 iam fehlt V630
+268 profuerit korr. aus profue P9629
+269 eius O93; I83
+270 inquit vobis] vobis inquid I83
+271 veritatem korr. aus verita I83
+272 am Rande Aspergitur tribuit VD38
+273 cor fidele] tunc fides SG670
+274 a O93; VD38
+275 substantiam I83
+276 am Rande Asmplificatur VD38
+277 descensionem korr. aus discensionem P9629; dispensationem SG670
+278 am Rande Timore concuciuntur VD38
+279 martirum I83
+280 am Rande Dispectu VD38
+281 haec per korr. aus haec V630
+282 redimimur korr. aus redimur V630; credimus I83; SG670; reddimus VD38
+283 illuminatur I83
+284 am Rande perficimur VD38
+285 illa O93; P9629; I83
+286 voce O93; P9629; I83
+287 audire korr. aus adire O93
+288 possimus korr. aus possumus I83
+289 dabo tibi] tibi dabo I83
+290 qua SG670
+291 igredieris korr. aus ingredieris SG670
+292 ingredieris. De spiritu sancto accipimus, ut spiritales efficiamur, quia animalis] ingredieris. De spiritu sancto accepimus, ut spiritales efficiamur, quia animalis korr. aus ingredieris P9629
+293 accepimus I83; VD38; SG670
+294 am Rande Animalis VD38
+295 accepimus P9629; I83; VD38; SG670
+296 sapiemus, interlinear a SG670
+297 iniuste I83
+298 luxoriae P9629
+299 ac korr. aus a P9629
+300 ac diversis] adversus I83
+301 am Rande Carnis delectacionibus VD38
+302 lecebris I83
+303 am Rande Turpibus VD38
+304 indigensque I83; indigenisque SG670
+305 accepimus I83; VD38; SG670
+306 amorem V630
+307 amore I83
+308 ad korr. aus a SG670
+309 am Rande Dominico et V feria non ieiunandum P9629; am Rande De ieiunia dominicae et quintae feriae I83
+310 interlinear autem SG670
+311 diei korr. aus die V630
+312 et fehlt I83
+313 am Rande Divisio VD38
+314 pras P9629
+315 Belial aut quae pars fideli cum infidele] belial aut quae pars fideli cum infideli korr. aus belial SG670
+316 pras P9629
+317 fidelium V630
+318 infideli VD38
+319 infidele? Quae autem participatio iustitiae cum iniquitate korr. aus infidele I83
+320 vite VD38
+321 am Rande Amorem sapientie carnalis VD38
+322 inanam V630
+323 tradicionum P9629
+324 inhabitat V630; SG670
+325 am Rande Veraciter quia christus est verus est perfectus deus et homo VD38
+326 pricipatus N442
+327 potestatis korr. aus potestates V630
+328 circumcisi estis fehlt I83; VD38
+329 circumcisi estis circumcisione korr. aus circumcisio SG670
+330 circumcisionem P9629; circumcisio VD38
+331 circumcisione non manufacta in expoliatione corporis carnis, in circumcisione Christi korr. aus circumsisione O93
+332 am Rande Expurgationem VD38
+333 expoliationem VD38
+334 carni I83
+335 ei in baptismo] in baptismo ei V630
+336 resurrexisti I83
+337 dilectis P9629
+338 ut I83
+339 am Rande Sorditate inquinamento VD38
+340 convivificavit korr. aus convificavit I83
+341 aversus O93; adversum V630; P9629
+342 in fehlt V630; P9629; I83; VD38; SG670
+343 am Rande Originale peccatum per quod primus homo tam quam per scripturam manus se diabolo subiugavit VD38
+344 am Rande Quia primus homo magis decrevit consentire diabolo quam oboedire deo VD38
+345 decreti korr. aus decretis V630; decreti VD38; SG670
+346 exspolians] espolians O93; et spolians I83
+347 am Rande principatus et potestates demones appellat quos tunc expolliavit cum homines ab eorum iugo liberavit VD38
+348 am Rande nota triumphans illos SG670
+349 festi korr. aus feste SG670
+350 am Rande Novae lunae VD38
+351 am Rande veritas VD38
+352 am Rande Cultu VD38
+353 religiome O93; regione P9629; religione korr. aus religionem SG670
+354 am Rande In vanu inaniter VD38
+355 inflatus] inflatu I83
+356 sensu korr. aus sensus V630
+357 am Rande christumVD38
+358 am Rande Societas ecclesie VD38
+359 am Rande Conligacione VD38
+360 et korr. aus ex SG670
+361 coniunctione O93; P9629; N442; I83; SG670
+362 elementis korr. aus ementis SG670
+363 qui I83
+364 adhuc fehlt SG670
+365 mundo korr. aus mun SG670
+366 am Rande Iudicatis VD38
+367 discernitis N442; I83; SG670
+368 neque SG670
+369 in fehlt N442
+370 interitum VD38
+371 in fehlt V630
+372 am Rande Superficionem institutio contrarię christianę doctrinę VD38
+373 superstitionem VD38
+374 humilitate korr. aus huminitate SG670
+375 ad non] non ad V630
+376 honore korr. aus hono N442
+377 sicut VD38
+378 consurrexistis cum korr. aus consurrexistis VD38
+379 dexteram P9629; I83
+380 christo VD38
+381 Mortificate korr. aus Morficate VD38
+382 Mortificate ergo korr. aus Mortificate I83
+383 am Rande Peccata quae ideo membra vocantur quia sicut membra ita diliguntur VD38
+384 mala P9629
+385 in V630
+386 viveretis korr. aus viveritis V630
+387 et fehlt V630
+388 omnem SG670
+389 blasphemiam korr. aus blaphemiam VD38
+390 am Rande Turpis sermo est qui non legitur in sacris scripturis VD38
+391 vestro] vestro Et VD38; vestro] vestro ne emiseritis korr. aus vestro SG670
+392 mentiri] mentiri in SG670
+393 expoliantes vos korr. aus expoliantes SG670
+394 vetere VD38
+395 eius P9629
+396 agnitione SG670
+397 agnitionem secundum imaginem korr. aus agnitionem O93
+398 non est korr. aus non I83
+399 gentilis korr. aus gentiles I83
+400 iudaeus korr. aus iudaeos I83
+401 circumcisio korr. aus circumsio P9629
+402 circumcisio et praeputium korr. aus circumcisio SG670
+403 am Rande Scita gens est in aliquilonali parte sub yperboreis montibus habitans que erius fuit et sapiens et mitis postea facta est stulta et crudelis et ad tantam dementiam pervenit ut carnem humanam manducet et sanguinem bibat VD38
+404 adversum SG670
+405 habete VD38
+406 et fehlt VD38
+407 am Rande perfecti apti VD38
+408 vosmetipsos] vosmetipsos in I83; SG670
+409 domino I83; SG670
+410 Christi] christi facite N442
+411 am Rande laudes VD38
+412 am Rande Dicentes VD38
+413 deo fehlt VD38
+414 Vos] Vos autem I83
+415 am Rande Designate VD38
+416 ut korr. aus ut non SG670
+417 am Rande Erubescat VD38
+418 nolite quasi korr. aus nolite SG670
+419 inimicum korr. aus inimcum I83
+420 am Rande Deputare VD38
+421 existimare VD38
+422 Amen fehlt SG670
+423 EXPLICIT fehlt N442; I83
+424 EXPLICIT fehlt P9629; SG670
 
 
 
@@ -474,4 +474,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/066_melchiades_apostolici_verb.htm" \
 
 
 
-PAGE  1

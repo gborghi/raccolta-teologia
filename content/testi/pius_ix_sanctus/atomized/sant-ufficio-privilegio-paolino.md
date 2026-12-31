@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sant'Ufficio-Privilegio Paolino"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/sant-ufficio-privilegio-paolino" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sant'Ufficio-Privilegio Paolino" data-chapter="" data-kind="intro"></span>
 
 
 Privilegio paolino
@@ -22,4 +22,3 @@ Se invece si tratta di una moglie pagana di un pagano concubino, che si converte
 In generale, se la conversione del coniuge ha preceduto il matrimonio con un infedele, posto in essere in base a una precedente dispensa apostolica, in nessun modo si può usufruire di quel privilegio concesso in favore della fede; se invece il matrimonio ha preceduto la conversione, allora la parte che si è convertita potrà usare di quel privilegio, come è stato detto.
 Bisogna anche considerare, per quanto riguarda gli impedimenti dirimenti, che l'ignoranza invincibile o la buona fede non sono sufficienti per contrarre un matrimonio valido. Anche se talvolta (cosa che tuttavia raramente si deve credere nella prassi) quell'ignoranza e buona fede valgono per scusare dal peccato, tuttavia non possono mai rendere valido un matrimonio che è stato posto in essere con un impedimento dirimente.
 (*) Risposta a domande poste dal Vicario apostolico del Siam; questo documento va letto assieme ai numerosi altri sullo stesso argomento. 
-PAGE  1

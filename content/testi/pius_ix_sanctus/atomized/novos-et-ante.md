@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Novos et Ante"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/novos-et-ante" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Novos et Ante" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Novos et ante
@@ -37,4 +37,3 @@ Siccome poi anzitutto sapete, Venerabili Fratelli, che ogni Nostra speranza è d
 
 
 
-PAGE  3

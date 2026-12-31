@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quod multum (22 Augusti 1886)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/quod-multum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/quod-multum" data-author="Leone XIII" data-workhref="works/leone_xiii/quod-multum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quod multum (22 Augusti 1886)" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA ENCYCLICA

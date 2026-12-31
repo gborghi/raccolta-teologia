@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In laudem Athanasii [Schaff]"
 author: "Gregorius Nazianzenus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_nazianzenus_sanctus/atomized/in-laudem-athanasii" data-author="Gregorius Nazianzenus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In laudem Athanasii [Schaff]" data-chapter="" data-kind="intro"></span>
 
 
 0329-0390- Gregorius Nazianzenus, Sanctus. Su Documenta Catholica Omnia questa opera c'è in EN, non nella lingua originale.

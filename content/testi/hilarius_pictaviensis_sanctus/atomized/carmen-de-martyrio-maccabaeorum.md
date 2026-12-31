@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Carmen de Martyrio Maccabaeorum [Hilarius]"
 author: "Hilarius Pictaviensis Sanctus"
 unitType: work
 parentWork: "works/hilarius_pictaviensis_sanctus/carmen-de-martyrio-maccabaeorum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/hilarius_pictaviensis_sanctus/atomized/carmen-de-martyrio-maccabaeorum" data-author="Hilarius Pictaviensis Sanctus" data-workhref="works/hilarius_pictaviensis_sanctus/carmen-de-martyrio-maccabaeorum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Carmen de Martyrio Maccabaeorum [Hilarius]" data-chapter="" data-kind="intro"></span>
 
 
 0315-0367- Hilarius Pictaviensis, Sanctus, Carmen de Martyrio Maccabaeorum [Hilarius]. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

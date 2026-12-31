@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Gregory Invests Boniface With Episcopal Authority"
 author: "Gregorius II Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_ii_sanctus/atomized/gregory-invests-boniface-with-episcopal-authority" data-author="Gregorius II Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Gregory Invests Boniface With Episcopal Authority" data-chapter="" data-kind="intro"></span>
 
 
 0722-12-01- SS Gregorius II - Gregory Invests Boniface with Episcopal Authority
@@ -34,4 +34,3 @@ Given on the kalends of December in the seventh year of the reign of our august 
 
 
 
-PAGE  1

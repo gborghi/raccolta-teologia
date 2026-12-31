@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Christi Ecclesiae"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/christi-ecclesiae" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Christi Ecclesiae" data-chapter="" data-kind="intro"></span>
 
 
 + Pio VI Christi Ecclesiae
@@ -36,4 +36,3 @@ Dato a Roma, presso San Pietro, nell’anno dell’Incarnazione del Signore 1797
 
 
 
-PAGE  2

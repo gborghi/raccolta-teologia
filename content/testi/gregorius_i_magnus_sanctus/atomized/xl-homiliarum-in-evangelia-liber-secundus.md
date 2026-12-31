@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "XL Homiliarum in Evangelia Liber Secundus"
 author: "Gregorius I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_i_magnus_sanctus/atomized/xl-homiliarum-in-evangelia-liber-secundus" data-author="Gregorius I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="XL Homiliarum in Evangelia Liber Secundus" data-chapter="" data-kind="intro"></span>
 
 
 Gregorius I Magnus Sanctus, XL Homiliarum in Evangelia Liber Secundus. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

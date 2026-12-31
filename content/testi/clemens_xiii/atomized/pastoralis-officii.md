@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Pastoralis Officii"
 author: "Clemens XIII"
 unitType: work
 parentWork: "works/leone_xiii/pastoralis-officii"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_xiii/atomized/pastoralis-officii" data-author="Clemens XIII" data-workhref="works/leone_xiii/pastoralis-officii"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Pastoralis Officii" data-chapter="" data-kind="intro"></span>
 
 
 + Clemente XIII

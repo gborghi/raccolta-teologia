@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Gulbargensis, die vicesimo quarto mensis Iunii, anno Domini bis millesimo quinto - Constitutio Apostolica, Benedictus XVI"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/gulbargensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/gulbargensis" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/gulbargensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Gulbargensis, die vicesimo quarto mensis Iunii, anno Domini bis millesimo quinto - Constitutio Apostolica, Benedictus XVI" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2005-06-24.

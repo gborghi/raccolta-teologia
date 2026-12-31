@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Paenitentiam agere, Litterae Encyclicae quibus, adventante Concilio Oecumenico Vaticano II, invitamentum ad paenitentiam inculcatur, I Iulii a. 1962, Ioannes PP. XXIII"
 author: "Giovanni XXIII"
 unitType: work
 parentWork: "works/giovanni_xxiii/paenitentiam"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_xxiii/atomized/paenitentiam" data-author="Giovanni XXIII" data-workhref="works/giovanni_xxiii/paenitentiam"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Paenitentiam agere, Litterae Encyclicae quibus, adventante Concilio Oecumenico Vaticano II, invitamentum ad paenitentiam inculcatur, I Iulii a. 1962, Ioannes PP. XXIII" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni XXIII, enciclica, 1962-07-01.

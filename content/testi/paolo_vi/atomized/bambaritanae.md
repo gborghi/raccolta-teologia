@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bambaritanae, Constitutio Apostolica, Nova dioecesis in republica Medio-Africana conditur, «Bambaritana» nomine, d. 18 m. Decembris a. 1965, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/bambaritanae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/bambaritanae" data-author="Paolo VI" data-workhref="works/paolo_vi/bambaritanae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bambaritanae, Constitutio Apostolica, Nova dioecesis in republica Medio-Africana conditur, «Bambaritana» nomine, d. 18 m. Decembris a. 1965, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1965-12-18.

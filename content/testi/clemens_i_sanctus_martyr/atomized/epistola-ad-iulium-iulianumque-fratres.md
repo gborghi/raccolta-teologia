@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola ad Iulium Iulianumque Fratres"
 author: "Clemens I Sanctus Martyr"
 unitType: work
 tags:
@@ -10,301 +10,301 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_i_sanctus_martyr/atomized/epistola-ad-iulium-iulianumque-fratres" data-author="Clemens I Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola ad Iulium Iulianumque Fratres" data-chapter="" data-kind="intro"></span>
 
 
 0088-0097- SS Clemens I - Episola ad Iulium Iulianumque Fratres
 
 O93, f. 3rb; N442, f. 17va; V630, f. 16vb; I83, f. 30va; VD38, f. 28va; SG670, p. 29b; Bcan4, f. 36v
 
-ITEM HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote1sym#sdfootnote1sym" 1 EPISTOLA SANCTI CLEMENTIS PAPAE HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote2sym#sdfootnote2sym" 2 SCRIPTA DISCIPULIS SUIS, QUI MALORUM HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote3sym#sdfootnote3sym" 3 HOMINUM PERSUASIONIBUS ALIQUATENUS DEVIARUNT, ET HIS ATQUE GENTIBUS, INTER QUAS HABITABANT, DIRECTA.
+ITEM 1 EPISTOLA SANCTI CLEMENTIS PAPAE 2 SCRIPTA DISCIPULIS SUIS, QUI MALORUM 3 HOMINUM PERSUASIONIBUS ALIQUATENUS DEVIARUNT, ET HIS ATQUE GENTIBUS, INTER QUAS HABITABANT, DIRECTA.
 
-Clemens Romanae urbis episcopus carissimis fratribus Iulio et Iuliano ac <SG670, p. 30a> reliquis consodalibus HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote4sym#sdfootnote4sym" 4 nostris gentibusque HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote5sym#sdfootnote5sym" 5, quae circa vos sunt.
-Oportet HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote6sym#sdfootnote6sym" 6, fratres, omnes doctores, qui <V630, f. 17ra> ad salutem animarum instituti sunt et ad lucrandas animas episcopi sunt consecrati, <VD38, f. 28vb> pro cunctis sollicitudinem gerere et errantes ad viam veritatis et ad portum salutis reducere. Et licet propter gentes, quae circa vos sunt, in modico vos errasse contigerit HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote7sym#sdfootnote7sym" 7, melius tamen est HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote8sym#sdfootnote8sym" 8 redire <O93, f. 3rb> ad veritatis HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote9sym#sdfootnote9sym" 9 viam quam diutius in ipso errore perdurare. Quoscumque enim de his, qui vos errare fecerunt HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote10sym#sdfootnote10sym" 10, vel de his, qui adhuc verbum praedicationis non audierunt HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote11sym#sdfootnote11sym" 11, potestis, vobiscum assumite et ad viam veritatis reducite, ne HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote12sym#sdfootnote12sym" 12 in<I83, f.30vb>fructuosi, sed HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote13sym#sdfootnote13sym" 13 fructuosi domino inveniamini HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote14sym#sdfootnote14sym" 14. Et quoniam quidem, sicut terra HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote15sym#sdfootnote15sym" 15 cultore neglecta spinas et HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote16sym#sdfootnote16sym" 16 tribulos necessario producit, ita sensus vester longi temporis incuria HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote17sym#sdfootnote17sym" 17 multas et noxias opiniones rerum et intellegentias falsae scientiae germinavit, opus est nunc multa diligentia HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote18sym#sdfootnote18sym" 18 ad excolendum ius HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote19sym#sdfootnote19sym" 19 <SG670, f. 30b> mentis vestrae HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote20sym#sdfootnote20sym" 20, ut hic HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote21sym#sdfootnote21sym" 21 sermo veritatis, qui est verus et diligens HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote22sym#sdfootnote22sym" 22 cordis colonus HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote23sym#sdfootnote23sym" 23, assiduis excolat HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote24sym#sdfootnote24sym" 24 disciplinis. Vestrum ergo est praebere oboedientiam et occupationes HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote25sym#sdfootnote25sym" 25 ac sollicitudines <VD38, f. 29ra> superfluas amputare, ne bonum verbi semen HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote26sym#sdfootnote26sym" 26 enecet HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote27sym#sdfootnote27sym" 27 noxium germen. Potest HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote28sym#sdfootnote28sym" 28 enim fieri, ut multi HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote29sym#sdfootnote29sym" 29 temporis neglegentiam brevis et assidua reparet HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote30sym#sdfootnote30sym" 30 diligentia.
-Incertum namque est uniuscuiusque vitae HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote31sym#sdfootnote31sym" 31 tempus, et ideo festinandum est ad salutem, ne forte cunc<Bcan4, f. 37r>tantem HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote32sym#sdfootnote32sym" 32  HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote33sym#sdfootnote33sym" 33 mors repentina praeveniat. Et ob HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote34sym#sdfootnote34sym" 34 hoc acrius innitendum est HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote35sym#sdfootnote35sym" 35, ut, dum est temporis spatium, collecta malae consuetudinis HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote36sym#sdfootnote36sym" 36 vitia HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote37sym#sdfootnote37sym" 37 resecentur HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote38sym#sdfootnote38sym" 38  HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote39sym#sdfootnote39sym" 39. Quod non aliter facere poteritis HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote40sym#sdfootnote40sym" 40, nisi, ut irascamini quodammodo adversum vosmetipsos, pro <I83, f. 31ra> his, quae HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote41sym#sdfootnote41sym" 41 inutiliter gessistis ac turpiter. Haec HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote42sym#sdfootnote42sym" 42 enim HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote43sym#sdfootnote43sym" 43 est iusta HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote44sym#sdfootnote44sym" 44 et necessaria iracundia, ut unusquisque HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote45sym#sdfootnote45sym" 45 in his HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote46sym#sdfootnote46sym" 46, quibus erravit et perperam HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote47sym#sdfootnote47sym" 47  HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote48sym#sdfootnote48sym" 48 gessit, indignetur et semetipsum accuset. Ex qua indignatione accenditur in nobis ignis quidam, qui velut <SG670, p. 31a> agro sterili HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote49sym#sdfootnote49sym" 49 immissus, consumptis et excoctis radicibus pessimae voluptatis, bono semini HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote50sym#sdfootnote50sym" 50 verbi dei fecundiorem cordis praeparat HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote51sym#sdfootnote51sym" 51 glebam. Puto autem, quod satis dignas habeatis causas iracundiae, ex HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote52sym#sdfootnote52sym" 52 quibus iustissimus ignis iste coalescat HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote53sym#sdfootnote53sym" 53, si consideretis, in quantos vos errores deduxerit HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote54sym#sdfootnote54sym" 54 ignorantiae malum, <N442, f. 17vb> quan<VD38, f. 29rb>tosque lapsus HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote55sym#sdfootnote55sym" 55 et quanta praecipitia HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote56sym#sdfootnote56sym" 56 ad peccandum dedit HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote57sym#sdfootnote57sym" 57, a HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote58sym#sdfootnote58sym" 58 quantis vos bonis abstraxit, et in quae praecipitavit mala, et, quod est super omnia gravius, quod HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote59sym#sdfootnote59sym" 59 vos in futuro saeculo aeternis poenis obnoxios HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote60sym#sdfootnote60sym" 60 fecit. Nonne pro his omnibus, ubi vobis veritatis lumen effulsit, ignis <V630, f. 17rb> iustissimae indignationis accenditur et iracundiae deo placitae intra vos consurgit incendium, quo consumatur et radicitus inte<I83, f. 31rb>reat HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote61sym#sdfootnote61sym" 61 omne germen, sicut HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote62sym#sdfootnote62sym" 62 forte intra vos malae concupiscentiae pullulavit? Unde et ipse HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote63sym#sdfootnote63sym" 63, qui misit nos, cum venisset et omnem mundum vidisset ad maliciam declinasse, non con<SG670, p. 31b>tinuo ei pacem in erroribus posito dedit, ne eum confirmaret in malis, sed ignorantiae eius ruinis scientiam veritatis opposuit HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote64sym#sdfootnote64sym" 64, ut, si, qui forte HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote65sym#sdfootnote65sym" 65 resipiscerent HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote66sym#sdfootnote66sym" 66  HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote67sym#sdfootnote67sym" 67  HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote68sym#sdfootnote68sym" 68 et lumen veritatis aspicerent, deceptos se et in praecipitia erroris abstractos merito dolerent et iracundiae salutaris ignem adversum deceptricem suam conciperent ignorantiam. Ob hoc itaque dicebat: Ignem veni mittere in terram, quem volo, ut accendatur HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote69sym#sdfootnote69sym" 69. Est ergo pugna quaedam, quae gerenda nobis est in hac vita.
-Sermo enim veritatis et scientiae HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote70sym#sdfootnote70sym" 70 necessario separat homines ab errore et ignorantia, sicut HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote71sym#sdfootnote71sym" 71 saepe videmus putre<VD38, f. 29va>factas et emortuas HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote72sym#sdfootnote72sym" 72 corporis carnes a connexione viventium membrorum ferro secantes HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote73sym#sdfootnote73sym" 73 separari. Tale ergo aliquid est, quod HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote74sym#sdfootnote74sym" 74 agit HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote75sym#sdfootnote75sym" 75 veritatis HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote76sym#sdfootnote76sym" 76 agnitio. Necesse est enim, ut salutis causa filius, verbi gratia, qui sermonem receperit <I83, f. 31va> veritatis a parentibus separetur incredulis aut rursum pater separetur a filio HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote77sym#sdfootnote77sym" 77 <SG670, p. 32a> aut filia a matre. Et hoc modo inter propinquos et consanguineos HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote78sym#sdfootnote78sym" 78 credentes atque incredulos scientiae atque ignorantiae veritatisque et erroris HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote79sym#sdfootnote79sym" 79 pugna consurgit. Et HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote80sym#sdfootnote80sym" 80 ob hoc iterum dicebat, qui HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote81sym#sdfootnote81sym" 81 nos misit: Non veni HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote82sym#sdfootnote82sym" 82 pacem mittere in terra HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote83sym#sdfootnote83sym" 83, sed gladium. Quod HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote84sym#sdfootnote84sym" 84 si HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote85sym#sdfootnote85sym" 85 dicit aliquis: Et quomodo iustum videtur separari filios a parentibus? Audi quomodo: quia, si HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote86sym#sdfootnote86sym" 86 cum ipsis in HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote87sym#sdfootnote87sym" 87 errore permaneant, neque illis proderunt, et ipsi HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote88sym#sdfootnote88sym" 88 cum illis pariter interibunt. Iustum HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote89sym#sdfootnote89sym" 89 igitur et valde iustum est separari eum, qui se HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote90sym#sdfootnote90sym" 90 dari vult, ab eo, qui non vult. Sed et illud averte HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote91sym#sdfootnote91sym" 91, quia HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote92sym#sdfootnote92sym" 92 non ex illis, qui rectius intellegunt, venit ista separatio. Illi HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote93sym#sdfootnote93sym" 93  HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote94sym#sdfootnote94sym" 94 enim velint HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote95sym#sdfootnote95sym" 95 esse HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote96sym#sdfootnote96sym" 96 pariter et prodesse his et docere meliora. Sed est HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote97sym#sdfootnote97sym" 97 istud proprium ignorantiae vitium, ut confutantem HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote98sym#sdfootnote98sym" 98 se veritatis lucem non HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote99sym#sdfootnote99sym" 99 ferat habere de proximo, et ideo ex illis ista nascitur separatio. Nam qui scientiam veritatis accipiunt, quia boni<VD38, f. 29vb>ta<I83, f. 31vb>tis <SG670, p. 32b> plena est, <Bcan4, f. 37v> tamquam a HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote100sym#sdfootnote100sym" 100 bono deo HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote101sym#sdfootnote101sym" 101 datam cupiunt eam, si fieri potest, cum HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote102sym#sdfootnote102sym" 102 omnibus habere communem, etiam cum his, qui oderunt eos et persequuntur. Sciunt HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote103sym#sdfootnote103sym" 103 enim, quia HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote104sym#sdfootnote104sym" 104 peccatum ipsorum causa <O93, f. 3vb> ignorantiae est. Propterea HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote105sym#sdfootnote105sym" 105 idemque HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote106sym#sdfootnote106sym" 106 ipse magister, cum ab his, qui <N442, f. 18ra> igno<V630, f. 17va>rabant eum, duceretur ad crucem, orabat patrem pro interfectoribus suis et dicebat: Pater, dimitte his HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote107sym#sdfootnote107sym" 107 peccatum, nesciunt enim, quid faciunt. Imitantes quoque discipuli magistrum, etiam ipsi, cum paterentur, similiter pro interfectoribus suis orabant. Quod si disciplina nobis est orare etiam pro interfectoribus et persecutoribus nostris, quomodo non etiam parentum et propinquorum persecutiones ferre et pro conversione eorum orare credimur HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote108sym#sdfootnote108sym" 108?
-Tum HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote109sym#sdfootnote109sym" 109 deinde etiam illud diligentius consideremus, quae sit nobis causa parentes diligendi. Pro eo, inquit, quod HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote110sym#sdfootnote110sym" 110 vitae nostrae videntur auctores. Auctores quidem vitae <SG670, p. 33a> nostrae parentes non sunt, sed ministri. Non enim vitam praebent, sed ingrediendi nobis ad <I83, f. 32ra> hanc vitam exhibent ministerium, auctor autem HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote111sym#sdfootnote111sym" 111 vitae unus et solus est deus. Si autem auctorem vitae diligere volumus, illud HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote112sym#sdfootnote112sym" 112 nobis esse diligendum sciamus. Sed illum, inquit HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote113sym#sdfootnote113sym" 113, cognoscere HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote114sym#sdfootnote114sym" 114 potuimus, istos autem et novimus <VD38, f. 30ra> et in affectu habemus. Esto, non potuistis cognoscere, quid sit deus, qui tamen HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote115sym#sdfootnote115sym" 115 non sit deus, perfacile scire potuistis. Nam quomodo latere potuit hominem, quod HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote116sym#sdfootnote116sym" 116 lignum aut lapis aut aes vel alia huiusmodi materia non sit HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote117sym#sdfootnote117sym" 117? Quod si in his, quae facile HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote118sym#sdfootnote118sym" 118 depraehendere potuistis, animum ad discutiendum HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote119sym#sdfootnote119sym" 119 noluistis intendere, certum est, quia et HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote120sym#sdfootnote120sym" 120 in agnitione dei impediti estis, non impossibilitatis sed ignaviae HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote121sym#sdfootnote121sym" 121 vitio. Nam HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote122sym#sdfootnote122sym" 122, si voluissetis, ex his HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote123sym#sdfootnote123sym" 123 ipsis utilibus simulacris profecto accepissetis intellegentiae viam HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote124sym#sdfootnote124sym" 124. Certum est, quia per ferrum facta sunt simulacra, ferrum vero per ignem confectum est. <SG670, p. 33b> Qui HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote125sym#sdfootnote125sym" 125 ignis aqua exstinguitur, aqua autem per spiritum movetur, spiritus autem a deo initium habet. Sic enim dicit Moyses propheta: <I83, f. 32rb> In principio fecit deus caelum et terram. Terra autem erat HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote126sym#sdfootnote126sym" 126 invisibilis et incomposita HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote127sym#sdfootnote127sym" 127, et tenebrae erant super faciem abyssi, et spiritus dei HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote128sym#sdfootnote128sym" 128 erat super aquas HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote129sym#sdfootnote129sym" 129. Qui HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote130sym#sdfootnote130sym" 130 spiritus iussu HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote131sym#sdfootnote131sym" 131 dei quasi HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote132sym#sdfootnote132sym" 132 ipsa conditoris manus lucem separavit a tenebris, et post HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote133sym#sdfootnote133sym" 133 illud invisibile HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote134sym#sdfootnote134sym" 134 caelum HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote135sym#sdfootnote135sym" 135 istud visibile HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote136sym#sdfootnote136sym" 136 produxit, ut superiora quidem habitaculum faceret angelis, inferiora vero HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote137sym#sdfootnote137sym" 137 hominibus. Propter vos ergo HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote138sym#sdfootnote138sym" 138 iussu dei aqua, quae HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote139sym#sdfootnote139sym" 139 erat super faciem terrae, secessit, ut terra vobis produceret fructus. Cui etiam humorum venas latenter inseruit, ut <VD38, f. 30rb> vobis ex ea profluerent HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote140sym#sdfootnote140sym" 140 fontes et flumina. Propter vos producere iussa est animantia et omnia, quae vestro usui voluntatique servirent HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote141sym#sdfootnote141sym" 141. Aut non propter vos venti spirant, ut ex ipsis con<V630, f. 17vb>cipiens fructus vobis terra parturiat? Non HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote142sym#sdfootnote142sym" 142 propter vos imbres perfluunt HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote143sym#sdfootnote143sym" 143 et tempora vicissitudines mutant? Non HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote144sym#sdfootnote144sym" 144 propter vos sol oritur <SG670, p. 34a> et occidit, et muta<N442, f. 18rb>tiones HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote145sym#sdfootnote145sym" 145 luna HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote146sym#sdfootnote146sym" 146 perpetitur HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote147sym#sdfootnote147sym" 147? Propter vos mare exhibet famulatum HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote148sym#sdfootnote148sym" 148 suum, ut vobis ingratis cuncta subiaceant. Nonne pro his omnibus iusta <I83, f. 32va> erit ultionis poena, quia horum omnium largitorem, quem ante omnia et agnoscere et venerari debuistis HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote149sym#sdfootnote149sym" 149, solum prae ceteris ignoratis? Sed et nunc isdem HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote150sym#sdfootnote150sym" 150 vos HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote151sym#sdfootnote151sym" 151 adhuc HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote152sym#sdfootnote152sym" 152 intellegentiam eis HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote153sym#sdfootnote153sym" 153 duco HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote154sym#sdfootnote154sym" 154. Videtis etenim HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote155sym#sdfootnote155sym" 155, quod omnia gignuntur ex aquis, aqua vero per unigenitum ex initio facta est, unigeniti vero omnipotens deus caput est, per quem tali ordine, ut <Bcan4, f. 38r> supra diximus, pervenitur ad patrem. Cum autem perveneritis, agnoscite hanc esse voluntatem eius, ut per aquas, que primae creatae sunt, denuo renascamini. Qui enim regeneratus fuerit per aquam, bonis operibus repletus HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote156sym#sdfootnote156sym" 156 heres efficitur eius, a quo in incorruptione HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote157sym#sdfootnote157sym" 157 generatus HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote158sym#sdfootnote158sym" 158 est. Propter quod paratis animis accedite quasi filii <VD38, f. 30va> ad patrem, ut peccata vestra diluantur HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote159sym#sdfootnote159sym" 159 et causa eorum sola <SG670, p. 34b> ignorantia fuisse probetur HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote160sym#sdfootnote160sym" 160 apud deum. Nam, si post agnitionem horum permanetis in HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote161sym#sdfootnote161sym" 161 incredulitatem HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote162sym#sdfootnote162sym" 162, vobis iam perditionis HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote163sym#sdfootnote163sym" 163 vestrae causa et non ignorantiae reputabitur.
-Nec HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote164sym#sdfootnote164sym" 164 putetis, quod, etiam HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote165sym#sdfootnote165sym" 165 si omnem pietatem colatis HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote166sym#sdfootnote166sym" 166 omnemque HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote167sym#sdfootnote167sym" 167 iustitiam, baptismum vero <I83, f. 32vb> non accipitis HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote168sym#sdfootnote168sym" 168, spem possitis HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote169sym#sdfootnote169sym" 169 habere apud deum, immo maiore HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote170sym#sdfootnote170sym" 170 poena HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote171sym#sdfootnote171sym" 171 digni eritis, qui bona opera non bene operati estis. Confertur HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote172sym#sdfootnote172sym" 172 enim meritum boni HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote173sym#sdfootnote173sym" 173 homini HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote174sym#sdfootnote174sym" 174 ex bonis gestis, sed si ita gerantur HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote175sym#sdfootnote175sym" 175, sicut deus iubet. Deus autem iussit omnem colentem se baptismo consignari. Quod si vos rennueritis HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote176sym#sdfootnote176sym" 176 et vestrae voluntati magis quam dei obtemperetis, contrarii sine dubio et inimici estis voluntati eius. Sed dicitis fortasse: Quid confert aquae baptismus HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote177sym#sdfootnote177sym" 177 ad dei cultum? Primo quidem, quia, quod deo placuit, impletur. Secundo, quia regenerato HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote178sym#sdfootnote178sym" 178 ex HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote179sym#sdfootnote179sym" 179 aquis et deo renato HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote180sym#sdfootnote180sym" 180 fragilitas prioris nativitatis, quae vobis per hominem facta est, amputatur, <SG670, p. 35a> et ita demum HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote181sym#sdfootnote181sym" 181 pervenire poteritis ad salutem, aliter impossibile est. Sic enim nobis cum sacramento verus propheta testatus est dicens: Amen, dico vobis, nisi quis HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote182sym#sdfootnote182sym" 182 denuo renatus fuerit ex aqua viva, non introibit in regnum HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote183sym#sdfootnote183sym" 183 caelorum. <VD38, f. 30vb> Et ideo accelerate HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote184sym#sdfootnote184sym" 184  HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote185sym#sdfootnote185sym" 185, est enim in aquis istis misericordia eius quaedam, quae ex initio ferebatur super eas, <I83, f. 33ra> et agnoscit eos, qui baptizantur sub <O93, f. 4ra> appellatione triplicis sacramenti HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote186sym#sdfootnote186sym" 186, <V630, f. 18ra> et eripit eos de suppliciis futuris quasi donum HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote187sym#sdfootnote187sym" 187 quoddam offerens deo animas per baptismum consecratas. Confugite ergo ad aquas istas, solae sunt enim, quae possunt vim futuri ignis exstinguere. Ad quas, qui HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote188sym#sdfootnote188sym" 188 moratur HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote189sym#sdfootnote189sym" 189 <N442, f. 18va> accedere, constat in eo infidelitatis adhuc idolum permanere et ab ipso prohiberi ad aquas, quae salutem conferunt HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote190sym#sdfootnote190sym" 190  HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote191sym#sdfootnote191sym" 191, properare. Sive enim iustus, sive sit HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote192sym#sdfootnote192sym" 192 iniustus HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote193sym#sdfootnote193sym" 193, baptismum <SG670, p. 35b> per omnia necessarium est, iusto quidem HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote194sym#sdfootnote194sym" 194, ut adimpleatur in eo perfectio et regeneretur deo, iniusto vero, ut peccatorum, quae gessit, remissio concedatur. Omnibus ergo festinandum est sine HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote195sym#sdfootnote195sym" 195 mora renasci deo et HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote196sym#sdfootnote196sym" 196 demum consignari HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote197sym#sdfootnote197sym" 197 ab episcopo, id est septiformem gratiam spiritus HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote198sym#sdfootnote198sym" 198 sancti percipere, quia incertus est uniuscuiusque exitus vitae. Cum autem regeneratus fuerit per aquam et postmodum septiformi spiritus gratia ab episcopo, ut memoratum est, confirmatus, quia HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote199sym#sdfootnote199sym" 199 aliter perfectus esse christianus nequa<I83, f. 33rb>quam poterit, nec sedem habere inter perfectos, si non necessitate, sed incuria aut voluntate remanserit, ut a HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote200sym#sdfootnote200sym" 200 beato Petro accepimus, et ceteri sancti apostoli praecipiente domino docuerunt, <VD38, f. 31ra> et demum HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote201sym#sdfootnote201sym" 201 ex operibus bonis ostendat HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote202sym#sdfootnote202sym" 202 in se similitudinem HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote203sym#sdfootnote203sym" 203 eius, qui eum genuit, patris. Post HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote204sym#sdfootnote204sym" 204 hac HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote205sym#sdfootnote205sym" 205 vero agnoscat deum honorare, honor autem <SG670, p. 36a> eius est HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote206sym#sdfootnote206sym" 206, ut ita vivat, sicut ipse vult. Vult autem HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote207sym#sdfootnote207sym" 207 unumquemque ita vivere, ut homicidium et adulterium nesciat, odium et avaritiam fugiat, iram, superbiam, iactantiam respuat et exsecretur HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote208sym#sdfootnote208sym" 208, invidiam quoque HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote209sym#sdfootnote209sym" 209  HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote210sym#sdfootnote210sym" 210 et cetera his similia penitus a se ducat aliena.
-Est HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote211sym#sdfootnote211sym" 211 sane propria quaedam nostrae <Bcan4, f. 38v> religionis observantia, quae non tam imponitur hominibus, quam proprie HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote212sym#sdfootnote212sym" 212 ab unoquoque deum colente causa puritatis expetitur HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote213sym#sdfootnote213sym" 213  HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote214sym#sdfootnote214sym" 214. De castimoniae dico cautela HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote215sym#sdfootnote215sym" 215, cuius species multae sunt. Sed primo, ut observet unusquisque, ne menstruatae mulieri misceatur, hoc enim exsecrabile HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote216sym#sdfootnote216sym" 216 ducit HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote217sym#sdfootnote217sym" 217  HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote218sym#sdfootnote218sym" 218 lex dei. Quod et si lex de his non admonuisset, nos ut HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote219sym#sdfootnote219sym" 219 canthari HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote220sym#sdfootnote220sym" 220 libenter volveremur in ster<I83, f. 33va>core. Debemus HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote221sym#sdfootnote221sym" 221 aliquid amplius habere HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote222sym#sdfootnote222sym" 222 animalibus utpote HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote223sym#sdfootnote223sym" 223 rationabiles HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote224sym#sdfootnote224sym" 224 homines et caelestium sensuum HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote225sym#sdfootnote225sym" 225 capaces, quibus summi studii esse debet HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote226sym#sdfootnote226sym" 226 ab omni inquinamen<SG670, p. 36b>to cordis HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote227sym#sdfootnote227sym" 227 conscientiam HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote228sym#sdfootnote228sym" 228 custodire.
-Bonum HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote229sym#sdfootnote229sym" 229 est autem et puritati HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote230sym#sdfootnote230sym" 230 conveniens etiam corpus aqua HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote231sym#sdfootnote231sym" 231 diluere HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote232sym#sdfootnote232sym" 232  HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote233sym#sdfootnote233sym" 233. Bonum vero dico non quasi principale illud, in quo mens purificatur HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote234sym#sdfootnote234sym" 234, sed quod sequela HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote235sym#sdfootnote235sym" 235  HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote236sym#sdfootnote236sym" 236 sit illius boni hoc, in quo caro diluitur. <VD38, f. 31rb> Sic enim et magister noster quosdam pharisaeorum et scribarum, qui videntur HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote237sym#sdfootnote237sym" 237 esse ceteris meliores et a vulgo <V630, f. 18rb> separati, increpabat HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote238sym#sdfootnote238sym" 238 dicens HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote239sym#sdfootnote239sym" 239 eos hypocritas, quia ea solummodo, quae hominibus videbantur, purificabant, corda vero, quae solus deus aspicit, inquinata relinquebant et sordida. Ad quosdam ergo ex ipsis, non ad omnes, dicebat: Vae vobis, scribae et pharisaei hypocritae, quia HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote240sym#sdfootnote240sym" 240 mundatis <N442, f. 18vb> calicis et parapsidis HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote241sym#sdfootnote241sym" 241, quod deforis est, intus HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote242sym#sdfootnote242sym" 242 autem plena sunt sordibus. Pharisaee caece, munda prius, quod intus est, et, quod deforis est, erit mundum. Vere enim si mens mundetur HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote243sym#sdfootnote243sym" 243 luce HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote244sym#sdfootnote244sym" 244 scientiae, cum ipsa fuerit munda ac splendida, tunc etiam eius, <SG670, p. 37a> qui deforis HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote245sym#sdfootnote245sym" 245 est, hominis ipsa necessario curam gerit, id est carnis suae, ut et ipsa HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote246sym#sdfootnote246sym" 246 purificetur. Ubi HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote247sym#sdfootnote247sym" 247 autem ista, quae deforis HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote248sym#sdfootnote248sym" 248 est, purificatio HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote249sym#sdfootnote249sym" 249 carnis neglegitur, certum est ibi HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote250sym#sdfootnote250sym" 250 neque HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote251sym#sdfootnote251sym" 251 de puritate mentis ac mundicia cordis curam HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote252sym#sdfootnote252sym" 252 geri HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote253sym#sdfootnote253sym" 253. Ita ergo fit HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote254sym#sdfootnote254sym" 254, ut is, qui intrinsecus HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote255sym#sdfootnote255sym" 255 mundus est, mundetur HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote256sym#sdfootnote256sym" 256 sine dubio et extrinsecus, non semper HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote257sym#sdfootnote257sym" 257 autem is, qui mundatur HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote258sym#sdfootnote258sym" 258 extrinsecus, etiam intrinsecus mundus est, mundetur HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote259sym#sdfootnote259sym" 259 sine dubio et extrinsecus. Non semper HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote260sym#sdfootnote260sym" 260 autem is HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote261sym#sdfootnote261sym" 261, qui mundatur extrinsecus, etiam intrinsecus mundus est, videlicet cum HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote262sym#sdfootnote262sym" 262 ait HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote263sym#sdfootnote263sym" 263  HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote264sym#sdfootnote264sym" 264 haec, ut hominibus placeat.
-Sed et illa species castimoniae observan<VD38, f. 31va>da est, uti ne passim et libidinis solius causa HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote265sym#sdfootnote265sym" 265 feminis coeatur HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote266sym#sdfootnote266sym" 266  HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote267sym#sdfootnote267sym" 267, sed posteritatis reparandae gratia, quae observantia, cum etiam in nonnullis pecudibus HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote268sym#sdfootnote268sym" 268 inveniatur, pudori HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote269sym#sdfootnote269sym" 269 est, si non ab HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote270sym#sdfootnote270sym" 270 hominibus rationabilibus et deum colentibus observetur. Ergo omnes peccaverunt et egent auxilio HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote271sym#sdfootnote271sym" 271 dei.
-Propter quod, carissimi, sectamini semper caritatem et aemulamini HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote272sym#sdfootnote272sym" 272 meliora et spiritalia, <I83, f. 34ra> et adiuvate HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote273sym#sdfootnote273sym" 273 <SG670, p. 37b> vos invicem, ut deo semper in omnibus placere valeatis. Amen.
+Clemens Romanae urbis episcopus carissimis fratribus Iulio et Iuliano ac <SG670, p. 30a> reliquis consodalibus 4 nostris gentibusque 5, quae circa vos sunt.
+Oportet 6, fratres, omnes doctores, qui <V630, f. 17ra> ad salutem animarum instituti sunt et ad lucrandas animas episcopi sunt consecrati, <VD38, f. 28vb> pro cunctis sollicitudinem gerere et errantes ad viam veritatis et ad portum salutis reducere. Et licet propter gentes, quae circa vos sunt, in modico vos errasse contigerit 7, melius tamen est 8 redire <O93, f. 3rb> ad veritatis 9 viam quam diutius in ipso errore perdurare. Quoscumque enim de his, qui vos errare fecerunt 10, vel de his, qui adhuc verbum praedicationis non audierunt 11, potestis, vobiscum assumite et ad viam veritatis reducite, ne 12 in<I83, f.30vb>fructuosi, sed 13 fructuosi domino inveniamini 14. Et quoniam quidem, sicut terra 15 cultore neglecta spinas et 16 tribulos necessario producit, ita sensus vester longi temporis incuria 17 multas et noxias opiniones rerum et intellegentias falsae scientiae germinavit, opus est nunc multa diligentia 18 ad excolendum ius 19 <SG670, f. 30b> mentis vestrae 20, ut hic 21 sermo veritatis, qui est verus et diligens 22 cordis colonus 23, assiduis excolat 24 disciplinis. Vestrum ergo est praebere oboedientiam et occupationes 25 ac sollicitudines <VD38, f. 29ra> superfluas amputare, ne bonum verbi semen 26 enecet 27 noxium germen. Potest 28 enim fieri, ut multi 29 temporis neglegentiam brevis et assidua reparet 30 diligentia.
+Incertum namque est uniuscuiusque vitae 31 tempus, et ideo festinandum est ad salutem, ne forte cunc<Bcan4, f. 37r>tantem 32  33 mors repentina praeveniat. Et ob 34 hoc acrius innitendum est 35, ut, dum est temporis spatium, collecta malae consuetudinis 36 vitia 37 resecentur 38  39. Quod non aliter facere poteritis 40, nisi, ut irascamini quodammodo adversum vosmetipsos, pro <I83, f. 31ra> his, quae 41 inutiliter gessistis ac turpiter. Haec 42 enim 43 est iusta 44 et necessaria iracundia, ut unusquisque 45 in his 46, quibus erravit et perperam 47  48 gessit, indignetur et semetipsum accuset. Ex qua indignatione accenditur in nobis ignis quidam, qui velut <SG670, p. 31a> agro sterili 49 immissus, consumptis et excoctis radicibus pessimae voluptatis, bono semini 50 verbi dei fecundiorem cordis praeparat 51 glebam. Puto autem, quod satis dignas habeatis causas iracundiae, ex 52 quibus iustissimus ignis iste coalescat 53, si consideretis, in quantos vos errores deduxerit 54 ignorantiae malum, <N442, f. 17vb> quan<VD38, f. 29rb>tosque lapsus 55 et quanta praecipitia 56 ad peccandum dedit 57, a 58 quantis vos bonis abstraxit, et in quae praecipitavit mala, et, quod est super omnia gravius, quod 59 vos in futuro saeculo aeternis poenis obnoxios 60 fecit. Nonne pro his omnibus, ubi vobis veritatis lumen effulsit, ignis <V630, f. 17rb> iustissimae indignationis accenditur et iracundiae deo placitae intra vos consurgit incendium, quo consumatur et radicitus inte<I83, f. 31rb>reat 61 omne germen, sicut 62 forte intra vos malae concupiscentiae pullulavit? Unde et ipse 63, qui misit nos, cum venisset et omnem mundum vidisset ad maliciam declinasse, non con<SG670, p. 31b>tinuo ei pacem in erroribus posito dedit, ne eum confirmaret in malis, sed ignorantiae eius ruinis scientiam veritatis opposuit 64, ut, si, qui forte 65 resipiscerent 66  67  68 et lumen veritatis aspicerent, deceptos se et in praecipitia erroris abstractos merito dolerent et iracundiae salutaris ignem adversum deceptricem suam conciperent ignorantiam. Ob hoc itaque dicebat: Ignem veni mittere in terram, quem volo, ut accendatur 69. Est ergo pugna quaedam, quae gerenda nobis est in hac vita.
+Sermo enim veritatis et scientiae 70 necessario separat homines ab errore et ignorantia, sicut 71 saepe videmus putre<VD38, f. 29va>factas et emortuas 72 corporis carnes a connexione viventium membrorum ferro secantes 73 separari. Tale ergo aliquid est, quod 74 agit 75 veritatis 76 agnitio. Necesse est enim, ut salutis causa filius, verbi gratia, qui sermonem receperit <I83, f. 31va> veritatis a parentibus separetur incredulis aut rursum pater separetur a filio 77 <SG670, p. 32a> aut filia a matre. Et hoc modo inter propinquos et consanguineos 78 credentes atque incredulos scientiae atque ignorantiae veritatisque et erroris 79 pugna consurgit. Et 80 ob hoc iterum dicebat, qui 81 nos misit: Non veni 82 pacem mittere in terra 83, sed gladium. Quod 84 si 85 dicit aliquis: Et quomodo iustum videtur separari filios a parentibus? Audi quomodo: quia, si 86 cum ipsis in 87 errore permaneant, neque illis proderunt, et ipsi 88 cum illis pariter interibunt. Iustum 89 igitur et valde iustum est separari eum, qui se 90 dari vult, ab eo, qui non vult. Sed et illud averte 91, quia 92 non ex illis, qui rectius intellegunt, venit ista separatio. Illi 93  94 enim velint 95 esse 96 pariter et prodesse his et docere meliora. Sed est 97 istud proprium ignorantiae vitium, ut confutantem 98 se veritatis lucem non 99 ferat habere de proximo, et ideo ex illis ista nascitur separatio. Nam qui scientiam veritatis accipiunt, quia boni<VD38, f. 29vb>ta<I83, f. 31vb>tis <SG670, p. 32b> plena est, <Bcan4, f. 37v> tamquam a 100 bono deo 101 datam cupiunt eam, si fieri potest, cum 102 omnibus habere communem, etiam cum his, qui oderunt eos et persequuntur. Sciunt 103 enim, quia 104 peccatum ipsorum causa <O93, f. 3vb> ignorantiae est. Propterea 105 idemque 106 ipse magister, cum ab his, qui <N442, f. 18ra> igno<V630, f. 17va>rabant eum, duceretur ad crucem, orabat patrem pro interfectoribus suis et dicebat: Pater, dimitte his 107 peccatum, nesciunt enim, quid faciunt. Imitantes quoque discipuli magistrum, etiam ipsi, cum paterentur, similiter pro interfectoribus suis orabant. Quod si disciplina nobis est orare etiam pro interfectoribus et persecutoribus nostris, quomodo non etiam parentum et propinquorum persecutiones ferre et pro conversione eorum orare credimur 108?
+Tum 109 deinde etiam illud diligentius consideremus, quae sit nobis causa parentes diligendi. Pro eo, inquit, quod 110 vitae nostrae videntur auctores. Auctores quidem vitae <SG670, p. 33a> nostrae parentes non sunt, sed ministri. Non enim vitam praebent, sed ingrediendi nobis ad <I83, f. 32ra> hanc vitam exhibent ministerium, auctor autem 111 vitae unus et solus est deus. Si autem auctorem vitae diligere volumus, illud 112 nobis esse diligendum sciamus. Sed illum, inquit 113, cognoscere 114 potuimus, istos autem et novimus <VD38, f. 30ra> et in affectu habemus. Esto, non potuistis cognoscere, quid sit deus, qui tamen 115 non sit deus, perfacile scire potuistis. Nam quomodo latere potuit hominem, quod 116 lignum aut lapis aut aes vel alia huiusmodi materia non sit 117? Quod si in his, quae facile 118 depraehendere potuistis, animum ad discutiendum 119 noluistis intendere, certum est, quia et 120 in agnitione dei impediti estis, non impossibilitatis sed ignaviae 121 vitio. Nam 122, si voluissetis, ex his 123 ipsis utilibus simulacris profecto accepissetis intellegentiae viam 124. Certum est, quia per ferrum facta sunt simulacra, ferrum vero per ignem confectum est. <SG670, p. 33b> Qui 125 ignis aqua exstinguitur, aqua autem per spiritum movetur, spiritus autem a deo initium habet. Sic enim dicit Moyses propheta: <I83, f. 32rb> In principio fecit deus caelum et terram. Terra autem erat 126 invisibilis et incomposita 127, et tenebrae erant super faciem abyssi, et spiritus dei 128 erat super aquas 129. Qui 130 spiritus iussu 131 dei quasi 132 ipsa conditoris manus lucem separavit a tenebris, et post 133 illud invisibile 134 caelum 135 istud visibile 136 produxit, ut superiora quidem habitaculum faceret angelis, inferiora vero 137 hominibus. Propter vos ergo 138 iussu dei aqua, quae 139 erat super faciem terrae, secessit, ut terra vobis produceret fructus. Cui etiam humorum venas latenter inseruit, ut <VD38, f. 30rb> vobis ex ea profluerent 140 fontes et flumina. Propter vos producere iussa est animantia et omnia, quae vestro usui voluntatique servirent 141. Aut non propter vos venti spirant, ut ex ipsis con<V630, f. 17vb>cipiens fructus vobis terra parturiat? Non 142 propter vos imbres perfluunt 143 et tempora vicissitudines mutant? Non 144 propter vos sol oritur <SG670, p. 34a> et occidit, et muta<N442, f. 18rb>tiones 145 luna 146 perpetitur 147? Propter vos mare exhibet famulatum 148 suum, ut vobis ingratis cuncta subiaceant. Nonne pro his omnibus iusta <I83, f. 32va> erit ultionis poena, quia horum omnium largitorem, quem ante omnia et agnoscere et venerari debuistis 149, solum prae ceteris ignoratis? Sed et nunc isdem 150 vos 151 adhuc 152 intellegentiam eis 153 duco 154. Videtis etenim 155, quod omnia gignuntur ex aquis, aqua vero per unigenitum ex initio facta est, unigeniti vero omnipotens deus caput est, per quem tali ordine, ut <Bcan4, f. 38r> supra diximus, pervenitur ad patrem. Cum autem perveneritis, agnoscite hanc esse voluntatem eius, ut per aquas, que primae creatae sunt, denuo renascamini. Qui enim regeneratus fuerit per aquam, bonis operibus repletus 156 heres efficitur eius, a quo in incorruptione 157 generatus 158 est. Propter quod paratis animis accedite quasi filii <VD38, f. 30va> ad patrem, ut peccata vestra diluantur 159 et causa eorum sola <SG670, p. 34b> ignorantia fuisse probetur 160 apud deum. Nam, si post agnitionem horum permanetis in 161 incredulitatem 162, vobis iam perditionis 163 vestrae causa et non ignorantiae reputabitur.
+Nec 164 putetis, quod, etiam 165 si omnem pietatem colatis 166 omnemque 167 iustitiam, baptismum vero <I83, f. 32vb> non accipitis 168, spem possitis 169 habere apud deum, immo maiore 170 poena 171 digni eritis, qui bona opera non bene operati estis. Confertur 172 enim meritum boni 173 homini 174 ex bonis gestis, sed si ita gerantur 175, sicut deus iubet. Deus autem iussit omnem colentem se baptismo consignari. Quod si vos rennueritis 176 et vestrae voluntati magis quam dei obtemperetis, contrarii sine dubio et inimici estis voluntati eius. Sed dicitis fortasse: Quid confert aquae baptismus 177 ad dei cultum? Primo quidem, quia, quod deo placuit, impletur. Secundo, quia regenerato 178 ex 179 aquis et deo renato 180 fragilitas prioris nativitatis, quae vobis per hominem facta est, amputatur, <SG670, p. 35a> et ita demum 181 pervenire poteritis ad salutem, aliter impossibile est. Sic enim nobis cum sacramento verus propheta testatus est dicens: Amen, dico vobis, nisi quis 182 denuo renatus fuerit ex aqua viva, non introibit in regnum 183 caelorum. <VD38, f. 30vb> Et ideo accelerate 184  185, est enim in aquis istis misericordia eius quaedam, quae ex initio ferebatur super eas, <I83, f. 33ra> et agnoscit eos, qui baptizantur sub <O93, f. 4ra> appellatione triplicis sacramenti 186, <V630, f. 18ra> et eripit eos de suppliciis futuris quasi donum 187 quoddam offerens deo animas per baptismum consecratas. Confugite ergo ad aquas istas, solae sunt enim, quae possunt vim futuri ignis exstinguere. Ad quas, qui 188 moratur 189 <N442, f. 18va> accedere, constat in eo infidelitatis adhuc idolum permanere et ab ipso prohiberi ad aquas, quae salutem conferunt 190  191, properare. Sive enim iustus, sive sit 192 iniustus 193, baptismum <SG670, p. 35b> per omnia necessarium est, iusto quidem 194, ut adimpleatur in eo perfectio et regeneretur deo, iniusto vero, ut peccatorum, quae gessit, remissio concedatur. Omnibus ergo festinandum est sine 195 mora renasci deo et 196 demum consignari 197 ab episcopo, id est septiformem gratiam spiritus 198 sancti percipere, quia incertus est uniuscuiusque exitus vitae. Cum autem regeneratus fuerit per aquam et postmodum septiformi spiritus gratia ab episcopo, ut memoratum est, confirmatus, quia 199 aliter perfectus esse christianus nequa<I83, f. 33rb>quam poterit, nec sedem habere inter perfectos, si non necessitate, sed incuria aut voluntate remanserit, ut a 200 beato Petro accepimus, et ceteri sancti apostoli praecipiente domino docuerunt, <VD38, f. 31ra> et demum 201 ex operibus bonis ostendat 202 in se similitudinem 203 eius, qui eum genuit, patris. Post 204 hac 205 vero agnoscat deum honorare, honor autem <SG670, p. 36a> eius est 206, ut ita vivat, sicut ipse vult. Vult autem 207 unumquemque ita vivere, ut homicidium et adulterium nesciat, odium et avaritiam fugiat, iram, superbiam, iactantiam respuat et exsecretur 208, invidiam quoque 209  210 et cetera his similia penitus a se ducat aliena.
+Est 211 sane propria quaedam nostrae <Bcan4, f. 38v> religionis observantia, quae non tam imponitur hominibus, quam proprie 212 ab unoquoque deum colente causa puritatis expetitur 213  214. De castimoniae dico cautela 215, cuius species multae sunt. Sed primo, ut observet unusquisque, ne menstruatae mulieri misceatur, hoc enim exsecrabile 216 ducit 217  218 lex dei. Quod et si lex de his non admonuisset, nos ut 219 canthari 220 libenter volveremur in ster<I83, f. 33va>core. Debemus 221 aliquid amplius habere 222 animalibus utpote 223 rationabiles 224 homines et caelestium sensuum 225 capaces, quibus summi studii esse debet 226 ab omni inquinamen<SG670, p. 36b>to cordis 227 conscientiam 228 custodire.
+Bonum 229 est autem et puritati 230 conveniens etiam corpus aqua 231 diluere 232  233. Bonum vero dico non quasi principale illud, in quo mens purificatur 234, sed quod sequela 235  236 sit illius boni hoc, in quo caro diluitur. <VD38, f. 31rb> Sic enim et magister noster quosdam pharisaeorum et scribarum, qui videntur 237 esse ceteris meliores et a vulgo <V630, f. 18rb> separati, increpabat 238 dicens 239 eos hypocritas, quia ea solummodo, quae hominibus videbantur, purificabant, corda vero, quae solus deus aspicit, inquinata relinquebant et sordida. Ad quosdam ergo ex ipsis, non ad omnes, dicebat: Vae vobis, scribae et pharisaei hypocritae, quia 240 mundatis <N442, f. 18vb> calicis et parapsidis 241, quod deforis est, intus 242 autem plena sunt sordibus. Pharisaee caece, munda prius, quod intus est, et, quod deforis est, erit mundum. Vere enim si mens mundetur 243 luce 244 scientiae, cum ipsa fuerit munda ac splendida, tunc etiam eius, <SG670, p. 37a> qui deforis 245 est, hominis ipsa necessario curam gerit, id est carnis suae, ut et ipsa 246 purificetur. Ubi 247 autem ista, quae deforis 248 est, purificatio 249 carnis neglegitur, certum est ibi 250 neque 251 de puritate mentis ac mundicia cordis curam 252 geri 253. Ita ergo fit 254, ut is, qui intrinsecus 255 mundus est, mundetur 256 sine dubio et extrinsecus, non semper 257 autem is, qui mundatur 258 extrinsecus, etiam intrinsecus mundus est, mundetur 259 sine dubio et extrinsecus. Non semper 260 autem is 261, qui mundatur extrinsecus, etiam intrinsecus mundus est, videlicet cum 262 ait 263  264 haec, ut hominibus placeat.
+Sed et illa species castimoniae observan<VD38, f. 31va>da est, uti ne passim et libidinis solius causa 265 feminis coeatur 266  267, sed posteritatis reparandae gratia, quae observantia, cum etiam in nonnullis pecudibus 268 inveniatur, pudori 269 est, si non ab 270 hominibus rationabilibus et deum colentibus observetur. Ergo omnes peccaverunt et egent auxilio 271 dei.
+Propter quod, carissimi, sectamini semper caritatem et aemulamini 272 meliora et spiritalia, <I83, f. 34ra> et adiuvate 273 <SG670, p. 37b> vos invicem, ut deo semper in omnibus placere valeatis. Amen.
 
 O93, f. 4ra; N442, f. 18vb; V630, f. 18rb; I83, f. 34 ra; VD38, f. 31va; SG670, f. 37b; Bcan4, f. 38v
 
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote1anc#sdfootnote1anc" 1 ITEM] LXXIIII Item Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote2anc#sdfootnote2anc" 2 PAPAE SCRIPTA DISCIPULIS SUIS, QUI MALORUM HOMINUM PERSUASIONIBUS ALIQUATENUS DEVIARUNT, ET HIS ATQUE GENTIBUS, INTER QUAS HABITABANT, DIRECTA] EXCERPTA DE VOLUMINE QUOD DICITUR ITINERARIUM SANCTI PETRI DE CAThECIZANDIS RUDIBUS SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote3anc#sdfootnote3anc" 3 MAIORUM V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote4anc#sdfootnote4anc" 4 am Rande consociis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote5anc#sdfootnote5anc" 5 gentibusque quae korr. aus gentibus quaeque SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote6anc#sdfootnote6anc" 6 Oportet] Oportet vos Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote7anc#sdfootnote7anc" 7 contingerit Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote8anc#sdfootnote8anc" 8 est fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote9anc#sdfootnote9anc" 9 veritatis viam] viam veritatis Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote10anc#sdfootnote10anc" 10 fecerunt korr. aus fecerint SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote11anc#sdfootnote11anc" 11 audierunt] audierunt si korr. aus audierunt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote12anc#sdfootnote12anc" 12 nec Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote13anc#sdfootnote13anc" 13 sed fructuosi fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote14anc#sdfootnote14anc" 14 inveniatis I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote15anc#sdfootnote15anc" 15 terra cultore neglecta] cultore neglecta terra V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote16anc#sdfootnote16anc" 16 et tribulos] tribulosque Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote17anc#sdfootnote17anc" 17 am Rande neglegentia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote18anc#sdfootnote18anc" 18 diligentia ad excolendum korr. aus diligentia O93
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote19anc#sdfootnote19anc" 19 ius] vire korr. aus vis V630; vas VD38; rus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote20anc#sdfootnote20anc" 20 vestrae ut] vestrae korr. aus vestrae et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote21anc#sdfootnote21anc" 21 hunc SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote22anc#sdfootnote22anc" 22 diligendus korr. aus diligens V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote23anc#sdfootnote23anc" 23 colono V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote24anc#sdfootnote24anc" 24 excolet V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote25anc#sdfootnote25anc" 25 occupationis I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote26anc#sdfootnote26anc" 26 semen enecet] semine necet Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote27anc#sdfootnote27anc" 27 am Rand eoccidat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote28anc#sdfootnote28anc" 28 Potest korr. aus Post VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote29anc#sdfootnote29anc" 29 multum I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote30anc#sdfootnote30anc" 30 am Rande restauret VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote31anc#sdfootnote31anc" 31 vitae tempus] tempus vitę Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote32anc#sdfootnote32anc" 32 am Rande dubitantem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote33anc#sdfootnote33anc" 33 cunctantem] cum tantae, interlinear cunctantem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote34anc#sdfootnote34anc" 34 ob fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote35anc#sdfootnote35anc" 35 est] est temporis spatio SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote36anc#sdfootnote36anc" 36 consuetudinis] consuetudinis ac leatis korr. aus consuetudinis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote37anc#sdfootnote37anc" 37 vitia resecentur fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote38anc#sdfootnote38anc" 38 am Rande abscidantur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote39anc#sdfootnote39anc" 39 resecentur korr. aus recensentur V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote40anc#sdfootnote40anc" 40 poteris I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote41anc#sdfootnote41anc" 41 quem Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote42anc#sdfootnote42anc" 42 am Rande LXXV Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote43anc#sdfootnote43anc" 43 enim est] est enim SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote44anc#sdfootnote44anc" 44 iusta] utilis vita V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote45anc#sdfootnote45anc" 45 unusquisque korr. aus unisquisque SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote46anc#sdfootnote46anc" 46 his] his in V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote47anc#sdfootnote47anc" 47 am Rande perversam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote48anc#sdfootnote48anc" 48 perpera Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote49anc#sdfootnote49anc" 49 stereli Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote50anc#sdfootnote50anc" 50 semine V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote51anc#sdfootnote51anc" 51 praeparet korr. aus praeparat SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote52anc#sdfootnote52anc" 52 et V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote53anc#sdfootnote53anc" 53 concalescat SG670; calescat Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote54anc#sdfootnote54anc" 54 deducerit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote55anc#sdfootnote55anc" 55 am Rande casus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote56anc#sdfootnote56anc" 56 am Rande ruinas VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote57anc#sdfootnote57anc" 57 dedit] dedit et korr. aus dedit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote58anc#sdfootnote58anc" 58 Ad Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote59anc#sdfootnote59anc" 59 quod korr. aus quos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote60anc#sdfootnote60anc" 60 am Rande debitores VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote61anc#sdfootnote61anc" 61 intereat korr. aus interea SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote62anc#sdfootnote62anc" 62 sicut] si quit VD38; si quod SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote63anc#sdfootnote63anc" 63 ipsi I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote64anc#sdfootnote64anc" 64 apposuit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote65anc#sdfootnote65anc" 65 fore Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote66anc#sdfootnote66anc" 66 am Rande reverterentur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote67anc#sdfootnote67anc" 67 resipiscerent korr. aus respicerent I83; respicerent Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote68anc#sdfootnote68anc" 68 resipiscerent et lumen veritatis aspicerent korr. aus resipiscerent VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote69anc#sdfootnote69anc" 69 accendatur korr. aus accedatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote70anc#sdfootnote70anc" 70 scientia SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote71anc#sdfootnote71anc" 71 Sicut korr. aus Sicut enim SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote72anc#sdfootnote72anc" 72 mortuas N442; I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote73anc#sdfootnote73anc" 73 sectantes O93; secantis V630; secante SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote74anc#sdfootnote74anc" 74 quod agit korr. aus quod O93
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote75anc#sdfootnote75anc" 75 ait V630; I83; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote76anc#sdfootnote76anc" 76 veritas Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote77anc#sdfootnote77anc" 77 filiis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote78anc#sdfootnote78anc" 78 consanguineos korr. aus sanguineos Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote79anc#sdfootnote79anc" 79 erroris korr. aus erroribus V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote80anc#sdfootnote80anc" 80 am Rande LXXVI Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote81anc#sdfootnote81anc" 81 qui korr. aus quia SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote82anc#sdfootnote82anc" 82 venit Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote83anc#sdfootnote83anc" 83 terram SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote84anc#sdfootnote84anc" 84 Sed korr. aus Quod SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote85anc#sdfootnote85anc" 85 si fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote86anc#sdfootnote86anc" 86 si cum] cum si V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote87anc#sdfootnote87anc" 87 sine N442; I83; VD38; in korr. aus sine Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote88anc#sdfootnote88anc" 88 sic VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote89anc#sdfootnote89anc" 89 Iustum korr. aus Iustum est SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote90anc#sdfootnote90anc" 90 se dari] salvari V630; faeda SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote91anc#sdfootnote91anc" 91 adverte korr. aus averte V630; adverte SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote92anc#sdfootnote92anc" 92 quia korr. aus qui VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote93anc#sdfootnote93anc" 93 Ille Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote94anc#sdfootnote94anc" 94 Illi enim velint] Ille enim vult SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote95anc#sdfootnote95anc" 95 vellent korr. aus velint N442; volunt V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote96anc#sdfootnote96anc" 96 interesse SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote97anc#sdfootnote97anc" 97 et V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote98anc#sdfootnote98anc" 98 am Rande confusionem sibi ingerentem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote99anc#sdfootnote99anc" 99 am Rande non sustineat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote100anc#sdfootnote100anc" 100 a bono deo] a bonedi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote101anc#sdfootnote101anc" 101 dei VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote102anc#sdfootnote102anc" 102 com SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote103anc#sdfootnote103anc" 103 Scient O93
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote104anc#sdfootnote104anc" 104 quia peccatum ipsorum causa ignorantiae est] peccatum ipsorum causam ignorantiae esse SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote105anc#sdfootnote105anc" 105 Propterea idemque] Propter eo idemque korr. aus Propter eodemque O93; Proptereque idem korr. aus Propterea idemque SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote106anc#sdfootnote106anc" 106 denique V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote107anc#sdfootnote107anc" 107 eis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote108anc#sdfootnote108anc" 108 credimur korr. aus credimus V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote109anc#sdfootnote109anc" 109 am Rande LXXVII Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote110anc#sdfootnote110anc" 110 quia N442
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote111anc#sdfootnote111anc" 111 autem vite korr. aus autem O93
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote112anc#sdfootnote112anc" 112 illum korr. aus illud V630; illum VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote113anc#sdfootnote113anc" 113 inquiunt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote114anc#sdfootnote114anc" 114 cognoscere] cognoscere non V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote115anc#sdfootnote115anc" 115 tamen] tamen quid SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote116anc#sdfootnote116anc" 116 qui Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote117anc#sdfootnote117anc" 117 sit] sit deus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote118anc#sdfootnote118anc" 118 facere I83; VD38; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote119anc#sdfootnote119anc" 119 discutiendum korr. aus discutiedum I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote120anc#sdfootnote120anc" 120 et fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote121anc#sdfootnote121anc" 121 am Rande stultitię VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote122anc#sdfootnote122anc" 122 am Rande LXXVIII Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote123anc#sdfootnote123anc" 123 his fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote124anc#sdfootnote124anc" 124 am Rande rationem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote125anc#sdfootnote125anc" 125 quia I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote126anc#sdfootnote126anc" 126 erat fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote127anc#sdfootnote127anc" 127 composita O93; inconposita korr. aus conposita V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote128anc#sdfootnote128anc" 128 di VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote129anc#sdfootnote129anc" 129 eam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote130anc#sdfootnote130anc" 130 Qui fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote131anc#sdfootnote131anc" 131 iussum O93
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote132anc#sdfootnote132anc" 132 am Rande veritati oponitur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote133anc#sdfootnote133anc" 133 posuit I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote134anc#sdfootnote134anc" 134 invisibilem Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote135anc#sdfootnote135anc" 135 caelum istud visibile fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote136anc#sdfootnote136anc" 136 visibilem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote137anc#sdfootnote137anc" 137 vero fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote138anc#sdfootnote138anc" 138 ergo fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote139anc#sdfootnote139anc" 139 quae korr. aus qua VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote140anc#sdfootnote140anc" 140 profluerent korr. aus fluerent O93; profluerent korr. aus profuerent VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote141anc#sdfootnote141anc" 141 deservirent VD38; deservirent korr. aus servirent Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote142anc#sdfootnote142anc" 142 Nonne korr. aus Non O93
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote143anc#sdfootnote143anc" 143 profluunt V630; N442; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote144anc#sdfootnote144anc" 144 Nonne korr. aus Non O93
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote145anc#sdfootnote145anc" 145 mutationes korr. aus mutataones V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote146anc#sdfootnote146anc" 146 lunae I83; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote147anc#sdfootnote147anc" 147 am Rande sustinet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote148anc#sdfootnote148anc" 148 am Rande servitium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote149anc#sdfootnote149anc" 149 debuistis solum korr. aus debuistis V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote150anc#sdfootnote150anc" 150 idem V630; isdem fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote151anc#sdfootnote151anc" 151 interlinear bis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote152anc#sdfootnote152anc" 152 adhuc] adhuc in korr. aus adhuc VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote153anc#sdfootnote153anc" 153 interlinear vel eius V630; eius I83; VD38; SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote154anc#sdfootnote154anc" 154 dico SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote155anc#sdfootnote155anc" 155 enim I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote156anc#sdfootnote156anc" 156 repletus korr. aus repletis O93; repletis I83; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote157anc#sdfootnote157anc" 157 incorruptionem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote158anc#sdfootnote158anc" 158 regeneratus V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote159anc#sdfootnote159anc" 159 am Rande purgentur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote160anc#sdfootnote160anc" 160 probet O93; N442; I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote161anc#sdfootnote161anc" 161 in fehlt I83; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote162anc#sdfootnote162anc" 162 incredulitatem korr. aus credulitatem O93; incredulitate VD38; incredulitate korr. aus incredulite SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote163anc#sdfootnote163anc" 163 preditionis I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote164anc#sdfootnote164anc" 164 am Rande LXXVIIII Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote165anc#sdfootnote165anc" 165 iam I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote166anc#sdfootnote166anc" 166 am Rande diligatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote167anc#sdfootnote167anc" 167 omnemque iustitiam] omnem substantiam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote168anc#sdfootnote168anc" 168 accipiatis VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote169anc#sdfootnote169anc" 169 possitis korr. aus positis V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote170anc#sdfootnote170anc" 170 maiori N442; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote171anc#sdfootnote171anc" 171 pona I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote172anc#sdfootnote172anc" 172 Confertur korr. aus Fertur O93
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote173anc#sdfootnote173anc" 173 boni fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote174anc#sdfootnote174anc" 174 hominis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote175anc#sdfootnote175anc" 175 generantur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote176anc#sdfootnote176anc" 176 am Rande respueritis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote177anc#sdfootnote177anc" 177 baptismum I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote178anc#sdfootnote178anc" 178 regeneratio I83; regenerata SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote179anc#sdfootnote179anc" 179 et VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote180anc#sdfootnote180anc" 180 renovata SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote181anc#sdfootnote181anc" 181 demun Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote182anc#sdfootnote182anc" 182 quis korr. aus qui SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote183anc#sdfootnote183anc" 183 regnu O93
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote184anc#sdfootnote184anc" 184 am Rande festinate VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote185anc#sdfootnote185anc" 185 accellarate Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote186anc#sdfootnote186anc" 186 sacramenti korr. aus sacramentis Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote187anc#sdfootnote187anc" 187 domum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote188anc#sdfootnote188anc" 188 quisquis korr. aus quiquis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote189anc#sdfootnote189anc" 189 am Rande tardat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote190anc#sdfootnote190anc" 190 am Rande tribuunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote191anc#sdfootnote191anc" 191 salutem conferunt korr. aus salutem V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote192anc#sdfootnote192anc" 192 sit fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote193anc#sdfootnote193anc" 193 iniustus korr. aus iniustus per Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote194anc#sdfootnote194anc" 194 quidem ut korr. aus quidem Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote195anc#sdfootnote195anc" 195 sine korr. aus sive SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote196anc#sdfootnote196anc" 196 am Rande Quod prosit ultima consignatio I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote197anc#sdfootnote197anc" 197 consignare I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote198anc#sdfootnote198anc" 198 spiritus sancti] sancti spiritus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote199anc#sdfootnote199anc" 199 quia korr. aus qui N442; qui V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote200anc#sdfootnote200anc" 200 a beato Petro] habeat quod a petro korr. aus habeat quod SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote201anc#sdfootnote201anc" 201 am Rande postea VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote202anc#sdfootnote202anc" 202 ostendit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote203anc#sdfootnote203anc" 203 similitudine V630; I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote204anc#sdfootnote204anc" 204 am Rande LXXX Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote205anc#sdfootnote205anc" 205 haec korr. aus hac V630; haec N442; SG670; Bcan4; fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote206anc#sdfootnote206anc" 206 est fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote207anc#sdfootnote207anc" 207 autem] autem ut Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote208anc#sdfootnote208anc" 208 am Rande abhorret VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote209anc#sdfootnote209anc" 209 am Rande etiam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote210anc#sdfootnote210anc" 210 quoque et cetera korr. aus quoque O93
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote211anc#sdfootnote211anc" 211 am RandeQuod multe sunt species castimonię VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote212anc#sdfootnote212anc" 212 proprię korr. aus propię O93
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote213anc#sdfootnote213anc" 213 am Randerequiritur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote214anc#sdfootnote214anc" 214 expetitur korr. aus expeditur V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote215anc#sdfootnote215anc" 215 cautele I83; cautela korr. aus cautele SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote216anc#sdfootnote216anc" 216 am Rande abhominabile VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote217anc#sdfootnote217anc" 217 am Rande iudicat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote218anc#sdfootnote218anc" 218 dicit SG670; Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote219anc#sdfootnote219anc" 219 ut canthari fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote220anc#sdfootnote220anc" 220 canthari] cathari non korr. aus cathari SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote221anc#sdfootnote221anc" 221 Debemus] Debemus enim korr. aus Debemus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote222anc#sdfootnote222anc" 222 habere] habere ab SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote223anc#sdfootnote223anc" 223 am Rande sicut VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote224anc#sdfootnote224anc" 224 rationabiles korr. aus rationabilis I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote225anc#sdfootnote225anc" 225 sensuum capaces] capaces sensuum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote226anc#sdfootnote226anc" 226 debeat SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote227anc#sdfootnote227anc" 227 cordis] cordis et I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote228anc#sdfootnote228anc" 228 conscientia I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote229anc#sdfootnote229anc" 229 am Rande Quod bonum sit ab omni inquinamento cordis conscientiam custodire et quod bonum sit etiam corpus aqua diluere V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote230anc#sdfootnote230anc" 230 puritati korr. aus puritate SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote231anc#sdfootnote231anc" 231 aquam I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote232anc#sdfootnote232anc" 232 am Rande mundare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote233anc#sdfootnote233anc" 233 deluere I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote234anc#sdfootnote234anc" 234 purificatur sed korr. aus purificatur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote235anc#sdfootnote235anc" 235 am Rande imitatio consecutio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote236anc#sdfootnote236anc" 236 sequela korr. aus requela SG670; sequens korr. aus sequenda Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote237anc#sdfootnote237anc" 237 videbantur VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote238anc#sdfootnote238anc" 238 increpat I83; SG670; increpabat korr. aus increbat VD38; increpabat korr. aus increpat Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote239anc#sdfootnote239anc" 239 dicens eos] eos dicens SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote240anc#sdfootnote240anc" 240 quia korr. aus qui I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote241anc#sdfootnote241anc" 241 am Rande scutellae VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote242anc#sdfootnote242anc" 242 inter Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote243anc#sdfootnote243anc" 243 videtur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote244anc#sdfootnote244anc" 244 luce] luce mundetur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote245anc#sdfootnote245anc" 245 foris SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote246anc#sdfootnote246anc" 246 ipsa purificetur] ipsam purificet SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote247anc#sdfootnote247anc" 247 am Rande Qui carnis purificationem neglegit solet contemnere munditiam mentis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote248anc#sdfootnote248anc" 248 foris SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote249anc#sdfootnote249anc" 249 purificatio carnis korr. aus purificatio O93
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote250anc#sdfootnote250anc" 250 ibi fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote251anc#sdfootnote251anc" 251 neque korr. aus ne VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote252anc#sdfootnote252anc" 252 curam korr. aus puram SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote253anc#sdfootnote253anc" 253 geri korr. aus gerit Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote254anc#sdfootnote254anc" 254 fit ut is korr. aus fit O93
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote255anc#sdfootnote255anc" 255 intrinsecus mundus est, mundetur sine dubio et extrinsecus; non semper autem is, qui mundatur extrinsecus korr. aus intrinsecus O93
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote256anc#sdfootnote256anc" 256 mundetur sine dubio et extrinsecus; non semper autem is, qui mundatur extrinsecus, etiam intrinsecus mundus est, mundetur sine dubio et extrinsecus. Non semper autem is, qui mundatur extrinsecus, etiam intrinsecus mundus est fehlt I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote257anc#sdfootnote257anc" 257 semper autem korr. aus semper SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote258anc#sdfootnote258anc" 258 mundantur I83
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote259anc#sdfootnote259anc" 259 mundetur sine dubio et extrinsecus Non semper autem is qui mundatur extrinsecus etiam intrinsecus mundus est fehlt I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote260anc#sdfootnote260anc" 260 semper autem korr. aus semper SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote261anc#sdfootnote261anc" 261 is korr. aus his V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote262anc#sdfootnote262anc" 262 am Rande cum facit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote263anc#sdfootnote263anc" 263 agit V630; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote264anc#sdfootnote264anc" 264 ait hęc korr. aus agit et Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote265anc#sdfootnote265anc" 265 causę Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote266anc#sdfootnote266anc" 266 am Rande commisceatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote267anc#sdfootnote267anc" 267 coeatur] coeat quis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote268anc#sdfootnote268anc" 268 pecoribus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote269anc#sdfootnote269anc" 269 pudoris V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote270anc#sdfootnote270anc" 270 hab korr. aus habo Bcan4
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote271anc#sdfootnote271anc" 271 auxilio korr. aus axilio V630
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote272anc#sdfootnote272anc" 272 am Rande sequimini VD38
-HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "sdfootnote273anc#sdfootnote273anc" 273 adiuvate korr. aus adiuvante SG670; Bcan4
+1 ITEM] LXXIIII Item Bcan4
+2 PAPAE SCRIPTA DISCIPULIS SUIS, QUI MALORUM HOMINUM PERSUASIONIBUS ALIQUATENUS DEVIARUNT, ET HIS ATQUE GENTIBUS, INTER QUAS HABITABANT, DIRECTA] EXCERPTA DE VOLUMINE QUOD DICITUR ITINERARIUM SANCTI PETRI DE CAThECIZANDIS RUDIBUS SG670
+3 MAIORUM V630
+4 am Rande consociis VD38
+5 gentibusque quae korr. aus gentibus quaeque SG670
+6 Oportet] Oportet vos Bcan4
+7 contingerit Bcan4
+8 est fehlt V630
+9 veritatis viam] viam veritatis Bcan4
+10 fecerunt korr. aus fecerint SG670
+11 audierunt] audierunt si korr. aus audierunt SG670
+12 nec Bcan4
+13 sed fructuosi fehlt V630
+14 inveniatis I83
+15 terra cultore neglecta] cultore neglecta terra V630
+16 et tribulos] tribulosque Bcan4
+17 am Rande neglegentia VD38
+18 diligentia ad excolendum korr. aus diligentia O93
+19 ius] vire korr. aus vis V630; vas VD38; rus SG670
+20 vestrae ut] vestrae korr. aus vestrae et SG670
+21 hunc SG670
+22 diligendus korr. aus diligens V630
+23 colono V630
+24 excolet V630
+25 occupationis I83
+26 semen enecet] semine necet Bcan4
+27 am Rand eoccidat VD38
+28 Potest korr. aus Post VD38
+29 multum I83
+30 am Rande restauret VD38
+31 vitae tempus] tempus vitę Bcan4
+32 am Rande dubitantem VD38
+33 cunctantem] cum tantae, interlinear cunctantem SG670
+34 ob fehlt SG670
+35 est] est temporis spatio SG670
+36 consuetudinis] consuetudinis ac leatis korr. aus consuetudinis SG670
+37 vitia resecentur fehlt SG670
+38 am Rande abscidantur VD38
+39 resecentur korr. aus recensentur V630
+40 poteris I83
+41 quem Bcan4
+42 am Rande LXXV Bcan4
+43 enim est] est enim SG670
+44 iusta] utilis vita V630
+45 unusquisque korr. aus unisquisque SG670
+46 his] his in V630
+47 am Rande perversam VD38
+48 perpera Bcan4
+49 stereli Bcan4
+50 semine V630
+51 praeparet korr. aus praeparat SG670
+52 et V630
+53 concalescat SG670; calescat Bcan4
+54 deducerit VD38
+55 am Rande casus VD38
+56 am Rande ruinas VD38
+57 dedit] dedit et korr. aus dedit SG670
+58 Ad Bcan4
+59 quod korr. aus quos SG670
+60 am Rande debitores VD38
+61 intereat korr. aus interea SG670
+62 sicut] si quit VD38; si quod SG670
+63 ipsi I83
+64 apposuit SG670
+65 fore Bcan4
+66 am Rande reverterentur VD38
+67 resipiscerent korr. aus respicerent I83; respicerent Bcan4
+68 resipiscerent et lumen veritatis aspicerent korr. aus resipiscerent VD38
+69 accendatur korr. aus accedatur VD38
+70 scientia SG670
+71 Sicut korr. aus Sicut enim SG670
+72 mortuas N442; I83; VD38; SG670; Bcan4
+73 sectantes O93; secantis V630; secante SG670
+74 quod agit korr. aus quod O93
+75 ait V630; I83; Bcan4
+76 veritas Bcan4
+77 filiis SG670
+78 consanguineos korr. aus sanguineos Bcan4
+79 erroris korr. aus erroribus V630
+80 am Rande LXXVI Bcan4
+81 qui korr. aus quia SG670
+82 venit Bcan4
+83 terram SG670
+84 Sed korr. aus Quod SG670
+85 si fehlt SG670
+86 si cum] cum si V630
+87 sine N442; I83; VD38; in korr. aus sine Bcan4
+88 sic VD38
+89 Iustum korr. aus Iustum est SG670
+90 se dari] salvari V630; faeda SG670
+91 adverte korr. aus averte V630; adverte SG670
+92 quia korr. aus qui VD38
+93 Ille Bcan4
+94 Illi enim velint] Ille enim vult SG670
+95 vellent korr. aus velint N442; volunt V630
+96 interesse SG670
+97 et V630
+98 am Rande confusionem sibi ingerentem VD38
+99 am Rande non sustineat VD38
+100 a bono deo] a bonedi VD38
+101 dei VD38
+102 com SG670
+103 Scient O93
+104 quia peccatum ipsorum causa ignorantiae est] peccatum ipsorum causam ignorantiae esse SG670
+105 Propterea idemque] Propter eo idemque korr. aus Propter eodemque O93; Proptereque idem korr. aus Propterea idemque SG670
+106 denique V630
+107 eis SG670
+108 credimur korr. aus credimus V630
+109 am Rande LXXVII Bcan4
+110 quia N442
+111 autem vite korr. aus autem O93
+112 illum korr. aus illud V630; illum VD38; SG670
+113 inquiunt SG670
+114 cognoscere] cognoscere non V630
+115 tamen] tamen quid SG670
+116 qui Bcan4
+117 sit] sit deus SG670
+118 facere I83; VD38; Bcan4
+119 discutiendum korr. aus discutiedum I83
+120 et fehlt SG670
+121 am Rande stultitię VD38
+122 am Rande LXXVIII Bcan4
+123 his fehlt SG670
+124 am Rande rationem VD38
+125 quia I83
+126 erat fehlt SG670
+127 composita O93; inconposita korr. aus conposita V630
+128 di VD38
+129 eam SG670
+130 Qui fehlt SG670
+131 iussum O93
+132 am Rande veritati oponitur VD38
+133 posuit I83
+134 invisibilem Bcan4
+135 caelum istud visibile fehlt SG670
+136 visibilem VD38
+137 vero fehlt VD38
+138 ergo fehlt V630
+139 quae korr. aus qua VD38
+140 profluerent korr. aus fluerent O93; profluerent korr. aus profuerent VD38
+141 deservirent VD38; deservirent korr. aus servirent Bcan4
+142 Nonne korr. aus Non O93
+143 profluunt V630; N442; SG670
+144 Nonne korr. aus Non O93
+145 mutationes korr. aus mutataones V630
+146 lunae I83; Bcan4
+147 am Rande sustinet VD38
+148 am Rande servitium VD38
+149 debuistis solum korr. aus debuistis V630
+150 idem V630; isdem fehlt SG670
+151 interlinear bis SG670
+152 adhuc] adhuc in korr. aus adhuc VD38
+153 interlinear vel eius V630; eius I83; VD38; SG670; Bcan4
+154 dico SG670
+155 enim I83
+156 repletus korr. aus repletis O93; repletis I83; Bcan4
+157 incorruptionem VD38
+158 regeneratus V630
+159 am Rande purgentur VD38
+160 probet O93; N442; I83
+161 in fehlt I83; Bcan4
+162 incredulitatem korr. aus credulitatem O93; incredulitate VD38; incredulitate korr. aus incredulite SG670
+163 preditionis I83
+164 am Rande LXXVIIII Bcan4
+165 iam I83
+166 am Rande diligatis VD38
+167 omnemque iustitiam] omnem substantiam SG670
+168 accipiatis VD38; SG670
+169 possitis korr. aus positis V630
+170 maiori N442; SG670
+171 pona I83
+172 Confertur korr. aus Fertur O93
+173 boni fehlt V630
+174 hominis SG670
+175 generantur SG670
+176 am Rande respueritis VD38
+177 baptismum I83
+178 regeneratio I83; regenerata SG670
+179 et VD38
+180 renovata SG670
+181 demun Bcan4
+182 quis korr. aus qui SG670
+183 regnu O93
+184 am Rande festinate VD38
+185 accellarate Bcan4
+186 sacramenti korr. aus sacramentis Bcan4
+187 domum SG670
+188 quisquis korr. aus quiquis SG670
+189 am Rande tardat VD38
+190 am Rande tribuunt VD38
+191 salutem conferunt korr. aus salutem V630
+192 sit fehlt I83
+193 iniustus korr. aus iniustus per Bcan4
+194 quidem ut korr. aus quidem Bcan4
+195 sine korr. aus sive SG670
+196 am Rande Quod prosit ultima consignatio I83
+197 consignare I83
+198 spiritus sancti] sancti spiritus SG670
+199 quia korr. aus qui N442; qui V630
+200 a beato Petro] habeat quod a petro korr. aus habeat quod SG670
+201 am Rande postea VD38
+202 ostendit SG670
+203 similitudine V630; I83
+204 am Rande LXXX Bcan4
+205 haec korr. aus hac V630; haec N442; SG670; Bcan4; fehlt VD38
+206 est fehlt V630
+207 autem] autem ut Bcan4
+208 am Rande abhorret VD38
+209 am Rande etiam VD38
+210 quoque et cetera korr. aus quoque O93
+211 am RandeQuod multe sunt species castimonię VD38
+212 proprię korr. aus propię O93
+213 am Randerequiritur VD38
+214 expetitur korr. aus expeditur V630
+215 cautele I83; cautela korr. aus cautele SG670; Bcan4
+216 am Rande abhominabile VD38
+217 am Rande iudicat VD38
+218 dicit SG670; Bcan4
+219 ut canthari fehlt V630
+220 canthari] cathari non korr. aus cathari SG670
+221 Debemus] Debemus enim korr. aus Debemus SG670
+222 habere] habere ab SG670
+223 am Rande sicut VD38
+224 rationabiles korr. aus rationabilis I83
+225 sensuum capaces] capaces sensuum SG670
+226 debeat SG670
+227 cordis] cordis et I83
+228 conscientia I83
+229 am Rande Quod bonum sit ab omni inquinamento cordis conscientiam custodire et quod bonum sit etiam corpus aqua diluere V630
+230 puritati korr. aus puritate SG670
+231 aquam I83
+232 am Rande mundare VD38
+233 deluere I83
+234 purificatur sed korr. aus purificatur SG670
+235 am Rande imitatio consecutio VD38
+236 sequela korr. aus requela SG670; sequens korr. aus sequenda Bcan4
+237 videbantur VD38; SG670
+238 increpat I83; SG670; increpabat korr. aus increbat VD38; increpabat korr. aus increpat Bcan4
+239 dicens eos] eos dicens SG670
+240 quia korr. aus qui I83
+241 am Rande scutellae VD38
+242 inter Bcan4
+243 videtur VD38
+244 luce] luce mundetur SG670
+245 foris SG670
+246 ipsa purificetur] ipsam purificet SG670
+247 am Rande Qui carnis purificationem neglegit solet contemnere munditiam mentis VD38
+248 foris SG670
+249 purificatio carnis korr. aus purificatio O93
+250 ibi fehlt V630
+251 neque korr. aus ne VD38
+252 curam korr. aus puram SG670
+253 geri korr. aus gerit Bcan4
+254 fit ut is korr. aus fit O93
+255 intrinsecus mundus est, mundetur sine dubio et extrinsecus; non semper autem is, qui mundatur extrinsecus korr. aus intrinsecus O93
+256 mundetur sine dubio et extrinsecus; non semper autem is, qui mundatur extrinsecus, etiam intrinsecus mundus est, mundetur sine dubio et extrinsecus. Non semper autem is, qui mundatur extrinsecus, etiam intrinsecus mundus est fehlt I83; SG670
+257 semper autem korr. aus semper SG670
+258 mundantur I83
+259 mundetur sine dubio et extrinsecus Non semper autem is qui mundatur extrinsecus etiam intrinsecus mundus est fehlt I83; SG670
+260 semper autem korr. aus semper SG670
+261 is korr. aus his V630
+262 am Rande cum facit VD38
+263 agit V630; VD38; SG670
+264 ait hęc korr. aus agit et Bcan4
+265 causę Bcan4
+266 am Rande commisceatur VD38
+267 coeatur] coeat quis SG670
+268 pecoribus VD38
+269 pudoris V630
+270 hab korr. aus habo Bcan4
+271 auxilio korr. aus axilio V630
+272 am Rande sequimini VD38
+273 adiuvate korr. aus adiuvante SG670; Bcan4
 
 
 
@@ -313,4 +313,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/010_clemens_oportet_fratres.htm" \l "
 
 
 
-PAGE  1

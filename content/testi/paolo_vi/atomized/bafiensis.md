@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Yaundensis (Bafiensis), Constitutio Apostolica, Seiuncto territorio ab archidioecesi Yaundensi, nova efficitur praefectura apostolica, nomine «Bafiensis», d. 6 m. Iulii a. 1965, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/bafiensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/bafiensis" data-author="Paolo VI" data-workhref="works/paolo_vi/bafiensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Yaundensis (Bafiensis), Constitutio Apostolica, Seiuncto territorio ab archidioecesi Yaundensi, nova efficitur praefectura apostolica, nomine «Bafiensis», d. 6 m. Iulii a. 1965, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1965-07-06.

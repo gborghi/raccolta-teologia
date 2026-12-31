@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola Episcoporum Leonis.Uicturi et Euscochi"
 author: "Concilia Galliae"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilia_galliae/atomized/epistola-episcoporum-leonis-uicturi-et-euscochi" data-author="Concilia Galliae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola Episcoporum Leonis.Uicturi et Euscochi" data-chapter="" data-kind="intro"></span>
 
 
 0314-0506- Concilia Galliae - Epistola Episcoporum Leonis,Uicturi et Euscochi
@@ -56,4 +56,3 @@ Eustochius episcopus subscripsi.
 
 
 
-PAGE  1

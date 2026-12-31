@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Tylerensis, die duodecima mensis Decembris, anno Domini millesimo nongentesimo octogesimo sexto - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/tylerensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/tylerensis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/tylerensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Tylerensis, die duodecima mensis Decembris, anno Domini millesimo nongentesimo octogesimo sexto - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1986-12-12.

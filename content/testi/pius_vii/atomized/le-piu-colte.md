@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Le Piu Colte"
 author: "Pius VII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vii/atomized/le-piu-colte" data-author="Pius VII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Le Piu Colte" data-chapter="" data-kind="intro"></span>
 
 
 S.S. Pio VII 1800-1823

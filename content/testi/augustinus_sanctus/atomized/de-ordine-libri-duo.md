@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Ordine Libri Duo"
 author: "Augustinus Sanctus"
 unitType: work
 parentWork: "works/augustinus_sanctus/de-ordine-libri-duo"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/augustinus_sanctus/atomized/de-ordine-libri-duo" data-author="Augustinus Sanctus" data-workhref="works/augustinus_sanctus/de-ordine-libri-duo"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Ordine Libri Duo" data-chapter="" data-kind="intro"></span>
 
 
 DE ORDINE LIBRI DUO
@@ -226,4 +226,3 @@ Sapientiae ineptos ad res bene gerendas hortatur.
 Ille velut pelagi rupes immota, resistit (Virgilio, Aen. 7, 586)
 et coetera quae luculentis in hanc sententiam versibus dicta sunt. Hic finis disputationis factus est laetisque omnibus et multum sperantibus consessum dimisimus, cum iam nocturnum lumen fuisset illatum.
 
-PAGE  27

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Magisterio de SS Alejandro IV"
 author: "Alexander IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/alexander_iv/atomized/magisterio-de-ss-alejandro-iv" data-author="Alexander IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Magisterio de SS Alejandro IV" data-chapter="" data-kind="intro"></span>
 
 
 Alexander IV, Magisterio de SS Alejandro IV. Sul sito questa opera è segnata in ES.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Monumenta Genuina"
 author: "Iulius I Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/iulius_i_sanctus/atomized/monumenta-genuina" data-author="Iulius I Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Monumenta Genuina" data-chapter="" data-kind="intro"></span>
 
 
 Iulius I Sanctus, Monumenta Genuina. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

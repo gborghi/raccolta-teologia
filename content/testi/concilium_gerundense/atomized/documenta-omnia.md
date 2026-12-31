@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Gerundense — Documenta Omnia"
 author: "Concilium Gerundense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_gerundense/atomized/documenta-omnia" data-author="Concilium Gerundense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Gerundense — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0501-0501- Concilium Gerundense - Documenta Omnia
@@ -176,4 +176,3 @@ O93, f. 66vb; V630, f. 128ra; W411, f. 95r; V1341, f. 59va; E97, f. 300vb
 
 
 
-PAGE  2

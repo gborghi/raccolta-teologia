@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Santa Epifania-Omelia 3"
 author: "Leo I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_i_magnus_sanctus/atomized/santa-epifania-omelia-3" data-author="Leo I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Santa Epifania-Omelia 3" data-chapter="" data-kind="intro"></span>
 
 
 San Leone Magno
@@ -35,4 +35,3 @@ E certamente anche noi con questo caratteristico servizio della stella, siamo es
 
 
 
-PAGE  1

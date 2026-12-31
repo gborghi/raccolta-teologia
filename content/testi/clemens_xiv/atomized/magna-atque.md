@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Magna Atque"
 author: "Clemens XIV"
 unitType: work
 tags:
@@ -10,11 +10,11 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_xiv/atomized/magna-atque" data-author="Clemens XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Magna Atque" data-chapter="" data-kind="intro"></span>
 
 
 Clemente XIV 1769-1774
-HYPERLINK "http://www.totustuus.biz/users/magistero/c14magna.htm" Magna atque - 16 marzo 1771
+Magna atque - 16 marzo 1771
 Breve (*)
 Ai Venerabili Fratelli Arcivescovi e Vescovi dello Stato Ecclesiastico. Il Papa Clemente XIV. Venerabili Fratelli, salute e Apostolica Benedizione.
 

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decretum ad Hispaniarum Episcopos Directum"
 author: "Sixtus II Sanctus Martyr"
 unitType: work
 tags:
@@ -10,239 +10,239 @@ tags:
 <div class="atom-reader" data-work="testi/sixtus_ii_sanctus_martyr/atomized/decretum-ad-hispaniarum-episcopos-directum" data-author="Sixtus II Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decretum ad Hispaniarum Episcopos Directum" data-chapter="" data-kind="intro"></span>
 
 
 0257-0258- SS Sixtus II - Decretum ad Hispaniarum Episcopos Directum
 
 O93, f. 24ra; N442, f. 53va; V630, f. 55vb; I83, f. 116rb; VD38, f. 109va; SG670, p. 227°; P9629, f. 30r
 
-EPISTOLA HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote1sym#sdfootnote1sym" 1 CUIUS SUPRA HISPANIARUM HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote2sym#sdfootnote2sym" 2 EPISCOPIS DIRECTA.
+EPISTOLA 1 CUIUS SUPRA HISPANIARUM 2 EPISCOPIS DIRECTA.
 
-Dilectissimis fratribus per Hispaniarum HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote3sym#sdfootnote3sym" 3 provincias constitutis Sixtus episcopus in domino salutem.
+Dilectissimis fratribus per Hispaniarum 3 provincias constitutis Sixtus episcopus in domino salutem.
 
-Magno munere HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote4sym#sdfootnote4sym" 4 misericordiae dei totius ecclesiae catholicae multiplicata sunt gaudia, cum ecclesiarum status HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote5sym#sdfootnote5sym" 5  HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote6sym#sdfootnote6sym" 6 eo viget HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote7sym#sdfootnote7sym" 7  HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote8sym#sdfootnote8sym" 8 ordine, <VD38, f. 109vb> quo apostoli eorumque successores illum statuerunt. Et cum HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote9sym#sdfootnote9sym" 9 antiqui hostis astutia HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote10sym#sdfootnote10sym" 10 eum turbari cognoscimus HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote11sym#sdfootnote11sym" 11, non modico contristamur HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote12sym#sdfootnote12sym" 12 merore HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote13sym#sdfootnote13sym" 13.
-Quam ob causam, fratres, hortamur vos, monemus et flagitamus, ut a tramite apostolicae institutionis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote14sym#sdfootnote14sym" 14 nequaquam recedatis nec a capite dissidatis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote15sym#sdfootnote15sym" 15, sed fidem et ordinem, quem apostoli et apostolici viri statuerunt, absque hesitatione HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote16sym#sdfootnote16sym" 16 teneatis. Nam si columnae alicuius magnae domus corruerint HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote17sym#sdfootnote17sym" 17, ipsa postea domus minime stabit. Sic HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote18sym#sdfootnote18sym" 18 et vos, qui columnae ecclesiae estis, si labefactari HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote19sym#sdfootnote19sym" 19  HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote20sym#sdfootnote20sym" 20 coeperitis, sancta ecclesia, quae per vos regitur, tabescit HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote21sym#sdfootnote21sym" 21  HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote22sym#sdfootnote22sym" 22 et labitur HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote23sym#sdfootnote23sym" 23  HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote24sym#sdfootnote24sym" 24. Nunc HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote25sym#sdfootnote25sym" 25 fratres, quae dico, valde timenda sunt <SG670, p. 227b> et sum<I83, f. 116va>mo HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote26sym#sdfootnote26sym" 26 moderamine HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote27sym#sdfootnote27sym" 27 pensanda atque, ne fiant, cavenda. Ipsa enim per se veritas ait: Vos estis sal terrae. Quod si sal evanuerit, in quo salietur? et cetera.
-Ideo, carissimi, vos moneo, quia debitor vobis sum et valde vos HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote28sym#sdfootnote28sym" 28 diligo, et quando bona audio de vobis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote29sym#sdfootnote29sym" 29, congratulor HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote30sym#sdfootnote30sym" 30 satis, et HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote31sym#sdfootnote31sym" 31 econtra HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote32sym#sdfootnote32sym" 32, quando adversa, nimis conturbor. Ego vero, quamvis a vobis per longa <VD38, f. 110ra> terrarum intervalla disiunctus HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote33sym#sdfootnote33sym" 33  HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote34sym#sdfootnote34sym" 34 sim, tamen HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote35sym#sdfootnote35sym" 35 omnino HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote36sym#sdfootnote36sym" 36 vobis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote37sym#sdfootnote37sym" 37 corde coniunctus. Ideoque HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote38sym#sdfootnote38sym" 38 de vestra beatitudine erga me modis omnibus confido, quia, cum me vicissim HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote39sym#sdfootnote39sym" 39 diligitis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote40sym#sdfootnote40sym" 40, a me longe non estis, unde magis gratias <V630, f. 56ra> referimus illi grano sinapis, qui HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote41sym#sdfootnote41sym" 41 ex modico HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote42sym#sdfootnote42sym" 42  HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote43sym#sdfootnote43sym" 43 dispicabilis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote44sym#sdfootnote44sym" 44  HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote45sym#sdfootnote45sym" 45 seminis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote46sym#sdfootnote46sym" 46 specie ita ramis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote47sym#sdfootnote47sym" 47 ex eadem radice surgentibus atque se distendentibus HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote48sym#sdfootnote48sym" 48 usquequaque HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote49sym#sdfootnote49sym" 49 diffusus HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote50sym#sdfootnote50sym" 50  HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote51sym#sdfootnote51sym" 51, ut in eis volatilia caeli cuncta nidificent. Gratiaque sit fermento illi, quod tribus ferme HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote52sym#sdfootnote52sym" 52 satis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote53sym#sdfootnote53sym" 53 <N442, f. 53vb> totius HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote54sym#sdfootnote54sym" 54 humani HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote55sym#sdfootnote55sym" 55 generis massam HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote56sym#sdfootnote56sym" 56 in unitate HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote57sym#sdfootnote57sym" 57 conspersit HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote58sym#sdfootnote58sym" 58 atque parvo lapidi, qui abscisus de monte sine manibus occupavit universam faciem orbis terrae, qui ad hoc se <SG670, p. 228a> usquequaque HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote59sym#sdfootnote59sym" 59 distendit HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote60sym#sdfootnote60sym" 60, ut om<I83, f. 116vb>ni humano generi HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote61sym#sdfootnote61sym" 61 in unitate HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote62sym#sdfootnote62sym" 62 redacto HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote63sym#sdfootnote63sym" 63 citius HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote64sym#sdfootnote64sym" 64 corpus perficeretur ecclesiae atque ita a HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote65sym#sdfootnote65sym" 65 totius compagis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote66sym#sdfootnote66sym" 66 pertineret HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote67sym#sdfootnote67sym" 67 commodum HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote68sym#sdfootnote68sym" 68 membrorum particialis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote69sym#sdfootnote69sym" 69  HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote70sym#sdfootnote70sym" 70 ista distinctio. Unde nos quoque HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote71sym#sdfootnote71sym" 71 nobis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote72sym#sdfootnote72sym" 72 longe non sumus HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote73sym#sdfootnote73sym" 73, quia in illo HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote74sym#sdfootnote74sym" 74, qui ubique est, unum sumus. Aga<VD38, f. 110rb>mus HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote75sym#sdfootnote75sym" 75 ergo HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote76sym#sdfootnote76sym" 76 ei gratias, qui solutis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote77sym#sdfootnote77sym" 77 inimicitiis in carne sua fecit, ut in omni orbe terrarum unus esset grex et unum ovile sub se uno pastore, semper memores, quid HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote78sym#sdfootnote78sym" 78 nos veritatis praedicator admoneat HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote79sym#sdfootnote79sym" 79 dicens: Solliciti HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote80sym#sdfootnote80sym" 80 servare HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote81sym#sdfootnote81sym" 81 unitatem spiritus in vinculo pacis. Vinculum HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote82sym#sdfootnote82sym" 82 enim pacis nemo servat, dum alium infestat, aut verbis vel factis persequitur.
-Ideo HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote83sym#sdfootnote83sym" 83, fratres, ista praetulimus HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote84sym#sdfootnote84sym" 84  HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote85sym#sdfootnote85sym" 85, quia <O93, f. 24rb> audivimus inter vos accusationes exercere HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote86sym#sdfootnote86sym" 86 et HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote87sym#sdfootnote87sym" 87 pulsos HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote88sym#sdfootnote88sym" 88 a sedibus episcopos aut suis rebus exspoliatos iudicare HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote89sym#sdfootnote89sym" 89. Quapropter HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote90sym#sdfootnote90sym" 90 statutum est, ut, si quis contra episcopum vel auctores HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote91sym#sdfootnote91sym" 91 ecclesiae se proprium HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote92sym#sdfootnote92sym" 92 crediderit HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote93sym#sdfootnote93sym" 93 habere negotium, non prius adeat HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote94sym#sdfootnote94sym" 94 iudices, quam ad eos HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote95sym#sdfootnote95sym" 95 recurrat <SG670, p. 228b> caritatis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote96sym#sdfootnote96sym" 96 studio, ut familiari colloquio commoniti HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote97sym#sdfootnote97sym" 97 ea sanare debeant, quae in querimoniam HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote98sym#sdfootnote98sym" 98 deducuntur. Quod si aliter egerit, communione privetur.
-Nemo pontificum deinceps aliquem episcopum HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote99sym#sdfootnote99sym" 99 suis exspoliatum rebus aut a se<I83, f. 117ra>de pulsum excommunicare aut iudicare praesumat, <VD38, f. 110va> quia non est privilegium HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote100sym#sdfootnote100sym" 100, quo HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote101sym#sdfootnote101sym" 101 spoliari possit iam nudatus HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote102sym#sdfootnote102sym" 102.
-Nullus HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote103sym#sdfootnote103sym" 103 episcopus alterius parrochianum HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote104sym#sdfootnote104sym" 104 praesumat retinere aut HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote105sym#sdfootnote105sym" 105 ordinare absque eius voluntate vel iudicare, quia sicut irrita erit eius ordinatio HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote106sym#sdfootnote106sym" 106, ita et diiudicatio HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote107sym#sdfootnote107sym" 107, quoniam censemus nullum alterius iudicis, nisi sui HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote108sym#sdfootnote108sym" 108 sententia HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote109sym#sdfootnote109sym" 109 teneri. Nam, qui eum ordinare non potuit HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote110sym#sdfootnote110sym" 110, nec HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote111sym#sdfootnote111sym" 111 iudicare ullatenus poterit HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote112sym#sdfootnote112sym" 112. Ista HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote113sym#sdfootnote113sym" 113 vobis deinceps tenenda et fratres vicissim adiuvare mandamus.
-Fratres HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote114sym#sdfootnote114sym" 114 vero, quos timore HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote115sym#sdfootnote115sym" 115 terreno HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote116sym#sdfootnote116sym" 116 iniuste damnastis, scitote a nobis <V630, f. 56rb> iuste HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote117sym#sdfootnote117sym" 117 esse restitutos HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote118sym#sdfootnote118sym" 118. Quibus HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote119sym#sdfootnote119sym" 119 ex auctoritate sancti Petri apostolica auctoritate omnia, quae HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote120sym#sdfootnote120sym" 120 eis ablata sunt, integerrime <SG670, p. 229a> reddi praecipimus HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote121sym#sdfootnote121sym" 121, si non vultis et vos HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote122sym#sdfootnote122sym" 122 et principes vestri a collegio HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote123sym#sdfootnote123sym" 123 nostro et membris ecclesiae separari. Iusto enim iudicio dei datur plerumque peccatoribus potestas, qua HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote124sym#sdfootnote124sym" 124 sanctos ipsius persequantur, ut, qui spiritu HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote125sym#sdfootnote125sym" 125 dei iuvantur et aguntur HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote126sym#sdfootnote126sym" 126, fiant HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote127sym#sdfootnote127sym" 127 per laborum HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote128sym#sdfootnote128sym" 128 exercitia HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote129sym#sdfootnote129sym" 129 clariores. Illi tamen, qui hoc agunt, nullatenus evadent HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote130sym#sdfootnote130sym" 130  HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote131sym#sdfootnote131sym" 131 <VD38, f. 110vb> poenam, quia, ut ait dominus: Vae illi HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote132sym#sdfootnote132sym" 132, per quem scandalum venit. Et quamquam iuxta salvatoris sententiam necesse sit <N442, f. 54ra> venire scan<I83, f. 117rb>dala, vae tamen HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote133sym#sdfootnote133sym" 133, per quem veniunt HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote134sym#sdfootnote134sym" 134.
-De HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote135sym#sdfootnote135sym" 135 occultis enim cordis <P9629, f. 30v> alieni temere HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote136sym#sdfootnote136sym" 136 iudicare HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote137sym#sdfootnote137sym" 137 peccatum est, et eum, cuius non videntur opera nisi bona, iniquum est ex suspicione repraehendere, cum eorum, quae hominis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote138sym#sdfootnote138sym" 138 sunt incognita HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote139sym#sdfootnote139sym" 139, solus deus iudex sit iustus HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote140sym#sdfootnote140sym" 140, inspector et verus. Unde scriptum est: Incerta non iudicemus et HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote141sym#sdfootnote141sym" 141, quoadusque HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote142sym#sdfootnote142sym" 142 veniat dominus, qui et illuminabit abscondita tenebrarum et manifestabit consilia cordium. Et quamvis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote143sym#sdfootnote143sym" 143 vera sint HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote144sym#sdfootnote144sym" 144, non tamen <SG670, p. 229b> credenda sunt, nisi quae certis indiciis comprobantur, nisi quae manifesto iudicio convincuntur HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote145sym#sdfootnote145sym" 145, nisi quae iudiciario HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote146sym#sdfootnote146sym" 146 ordine publicantur HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote147sym#sdfootnote147sym" 147. Nullus ergo potest HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote148sym#sdfootnote148sym" 148 humano HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote149sym#sdfootnote149sym" 149 condemnari examine, quem deus suo iudicio reservavit.
-Haec omnia summopere sunt praecavenda, ne praesumptores esse videamur. Et HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote150sym#sdfootnote150sym" 150 accusatio episcoporum non est facile recipienda <VD38, f. 111ra> dicente domino: Non suscipias vocem HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote151sym#sdfootnote151sym" 151 mendacii. Et apostolus inquit adversus presbyterum inscriptionem HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote152sym#sdfootnote152sym" 152 non recipiendam HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote153sym#sdfootnote153sym" 153 absque duobus vel tribus idoneis testibus. Si haec de presbyteris vel ceteris fidelibus sunt <I83, f. 117va> praecavenda, quanto magis de episcopis?
-Quibus cognitis magis vos dominari velle manifestum est quam consulere HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote154sym#sdfootnote154sym" 154 fratribus aut sustentare eos, quia honor inflat HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote155sym#sdfootnote155sym" 155 superbiam HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote156sym#sdfootnote156sym" 156, et quod provisum HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote157sym#sdfootnote157sym" 157 est ad concordiam, tendit HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote158sym#sdfootnote158sym" 158 ad noxam HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote159sym#sdfootnote159sym" 159. Decuerat namque iuxta praefatas HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote160sym#sdfootnote160sym" 160 regulas, ut, si aliquid egissent contra suum ordinem mandare nobis et exspectare, quid ad vestra <SG670, p. 230> consulta HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote161sym#sdfootnote161sym" 161 rescriberemus, in tantum, ut, si etiam quicquam HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote162sym#sdfootnote162sym" 162 grave intolerandumque HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote163sym#sdfootnote163sym" 163 committerent, nostra praestolaretur HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote164sym#sdfootnote164sym" 164 censu<V630, f. 56va>ra HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote165sym#sdfootnote165sym" 165, ut nihil prius aut HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote166sym#sdfootnote166sym" 166 aliud decerneretis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote167sym#sdfootnote167sym" 167  HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote168sym#sdfootnote168sym" 168, quam quod nobis placere cognoveritis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote169sym#sdfootnote169sym" 169 ita HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote170sym#sdfootnote170sym" 170, ut HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote171sym#sdfootnote171sym" 171 regulis praestitutis HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote172sym#sdfootnote172sym" 172  HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote173sym#sdfootnote173sym" 173 nulla aut neglegentia HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote174sym#sdfootnote174sym" 174 aut praesumptione recederetis. Cesset huiusmodi pressa nostra auctoritate praesumptio, vitentur huiusmodi HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote175sym#sdfootnote175sym" 175 nocumenta, quia HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote176sym#sdfootnote176sym" 176 nequaquam talia patienter ferre HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote177sym#sdfootnote177sym" 177 possumus <VD38, f. 111rb> machinamenta, quoniam convenit nos paternarum sanctionum HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote178sym#sdfootnote178sym" 178 diligentes HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote179sym#sdfootnote179sym" 179 esse custodes. Merito HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote180sym#sdfootnote180sym" 180 namque causa nos respicit, si silentio faveamus HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote181sym#sdfootnote181sym" 181  HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote182sym#sdfootnote182sym" 182 errori.
-Est insuper HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote183sym#sdfootnote183sym" 183 a sanctis predecessoribus <I83, f. 117vb> nostris plerumque HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote184sym#sdfootnote184sym" 184 iam HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote185sym#sdfootnote185sym" 185 statutum, ut nemo anathema in nostra suscipiatur accusatione HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote186sym#sdfootnote186sym" 186 nec illi, qui nos in sua nolunt HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote187sym#sdfootnote187sym" 187 recipere querela vel accusatione HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote188sym#sdfootnote188sym" 188, cum nos super illos sciamus a domino constitutos, non illos HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote189sym#sdfootnote189sym" 189 super nos. Et sicut maior non potest a minore iudicari HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote190sym#sdfootnote190sym" 190, ita nec colligari, quia rarum est omne, quod magnum est.
-Por<N442, f. 54va>temus HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote191sym#sdfootnote191sym" 191 onera <SG670, p. 230b> omnium, <O93, f. 24va> qui gravantur HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote192sym#sdfootnote192sym" 192, quin immo HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote193sym#sdfootnote193sym" 193  HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote194sym#sdfootnote194sym" 194 haec HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote195sym#sdfootnote195sym" 195 portat in nobis beatus apostolus HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote196sym#sdfootnote196sym" 196 Petrus, cuius vice fungimur HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote197sym#sdfootnote197sym" 197 legatione HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote198sym#sdfootnote198sym" 198 et cuius regula informamur HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote199sym#sdfootnote199sym" 199  HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote200sym#sdfootnote200sym" 200, quatenus eius fulti auxilio ab omnibus nunc HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote201sym#sdfootnote201sym" 201 et in perpetuo HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote202sym#sdfootnote202sym" 202 tueamur HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote203sym#sdfootnote203sym" 203  HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote204sym#sdfootnote204sym" 204 adversis.
+Magno munere 4 misericordiae dei totius ecclesiae catholicae multiplicata sunt gaudia, cum ecclesiarum status 5  6 eo viget 7  8 ordine, <VD38, f. 109vb> quo apostoli eorumque successores illum statuerunt. Et cum 9 antiqui hostis astutia 10 eum turbari cognoscimus 11, non modico contristamur 12 merore 13.
+Quam ob causam, fratres, hortamur vos, monemus et flagitamus, ut a tramite apostolicae institutionis 14 nequaquam recedatis nec a capite dissidatis 15, sed fidem et ordinem, quem apostoli et apostolici viri statuerunt, absque hesitatione 16 teneatis. Nam si columnae alicuius magnae domus corruerint 17, ipsa postea domus minime stabit. Sic 18 et vos, qui columnae ecclesiae estis, si labefactari 19  20 coeperitis, sancta ecclesia, quae per vos regitur, tabescit 21  22 et labitur 23  24. Nunc 25 fratres, quae dico, valde timenda sunt <SG670, p. 227b> et sum<I83, f. 116va>mo 26 moderamine 27 pensanda atque, ne fiant, cavenda. Ipsa enim per se veritas ait: Vos estis sal terrae. Quod si sal evanuerit, in quo salietur? et cetera.
+Ideo, carissimi, vos moneo, quia debitor vobis sum et valde vos 28 diligo, et quando bona audio de vobis 29, congratulor 30 satis, et 31 econtra 32, quando adversa, nimis conturbor. Ego vero, quamvis a vobis per longa <VD38, f. 110ra> terrarum intervalla disiunctus 33  34 sim, tamen 35 omnino 36 vobis 37 corde coniunctus. Ideoque 38 de vestra beatitudine erga me modis omnibus confido, quia, cum me vicissim 39 diligitis 40, a me longe non estis, unde magis gratias <V630, f. 56ra> referimus illi grano sinapis, qui 41 ex modico 42  43 dispicabilis 44  45 seminis 46 specie ita ramis 47 ex eadem radice surgentibus atque se distendentibus 48 usquequaque 49 diffusus 50  51, ut in eis volatilia caeli cuncta nidificent. Gratiaque sit fermento illi, quod tribus ferme 52 satis 53 <N442, f. 53vb> totius 54 humani 55 generis massam 56 in unitate 57 conspersit 58 atque parvo lapidi, qui abscisus de monte sine manibus occupavit universam faciem orbis terrae, qui ad hoc se <SG670, p. 228a> usquequaque 59 distendit 60, ut om<I83, f. 116vb>ni humano generi 61 in unitate 62 redacto 63 citius 64 corpus perficeretur ecclesiae atque ita a 65 totius compagis 66 pertineret 67 commodum 68 membrorum particialis 69  70 ista distinctio. Unde nos quoque 71 nobis 72 longe non sumus 73, quia in illo 74, qui ubique est, unum sumus. Aga<VD38, f. 110rb>mus 75 ergo 76 ei gratias, qui solutis 77 inimicitiis in carne sua fecit, ut in omni orbe terrarum unus esset grex et unum ovile sub se uno pastore, semper memores, quid 78 nos veritatis praedicator admoneat 79 dicens: Solliciti 80 servare 81 unitatem spiritus in vinculo pacis. Vinculum 82 enim pacis nemo servat, dum alium infestat, aut verbis vel factis persequitur.
+Ideo 83, fratres, ista praetulimus 84  85, quia <O93, f. 24rb> audivimus inter vos accusationes exercere 86 et 87 pulsos 88 a sedibus episcopos aut suis rebus exspoliatos iudicare 89. Quapropter 90 statutum est, ut, si quis contra episcopum vel auctores 91 ecclesiae se proprium 92 crediderit 93 habere negotium, non prius adeat 94 iudices, quam ad eos 95 recurrat <SG670, p. 228b> caritatis 96 studio, ut familiari colloquio commoniti 97 ea sanare debeant, quae in querimoniam 98 deducuntur. Quod si aliter egerit, communione privetur.
+Nemo pontificum deinceps aliquem episcopum 99 suis exspoliatum rebus aut a se<I83, f. 117ra>de pulsum excommunicare aut iudicare praesumat, <VD38, f. 110va> quia non est privilegium 100, quo 101 spoliari possit iam nudatus 102.
+Nullus 103 episcopus alterius parrochianum 104 praesumat retinere aut 105 ordinare absque eius voluntate vel iudicare, quia sicut irrita erit eius ordinatio 106, ita et diiudicatio 107, quoniam censemus nullum alterius iudicis, nisi sui 108 sententia 109 teneri. Nam, qui eum ordinare non potuit 110, nec 111 iudicare ullatenus poterit 112. Ista 113 vobis deinceps tenenda et fratres vicissim adiuvare mandamus.
+Fratres 114 vero, quos timore 115 terreno 116 iniuste damnastis, scitote a nobis <V630, f. 56rb> iuste 117 esse restitutos 118. Quibus 119 ex auctoritate sancti Petri apostolica auctoritate omnia, quae 120 eis ablata sunt, integerrime <SG670, p. 229a> reddi praecipimus 121, si non vultis et vos 122 et principes vestri a collegio 123 nostro et membris ecclesiae separari. Iusto enim iudicio dei datur plerumque peccatoribus potestas, qua 124 sanctos ipsius persequantur, ut, qui spiritu 125 dei iuvantur et aguntur 126, fiant 127 per laborum 128 exercitia 129 clariores. Illi tamen, qui hoc agunt, nullatenus evadent 130  131 <VD38, f. 110vb> poenam, quia, ut ait dominus: Vae illi 132, per quem scandalum venit. Et quamquam iuxta salvatoris sententiam necesse sit <N442, f. 54ra> venire scan<I83, f. 117rb>dala, vae tamen 133, per quem veniunt 134.
+De 135 occultis enim cordis <P9629, f. 30v> alieni temere 136 iudicare 137 peccatum est, et eum, cuius non videntur opera nisi bona, iniquum est ex suspicione repraehendere, cum eorum, quae hominis 138 sunt incognita 139, solus deus iudex sit iustus 140, inspector et verus. Unde scriptum est: Incerta non iudicemus et 141, quoadusque 142 veniat dominus, qui et illuminabit abscondita tenebrarum et manifestabit consilia cordium. Et quamvis 143 vera sint 144, non tamen <SG670, p. 229b> credenda sunt, nisi quae certis indiciis comprobantur, nisi quae manifesto iudicio convincuntur 145, nisi quae iudiciario 146 ordine publicantur 147. Nullus ergo potest 148 humano 149 condemnari examine, quem deus suo iudicio reservavit.
+Haec omnia summopere sunt praecavenda, ne praesumptores esse videamur. Et 150 accusatio episcoporum non est facile recipienda <VD38, f. 111ra> dicente domino: Non suscipias vocem 151 mendacii. Et apostolus inquit adversus presbyterum inscriptionem 152 non recipiendam 153 absque duobus vel tribus idoneis testibus. Si haec de presbyteris vel ceteris fidelibus sunt <I83, f. 117va> praecavenda, quanto magis de episcopis?
+Quibus cognitis magis vos dominari velle manifestum est quam consulere 154 fratribus aut sustentare eos, quia honor inflat 155 superbiam 156, et quod provisum 157 est ad concordiam, tendit 158 ad noxam 159. Decuerat namque iuxta praefatas 160 regulas, ut, si aliquid egissent contra suum ordinem mandare nobis et exspectare, quid ad vestra <SG670, p. 230> consulta 161 rescriberemus, in tantum, ut, si etiam quicquam 162 grave intolerandumque 163 committerent, nostra praestolaretur 164 censu<V630, f. 56va>ra 165, ut nihil prius aut 166 aliud decerneretis 167  168, quam quod nobis placere cognoveritis 169 ita 170, ut 171 regulis praestitutis 172  173 nulla aut neglegentia 174 aut praesumptione recederetis. Cesset huiusmodi pressa nostra auctoritate praesumptio, vitentur huiusmodi 175 nocumenta, quia 176 nequaquam talia patienter ferre 177 possumus <VD38, f. 111rb> machinamenta, quoniam convenit nos paternarum sanctionum 178 diligentes 179 esse custodes. Merito 180 namque causa nos respicit, si silentio faveamus 181  182 errori.
+Est insuper 183 a sanctis predecessoribus <I83, f. 117vb> nostris plerumque 184 iam 185 statutum, ut nemo anathema in nostra suscipiatur accusatione 186 nec illi, qui nos in sua nolunt 187 recipere querela vel accusatione 188, cum nos super illos sciamus a domino constitutos, non illos 189 super nos. Et sicut maior non potest a minore iudicari 190, ita nec colligari, quia rarum est omne, quod magnum est.
+Por<N442, f. 54va>temus 191 onera <SG670, p. 230b> omnium, <O93, f. 24va> qui gravantur 192, quin immo 193  194 haec 195 portat in nobis beatus apostolus 196 Petrus, cuius vice fungimur 197 legatione 198 et cuius regula informamur 199  200, quatenus eius fulti auxilio ab omnibus nunc 201 et in perpetuo 202 tueamur 203  204 adversis.
 
-Data XVII HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote205sym#sdfootnote205sym" 205 Kal. Augusti Valeriano et Decio vv. cc. conss HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote206sym#sdfootnote206sym" 206.
+Data XVII 205 Kal. Augusti Valeriano et Decio vv. cc. conss 206.
 O93, f. 24va; N442, f. 54rb; V630, f. 56va; I83, f. 117vb; VD38, f. 111rb; SG670, p. 230a; P9629, f. 30v
 
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote1anc#sdfootnote1anc" 1 Überschrift] DIRECTA EPISTOLA CUIUS SUPRA HISPANIARUM EPISCOPIS I83; EPISTOLA SANCTI SYXTI PAPAE SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote2anc#sdfootnote2anc" 2 SPANIARUM O93; HISPANIARUM korr. aus HSPANIARUM P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote3anc#sdfootnote3anc" 3 spaniarum O93
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote4anc#sdfootnote4anc" 4 am Rande Gracia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote5anc#sdfootnote5anc" 5 am Rande Dispositio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote6anc#sdfootnote6anc" 6 status korr. aus statu SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote7anc#sdfootnote7anc" 7 am Rande permanet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote8anc#sdfootnote8anc" 8 viget ordine korr. aus ordine viget SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote9anc#sdfootnote9anc" 9 cu O93
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote10anc#sdfootnote10anc" 10 am Rande Formidine timore VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote11anc#sdfootnote11anc" 11 cognoscimus non korr. aus cognoscimus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote12anc#sdfootnote12anc" 12 contristamur korr. aus constristamur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote13anc#sdfootnote13anc" 13 horrore korr. aus errore V630; merore korr. aus errore P9629; herrore I83; morare korr. aus orare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote14anc#sdfootnote14anc" 14 am Rande Doctrinę VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote15anc#sdfootnote15anc" 15 dissidatis korr. aus discedatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote16anc#sdfootnote16anc" 16 am Rande Dubitatione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote17anc#sdfootnote17anc" 17 corruerint] eius ruerint korr. aus eius ruerunt P9629; eius ruerint N442; I83; ruerint korr. aus eius ruerint SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote18anc#sdfootnote18anc" 18 Sic korr. aus Si P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote19anc#sdfootnote19anc" 19 am Rande Cadere infirmari korr. aus infirmare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote20anc#sdfootnote20anc" 20 labefatari korr. aus labefatare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote21anc#sdfootnote21anc" 21 am Rande Infirmabitur corrumpitur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote22anc#sdfootnote22anc" 22 tabescet V630; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote23anc#sdfootnote23anc" 23 am Rande Cadet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote24anc#sdfootnote24anc" 24 labetur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote25anc#sdfootnote25anc" 25 Nunc korr. aus Nuc O93; Haec V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote26anc#sdfootnote26anc" 26 subimo O93; firmo SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote27anc#sdfootnote27anc" 27 am Rande Temperantia consideratione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote28anc#sdfootnote28anc" 28 vos korr. aus vobis V630
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote29anc#sdfootnote29anc" 29 vosbis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote30anc#sdfootnote30anc" 30 am Rande Congaudeo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote31anc#sdfootnote31anc" 31 et econtra] Ecce contra P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote32anc#sdfootnote32anc" 32 ecoperta O93
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote33anc#sdfootnote33anc" 33 am Rande Separatus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote34anc#sdfootnote34anc" 34 disunctus korr aus disiunctu N442
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote35anc#sdfootnote35anc" 35 tamen omnino vobis corde coniunctus fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote36anc#sdfootnote36anc" 36 omnino korr. aus omni P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote37anc#sdfootnote37anc" 37 vobis] vobis sum V630
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote38anc#sdfootnote38anc" 38 Ideo korr. aus Ideoque SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote39anc#sdfootnote39anc" 39 am Rande Alterna vice VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote40anc#sdfootnote40anc" 40 diligatis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote41anc#sdfootnote41anc" 41 quia korr. aus qui SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote42anc#sdfootnote42anc" 42 am Rande parvi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote43anc#sdfootnote43anc" 43 modici V630; P9629; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote44anc#sdfootnote44anc" 44 am Rande Dispecti vilis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote45anc#sdfootnote45anc" 45 dispicabilis] dispicabilis qui korr. aus dispicabilis quae O93; dispicabilisque si korr. aus dispicabilisque P9629; dispicabilis quasi I83; dispicabilisque N442; VD38; dispicabilisque korr. aus dispicabilis qua SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote46anc#sdfootnote46anc" 46 seminis korr. aus semini SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote47anc#sdfootnote47anc" 47 rami ex eadem radice surgentes atque se distendentes korr. aus ramis ex eadem radice surgentibus atque se distendentibus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote48anc#sdfootnote48anc" 48 am Rande Dilatantibus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote49anc#sdfootnote49anc" 49 am Rande per omnem locum longe lateque VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote50anc#sdfootnote50anc" 50 am Rande Dilatatus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote51anc#sdfootnote51anc" 51 diffusis V630; I83; diffusus] diffusus est VD38; diffusi sunt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote52anc#sdfootnote52anc" 52 farinae I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote53anc#sdfootnote53anc" 53 am Rande Satis genus est mensurę VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote54anc#sdfootnote54anc" 54 interlinear ferme V38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote55anc#sdfootnote55anc" 55 humanis I83
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote56anc#sdfootnote56anc" 56 massam korr. aus missam V630
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote57anc#sdfootnote57anc" 57 unitatem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote58anc#sdfootnote58anc" 58 am Rande Collegit Coniunxit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote59anc#sdfootnote59anc" 59 usquequaeque korr. aus usquequaque V630
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote60anc#sdfootnote60anc" 60 distendit korr. aus dstendit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote61anc#sdfootnote61anc" 61 generi korr. aus genere V630; genere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote62anc#sdfootnote62anc" 62 unitatem VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote63anc#sdfootnote63anc" 63 am Rande Reducto VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote64anc#sdfootnote64anc" 64 totius I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote65anc#sdfootnote65anc" 65 ad korr. aus a N442; ad VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote66anc#sdfootnote66anc" 66 am Rande coniunctionis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote67anc#sdfootnote67anc" 67 pertinere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote68anc#sdfootnote68anc" 68 am Rande Utilitatem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote69anc#sdfootnote69anc" 69 am Rande Divisibilis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote70anc#sdfootnote70anc" 70 particialis korr aus particitalis I83; partialis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote71anc#sdfootnote71anc" 71 quoque] quoque a V630
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote72anc#sdfootnote72anc" 72 vobis korr. aus nobis P9629; vobis I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote73anc#sdfootnote73anc" 73 susumus I83
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote74anc#sdfootnote74anc" 74 illo qui korr. aus illo V630
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote75anc#sdfootnote75anc" 75 am Rande Dicamus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote76anc#sdfootnote76anc" 76 ergo ei korr. aus ergo V630
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote77anc#sdfootnote77anc" 77 am Rande Ruptis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote78anc#sdfootnote78anc" 78 quid korr. aus qui O93; quod SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote79anc#sdfootnote79anc" 79 admonet korr. aus admoneat SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote80anc#sdfootnote80anc" 80 Sollicite V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote81anc#sdfootnote81anc" 81 servari I83
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote82anc#sdfootnote82anc" 82 Vinculi I83
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote83anc#sdfootnote83anc" 83 am Rande De accusationibus episcoporum V630; am Rande De acusationibus episcoporum P9629; am Rande De non iudicandis episcopis aut clericis expoliatis I83; am Rande De iudicandis episcopis aut clericis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote84anc#sdfootnote84anc" 84 am Rande Prediximus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote85anc#sdfootnote85anc" 85 prętulimus korr. aus pertulimus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote86anc#sdfootnote86anc" 86 exerceri korr. aus exercere V630; exerceri I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote87anc#sdfootnote87anc" 87 et korr. aus ut SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote88anc#sdfootnote88anc" 88 pulsos korr. aus pulso V630
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote89anc#sdfootnote89anc" 89 iudicari I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote90anc#sdfootnote90anc" 90 am Rande De non iudicandis episcopis aut clericis priusquam karitative ab accusatoribus commoneantur N442
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote91anc#sdfootnote91anc" 91 actores korr. aus auctores V630; auctorem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote92anc#sdfootnote92anc" 92 proprium crediderit korr. aus proprium V630
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote93anc#sdfootnote93anc" 93 crediderint P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote94anc#sdfootnote94anc" 94 am Rande Vadat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote95anc#sdfootnote95anc" 95 interlinear id est episcopum et auctorem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote96anc#sdfootnote96anc" 96 caritati VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote97anc#sdfootnote97anc" 97 am Rande Docti VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote98anc#sdfootnote98anc" 98 am Rande Querelam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote99anc#sdfootnote99anc" 99 epm O93
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote100anc#sdfootnote100anc" 100 interlinear scilicet possessionis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote101anc#sdfootnote101anc" 101 interlinear ut VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote102anc#sdfootnote102anc" 102 nudatur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote103anc#sdfootnote103anc" 103 am Rande De non iudicandis episcopis aut clericis O93; am Rande Ne alterius paroechianum ritineatur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote104anc#sdfootnote104anc" 104 parrochianum korr. aus parrochiam O93; parroechiam V630
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote105anc#sdfootnote105anc" 105 vel SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote106anc#sdfootnote106anc" 106 ordinatio korr. aus ortio O93
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote107anc#sdfootnote107anc" 107 iudicatio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote108anc#sdfootnote108anc" 108 sua P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote109anc#sdfootnote109anc" 109 am Rande iuditio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote110anc#sdfootnote110anc" 110 potuit korr. aus poterit P9629; potuerit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote111anc#sdfootnote111anc" 111 nec korr. aus ne O93
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote112anc#sdfootnote112anc" 112 potuit V630; poterit korr. aus potuerit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote113anc#sdfootnote113anc" 113 Ista] Ista enim V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote114anc#sdfootnote114anc" 114 am Rande De restauratione episcoporum a romano pontifice N442; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote115anc#sdfootnote115anc" 115 timore fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote116anc#sdfootnote116anc" 116 terrendo korr. aus terreno SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote117anc#sdfootnote117anc" 117 iustos V630; iustus I83
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote118anc#sdfootnote118anc" 118 restitutos korr. aus restitutis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote119anc#sdfootnote119anc" 119 am Rande De restauratione episcoporum a romano pontifice O93; I83
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote120anc#sdfootnote120anc" 120 quae korr. aus quae in SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote121anc#sdfootnote121anc" 121 praecimus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote122anc#sdfootnote122anc" 122 vos et korr. aus vos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote123anc#sdfootnote123anc" 123 am Rande societate consortio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote124anc#sdfootnote124anc" 124 qua korr. aus quia V630
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote125anc#sdfootnote125anc" 125 spiritus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote126anc#sdfootnote126anc" 126 am Rande Reguntur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote127anc#sdfootnote127anc" 127 fiant per korr. aus fiant SG670; fiunt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote128anc#sdfootnote128anc" 128 laborem korr. aus laborum P9629; laborum korr. aus laborem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote129anc#sdfootnote129anc" 129 am Rande Studia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote130anc#sdfootnote130anc" 130 am Rande Evadent VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote131anc#sdfootnote131anc" 131 evadant V630; evadunt O93; P9629; I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote132anc#sdfootnote132anc" 132 illi per korr. aus illi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote133anc#sdfootnote133anc" 133 tamen per korr. aus tamen P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote134anc#sdfootnote134anc" 134 venit I83
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote135anc#sdfootnote135anc" 135 am Rande De incertis non iudicandis I83
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote136anc#sdfootnote136anc" 136 am Rande presumptive VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote137anc#sdfootnote137anc" 137 iuidicare] iudicare De incertis non iudicandis I83
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote138anc#sdfootnote138anc" 138 homini V630; P9629; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote139anc#sdfootnote139anc" 139 incognita korr. aus negotia O93
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote140anc#sdfootnote140anc" 140 iustus qui korr. aus iustus V630
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote141anc#sdfootnote141anc" 141 et fehlt V630; P9629; N442; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote142anc#sdfootnote142anc" 142 am Rande donec VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote143anc#sdfootnote143anc" 143 quamvis vera] quam viscera P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote144anc#sdfootnote144anc" 144 sint korr. aus sunt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote145anc#sdfootnote145anc" 145 convincuntur korr. aus convincantur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote146anc#sdfootnote146anc" 146 iudicario SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote147anc#sdfootnote147anc" 147 am Rande Manifestantur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote148anc#sdfootnote148anc" 148 potest] potest ex V630
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote149anc#sdfootnote149anc" 149 humano korr. aus humano iuditio P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote150anc#sdfootnote150anc" 150 am Rande Acusatio episcoporum dificilis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote151anc#sdfootnote151anc" 151 verba SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote152anc#sdfootnote152anc" 152 inscriptionem non recipiendam] inscriptio non est recipienda SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote153anc#sdfootnote153anc" 153 recipienda P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote154anc#sdfootnote154anc" 154 am Rande Favere Adiuvare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote155anc#sdfootnote155anc" 155 inflat superbiam] inflatur superbia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote156anc#sdfootnote156anc" 156 superbiam korr. aus superbiae I83
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote157anc#sdfootnote157anc" 157 am Rande procuratum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote158anc#sdfootnote158anc" 158 tendit korr. aus tendat SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote159anc#sdfootnote159anc" 159 noxiam V630; VD38; noxiam korr. aus noxam P9629; noxam korr. aus noxiam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote160anc#sdfootnote160anc" 160 am Rande praedictas VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote161anc#sdfootnote161anc" 161 am Rande Interrogata VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote162anc#sdfootnote162anc" 162 quicquam grave korr. aus quicquam V630
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote163anc#sdfootnote163anc" 163 am Rande Quod tolerari et sustinere
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote164anc#sdfootnote164anc" 164 am Rande expectetur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote165anc#sdfootnote165anc" 165 am Rande Iuditium Definitio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote166anc#sdfootnote166anc" 166 aut fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote167anc#sdfootnote167anc" 167 am Rande Diiudicaretur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote168anc#sdfootnote168anc" 168 decerneretur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote169anc#sdfootnote169anc" 169 cognosceretis korr. aus cognosceritis N442; cognosceretis I83; cognosceritis VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote170anc#sdfootnote170anc" 170 ita ut] et a V630
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote171anc#sdfootnote171anc" 171 ut] ut a I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote172anc#sdfootnote172anc" 172 pręstitus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote173anc#sdfootnote173anc" 173 am Rande praeordinatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote174anc#sdfootnote174anc" 174 neglegentia korr. aus neglegenti SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote175anc#sdfootnote175anc" 175 am Rande Talia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote176anc#sdfootnote176anc" 176 quia korr. aus qua VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote177anc#sdfootnote177anc" 177 am Rande portare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote178anc#sdfootnote178anc" 178 am Rande Institucionum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote179anc#sdfootnote179anc" 179 am Rande Studiosos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote180anc#sdfootnote180anc" 180 am Rande Digne VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote181anc#sdfootnote181anc" 181 am Rande consentiamus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote182anc#sdfootnote182anc" 182 faveamus korr. aus foveamus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote183anc#sdfootnote183anc" 183 insuper a korr. aus in superna SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote184anc#sdfootnote184anc" 184 am Rande Maxime VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote185anc#sdfootnote185anc" 185 iam fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote186anc#sdfootnote186anc" 186 occasione SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote187anc#sdfootnote187anc" 187 volunt I83
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote188anc#sdfootnote188anc" 188 accusatione korr. aus accusatio O93
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote189anc#sdfootnote189anc" 189 illos korr. aus illo O93
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote190anc#sdfootnote190anc" 190 iudicari korr. aus iudicare O93
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote191anc#sdfootnote191anc" 191 Portamus korr. aus Portemus P9629; Portamus I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote192anc#sdfootnote192anc" 192 portantur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote193anc#sdfootnote193anc" 193 am Rande potius VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote194anc#sdfootnote194anc" 194 imio I83
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote195anc#sdfootnote195anc" 195 haec fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote196anc#sdfootnote196anc" 196 apostolus Petrus] petrus apostolus N442
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote197anc#sdfootnote197anc" 197 fungimus V630; fungimur] fungimur et I83
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote198anc#sdfootnote198anc" 198 legatione korr. aus et legationes SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote199anc#sdfootnote199anc" 199 am Rande Docemur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote200anc#sdfootnote200anc" 200 informamur korr. aus infirmamur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote201anc#sdfootnote201anc" 201 nunc et korr. aus nunc VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote202anc#sdfootnote202anc" 202 perpetuum N442; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote203anc#sdfootnote203anc" 203 am Rande Defendamur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote204anc#sdfootnote204anc" 204 teneamur korr. aus meneamur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote205anc#sdfootnote205anc" 205 VII VD38
-HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfootnote206anc#sdfootnote206anc" 206 SS SG670
+1 Überschrift] DIRECTA EPISTOLA CUIUS SUPRA HISPANIARUM EPISCOPIS I83; EPISTOLA SANCTI SYXTI PAPAE SG670
+2 SPANIARUM O93; HISPANIARUM korr. aus HSPANIARUM P9629
+3 spaniarum O93
+4 am Rande Gracia VD38
+5 am Rande Dispositio VD38
+6 status korr. aus statu SG670
+7 am Rande permanet VD38
+8 viget ordine korr. aus ordine viget SG670
+9 cu O93
+10 am Rande Formidine timore VD38
+11 cognoscimus non korr. aus cognoscimus SG670
+12 contristamur korr. aus constristamur P9629
+13 horrore korr. aus errore V630; merore korr. aus errore P9629; herrore I83; morare korr. aus orare VD38
+14 am Rande Doctrinę VD38
+15 dissidatis korr. aus discedatis VD38
+16 am Rande Dubitatione VD38
+17 corruerint] eius ruerint korr. aus eius ruerunt P9629; eius ruerint N442; I83; ruerint korr. aus eius ruerint SG670
+18 Sic korr. aus Si P9629
+19 am Rande Cadere infirmari korr. aus infirmare VD38
+20 labefatari korr. aus labefatare VD38
+21 am Rande Infirmabitur corrumpitur VD38
+22 tabescet V630; VD38
+23 am Rande Cadet VD38
+24 labetur VD38
+25 Nunc korr. aus Nuc O93; Haec V630; P9629
+26 subimo O93; firmo SG670
+27 am Rande Temperantia consideratione VD38
+28 vos korr. aus vobis V630
+29 vosbis VD38
+30 am Rande Congaudeo VD38
+31 et econtra] Ecce contra P9629
+32 ecoperta O93
+33 am Rande Separatus VD38
+34 disunctus korr aus disiunctu N442
+35 tamen omnino vobis corde coniunctus fehlt SG670
+36 omnino korr. aus omni P9629
+37 vobis] vobis sum V630
+38 Ideo korr. aus Ideoque SG670
+39 am Rande Alterna vice VD38
+40 diligatis SG670
+41 quia korr. aus qui SG670
+42 am Rande parvi VD38
+43 modici V630; P9629; VD38
+44 am Rande Dispecti vilis VD38
+45 dispicabilis] dispicabilis qui korr. aus dispicabilis quae O93; dispicabilisque si korr. aus dispicabilisque P9629; dispicabilis quasi I83; dispicabilisque N442; VD38; dispicabilisque korr. aus dispicabilis qua SG670
+46 seminis korr. aus semini SG670
+47 rami ex eadem radice surgentes atque se distendentes korr. aus ramis ex eadem radice surgentibus atque se distendentibus SG670
+48 am Rande Dilatantibus VD38
+49 am Rande per omnem locum longe lateque VD38
+50 am Rande Dilatatus VD38
+51 diffusis V630; I83; diffusus] diffusus est VD38; diffusi sunt SG670
+52 farinae I83; VD38; SG670
+53 am Rande Satis genus est mensurę VD38
+54 interlinear ferme V38
+55 humanis I83
+56 massam korr. aus missam V630
+57 unitatem VD38
+58 am Rande Collegit Coniunxit VD38
+59 usquequaeque korr. aus usquequaque V630
+60 distendit korr. aus dstendit VD38
+61 generi korr. aus genere V630; genere VD38
+62 unitatem VD38; SG670
+63 am Rande Reducto VD38
+64 totius I83; VD38; SG670
+65 ad korr. aus a N442; ad VD38; SG670
+66 am Rande coniunctionis VD38
+67 pertinere VD38
+68 am Rande Utilitatem VD38
+69 am Rande Divisibilis VD38
+70 particialis korr aus particitalis I83; partialis SG670
+71 quoque] quoque a V630
+72 vobis korr. aus nobis P9629; vobis I83; VD38; SG670
+73 susumus I83
+74 illo qui korr. aus illo V630
+75 am Rande Dicamus VD38
+76 ergo ei korr. aus ergo V630
+77 am Rande Ruptis VD38
+78 quid korr. aus qui O93; quod SG670
+79 admonet korr. aus admoneat SG670
+80 Sollicite V630; P9629
+81 servari I83
+82 Vinculi I83
+83 am Rande De accusationibus episcoporum V630; am Rande De acusationibus episcoporum P9629; am Rande De non iudicandis episcopis aut clericis expoliatis I83; am Rande De iudicandis episcopis aut clericis VD38
+84 am Rande Prediximus VD38
+85 prętulimus korr. aus pertulimus SG670
+86 exerceri korr. aus exercere V630; exerceri I83; VD38; SG670
+87 et korr. aus ut SG670
+88 pulsos korr. aus pulso V630
+89 iudicari I83; VD38; SG670
+90 am Rande De non iudicandis episcopis aut clericis priusquam karitative ab accusatoribus commoneantur N442
+91 actores korr. aus auctores V630; auctorem SG670
+92 proprium crediderit korr. aus proprium V630
+93 crediderint P9629
+94 am Rande Vadat VD38
+95 interlinear id est episcopum et auctorem SG670
+96 caritati VD38
+97 am Rande Docti VD38
+98 am Rande Querelam VD38
+99 epm O93
+100 interlinear scilicet possessionis SG670
+101 interlinear ut VD38
+102 nudatur P9629
+103 am Rande De non iudicandis episcopis aut clericis O93; am Rande Ne alterius paroechianum ritineatur P9629
+104 parrochianum korr. aus parrochiam O93; parroechiam V630
+105 vel SG670
+106 ordinatio korr. aus ortio O93
+107 iudicatio VD38
+108 sua P9629
+109 am Rande iuditio VD38
+110 potuit korr. aus poterit P9629; potuerit SG670
+111 nec korr. aus ne O93
+112 potuit V630; poterit korr. aus potuerit SG670
+113 Ista] Ista enim V630; P9629
+114 am Rande De restauratione episcoporum a romano pontifice N442; VD38
+115 timore fehlt SG670
+116 terrendo korr. aus terreno SG670
+117 iustos V630; iustus I83
+118 restitutos korr. aus restitutis P9629
+119 am Rande De restauratione episcoporum a romano pontifice O93; I83
+120 quae korr. aus quae in SG670
+121 praecimus P9629
+122 vos et korr. aus vos SG670
+123 am Rande societate consortio VD38
+124 qua korr. aus quia V630
+125 spiritus P9629
+126 am Rande Reguntur VD38
+127 fiant per korr. aus fiant SG670; fiunt P9629
+128 laborem korr. aus laborum P9629; laborum korr. aus laborem SG670
+129 am Rande Studia VD38
+130 am Rande Evadent VD38
+131 evadant V630; evadunt O93; P9629; I83; SG670
+132 illi per korr. aus illi P9629
+133 tamen per korr. aus tamen P9629
+134 venit I83
+135 am Rande De incertis non iudicandis I83
+136 am Rande presumptive VD38
+137 iuidicare] iudicare De incertis non iudicandis I83
+138 homini V630; P9629; VD38; SG670
+139 incognita korr. aus negotia O93
+140 iustus qui korr. aus iustus V630
+141 et fehlt V630; P9629; N442; SG670
+142 am Rande donec VD38
+143 quamvis vera] quam viscera P9629
+144 sint korr. aus sunt P9629
+145 convincuntur korr. aus convincantur P9629
+146 iudicario SG670
+147 am Rande Manifestantur VD38
+148 potest] potest ex V630
+149 humano korr. aus humano iuditio P9629
+150 am Rande Acusatio episcoporum dificilis P9629
+151 verba SG670
+152 inscriptionem non recipiendam] inscriptio non est recipienda SG670
+153 recipienda P9629
+154 am Rande Favere Adiuvare VD38
+155 inflat superbiam] inflatur superbia VD38
+156 superbiam korr. aus superbiae I83
+157 am Rande procuratum VD38
+158 tendit korr. aus tendat SG670
+159 noxiam V630; VD38; noxiam korr. aus noxam P9629; noxam korr. aus noxiam SG670
+160 am Rande praedictas VD38
+161 am Rande Interrogata VD38
+162 quicquam grave korr. aus quicquam V630
+163 am Rande Quod tolerari et sustinere
+164 am Rande expectetur VD38
+165 am Rande Iuditium Definitio VD38
+166 aut fehlt SG670
+167 am Rande Diiudicaretur VD38
+168 decerneretur VD38
+169 cognosceretis korr. aus cognosceritis N442; cognosceretis I83; cognosceritis VD38; SG670
+170 ita ut] et a V630
+171 ut] ut a I83; VD38; SG670
+172 pręstitus VD38
+173 am Rande praeordinatis VD38
+174 neglegentia korr. aus neglegenti SG670
+175 am Rande Talia VD38
+176 quia korr. aus qua VD38
+177 am Rande portare VD38
+178 am Rande Institucionum VD38
+179 am Rande Studiosos VD38
+180 am Rande Digne VD38
+181 am Rande consentiamus VD38
+182 faveamus korr. aus foveamus SG670
+183 insuper a korr. aus in superna SG670
+184 am Rande Maxime VD38
+185 iam fehlt I83
+186 occasione SG670
+187 volunt I83
+188 accusatione korr. aus accusatio O93
+189 illos korr. aus illo O93
+190 iudicari korr. aus iudicare O93
+191 Portamus korr. aus Portemus P9629; Portamus I83; SG670
+192 portantur P9629
+193 am Rande potius VD38
+194 imio I83
+195 haec fehlt SG670
+196 apostolus Petrus] petrus apostolus N442
+197 fungimus V630; fungimur] fungimur et I83
+198 legatione korr. aus et legationes SG670
+199 am Rande Docemur VD38
+200 informamur korr. aus infirmamur SG670
+201 nunc et korr. aus nunc VD38
+202 perpetuum N442; I83; VD38; SG670
+203 am Rande Defendamur VD38
+204 teneamur korr. aus meneamur P9629
+205 VII VD38
+206 SS SG670
 
 
 
@@ -251,4 +251,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/050_sixtus_magno_munere.htm" \l "sdfo
 
 
 
-PAGE  1

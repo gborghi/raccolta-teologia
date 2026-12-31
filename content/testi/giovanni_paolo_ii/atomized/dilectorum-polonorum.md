@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bydgostiensis, Constitutio Apostolica, In Polonia nova conditur dioecesis «Bydgostiensis» appellanda, d. 24 m. Februarii a. 2004, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/dilectorum-polonorum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/dilectorum-polonorum" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/dilectorum-polonorum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bydgostiensis, Constitutio Apostolica, In Polonia nova conditur dioecesis «Bydgostiensis» appellanda, d. 24 m. Februarii a. 2004, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2004-02-24.

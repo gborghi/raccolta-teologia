@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Gregory II Commends Boniface To The Christians"
 author: "Gregorius II Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_ii_sanctus/atomized/gregory-ii-commends-boniface-to-the-christians" data-author="Gregorius II Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Gregory II Commends Boniface To The Christians" data-chapter="" data-kind="intro"></span>
 
 
 0720-12-01- SS Gregorius II - Gregory II Commends Boniface to the Christians
@@ -35,4 +35,3 @@ Fare ye well.
 
 
 
-PAGE  1

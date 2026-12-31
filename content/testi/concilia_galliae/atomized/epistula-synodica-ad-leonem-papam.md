@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistula Synodica ad Leonem Papam"
 author: "Concilia Galliae"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilia_galliae/atomized/epistula-synodica-ad-leonem-papam" data-author="Concilia Galliae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistula Synodica ad Leonem Papam" data-chapter="" data-kind="intro"></span>
 
 
 0440-0461- Concilia Galliae - Epistula Synodica ad Leonem Papam
@@ -146,4 +146,3 @@ Ego ynantius episcopus apostolatum uestrum uenerans saluto.
 
 
 
-PAGE  1

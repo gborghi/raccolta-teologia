@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola M02 'Ad Constantinum Monachum Floriacensem'"
 author: "Silvester II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/silvester_ii/atomized/epistola-m02-ad-constantinum-monachum-floriacensem" data-author="Silvester II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola M02 'Ad Constantinum Monachum Floriacensem'" data-chapter="" data-kind="intro"></span>
 
 
 0999-1003- Silvester II - Epistola 02  ‘Ad Constantinum Monachum Floriacensem’
@@ -33,4 +33,3 @@ Sphaera, mi frater, de quo quaeris ad coelestes circulos vel signa ostendenda, c
 
 
 
-PAGE  1

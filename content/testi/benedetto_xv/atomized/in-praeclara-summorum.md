@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In praeclara summorum, Lettera Enciclica in occasione del VI centenario della morte di Dante Alighieri, 30 aprile 1921, Benedetto XV"
 author: "Benedetto XV"
 unitType: work
 parentWork: "works/benedetto_xv/in-praeclara-summorum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xv/atomized/in-praeclara-summorum" data-author="Benedetto XV" data-workhref="works/benedetto_xv/in-praeclara-summorum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In praeclara summorum, Lettera Enciclica in occasione del VI centenario della morte di Dante Alighieri, 30 aprile 1921, Benedetto XV" data-chapter="" data-kind="intro"></span>
 
 
 BENEDICTUS PP. XV

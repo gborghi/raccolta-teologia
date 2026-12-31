@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quo Graviora"
 author: "Leo XII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_xii/atomized/quo-graviora" data-author="Leo XII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quo Graviora" data-chapter="" data-kind="intro"></span>
 
 
 + Leone XII Quo graviora
@@ -90,4 +90,3 @@ Dato a Roma, presso San Pietro, il 13 marzo dell’anno dell’Incarnazione del 
 
 
 
-PAGE  8

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 2 ff 361-490)"
 author: "Gregorius XIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xiii/atomized/bullarium-cherubini-vol-2-ff-361-490" data-author="Gregorius XIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 2 ff 361-490)" data-chapter="" data-kind="intro"></span>
 
 
 Gregorius XIII, Bullarium (Cherubini vol 2 ff 361-490). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "BELTHANGADIENSIS, die vicesimo quarto mensis Aprilis, anno Domini millesimo nongentesimo nonagesimo nono - Constitutio apostolica - Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/cum-ampla"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/cum-ampla" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/cum-ampla"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="BELTHANGADIENSIS, die vicesimo quarto mensis Aprilis, anno Domini millesimo nongentesimo nonagesimo nono - Constitutio apostolica - Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1999-04-24.

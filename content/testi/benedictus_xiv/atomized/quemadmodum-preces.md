@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quemadmodum Preces"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/quemadmodum-preces" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quemadmodum Preces" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Quemadmodum preces
@@ -27,4 +27,3 @@ Accogliete con animo sereno e lieto tutto ciò che i poteri secolari vi chiedono
 6.	Se invece (ma stentiamo a crederlo) qualche potere laicale, in forza di qualche usanza o consuetudine (che in realtà deve essere definita abuso), presume di non riconoscere per nulla la Vostra autorità, ma con atto arbitrario pretende d’indire pubbliche preghiere e anzi osa stabilire anche una pena per chi protesta, allora parlerete anche Voi come Osio parlò all’Imperatore. Usate argomenti che forse sono ignorati da chi è in errore. Spiegate ad essi che non è questo il modo di pregare Dio e di realizzare i propri voti; spiegate che essi devono rifugiarsi in Voi in quanto Voi, sebbene scelti fra gli uomini, tuttavia, a tutto vantaggio degli uomini, siete posti fra coloro che appartengono a Dio come dice l’Apostolo agli Ebrei; spiegate che all’infuori di Voi nessuno può intraprendere un’opera di tal fatta e assumere su di sé questo onore ma solo chi è chiamato da Dio come Aronne.
 7.	Che se poi alle vostre parole non si presta fede, né Voi giudicate che sia opportuno procedere verso di essi conforme ai dettami della disciplina ecclesiastica, a Voi tassativamente prescriviamo di renderci quanto prima edotti su tali questioni, anche trasmettendo nelle Nostre mani l’opportuna documentazione: Noi siamo infatti pronti a compiere tutti quegli atti che i Nostri insigni Predecessori erano soliti affrontare in analoghe circostanze. Non vogliamo infatti, una volta chiamati davanti al supremo tribunale di Dio, essere accusati d’aver negletto i diritti della Santa Sede. Frattanto Vi abbracciamo con paterno amore e Vi impartiamo l’Apostolica Benedizione.
 Dato a Roma, presso Santa Maria Maggiore, il 23 marzo 1743, nell’anno terzo del Nostro Pontificato.
-PAGE  2

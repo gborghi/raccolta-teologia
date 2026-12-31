@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Shikokuensis (Takamatsuensis), Constitutio Apostolica, Praefectura apostolica Shikokuensis ad gradum extollitur dioecesis, nomine indicto «Takamatsuensis», d. 13 m. Septembris a. 1963, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/shikokuensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/shikokuensis" data-author="Paolo VI" data-workhref="works/paolo_vi/shikokuensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Shikokuensis (Takamatsuensis), Constitutio Apostolica, Praefectura apostolica Shikokuensis ad gradum extollitur dioecesis, nomine indicto «Takamatsuensis», d. 13 m. Septembris a. 1963, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1963-09-13.

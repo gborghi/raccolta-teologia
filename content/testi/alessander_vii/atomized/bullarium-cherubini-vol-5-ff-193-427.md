@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 5 ff 193-427)"
 author: "Alessander VII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/alessander_vii/atomized/bullarium-cherubini-vol-5-ff-193-427" data-author="Alessander VII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 5 ff 193-427)" data-chapter="" data-kind="intro"></span>
 
 
 Alessander VII, Bullarium (Cherubini vol 5 ff 193-427). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

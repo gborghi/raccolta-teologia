@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Altissimi cantus, Litterae Apostolicae Motu proprio datae, Septimo exeunte saeculo a Dantis Aligherii ortu, d. 7 m. Decembris a. 1965"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/hf-p-vi-motu-proprio-19651207-altissimi-cantus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/hf-p-vi-motu-proprio-19651207-altissimi-cantus" data-author="Paolo VI" data-workhref="works/paolo_vi/hf-p-vi-motu-proprio-19651207-altissimi-cantus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Altissimi cantus, Litterae Apostolicae Motu proprio datae, Septimo exeunte saeculo a Dantis Aligherii ortu, d. 7 m. Decembris a. 1965" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, motu proprio, 1965-12-07.

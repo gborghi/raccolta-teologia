@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Christus Dominus, Constitutio Apostolica, De disciplina servanda quoad ieiunium eucharisticum, d. 6 m. Ianuarii a. 1953, Pius PP. XII"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/christus-dominus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/christus-dominus" data-author="Pio XII" data-workhref="works/pio_xii/christus-dominus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Christus Dominus, Constitutio Apostolica, De disciplina servanda quoad ieiunium eucharisticum, d. 6 m. Ianuarii a. 1953, Pius PP. XII" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, costituzione apostolica, 1953-01-06.

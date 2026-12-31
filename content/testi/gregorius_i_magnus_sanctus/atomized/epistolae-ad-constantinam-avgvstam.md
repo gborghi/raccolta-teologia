@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistolae ad Constantinam Avgvstam"
 author: "Gregorius I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_i_magnus_sanctus/atomized/epistolae-ad-constantinam-avgvstam" data-author="Gregorius I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistolae ad Constantinam Avgvstam" data-chapter="" data-kind="intro"></span>
 
 
 Sancti Gregorii Magni Epistolae ad Constantinam Avgvstam (IV.30)
@@ -33,4 +33,3 @@ Sudarium vero, quod similiter transmitti iussistis, cum corpore eius est, quod i
 
 
 
-PAGE  1

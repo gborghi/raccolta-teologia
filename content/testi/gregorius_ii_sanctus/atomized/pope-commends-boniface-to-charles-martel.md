@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Pope Commends Boniface To Charles Martel"
 author: "Gregorius II Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_ii_sanctus/atomized/pope-commends-boniface-to-charles-martel" data-author="Gregorius II Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Pope Commends Boniface To Charles Martel" data-chapter="" data-kind="intro"></span>
 
 
 0722-12-15- SS Gregorius II - Pope Commends Boniface to Charles Martel
@@ -34,4 +34,3 @@ Instructed by us in the teachings of these Apostles, the bishop aforesaid is now
 
 
 
-PAGE  1

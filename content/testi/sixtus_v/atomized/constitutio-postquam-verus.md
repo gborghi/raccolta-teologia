@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Constitutio 'Postquam Verus'"
 author: "Sixtus V"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/sixtus_v/atomized/constitutio-postquam-verus" data-author="Sixtus V"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Constitutio 'Postquam Verus'" data-chapter="" data-kind="intro"></span>
 
 
 Sixtus V, Constitutio 'Postquam Verus'. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

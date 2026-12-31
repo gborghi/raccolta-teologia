@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sponsa Christi, Constitutio Apostolica, De Sacro Monialium Instituto promovendo, d. 21 m. Novembris, a. 1950, Pius PP. XII"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/sponsa-christi"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/sponsa-christi" data-author="Pio XII" data-workhref="works/pio_xii/sponsa-christi"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sponsa Christi, Constitutio Apostolica, De Sacro Monialium Instituto promovendo, d. 21 m. Novembris, a. 1950, Pius PP. XII" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, costituzione apostolica, 1950-11-21.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quinquagesimo ante anno, Litterae Encyclicae de anno sacerdotii sui quinquagesimo exacto feliciter et de prorogatione Iubilaei, d. 23 m. Decembris a. 1929, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/quinquagesimo-ante-anno"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/quinquagesimo-ante-anno" data-author="Pio XI" data-workhref="works/pio_xi/quinquagesimo-ante-anno"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quinquagesimo ante anno, Litterae Encyclicae de anno sacerdotii sui quinquagesimo exacto feliciter et de prorogatione Iubilaei, d. 23 m. Decembris a. 1929, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 LITTERAE ENCYCLICAE

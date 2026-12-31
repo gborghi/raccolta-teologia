@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sermones IX in Genesim (MPG 054 0581 0630)"
 author: "Iohannes Chrysostomus Sanctus"
 unitType: work
 parentWork: "works/iohannes_chrysostomus_sanctus/sermones-ix-in-genesim-mpg-054-0581-0630"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_chrysostomus_sanctus/atomized/sermones-ix-in-genesim-mpg-054-0581-0630" data-author="Iohannes Chrysostomus Sanctus" data-workhref="works/iohannes_chrysostomus_sanctus/sermones-ix-in-genesim-mpg-054-0581-0630"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sermones IX in Genesim (MPG 054 0581 0630)" data-chapter="" data-kind="intro"></span>
 
 
 0345-0407- Iohannes Chrysostomus, Sanctus, Sermones IX in Genesim (MPG 054 0581 0630). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Aequatoria nova conditur dioecesis Sancti Hyacinthi de Yaguachi appellanda (die quarto mensis Novembris, anno Domini bismillesimo nono)"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/hyacinthi-de-yaguachi"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/hyacinthi-de-yaguachi" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/hyacinthi-de-yaguachi"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Aequatoria nova conditur dioecesis Sancti Hyacinthi de Yaguachi appellanda (die quarto mensis Novembris, anno Domini bismillesimo nono)" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2009-11-04.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decreta"
 author: "Concilium Chalcedonense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_chalcedonense/atomized/decreta" data-author="Concilium Chalcedonense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decreta" data-chapter="" data-kind="intro"></span>
 
 
 Concilium Chalcedonense, Decreta. Sul sito questa opera è segnata in FR.

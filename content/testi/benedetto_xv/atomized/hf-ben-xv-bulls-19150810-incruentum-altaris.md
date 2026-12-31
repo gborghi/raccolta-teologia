@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Incruentum altaris, die 10 m. Augusti a. 1915 - Constitutio Apostolica, Benedictus PP. XV"
 author: "Benedetto XV"
 unitType: work
 parentWork: "works/benedetto_xv/hf-ben-xv-bulls-19150810-incruentum-altaris"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xv/atomized/hf-ben-xv-bulls-19150810-incruentum-altaris" data-author="Benedetto XV" data-workhref="works/benedetto_xv/hf-ben-xv-bulls-19150810-incruentum-altaris"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Incruentum altaris, die 10 m. Augusti a. 1915 - Constitutio Apostolica, Benedictus PP. XV" data-chapter="" data-kind="intro"></span>
 
 
 BENEDICTUS EPISCOPUS

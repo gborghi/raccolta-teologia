@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Registri Epistolarum [Schaff]"
 author: "Gregorius I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_i_magnus_sanctus/atomized/registri-epistolarum" data-author="Gregorius I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Registri Epistolarum [Schaff]" data-chapter="" data-kind="intro"></span>
 
 
 Gregorius I Magnus Sanctus, Registri Epistolarum [Schaff]. Sul sito questa opera è segnata in EN.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Domino Casparo Schlick"
 author: "Pius II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ii/atomized/domino-casparo-schlick" data-author="Pius II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Domino Casparo Schlick" data-chapter="" data-kind="intro"></span>
 
 
 1405-1464- Piccolominus Enea [postea Pius II] - Domino Casparo Schlick
@@ -26,4 +26,3 @@ Marianus Sozzinus Senensis, conterraneus meus, vir tum mitis ingenii tum littera
 
 
 
-PAGE  1

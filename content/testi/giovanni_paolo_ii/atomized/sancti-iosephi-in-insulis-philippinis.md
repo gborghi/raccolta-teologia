@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sancti Iosephi in Insulis Philippinis, die sexto decimo mensis Februarii, anno Domini millesimo nongentesimo octogesimo quarto - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/sancti-iosephi-in-insulis-philippinis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/sancti-iosephi-in-insulis-philippinis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/sancti-iosephi-in-insulis-philippinis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sancti Iosephi in Insulis Philippinis, die sexto decimo mensis Februarii, anno Domini millesimo nongentesimo octogesimo quarto - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1984-02-16.

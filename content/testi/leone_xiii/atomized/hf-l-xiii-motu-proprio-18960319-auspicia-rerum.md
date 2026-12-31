@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Auspicia rerum (19 Martii 1896)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/hf-l-xiii-motu-proprio-18960319-auspicia-rerum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/hf-l-xiii-motu-proprio-18960319-auspicia-rerum" data-author="Leone XIII" data-workhref="works/leone_xiii/hf-l-xiii-motu-proprio-18960319-auspicia-rerum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Auspicia rerum (19 Martii 1896)" data-chapter="" data-kind="intro"></span>
 
 
 MOTU PROPRIO

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Lateranum II"
 author: "Concilium Lateranum II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_lateranum_ii/atomized/concilium-lateranum-ii" data-author="Concilium Lateranum II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Lateranum II" data-chapter="" data-kind="intro"></span>
 
 
 Secondo Concilio Lateranense
@@ -39,4 +39,3 @@ Can. 23. "Noi scacciamo dalla chiesa di Dio come eretici e condanniamo quelli ch
 
 
 
-PAGE  2

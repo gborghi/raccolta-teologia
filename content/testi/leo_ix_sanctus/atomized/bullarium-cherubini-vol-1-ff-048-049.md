@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 1 ff 048-049)"
 author: "Leo IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_ix_sanctus/atomized/bullarium-cherubini-vol-1-ff-048-049" data-author="Leo IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 1 ff 048-049)" data-chapter="" data-kind="intro"></span>
 
 
 Leo IX Sanctus, Bullarium (Cherubini vol 1 ff 048-049). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

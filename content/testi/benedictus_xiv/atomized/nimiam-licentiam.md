@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Nimiam Licentiam"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/nimiam-licentiam" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Nimiam Licentiam" data-chapter="" data-kind="intro"></span>
 
 
 1743-03-18- SS Benedictus XIV - Nimiam Licentiam
@@ -71,4 +71,3 @@ Given at Rome, at St. Mary Major, under the Ring of the Fisherman, on May 18, 17
 
 
 
-PAGE  1

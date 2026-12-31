@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Mendiensis, Constitutio Apostolica, Apostolica praefectura Mendiensis ad gradum et dignitatem vicariatus apostolici evehitur, iisdem et nomine et finibus servatis, d. 6 m. Iulii a. 1965, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/mendiensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/mendiensis" data-author="Paolo VI" data-workhref="works/paolo_vi/mendiensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Mendiensis, Constitutio Apostolica, Apostolica praefectura Mendiensis ad gradum et dignitatem vicariatus apostolici evehitur, iisdem et nomine et finibus servatis, d. 6 m. Iulii a. 1965, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1965-07-06.

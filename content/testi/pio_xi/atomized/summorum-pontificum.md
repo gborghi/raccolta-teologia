@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Summorum Pontificun, Constitutio Apostolica, S. Ignatius de Loyola caelestis exercitiorum spiritualium patronus declarat, d. 25 m. Iulii a. 1922, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/summorum-pontificum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/summorum-pontificum" data-author="Pio XI" data-workhref="works/pio_xi/summorum-pontificum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Summorum Pontificun, Constitutio Apostolica, S. Ignatius de Loyola caelestis exercitiorum spiritualium patronus declarat, d. 25 m. Iulii a. 1922, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 PIUS EPISCOPUS

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Hilarius Sanctus"
 author: "Hilarius Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/hilarius_sanctus/atomized/scheda" data-author="Hilarius Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Hilarius Sanctus" data-chapter="" data-kind="intro"></span>
 
 
 Hilarius Sanctus. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

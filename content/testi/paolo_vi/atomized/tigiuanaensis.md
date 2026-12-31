@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Tigiuanaënsis, Constitutio Apostolica, Vicariatus apostolicus Tigiuanaënsis ad gradum evehitur dioecesis, eodem nomine iisdemque servatis finibus, d. 13 m. Iulii a. 1963, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/tigiuanaensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/tigiuanaensis" data-author="Paolo VI" data-workhref="works/paolo_vi/tigiuanaensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Tigiuanaënsis, Constitutio Apostolica, Vicariatus apostolicus Tigiuanaënsis ad gradum evehitur dioecesis, eodem nomine iisdemque servatis finibus, d. 13 m. Iulii a. 1963, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1963-07-13.

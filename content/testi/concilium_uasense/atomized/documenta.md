@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Uasense — Documenta"
 author: "Concilium Uasense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_uasense/atomized/documenta" data-author="Concilium Uasense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Uasense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0529-0529- Concilium Uasense - Documenta
@@ -74,4 +74,3 @@ Aquitanus peccator consensi et subscripsi.
 
 
 
-PAGE  1

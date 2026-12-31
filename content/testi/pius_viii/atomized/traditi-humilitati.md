@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Traditi Humilitati"
 author: "Pius VIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_viii/atomized/traditi-humilitati" data-author="Pius VIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Traditi Humilitati" data-chapter="" data-kind="intro"></span>
 
 
 Pio VIII 

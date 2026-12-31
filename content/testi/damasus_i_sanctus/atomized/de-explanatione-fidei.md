@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Explanatione Fidei"
 author: "Damasus I Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/damasus_i_sanctus/atomized/de-explanatione-fidei" data-author="Damasus I Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Explanatione Fidei" data-chapter="" data-kind="intro"></span>
 
 
 Damasus I Sanctus, De Explanatione Fidei. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

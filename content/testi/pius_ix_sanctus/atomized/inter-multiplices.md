@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Inter Multiplices"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/inter-multiplices" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Inter Multiplices" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Inter multiplices
@@ -40,4 +40,3 @@ Dato a Roma, presso San Pietro, il 21 marzo 1853, anno settimo del Nostro Pontif
 
 
 
-PAGE  3

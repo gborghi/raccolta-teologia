@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Divinus perfectionis Magister (die XXV mensis Ianuarii anno MCMLXXXIII)"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/divinus-perfectionis-magister"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/divinus-perfectionis-magister" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/divinus-perfectionis-magister"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Divinus perfectionis Magister (die XXV mensis Ianuarii anno MCMLXXXIII)" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1983-01-25.

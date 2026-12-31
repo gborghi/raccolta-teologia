@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Licet multa (die 3 Augusti 1881)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/licet-multa"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/licet-multa" data-author="Leone XIII" data-workhref="works/leone_xiii/licet-multa"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Licet multa (die 3 Augusti 1881)" data-chapter="" data-kind="intro"></span>
 
 
 LITTERAE

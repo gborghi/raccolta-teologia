@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Universis Christi Fidelibus"
 author: "Innocentius IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/innocentius_iv/atomized/universis-christi-fidelibus" data-author="Innocentius IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Universis Christi Fidelibus" data-chapter="" data-kind="intro"></span>
 
 
 1250-10-01- SS Innocentius IV - Universis Christi fidelibus
@@ -35,4 +35,3 @@ Dat. Lugduni, kal. Octobris, pontificatus nostri anno VIII.
 
 
 
-PAGE  1

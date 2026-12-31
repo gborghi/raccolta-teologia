@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Codex Apiarii Causae"
 author: "Concilia Africae"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilia_africae/atomized/codex-apiarii-causae" data-author="Concilia Africae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Codex Apiarii Causae" data-chapter="" data-kind="intro"></span>
 
 
 0345-0525- Concilia Africae - Codex Apiarii causae 
@@ -270,4 +270,3 @@ Aurelius episcopus dixit: Iuxta statuta totius concilii congregati et meae medio
 
 
 
-PAGE  8

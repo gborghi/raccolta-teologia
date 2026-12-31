@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quanta Laetitia"
 author: "Leo XII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_xii/atomized/quanta-laetitia" data-author="Leo XII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quanta Laetitia" data-chapter="" data-kind="intro"></span>
 
 
 + Leone XII Quanta laetitia
@@ -35,4 +35,3 @@ Dato a Roma, presso San Pietro, sotto l’anello del Pescatore, il 13 febbraio 1
 
 
 
-PAGE  2

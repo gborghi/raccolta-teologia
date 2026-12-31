@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola Seconda"
 author: "Petrus Sanctus Martyr"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/petrus_sanctus_martyr/atomized/epistola-seconda" data-author="Petrus Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola Seconda" data-chapter="" data-kind="intro"></span>
 
 
 Novus Testamentum - Epistola Beati Petri Apostoli Seconda
@@ -97,4 +97,3 @@ Textus secundum editores Nestle & Aland
 
 
 
-PAGE  1

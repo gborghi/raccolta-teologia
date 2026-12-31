@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Abhinc duos annos (23 Octobris 1913)"
 author: "Pio X"
 unitType: work
 parentWork: "works/pio_x/hf-p-x-motu-proprio-19131023-abhinc-duos-annos"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_x/atomized/hf-p-x-motu-proprio-19131023-abhinc-duos-annos" data-author="Pio X" data-workhref="works/pio_x/hf-p-x-motu-proprio-19131023-abhinc-duos-annos"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Abhinc duos annos (23 Octobris 1913)" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. X

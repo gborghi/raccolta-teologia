@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Vigilanti cura, Epistula Encyclica de cinematographicis spectaculis, d. 29 m. Iunii a. 1936, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/vigilanti-cura"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/vigilanti-cura" data-author="Pio XI" data-workhref="works/pio_xi/vigilanti-cura"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Vigilanti cura, Epistula Encyclica de cinematographicis spectaculis, d. 29 m. Iunii a. 1936, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 Pio XI, enciclica, 1936-06-29.

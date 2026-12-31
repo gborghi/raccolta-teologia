@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Multis Gravibusque"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/multis-gravibusque" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Multis Gravibusque" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Multis gravibusque
@@ -32,4 +32,3 @@ Questo stato delle pubbliche e sacre cose, che finora vi abbiamo esposto, deplor
 
 
 
-PAGE  3

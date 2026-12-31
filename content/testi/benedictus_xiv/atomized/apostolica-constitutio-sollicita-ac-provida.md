@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Apostolica Constitutio 'Sollicita ac Provida'"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,10 +10,10 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/apostolica-constitutio-sollicita-ac-provida" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Apostolica Constitutio 'Sollicita ac Provida'" data-chapter="" data-kind="intro"></span>
 
 
-1749-06-26- SS Benedictus XIV - Apostolica Constitutio ‘ HYPERLINK "http://users.pandora.be/leopold.winckelmans/bull/sollicit.htm" Sollicita ac provida’
+1749-06-26- SS Benedictus XIV - Apostolica Constitutio ‘ Sollicita ac provida’
 
 
 ON PREPARATION FOR THE HOLY YEAR 
@@ -88,4 +88,3 @@ Given at Castelgandolfo on the 26th of June 1749 in the ninth year of Our Pontif
 
 
 
-PAGE  1

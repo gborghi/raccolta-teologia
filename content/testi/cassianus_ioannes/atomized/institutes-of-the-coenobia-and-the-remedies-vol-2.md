@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Institutes Of The Coenobia And The Remedies Vol 2"
 author: "Cassianus Ioannes"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/cassianus_ioannes/atomized/institutes-of-the-coenobia-and-the-remedies-vol-2" data-author="Cassianus Ioannes"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Institutes Of The Coenobia And The Remedies Vol 2" data-chapter="" data-kind="intro"></span>
 
 
 0360-0435- Cassianus Ioannes. Su Documenta Catholica Omnia questa opera c'è in EN, non nella lingua originale.

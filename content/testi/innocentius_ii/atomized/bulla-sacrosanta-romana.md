@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bulla 'Sacrosanta Romana' [AD 1133]"
 author: "Innocentius II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/innocentius_ii/atomized/bulla-sacrosanta-romana" data-author="Innocentius II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bulla 'Sacrosanta Romana' [AD 1133]" data-chapter="" data-kind="intro"></span>
 
 
 1130-1143- SS Innocentius II - Bulla ‘Sacrosanta Romana’ [AD 1133]
@@ -52,4 +52,3 @@ C.  Madeleine, Vie de Saint Norbert, p 546-548
 
 
 
-PAGE  1

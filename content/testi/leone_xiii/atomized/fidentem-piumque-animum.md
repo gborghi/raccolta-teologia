@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Fidentem piumque (20 Septembris 1896)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/fidentem-piumque-animum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/fidentem-piumque-animum" data-author="Leone XIII" data-workhref="works/leone_xiii/fidentem-piumque-animum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Fidentem piumque (20 Septembris 1896)" data-chapter="" data-kind="intro"></span>
 
 
 Leone XIII, enciclica, 2009-18-96.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Nullis Certe Verbis"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/nullis-certe-verbis" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Nullis Certe Verbis" data-chapter="" data-kind="intro"></span>
 
 
 1860-01-19- SS Pius IX - Nullis Certe Verbis
@@ -54,4 +54,3 @@ Given in Rome at St. Peter's, 19 January 1860, in the 14th year of Our pontifica
 
 
 
-PAGE  1

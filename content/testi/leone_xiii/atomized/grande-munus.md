@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Grande Munus (die 30 Septembris 1880)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/grande-munus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/grande-munus" data-author="Leone XIII" data-workhref="works/leone_xiii/grande-munus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Grande Munus (die 30 Septembris 1880)" data-chapter="" data-kind="intro"></span>
 
 
 SANCTISSIMI DOMINI NOSTRI

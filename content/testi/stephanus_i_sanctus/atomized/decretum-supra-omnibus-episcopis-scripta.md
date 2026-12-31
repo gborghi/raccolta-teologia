@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decretum Supra Omnibus Episcopis Scripta"
 author: "Stephanus I Sanctus"
 unitType: work
 tags:
@@ -10,421 +10,421 @@ tags:
 <div class="atom-reader" data-work="testi/stephanus_i_sanctus/atomized/decretum-supra-omnibus-episcopis-scripta" data-author="Stephanus I Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decretum Supra Omnibus Episcopis Scripta" data-chapter="" data-kind="intro"></span>
 
 
 0254-0257- SS Stephanus I - Decretum Supra Omnibus Episcopis Scripta
 
 O93, f. 22, vb; N442, f. 51rb; V630, f. 53rb; I83, f. 111rb; VD38, f. 104ra; SG670, p. 216a; P9629, f. 27v
 
-CUIUS HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote1sym#sdfootnote1sym" 1 SUPRA GENERALITER OMNIBUS EPISCOPIS SCRIPTA. <V630, f. 53vb> 
+CUIUS 1 SUPRA GENERALITER OMNIBUS EPISCOPIS SCRIPTA. <V630, f. 53vb> 
 
 Stephanus sanctae apostolicae et universalis Romanae ecclesiae episcopus omnibus per diversas provincias con<SG670, p. 216b>stitutis episcopis in domino salutem.
 
-Plurimum HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote2sym#sdfootnote2sym" 2 gaudemus in domino et in dono gratiae ipsius gloriamur, quod fides vestra per bona opera crescit magnifice et dilatatur amplissime. Sed nimis affligimur et tribulamur de HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote3sym#sdfootnote3sym" 3 vestra oppressione, super qua crebrior HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote4sym#sdfootnote4sym" 4 commeantium HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote5sym#sdfootnote5sym" 5 usque HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote6sym#sdfootnote6sym" 6 ad nos fratrum sermo perlatus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote7sym#sdfootnote7sym" 7 est.
-Non oportuerat HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote8sym#sdfootnote8sym" 8 quidem, ut HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote9sym#sdfootnote9sym" 9 ab illis, a HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote10sym#sdfootnote10sym" 10 quibus sustentari HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote11sym#sdfootnote11sym" 11 et por<I83, f. 111va>tari atque honorari debueratis, tantis vos oppressionibus concuti. Quapropter HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote12sym#sdfootnote12sym" 12 necessarium est, ut remotis talium tergiversationibus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote13sym#sdfootnote13sym" 13  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote14sym#sdfootnote14sym" 14, quibus venenosa HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote15sym#sdfootnote15sym" 15 malicia revelari et obscurari bonitas et veritas solet, <N442, f. 51va> adminiculum HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote16sym#sdfootnote16sym" 16 non modicum vobis a fidelibus impendatur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote17sym#sdfootnote17sym" 17 atque ab hac HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote18sym#sdfootnote18sym" 18 apostolica sede HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote19sym#sdfootnote19sym" 19 suffragetur, quos per divinam HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote20sym#sdfootnote20sym" 20 gratiam HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote21sym#sdfootnote21sym" 21 <VD38, f. 104rb> Christi auxilio HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote22sym#sdfootnote22sym" 22 dignum est adiuvari, ne in totius ecclesiae perturbationem HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote23sym#sdfootnote23sym" 23 imprudens HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote24sym#sdfootnote24sym" 24  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote25sym#sdfootnote25sym" 25 procedat intentio et ea, quae HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote26sym#sdfootnote26sym" 26 a HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote27sym#sdfootnote27sym" 27 sanctis praedecessoribus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote28sym#sdfootnote28sym" 28 nostris et reliquis sanctis patribus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote29sym#sdfootnote29sym" 29 dudum fuerant prohibita, denuo HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote30sym#sdfootnote30sym" 30 reviviscant HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote31sym#sdfootnote31sym" 31. Loci namque nostri HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote32sym#sdfootnote32sym" 32 consideratione compellimur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote33sym#sdfootnote33sym" 33 ea, quae HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote34sym#sdfootnote34sym" 34 ad notionem HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote35sym#sdfootnote35sym" 35  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote36sym#sdfootnote36sym" 36 <SG670, p. 217a> nostram emendanda pervenerunt HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote37sym#sdfootnote37sym" 37, propter deum non relinquere HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote38sym#sdfootnote38sym" 38, sed digna emendatione corrigere. Et si saecularibus officiis ordo suus et tradita a maioribus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote39sym#sdfootnote39sym" 39 disciplina servanda est, quis HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote40sym#sdfootnote40sym" 40 ferat HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote41sym#sdfootnote41sym" 41 ecclesiasticos ordines temeraria praesumptione confundi, audita neglegere et emendanda non HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote42sym#sdfootnote42sym" 42 opem ferendo postponere HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote43sym#sdfootnote43sym" 43  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote44sym#sdfootnote44sym" 44?
-Audivimus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote45sym#sdfootnote45sym" 45 enim vos a quibusdam accusari <I83, f. 111vb> non tam pro vestra culpa, quam HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote46sym#sdfootnote46sym" 46 eorum libitu HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote47sym#sdfootnote47sym" 47, ut vestra rapere possint et ideo vos nimis affligi et concuti in tantum, ut etiam HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote48sym#sdfootnote48sym" 48 a sedibus propriis pellamini HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote49sym#sdfootnote49sym" 49 et tali occasione ecclesiae facultates HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote50sym#sdfootnote50sym" 50 vestrasque HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote51sym#sdfootnote51sym" 51 vastentur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote52sym#sdfootnote52sym" 52 ac HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote53sym#sdfootnote53sym" 53 depraedentur. Ista HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote54sym#sdfootnote54sym" 54, carissimi, non oportet fieri nec denuo replicari. Tamen necesse est, quae totiens usurpantur, saepius replicentur et prohibeantur. Nam quicquid in sacratis HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote55sym#sdfootnote55sym" 55 deo HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote56sym#sdfootnote56sym" 56 rebus <VD38, f. 104va> et episcopis HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote57sym#sdfootnote57sym" 57 iniuste agitur pro sacrilegio reputabitur, quia sacra sunt et violari HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote58sym#sdfootnote58sym" 58 a HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote59sym#sdfootnote59sym" 59 quoquam non de<SG670, p. 217b>bent.
-Nullus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote60sym#sdfootnote60sym" 60 enim episcoporum HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote61sym#sdfootnote61sym" 61  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote62sym#sdfootnote62sym" 62, dum suis fuerit rebus exspoliatus aut a sede propria qualibet occasione pulsus, debet accusari aut HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote63sym#sdfootnote63sym" 63 a quoquam ei potest HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote64sym#sdfootnote64sym" 64 crimen obici HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote65sym#sdfootnote65sym" 65, priusquam integerrime restauretur et HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote66sym#sdfootnote66sym" 66 omnia, quae ei ablata quocumque sunt HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote67sym#sdfootnote67sym" 67 ingenio legibus redintegrentur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote68sym#sdfootnote68sym" 68, et ipse propriae sedi et pristino statui HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote69sym#sdfootnote69sym" 69 regulariter reddatur ita, ut omnes pos<V630, f. 53vb>sessiones et cuncta HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote70sym#sdfootnote70sym" 70 sibi HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote71sym#sdfootnote71sym" 71 iniuste <P9629, f. 28r> sublata atque <I83, f. 112ra> fructus omnes ante coeptam HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote72sym#sdfootnote72sym" 72 accusationem HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote73sym#sdfootnote73sym" 73 <O93, f. 23ra> primates HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote74sym#sdfootnote74sym" 74 et synodus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote75sym#sdfootnote75sym" 75 episcopo, de quo agitur, funditus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote76sym#sdfootnote76sym" 76 restituant HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote77sym#sdfootnote77sym" 77, quia HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote78sym#sdfootnote78sym" 78 hoc non solum ecclesiasticae, sed etiam saeculi leges fieri HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote79sym#sdfootnote79sym" 79 prohibent.
-Neque aliquis eorum aut ecclesiarum auctorum HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote80sym#sdfootnote80sym" 80 vel defensorum ad HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote81sym#sdfootnote81sym" 81  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote82sym#sdfootnote82sym" 82 aliquos HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote83sym#sdfootnote83sym" 83 prius accusari debet, quam ipsi caritative HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote84sym#sdfootnote84sym" 84 bis aut ter ab eis, qui se laesos HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote85sym#sdfootnote85sym" 85 aestimant HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote86sym#sdfootnote86sym" 86 vel eos pro aliquibus erratibus corripere cupiunt, conveniantur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote87sym#sdfootnote87sym" 87  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote88sym#sdfootnote88sym" 88, ut ab eis aut familiarem emendationem aut iustam per<SG670, p. 218a>cipiant excusationem HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote89sym#sdfootnote89sym" 89. Quod HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote90sym#sdfootnote90sym" 90, qui praesumpserit HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote91sym#sdfootnote91sym" 91, liminibus arceatur ecclesiae usque ad condignam satisfactionem.
-Accusatores HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote92sym#sdfootnote92sym" 92 <VD38, f. 104vb> vero et accusationes, quas saeculi leges non recipiunt et antecessores nostri prohibuerunt, et nos submovemus. Nullus enim alienigena HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote93sym#sdfootnote93sym" 93 aut accusator eorum fiat aut iudex. <N442, f. 52rb> Unde et de Loth scriptum est: Ingressus es ut advena, numquid ut iudices HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote94sym#sdfootnote94sym" 94?
-Accusator autem vestrorum HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote95sym#sdfootnote95sym" 95 nullus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote96sym#sdfootnote96sym" 96 sit servus aut libertus nullaque suspecta aut HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote97sym#sdfootnote97sym" 97 infamis persona. Repellantur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote98sym#sdfootnote98sym" 98 etiam cohabitantes HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote99sym#sdfootnote99sym" 99  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote100sym#sdfootnote100sym" 100 inimicis HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote101sym#sdfootnote101sym" 101 et omnes laici, quia infestationem HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote102sym#sdfootnote102sym" 102  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote103sym#sdfootnote103sym" 103 blasphemiae <I83, f. 112rb> affectio amicitiae HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote104sym#sdfootnote104sym" 104 incitare HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote105sym#sdfootnote105sym" 105 solet. Nec illi in vestra sunt HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote106sym#sdfootnote106sym" 106 suscipiendi HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote107sym#sdfootnote107sym" 107 accusatione, qui HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote108sym#sdfootnote108sym" 108 vos in sua HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote109sym#sdfootnote109sym" 109  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote110sym#sdfootnote110sym" 110 nolunt HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote111sym#sdfootnote111sym" 111 recipere infamatione HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote112sym#sdfootnote112sym" 112  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote113sym#sdfootnote113sym" 113. Nullus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote114sym#sdfootnote114sym" 114 enim HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote115sym#sdfootnote115sym" 115 anathema HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote116sym#sdfootnote116sym" 116 suscipiatur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote117sym#sdfootnote117sym" 117 nec a quoquam credatur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote118sym#sdfootnote118sym" 118, quae ab eis vel dicuntur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote119sym#sdfootnote119sym" 119 vel conscribuntur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote120sym#sdfootnote120sym" 120. Eos dico anathematizatos HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote121sym#sdfootnote121sym" 121 <SG670, p. 218b> esse, quos HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote122sym#sdfootnote122sym" 122 episcopi suis scriptis anathematizaverunt HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote123sym#sdfootnote123sym" 123 aut eorum statuta anathematizant.
-Per HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote124sym#sdfootnote124sym" 124 scripta enim nullius HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote125sym#sdfootnote125sym" 125 accusatio suscipiatur, sed propria voce, si legitima et condigna accusatoris persona fuerit, praesente videlicet eo, quem accusare desiderat HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote126sym#sdfootnote126sym" 126, quia nullus absens aut accusari potest HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote127sym#sdfootnote127sym" 127 aut accusare.
-Nullus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote128sym#sdfootnote128sym" 128 <VD38, f. 105ra> tamen praefati ordinis vir accusari potest aut respondere suis accusatoribus debet, priusquam regulariter a suo primate vocatus sit locumque defendendi et HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote129sym#sdfootnote129sym" 129 inquirendi HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote130sym#sdfootnote130sym" 130 accipiat HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote131sym#sdfootnote131sym" 131 ad abluenda HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote132sym#sdfootnote132sym" 132 crimina.
-Nulli HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote133sym#sdfootnote133sym" 133 enim metropolitani aut alii episcopi appellantur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote134sym#sdfootnote134sym" 134 primates, nisi HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote135sym#sdfootnote135sym" 135 hi HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote136sym#sdfootnote136sym" 136  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote137sym#sdfootnote137sym" 137, qui primas HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote138sym#sdfootnote138sym" 138 sedes tenent, et quorum HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote139sym#sdfootnote139sym" 139 civitates antiqui primates esse censuerunt HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote140sym#sdfootnote140sym" 140. Reliqui HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote141sym#sdfootnote141sym" 141 vero, qui ceteras metropolitanas civitates adepti HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote142sym#sdfootnote142sym" 142 sunt, non primates, sed aut HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote143sym#sdfootnote143sym" 143 archiepiscopi aut metropolitani vocentur. Urbes enim et loca, quibus primates praesidere debent, non <SG670, p. 219a> mo<V630, f. 54ra>dernis, sed etiam multis ante adventum Christi sunt statutae HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote144sym#sdfootnote144sym" 144 temporibus, quarum primates etiam gentiles pro maioribus negotiis appellabant. In HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote145sym#sdfootnote145sym" 145 ipsis HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote146sym#sdfootnote146sym" 146 vero urbibus post HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote147sym#sdfootnote147sym" 147 Christi adventum apostoli et successores eorum patriarchas vel primates posuerunt, ad quos episcoporum HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote148sym#sdfootnote148sym" 148 negotia salva in omnibus apostolica auctoritate et maiores causae post apostolicam sedem sunt referendae HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote149sym#sdfootnote149sym" 149.
-Et licet apostolo prohibente inter christianos non debeant accusationes HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote150sym#sdfootnote150sym" 150 exerceri HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote151sym#sdfootnote151sym" 151, si prohiberi HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote152sym#sdfootnote152sym" 152 non poterint HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote153sym#sdfootnote153sym" 153, accusationes episcoporum ad memoratos primates debent HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote154sym#sdfootnote154sym" 154 <VD38, f. 105rb> ab accusatoribus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote155sym#sdfootnote155sym" 155 deferri.
-Studendum est tamen HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote156sym#sdfootnote156sym" 156 episcopis, ut dissidentes HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote157sym#sdfootnote157sym" 157 fratres magis ad pacem quam ad iudicium cohortentur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote158sym#sdfootnote158sym" 158.
-Episcopus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote159sym#sdfootnote159sym" 159 autem aliter non debet audiri vel iudicari nisi in praesentia omnium comprovincialium HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote160sym#sdfootnote160sym" 160 et ab omnibus comprovincialibus episcopis, quia ipsis <I83, f. 112vb> absentibus nec debet nec potest. Quae vero personae ad accusationem eorum non sint HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote161sym#sdfootnote161sym" 161 admittendae, et HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote162sym#sdfootnote162sym" 162 <SG670, p. 219b> superius ex parte dictum est <N442, f. 52rb> et latius tam hi quam et infames personae in epistola, quam dudum Hilario episcopo HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote163sym#sdfootnote163sym" 163 misimus, sunt adnumeratae.
-Ultra provinciae HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote164sym#sdfootnote164sym" 164 vero terminos accusandi licentia non progrediatur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote165sym#sdfootnote165sym" 165, sed HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote166sym#sdfootnote166sym" 166 omnis HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote167sym#sdfootnote167sym" 167 accusatio intra provinciam audiatur, et a comprovincialibus terminetur, nisi HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote168sym#sdfootnote168sym" 168 ad HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote169sym#sdfootnote169sym" 169 sedem apostolicam fuerit tantum appellatum.
-Et HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote170sym#sdfootnote170sym" 170 neganda HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote171sym#sdfootnote171sym" 171 est accusatis HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote172sym#sdfootnote172sym" 172 licentia criminandi, priusquam se HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote173sym#sdfootnote173sym" 173 crimine, quo premuntur, exuerint HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote174sym#sdfootnote174sym" 174, quia non est credendum contra alios eorum confessioni, qui criminibus implicati HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote175sym#sdfootnote175sym" 175 sunt, nisi se prius probaverint HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote176sym#sdfootnote176sym" 176 innocentes, <VD38, f. 105va> quoniam HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote177sym#sdfootnote177sym" 177 periculosa est et admitti non debet HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote178sym#sdfootnote178sym" 178 rei HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote179sym#sdfootnote179sym" 179  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote180sym#sdfootnote180sym" 180 adversus quemcumque professio HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote181sym#sdfootnote181sym" 181.
-Familiares vero et sponte confessi atque sceleribus irretiti HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote182sym#sdfootnote182sym" 182 non debent HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote183sym#sdfootnote183sym" 183 admitti HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote184sym#sdfootnote184sym" 184 nec HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote185sym#sdfootnote185sym" 185 hi, qui hesterna HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote186sym#sdfootnote186sym" 186 die aut perendie HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote187sym#sdfootnote187sym" 187 aut ante fuerunt inimici.
-Clericus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote188sym#sdfootnote188sym" 188 ergo HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote189sym#sdfootnote189sym" 189, qui episcopum suum accusaverit aut ei insidiator exstiterit, non est recipiendus, quia infamis effectus est et HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote190sym#sdfootnote190sym" 190 a gradu HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote191sym#sdfootnote191sym" 191 <SG670, p. 220a> debet recedere ac HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote192sym#sdfootnote192sym" 192 curiae tradi serviendus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote193sym#sdfootnote193sym" 193. Laicis HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote194sym#sdfootnote194sym" 194  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote195sym#sdfootnote195sym" 195 quoque, quam<I83, f. 113ra>vis religiosi HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote196sym#sdfootnote196sym" 196 sint HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote197sym#sdfootnote197sym" 197, nulla HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote198sym#sdfootnote198sym" 198 tamen de HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote199sym#sdfootnote199sym" 199 ecclesiasticis facultatibus aliquid disponendi HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote200sym#sdfootnote200sym" 200 legitur umquam attributa HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote201sym#sdfootnote201sym" 201 facultas.
-Scimus, dilectissimi, quia HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote202sym#sdfootnote202sym" 202 semper carnales spiritales solent persequi et malivoli benevolos infamari HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote203sym#sdfootnote203sym" 203  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote204sym#sdfootnote204sym" 204 et lacerari HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote205sym#sdfootnote205sym" 205. Idcirco HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote206sym#sdfootnote206sym" 206 apostoli et successores eorum ac HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote207sym#sdfootnote207sym" 207 reliqui sancti patres noluerunt fieri HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote208sym#sdfootnote208sym" 208 facilem HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote209sym#sdfootnote209sym" 209 episcoporum HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote210sym#sdfootnote210sym" 210 <V630, f. 54rb> accusationem, quoniam, si facilis esset, aut nullus aut vix aliquis modo inveniretur.
-<P9629, f. 28v> Throni HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote211sym#sdfootnote211sym" 211 enim dei vocantur, <O93, f. 23rb> ideo HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote212sym#sdfootnote212sym" 212 non debent moveri aut affligi vel perturbari HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote213sym#sdfootnote213sym" 213. De ipsis HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote214sym#sdfootnote214sym" 214 ergo ait propheta: Caeli enarrant gloriam dei, et opera manuum HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote215sym#sdfootnote215sym" 215 eius annuntiat HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote216sym#sdfootnote216sym" 216 firmamentum. Hi HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote217sym#sdfootnote217sym" 217 vero, qui non sunt bonae conversationis et HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote218sym#sdfootnote218sym" 218 quorum vita est accusabilis, aut quorum fides, vita et libertas nescitur, non possunt eos HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote219sym#sdfootnote219sym" 219 accusare.
-<VD38, f. 105vb> Primo semper accusatorum personae, fides, vita HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote220sym#sdfootnote220sym" 220 et conversatio est enucleatim inquirenda HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote221sym#sdfootnote221sym" 221, et postea ea, quae obiciunt HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote222sym#sdfootnote222sym" 222, fideliter sunt pertractanda HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote223sym#sdfootnote223sym" 223, quia nihil prius fieri debet, quam HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote224sym#sdfootnote224sym" 224 impeditorum HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote225sym#sdfootnote225sym" 225  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote226sym#sdfootnote226sym" 226 personae fidesque HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote227sym#sdfootnote227sym" 227 eorum HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote228sym#sdfootnote228sym" 228, vita et conversatio diligenter discutiatur, ne alicuius invidia aut inimicitia vel intentione mala quisquam HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote229sym#sdfootnote229sym" 229 vexetur.
-Criminationes HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote230sym#sdfootnote230sym" 230 adver<I83, f. 113rb>sus doctorem nemo suscipiat, quia magis sunt doctores portandi HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote231sym#sdfootnote231sym" 231 quam laedendi HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote232sym#sdfootnote232sym" 232 aut infamandi HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote233sym#sdfootnote233sym" 233. Unde ait apostolus: Alter alterius onera portate, et sic adimplebitis legem Christi. Caritas HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote234sym#sdfootnote234sym" 234 autem non est ambitiosa HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote235sym#sdfootnote235sym" 235, non aemulatur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote236sym#sdfootnote236sym" 236, non inflatur, non HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote237sym#sdfootnote237sym" 237 quaerit, quae sua sunt, sed quae Iesu Christi. Qui manet in caritate, in deo manet et deus in eo. Et qui in deo manet, nullum vult <N442, f. 52rb> nocere, sed omnes desiderat HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote238sym#sdfootnote238sym" 238 adiuvare et sustentare, sicut ipse dominus omnes venit salvare et animam HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote239sym#sdfootnote239sym" 239 suam dare redemptionem pro nobis HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote240sym#sdfootnote240sym" 240.
-Eorum autem accusandi sacerdotes vel testificandi in eos vocem obstruimus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote241sym#sdfootnote241sym" 241, quos non humanis, sed divinis vocibus damnatos vel mortuos esse cognoscimus.
-<VD38, f. 106ra> Praevidere ergo summopere HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote242sym#sdfootnote242sym" 242 debent omnes, qui sacerdotes domini persequuntur tam occulte quam manifeste, ne HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote243sym#sdfootnote243sym" 243 subiectis HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote244sym#sdfootnote244sym" 244 domini damnentur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote245sym#sdfootnote245sym" 245 praeceptis. Per Hieremiam autem HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote246sym#sdfootnote246sym" 246 prophetam HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote247sym#sdfootnote247sym" 247 tales comminando HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote248sym#sdfootnote248sym" 248 <SG670, p. 221a> dominus loquitur dicens: Iniquitates nostrae declinaverunt omnia HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote249sym#sdfootnote249sym" 249 et peccata nostra amoverunt HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote250sym#sdfootnote250sym" 250 bona HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote251sym#sdfootnote251sym" 251 a nobis, quia inventi sunt in populo meo impii et loquentes <I83, f. 113va> vana. Statuerunt ad disperdendos viros et compraehenderunt ut laqueus venantis HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote252sym#sdfootnote252sym" 252 plenus volatilibus, sic domus eorum plena dolo. Et per David ait: Qui cogitaverunt malicias in corde tota die versati sunt in proeliis. Exacuerunt HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote253sym#sdfootnote253sym" 253 linguas suas quasi serpentes, venenum aspi<V630, f. 54va>dum sub labiis eorum. Et paulo post: Cadent super eos carbones in ignem HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote254sym#sdfootnote254sym" 254, deicies eos in foveas HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote255sym#sdfootnote255sym" 255, ut non consurgant. Vir linguosus non dirigetur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote256sym#sdfootnote256sym" 256  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote257sym#sdfootnote257sym" 257 in terra, virum iniquum HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote258sym#sdfootnote258sym" 258 mala capient in interitu HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote259sym#sdfootnote259sym" 259. Scio HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote260sym#sdfootnote260sym" 260, quia faciet dominus causam inopis, iudicia pauperum. Item <VD38, f. 106rb> idem: Muta HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote261sym#sdfootnote261sym" 261 fiant labia dolosa. Et iterum per Hieremiam inquit: Omnes in sanguine iudicantur, unusquisque proximum suum HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote262sym#sdfootnote262sym" 262 tribulat. Omnes in malum manus suas praeparant.
-Hos dominus praevidens apostolis praecepit, ne facile <SG670, p. 221b> servi HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote263sym#sdfootnote263sym" 263 sui lacerarentur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote264sym#sdfootnote264sym" 264, ne forte perderentur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote265sym#sdfootnote265sym" 265 aut in talem temptationem inciderent, quam ferre minime possent. Idcirco sancti apostoli et successores eorum decretorum normas HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote266sym#sdfootnote266sym" 266  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote267sym#sdfootnote267sym" 267 statuerunt, ne talium vox, quae magis perdere nititur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote268sym#sdfootnote268sym" 268 <I83, f. 113vb> innocentes et simplices quam salvare, facile reciperetur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote269sym#sdfootnote269sym" 269, sed ipsi his iaculis HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote270sym#sdfootnote270sym" 270 pellerentur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote271sym#sdfootnote271sym" 271 procul et domini discipulos iuxta voluntates et versutias HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote272sym#sdfootnote272sym" 272 eorum HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote273sym#sdfootnote273sym" 273 minime perdere possent.
-Unde et ipse dominus ait: Excutite pulverem de pedibus vestris in testimonium illis. Et alibi ipsa HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote274sym#sdfootnote274sym" 274 per se veritas de HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote275sym#sdfootnote275sym" 275 talibus dicit: Melius est illi, ut suspendatur mola asinaria in collo eius et demergatur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote276sym#sdfootnote276sym" 276 in profundum maris, quam scandalizet unum de pusillis istis. Et HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote277sym#sdfootnote277sym" 277 Iacobus apostolus inquit HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote278sym#sdfootnote278sym" 278: Iudicium sine misericordia <VD38, f. 106va> illi, qui non fecerit misericordiam. Et HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote279sym#sdfootnote279sym" 279 Ioannes HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote280sym#sdfootnote280sym" 280 apostolus et evangelista ait: Qui odit fratrem suum homicida est, et scitis, quia omnis homicida <N442, f. 52va> non habet vitam aeternam in se manentem.
-Vos HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote281sym#sdfootnote281sym" 281 tamen, filii carissimi, hortamur, ut HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote282sym#sdfootnote282sym" 282 patienter mala vobis illata domini ad<SG670, p. 222a>miniculo portetis et his apostolicis praeceptis tales procul HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote283sym#sdfootnote283sym" 283 pellite, ne more HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote284sym#sdfootnote284sym" 284 canino vos lacerare aut mordere valeant. Mementote etiam, quia iuxta psalmographi HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote285sym#sdfootnote285sym" 285  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote286sym#sdfootnote286sym" 286 vocem homo HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote287sym#sdfootnote287sym" 287 sicut fenum dies eius, et HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote288sym#sdfootnote288sym" 288 ut flos agri ita floriet HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote289sym#sdfootnote289sym" 289. Et apostolus ait: Totus <O93, f. 23va> mundus in maligno positus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote290sym#sdfootnote290sym" 290 est. Unde precamur, ne tales multum timeatis, quia infames sunt et non multum vos nocere HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote291sym#sdfootnote291sym" 291 possunt, <I83, f. 114ra> quia eorum vox exstincta est, quoniam sic odit deus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote292sym#sdfootnote292sym" 292 eos, qui adversus patres armantur, ut patrum invasores, qui HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote293sym#sdfootnote293sym" 293 in omni mundo HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote294sym#sdfootnote294sym" 294 infamia sunt notati HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote295sym#sdfootnote295sym" 295.
-Armamini ergo his apostolicis adminiculis HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote296sym#sdfootnote296sym" 296 contra eos et spiritu principali roborate corda vestra, ut deus, qui HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote297sym#sdfootnote297sym" 297 vos pastores in populo suo vocari voluit, non neglegentes <VD38, f. 106vb> aut tepidos HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote298sym#sdfootnote298sym" 298 lupis supervenientibus fugientes inveni<V630, f. 54vb>at HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote299sym#sdfootnote299sym" 299, sed exemplo boni pastoris HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote300sym#sdfootnote300sym" 300 agnos pariter cum matribus et filiis ac filiabus viriliter defensantes atque ad sanctam matrem HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote301sym#sdfootnote301sym" 301 ecclesiam fideliter reportantes semper inveniat. Et quamquam dies mali sint HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote302sym#sdfootnote302sym" 302, vos tamen <SG670, p. 222b> nolite esse imprudentes, sed intellegentes, quae sit voluntas dei. Quam ob rem <P9629, f. 29r> confortamini et state in fide viriliter agentes, ac omnia vestra in caritate fiant et secundum sanctum HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote303sym#sdfootnote303sym" 303 evangelium: In patientia vestra possidete animas vestras. Recordamini quoque sanctorum apostolorum et prophetarum, et quia multum laboraverunt in domino, ideo adepti sunt praemia sempiterna. Scitote etiam, quoniam iuxta psalmistae HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote304sym#sdfootnote304sym" 304 vocem: Multae tribulationes iustorum, et de his HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote305sym#sdfootnote305sym" 305 omnibus liberavit HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote306sym#sdfootnote306sym" 306 eos dominus. Quapropter, <I83, f. 114rb> filii carissimi, hortamur vos et HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote307sym#sdfootnote307sym" 307 deprecamur, ut crebris orationum vestrarum precibus deum exoretis, ut <VD38, f. 107ra> liberemur et HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote308sym#sdfootnote308sym" 308 nos et vos iuxta dictum apostoli ab importunis et malis hominibus, quia non omnium est fides. Flagitate HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote309sym#sdfootnote309sym" 309 etiam, ut deus et dominus noster, qui est refugium pauperum et spes humilium, sanctam suam ecclesiam HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote310sym#sdfootnote310sym" 310 pretioso HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote311sym#sdfootnote311sym" 311 videlicet sanguine suo redemptam, et nos, qui eandem sanctam ecclesiam docere, <VD38, f. 107rb> regere, portare HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote312sym#sdfootnote312sym" 312 et tueri HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote313sym#sdfootnote313sym" 313 debemus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote314sym#sdfootnote314sym" 314, de HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote315sym#sdfootnote315sym" 315 praedictis oppressionibus et HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote316sym#sdfootnote316sym" 316 temptationibus saeculi huius HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote317sym#sdfootnote317sym" 317 nequam HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote318sym#sdfootnote318sym" 318 atque de omnibus necessitatibus nostris misericorditer eruat HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote319sym#sdfootnote319sym" 319  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote320sym#sdfootnote320sym" 320, ut HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote321sym#sdfootnote321sym" 321 sermo dei currat HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote322sym#sdfootnote322sym" 322 et clarificetur gloriosum <SG670, p. 223a> evangelium domini nostri Iesu Christi, et gratia HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote323sym#sdfootnote323sym" 323 eius in nobis vacua non fiat, ne sine fructu evangelii, quod HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote324sym#sdfootnote324sym" 324 absit, ste<N442, f. 52vb>riles HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote325sym#sdfootnote325sym" 325 in conspectu dei appareamus et vacui filiorum HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote326sym#sdfootnote326sym" 326 filiarumque HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote327sym#sdfootnote327sym" 327 numero HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote328sym#sdfootnote328sym" 328 revertamur HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote329sym#sdfootnote329sym" 329, nec HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote330sym#sdfootnote330sym" 330 de HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote331sym#sdfootnote331sym" 331 abscondito talento domino veniente rei HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote332sym#sdfootnote332sym" 332 esse iudicemur. Ista HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote333sym#sdfootnote333sym" 333 enim semper invidet satan HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote334sym#sdfootnote334sym" 334, et idcirco tales adversum nos suscitat, qui nos premant et suffocent, ut domini oves absque HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote335sym#sdfootnote335sym" 335 nos rapiat et in ima, non exsistentibus pastoribus, qui eas HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote336sym#sdfootnote336sym" 336 custodiant HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote337sym#sdfootnote337sym" 337 et de<I83, f. 114va>fendant, ruere HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote338sym#sdfootnote338sym" 338 faciat.
-Vos ergo pro viribus laborate et orate atque vigilate, ne haec fiant, scientes nos semper paratos esse in omnibus, quibuscumque posse HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote339sym#sdfootnote339sym" 339 dominus <VD38, f. 107va> dederit HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote340sym#sdfootnote340sym" 340 modis HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote341sym#sdfootnote341sym" 341, vobis opem HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote342sym#sdfootnote342sym" 342 ferre HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote343sym#sdfootnote343sym" 343, licet HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote344sym#sdfootnote344sym" 344  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote345sym#sdfootnote345sym" 345 nos ab ipsis aemulis HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote346sym#sdfootnote346sym" 346 sanctae dei ecclesiae et vestris HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote347sym#sdfootnote347sym" 347 non simus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote348sym#sdfootnote348sym" 348 excepti et tribulationes HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote349sym#sdfootnote349sym" 349 cordis HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote350sym#sdfootnote350sym" 350 nostri pro vestra et nostra tribulatione sive ovium HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote351sym#sdfootnote351sym" 351 nobis commissarum admodum HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote352sym#sdfootnote352sym" 352 sint HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote353sym#sdfootnote353sym" 353 dilatatae. Vos quoque obsecramus HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote354sym#sdfootnote354sym" 354, ut iniunctum vobis HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote355sym#sdfootnote355sym" 355 a domino <V630, f. 55ra> famulatum HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote356sym#sdfootnote356sym" 356 non neglegatis et omnes oppressos et cunctos dei servos atque generaliter omnes christianos, prout HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote357sym#sdfootnote357sym" 357 dominus posse HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote358sym#sdfootnote358sym" 358  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote359sym#sdfootnote359sym" 359 dederit HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote360sym#sdfootnote360sym" 360, adiuvare <SG670, p. 223b> studeatis, ut ante tribunal HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote361sym#sdfootnote361sym" 361 Christi mercedem habeatis perpetuam. Et scitote, quod memoria vestra coram deo est assidue et ante corpora apostolorum pro vobis preces fiunt HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote362sym#sdfootnote362sym" 362 quotidie, ut et vos liberemini ab importunis et malis hominibus domini auxilio et oves vobis commissae ad pascua HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote363sym#sdfootnote363sym" 363 aeternae vitae una vobiscum perveniant sempiterna HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote364sym#sdfootnote364sym" 364.
-Unitatem et communionem HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote365sym#sdfootnote365sym" 365  HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote366sym#sdfootnote366sym" 366 dilectionis vestrae valentem HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote367sym#sdfootnote367sym" 367 ac proficientem HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote368sym#sdfootnote368sym" 368 in salutem omnium populo<I83, f. 114vb>rum creator omnium <VD38, f. 107vb> dominus omnipotens HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote369sym#sdfootnote369sym" 369 memorem nostri aeternaliter custodiat. Amen.
+Plurimum 2 gaudemus in domino et in dono gratiae ipsius gloriamur, quod fides vestra per bona opera crescit magnifice et dilatatur amplissime. Sed nimis affligimur et tribulamur de 3 vestra oppressione, super qua crebrior 4 commeantium 5 usque 6 ad nos fratrum sermo perlatus 7 est.
+Non oportuerat 8 quidem, ut 9 ab illis, a 10 quibus sustentari 11 et por<I83, f. 111va>tari atque honorari debueratis, tantis vos oppressionibus concuti. Quapropter 12 necessarium est, ut remotis talium tergiversationibus 13  14, quibus venenosa 15 malicia revelari et obscurari bonitas et veritas solet, <N442, f. 51va> adminiculum 16 non modicum vobis a fidelibus impendatur 17 atque ab hac 18 apostolica sede 19 suffragetur, quos per divinam 20 gratiam 21 <VD38, f. 104rb> Christi auxilio 22 dignum est adiuvari, ne in totius ecclesiae perturbationem 23 imprudens 24  25 procedat intentio et ea, quae 26 a 27 sanctis praedecessoribus 28 nostris et reliquis sanctis patribus 29 dudum fuerant prohibita, denuo 30 reviviscant 31. Loci namque nostri 32 consideratione compellimur 33 ea, quae 34 ad notionem 35  36 <SG670, p. 217a> nostram emendanda pervenerunt 37, propter deum non relinquere 38, sed digna emendatione corrigere. Et si saecularibus officiis ordo suus et tradita a maioribus 39 disciplina servanda est, quis 40 ferat 41 ecclesiasticos ordines temeraria praesumptione confundi, audita neglegere et emendanda non 42 opem ferendo postponere 43  44?
+Audivimus 45 enim vos a quibusdam accusari <I83, f. 111vb> non tam pro vestra culpa, quam 46 eorum libitu 47, ut vestra rapere possint et ideo vos nimis affligi et concuti in tantum, ut etiam 48 a sedibus propriis pellamini 49 et tali occasione ecclesiae facultates 50 vestrasque 51 vastentur 52 ac 53 depraedentur. Ista 54, carissimi, non oportet fieri nec denuo replicari. Tamen necesse est, quae totiens usurpantur, saepius replicentur et prohibeantur. Nam quicquid in sacratis 55 deo 56 rebus <VD38, f. 104va> et episcopis 57 iniuste agitur pro sacrilegio reputabitur, quia sacra sunt et violari 58 a 59 quoquam non de<SG670, p. 217b>bent.
+Nullus 60 enim episcoporum 61  62, dum suis fuerit rebus exspoliatus aut a sede propria qualibet occasione pulsus, debet accusari aut 63 a quoquam ei potest 64 crimen obici 65, priusquam integerrime restauretur et 66 omnia, quae ei ablata quocumque sunt 67 ingenio legibus redintegrentur 68, et ipse propriae sedi et pristino statui 69 regulariter reddatur ita, ut omnes pos<V630, f. 53vb>sessiones et cuncta 70 sibi 71 iniuste <P9629, f. 28r> sublata atque <I83, f. 112ra> fructus omnes ante coeptam 72 accusationem 73 <O93, f. 23ra> primates 74 et synodus 75 episcopo, de quo agitur, funditus 76 restituant 77, quia 78 hoc non solum ecclesiasticae, sed etiam saeculi leges fieri 79 prohibent.
+Neque aliquis eorum aut ecclesiarum auctorum 80 vel defensorum ad 81  82 aliquos 83 prius accusari debet, quam ipsi caritative 84 bis aut ter ab eis, qui se laesos 85 aestimant 86 vel eos pro aliquibus erratibus corripere cupiunt, conveniantur 87  88, ut ab eis aut familiarem emendationem aut iustam per<SG670, p. 218a>cipiant excusationem 89. Quod 90, qui praesumpserit 91, liminibus arceatur ecclesiae usque ad condignam satisfactionem.
+Accusatores 92 <VD38, f. 104vb> vero et accusationes, quas saeculi leges non recipiunt et antecessores nostri prohibuerunt, et nos submovemus. Nullus enim alienigena 93 aut accusator eorum fiat aut iudex. <N442, f. 52rb> Unde et de Loth scriptum est: Ingressus es ut advena, numquid ut iudices 94?
+Accusator autem vestrorum 95 nullus 96 sit servus aut libertus nullaque suspecta aut 97 infamis persona. Repellantur 98 etiam cohabitantes 99  100 inimicis 101 et omnes laici, quia infestationem 102  103 blasphemiae <I83, f. 112rb> affectio amicitiae 104 incitare 105 solet. Nec illi in vestra sunt 106 suscipiendi 107 accusatione, qui 108 vos in sua 109  110 nolunt 111 recipere infamatione 112  113. Nullus 114 enim 115 anathema 116 suscipiatur 117 nec a quoquam credatur 118, quae ab eis vel dicuntur 119 vel conscribuntur 120. Eos dico anathematizatos 121 <SG670, p. 218b> esse, quos 122 episcopi suis scriptis anathematizaverunt 123 aut eorum statuta anathematizant.
+Per 124 scripta enim nullius 125 accusatio suscipiatur, sed propria voce, si legitima et condigna accusatoris persona fuerit, praesente videlicet eo, quem accusare desiderat 126, quia nullus absens aut accusari potest 127 aut accusare.
+Nullus 128 <VD38, f. 105ra> tamen praefati ordinis vir accusari potest aut respondere suis accusatoribus debet, priusquam regulariter a suo primate vocatus sit locumque defendendi et 129 inquirendi 130 accipiat 131 ad abluenda 132 crimina.
+Nulli 133 enim metropolitani aut alii episcopi appellantur 134 primates, nisi 135 hi 136  137, qui primas 138 sedes tenent, et quorum 139 civitates antiqui primates esse censuerunt 140. Reliqui 141 vero, qui ceteras metropolitanas civitates adepti 142 sunt, non primates, sed aut 143 archiepiscopi aut metropolitani vocentur. Urbes enim et loca, quibus primates praesidere debent, non <SG670, p. 219a> mo<V630, f. 54ra>dernis, sed etiam multis ante adventum Christi sunt statutae 144 temporibus, quarum primates etiam gentiles pro maioribus negotiis appellabant. In 145 ipsis 146 vero urbibus post 147 Christi adventum apostoli et successores eorum patriarchas vel primates posuerunt, ad quos episcoporum 148 negotia salva in omnibus apostolica auctoritate et maiores causae post apostolicam sedem sunt referendae 149.
+Et licet apostolo prohibente inter christianos non debeant accusationes 150 exerceri 151, si prohiberi 152 non poterint 153, accusationes episcoporum ad memoratos primates debent 154 <VD38, f. 105rb> ab accusatoribus 155 deferri.
+Studendum est tamen 156 episcopis, ut dissidentes 157 fratres magis ad pacem quam ad iudicium cohortentur 158.
+Episcopus 159 autem aliter non debet audiri vel iudicari nisi in praesentia omnium comprovincialium 160 et ab omnibus comprovincialibus episcopis, quia ipsis <I83, f. 112vb> absentibus nec debet nec potest. Quae vero personae ad accusationem eorum non sint 161 admittendae, et 162 <SG670, p. 219b> superius ex parte dictum est <N442, f. 52rb> et latius tam hi quam et infames personae in epistola, quam dudum Hilario episcopo 163 misimus, sunt adnumeratae.
+Ultra provinciae 164 vero terminos accusandi licentia non progrediatur 165, sed 166 omnis 167 accusatio intra provinciam audiatur, et a comprovincialibus terminetur, nisi 168 ad 169 sedem apostolicam fuerit tantum appellatum.
+Et 170 neganda 171 est accusatis 172 licentia criminandi, priusquam se 173 crimine, quo premuntur, exuerint 174, quia non est credendum contra alios eorum confessioni, qui criminibus implicati 175 sunt, nisi se prius probaverint 176 innocentes, <VD38, f. 105va> quoniam 177 periculosa est et admitti non debet 178 rei 179  180 adversus quemcumque professio 181.
+Familiares vero et sponte confessi atque sceleribus irretiti 182 non debent 183 admitti 184 nec 185 hi, qui hesterna 186 die aut perendie 187 aut ante fuerunt inimici.
+Clericus 188 ergo 189, qui episcopum suum accusaverit aut ei insidiator exstiterit, non est recipiendus, quia infamis effectus est et 190 a gradu 191 <SG670, p. 220a> debet recedere ac 192 curiae tradi serviendus 193. Laicis 194  195 quoque, quam<I83, f. 113ra>vis religiosi 196 sint 197, nulla 198 tamen de 199 ecclesiasticis facultatibus aliquid disponendi 200 legitur umquam attributa 201 facultas.
+Scimus, dilectissimi, quia 202 semper carnales spiritales solent persequi et malivoli benevolos infamari 203  204 et lacerari 205. Idcirco 206 apostoli et successores eorum ac 207 reliqui sancti patres noluerunt fieri 208 facilem 209 episcoporum 210 <V630, f. 54rb> accusationem, quoniam, si facilis esset, aut nullus aut vix aliquis modo inveniretur.
+<P9629, f. 28v> Throni 211 enim dei vocantur, <O93, f. 23rb> ideo 212 non debent moveri aut affligi vel perturbari 213. De ipsis 214 ergo ait propheta: Caeli enarrant gloriam dei, et opera manuum 215 eius annuntiat 216 firmamentum. Hi 217 vero, qui non sunt bonae conversationis et 218 quorum vita est accusabilis, aut quorum fides, vita et libertas nescitur, non possunt eos 219 accusare.
+<VD38, f. 105vb> Primo semper accusatorum personae, fides, vita 220 et conversatio est enucleatim inquirenda 221, et postea ea, quae obiciunt 222, fideliter sunt pertractanda 223, quia nihil prius fieri debet, quam 224 impeditorum 225  226 personae fidesque 227 eorum 228, vita et conversatio diligenter discutiatur, ne alicuius invidia aut inimicitia vel intentione mala quisquam 229 vexetur.
+Criminationes 230 adver<I83, f. 113rb>sus doctorem nemo suscipiat, quia magis sunt doctores portandi 231 quam laedendi 232 aut infamandi 233. Unde ait apostolus: Alter alterius onera portate, et sic adimplebitis legem Christi. Caritas 234 autem non est ambitiosa 235, non aemulatur 236, non inflatur, non 237 quaerit, quae sua sunt, sed quae Iesu Christi. Qui manet in caritate, in deo manet et deus in eo. Et qui in deo manet, nullum vult <N442, f. 52rb> nocere, sed omnes desiderat 238 adiuvare et sustentare, sicut ipse dominus omnes venit salvare et animam 239 suam dare redemptionem pro nobis 240.
+Eorum autem accusandi sacerdotes vel testificandi in eos vocem obstruimus 241, quos non humanis, sed divinis vocibus damnatos vel mortuos esse cognoscimus.
+<VD38, f. 106ra> Praevidere ergo summopere 242 debent omnes, qui sacerdotes domini persequuntur tam occulte quam manifeste, ne 243 subiectis 244 domini damnentur 245 praeceptis. Per Hieremiam autem 246 prophetam 247 tales comminando 248 <SG670, p. 221a> dominus loquitur dicens: Iniquitates nostrae declinaverunt omnia 249 et peccata nostra amoverunt 250 bona 251 a nobis, quia inventi sunt in populo meo impii et loquentes <I83, f. 113va> vana. Statuerunt ad disperdendos viros et compraehenderunt ut laqueus venantis 252 plenus volatilibus, sic domus eorum plena dolo. Et per David ait: Qui cogitaverunt malicias in corde tota die versati sunt in proeliis. Exacuerunt 253 linguas suas quasi serpentes, venenum aspi<V630, f. 54va>dum sub labiis eorum. Et paulo post: Cadent super eos carbones in ignem 254, deicies eos in foveas 255, ut non consurgant. Vir linguosus non dirigetur 256  257 in terra, virum iniquum 258 mala capient in interitu 259. Scio 260, quia faciet dominus causam inopis, iudicia pauperum. Item <VD38, f. 106rb> idem: Muta 261 fiant labia dolosa. Et iterum per Hieremiam inquit: Omnes in sanguine iudicantur, unusquisque proximum suum 262 tribulat. Omnes in malum manus suas praeparant.
+Hos dominus praevidens apostolis praecepit, ne facile <SG670, p. 221b> servi 263 sui lacerarentur 264, ne forte perderentur 265 aut in talem temptationem inciderent, quam ferre minime possent. Idcirco sancti apostoli et successores eorum decretorum normas 266  267 statuerunt, ne talium vox, quae magis perdere nititur 268 <I83, f. 113vb> innocentes et simplices quam salvare, facile reciperetur 269, sed ipsi his iaculis 270 pellerentur 271 procul et domini discipulos iuxta voluntates et versutias 272 eorum 273 minime perdere possent.
+Unde et ipse dominus ait: Excutite pulverem de pedibus vestris in testimonium illis. Et alibi ipsa 274 per se veritas de 275 talibus dicit: Melius est illi, ut suspendatur mola asinaria in collo eius et demergatur 276 in profundum maris, quam scandalizet unum de pusillis istis. Et 277 Iacobus apostolus inquit 278: Iudicium sine misericordia <VD38, f. 106va> illi, qui non fecerit misericordiam. Et 279 Ioannes 280 apostolus et evangelista ait: Qui odit fratrem suum homicida est, et scitis, quia omnis homicida <N442, f. 52va> non habet vitam aeternam in se manentem.
+Vos 281 tamen, filii carissimi, hortamur, ut 282 patienter mala vobis illata domini ad<SG670, p. 222a>miniculo portetis et his apostolicis praeceptis tales procul 283 pellite, ne more 284 canino vos lacerare aut mordere valeant. Mementote etiam, quia iuxta psalmographi 285  286 vocem homo 287 sicut fenum dies eius, et 288 ut flos agri ita floriet 289. Et apostolus ait: Totus <O93, f. 23va> mundus in maligno positus 290 est. Unde precamur, ne tales multum timeatis, quia infames sunt et non multum vos nocere 291 possunt, <I83, f. 114ra> quia eorum vox exstincta est, quoniam sic odit deus 292 eos, qui adversus patres armantur, ut patrum invasores, qui 293 in omni mundo 294 infamia sunt notati 295.
+Armamini ergo his apostolicis adminiculis 296 contra eos et spiritu principali roborate corda vestra, ut deus, qui 297 vos pastores in populo suo vocari voluit, non neglegentes <VD38, f. 106vb> aut tepidos 298 lupis supervenientibus fugientes inveni<V630, f. 54vb>at 299, sed exemplo boni pastoris 300 agnos pariter cum matribus et filiis ac filiabus viriliter defensantes atque ad sanctam matrem 301 ecclesiam fideliter reportantes semper inveniat. Et quamquam dies mali sint 302, vos tamen <SG670, p. 222b> nolite esse imprudentes, sed intellegentes, quae sit voluntas dei. Quam ob rem <P9629, f. 29r> confortamini et state in fide viriliter agentes, ac omnia vestra in caritate fiant et secundum sanctum 303 evangelium: In patientia vestra possidete animas vestras. Recordamini quoque sanctorum apostolorum et prophetarum, et quia multum laboraverunt in domino, ideo adepti sunt praemia sempiterna. Scitote etiam, quoniam iuxta psalmistae 304 vocem: Multae tribulationes iustorum, et de his 305 omnibus liberavit 306 eos dominus. Quapropter, <I83, f. 114rb> filii carissimi, hortamur vos et 307 deprecamur, ut crebris orationum vestrarum precibus deum exoretis, ut <VD38, f. 107ra> liberemur et 308 nos et vos iuxta dictum apostoli ab importunis et malis hominibus, quia non omnium est fides. Flagitate 309 etiam, ut deus et dominus noster, qui est refugium pauperum et spes humilium, sanctam suam ecclesiam 310 pretioso 311 videlicet sanguine suo redemptam, et nos, qui eandem sanctam ecclesiam docere, <VD38, f. 107rb> regere, portare 312 et tueri 313 debemus 314, de 315 praedictis oppressionibus et 316 temptationibus saeculi huius 317 nequam 318 atque de omnibus necessitatibus nostris misericorditer eruat 319  320, ut 321 sermo dei currat 322 et clarificetur gloriosum <SG670, p. 223a> evangelium domini nostri Iesu Christi, et gratia 323 eius in nobis vacua non fiat, ne sine fructu evangelii, quod 324 absit, ste<N442, f. 52vb>riles 325 in conspectu dei appareamus et vacui filiorum 326 filiarumque 327 numero 328 revertamur 329, nec 330 de 331 abscondito talento domino veniente rei 332 esse iudicemur. Ista 333 enim semper invidet satan 334, et idcirco tales adversum nos suscitat, qui nos premant et suffocent, ut domini oves absque 335 nos rapiat et in ima, non exsistentibus pastoribus, qui eas 336 custodiant 337 et de<I83, f. 114va>fendant, ruere 338 faciat.
+Vos ergo pro viribus laborate et orate atque vigilate, ne haec fiant, scientes nos semper paratos esse in omnibus, quibuscumque posse 339 dominus <VD38, f. 107va> dederit 340 modis 341, vobis opem 342 ferre 343, licet 344  345 nos ab ipsis aemulis 346 sanctae dei ecclesiae et vestris 347 non simus 348 excepti et tribulationes 349 cordis 350 nostri pro vestra et nostra tribulatione sive ovium 351 nobis commissarum admodum 352 sint 353 dilatatae. Vos quoque obsecramus 354, ut iniunctum vobis 355 a domino <V630, f. 55ra> famulatum 356 non neglegatis et omnes oppressos et cunctos dei servos atque generaliter omnes christianos, prout 357 dominus posse 358  359 dederit 360, adiuvare <SG670, p. 223b> studeatis, ut ante tribunal 361 Christi mercedem habeatis perpetuam. Et scitote, quod memoria vestra coram deo est assidue et ante corpora apostolorum pro vobis preces fiunt 362 quotidie, ut et vos liberemini ab importunis et malis hominibus domini auxilio et oves vobis commissae ad pascua 363 aeternae vitae una vobiscum perveniant sempiterna 364.
+Unitatem et communionem 365  366 dilectionis vestrae valentem 367 ac proficientem 368 in salutem omnium populo<I83, f. 114vb>rum creator omnium <VD38, f. 107vb> dominus omnipotens 369 memorem nostri aeternaliter custodiat. Amen.
 
-Data Nonas Aprilis Valeriano et Gallicano vv. cc. conss HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote370sym#sdfootnote370sym" 370.
+Data Nonas Aprilis Valeriano et Gallicano vv. cc. conss 370.
 
 O93, f. 23va; N442, f. 52vb; V630, f. 55ra; I83, f. 114vb; VD38, f. 197vb; SG670, p. 223b; P9629, f. 29r
 
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote1anc#sdfootnote1anc" 1 Überschrift] EPISTOLA STEPHANI PAPAE SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote2anc#sdfootnote2anc" 2 Plurimum] Primum vel plurimum korr. aus Primum mum P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote3anc#sdfootnote3anc" 3 de vestra fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote4anc#sdfootnote4anc" 4 am Rande Frequentior VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote5anc#sdfootnote5anc" 5 am Rande Venientium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote6anc#sdfootnote6anc" 6 usque ad nos fratrum fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote7anc#sdfootnote7anc" 7 am Rande Perductus nunciatus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote8anc#sdfootnote8anc" 8 oportuerit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote9anc#sdfootnote9anc" 9 ut fehlt V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote10anc#sdfootnote10anc" 10 a fehlt O93; P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote11anc#sdfootnote11anc" 11 sustentari korr. aus suscitari O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote12anc#sdfootnote12anc" 12 Quapropter] quia propter P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote13anc#sdfootnote13anc" 13 am Rande Astutiis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote14anc#sdfootnote14anc" 14 tergaversationibus] tergiversationibus a korr. aus tergiversationibus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote15anc#sdfootnote15anc" 15 venenosa] venenum ac korr. aus venenum a SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote16anc#sdfootnote16anc" 16 am Rande Auxilium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote17anc#sdfootnote17anc" 17 impendantur I83; impendatur korr. aus impendantur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote18anc#sdfootnote18anc" 18 hac fehlt I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote19anc#sdfootnote19anc" 19 sede] sede eis korr. aus sede SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote20anc#sdfootnote20anc" 20 divinam gratiam] divina gratia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote21anc#sdfootnote21anc" 21 gratia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote22anc#sdfootnote22anc" 22 auxilio korr. aus auxilium P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote23anc#sdfootnote23anc" 23 perturbatione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote24anc#sdfootnote24anc" 24 am Rande Inverecunda VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote25anc#sdfootnote25anc" 25 impudens VD38; impudens korr. aus imprudens SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote26anc#sdfootnote26anc" 26 quae a korr. aus quae V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote27anc#sdfootnote27anc" 27 a fehlt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote28anc#sdfootnote28anc" 28 pręcessoribus korr. aus processoribus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote29anc#sdfootnote29anc" 29 patribus fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote30anc#sdfootnote30anc" 30 am Rande Iterum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote31anc#sdfootnote31anc" 31 reviviscant korr. aus revivescant SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote32anc#sdfootnote32anc" 32 nostrae V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote33anc#sdfootnote33anc" 33 compellimus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote34anc#sdfootnote34anc" 34 quę ad korr. aus quę SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote35anc#sdfootnote35anc" 35 am Rande Cognitionem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote36anc#sdfootnote36anc" 36 notitiam korr. aus notationem V630; notitionem I83; notionem korr. aus notitionem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote37anc#sdfootnote37anc" 37 pervenerint korr. aus pervene N442
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote38anc#sdfootnote38anc" 38 derelinquere SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote39anc#sdfootnote39anc" 39 am Rande A patribus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote40anc#sdfootnote40anc" 40 Quis korr. aus Qui SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote41anc#sdfootnote41anc" 41 am Rande Sustineat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote42anc#sdfootnote42anc" 42 non opem ferendo fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote43anc#sdfootnote43anc" 43 am Rande Perturbari VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote44anc#sdfootnote44anc" 44 praeponere SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote45anc#sdfootnote45anc" 45 am Rande Quicquid in sacratis deo rebus et episcopis iniuste agitur pro sacrilegio reputabitur V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote46anc#sdfootnote46anc" 46 quam] quam pro korr. aus quam V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote47anc#sdfootnote47anc" 47 am Rande Voluntate Placito VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote48anc#sdfootnote48anc" 48 etiam fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote49anc#sdfootnote49anc" 49 pellemini O93; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote50anc#sdfootnote50anc" 50 facultates vestrasque] facultatesque vestrae korr. aus facultatesque vestras SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote51anc#sdfootnote51anc" 51 vestraeque V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote52anc#sdfootnote52anc" 52 am Rande Dissipentur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote53anc#sdfootnote53anc" 53 ac depraedentur fehlt VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote54anc#sdfootnote54anc" 54 am Rande Iniuria episcopi sacrilegium est P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote55anc#sdfootnote55anc" 55 sacris I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote56anc#sdfootnote56anc" 56 deo] id est SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote57anc#sdfootnote57anc" 57 episcopis] episcopis et presbyteris korr. aus episcopis O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote58anc#sdfootnote58anc" 58 am Rande Corrumpi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote59anc#sdfootnote59anc" 59 am Rande Ab aliquo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote60anc#sdfootnote60anc" 60 am Rande Ut nullus episcoporum dum suis fuerit rebus expoliatus aut a sede prorpia pulsus debet accusari V630; am Rande Quod non debeat accusari episcopus suis rebus expoliatus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote61anc#sdfootnote61anc" 61 episcorum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote62anc#sdfootnote62anc" 62 episcoporum] episcoporum aut presbyterorum korr. aus episcoporum O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote63anc#sdfootnote63anc" 63 aut a korr. aus aut N442
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote64anc#sdfootnote64anc" 64 potes P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote65anc#sdfootnote65anc" 65 abici P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote66anc#sdfootnote66anc" 66 et omnia, quae ei ablata quocumque sunt ingenio legibus redintegrentur, et ipse] et in ipso VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote67anc#sdfootnote67anc" 67 sunt fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote68anc#sdfootnote68anc" 68 redintegerentur I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote69anc#sdfootnote69anc" 69 am Rande Ordini VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote70anc#sdfootnote70anc" 70 cuncta korr. aus cunta P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote71anc#sdfootnote71anc" 71 sibi fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote72anc#sdfootnote72anc" 72 am Rande Inchoatam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote73anc#sdfootnote73anc" 73 accusationem korr. aus occasionem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote74anc#sdfootnote74anc" 74 primates korr. aus primades V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote75anc#sdfootnote75anc" 75 synodus korr. aus synodum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote76anc#sdfootnote76anc" 76 am Rande Pleniter VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote77anc#sdfootnote77anc" 77 am Rande Restaurent VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote78anc#sdfootnote78anc" 78 Quia korr. aus Quam P9629; Quia korr. aus Qui ab SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote79anc#sdfootnote79anc" 79 fieri fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote80anc#sdfootnote80anc" 80 actorum korr. aus auctorum V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote81anc#sdfootnote81anc" 81 et P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote82anc#sdfootnote82anc" 82 ad aliquos ] aliquis V630; aliquis korr. aus aliquos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote83anc#sdfootnote83anc" 83 aliquos korr. aus aliquos um P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote84anc#sdfootnote84anc" 84 caritative bis] caritati verbis I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote85anc#sdfootnote85anc" 85 am Rande Afflictos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote86anc#sdfootnote86anc" 86 existimant SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote87anc#sdfootnote87anc" 87 am Rande Admoneatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote88anc#sdfootnote88anc" 88 conveniant V630; Conveniantur korr. aus Convetantur P9629; conveniatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote89anc#sdfootnote89anc" 89 excusationem. Quod, qui praesumpserit, liminibus arceatur korr. aus excusationem O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote90anc#sdfootnote90anc" 90 am Rande De accusatoribus qui recipiendi sint qui reiciendi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote91anc#sdfootnote91anc" 91 presumserit a korr. aus presumserit N442
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote92anc#sdfootnote92anc" 92 am Rande De accusatoribus qui recipiendi sunt quive reiciendi N442; am Rande De non recipiendis in accusatione V630; am Rande Qui sunt qui acusare nequeunt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote93anc#sdfootnote93anc" 93 alienigena korr. aus alienigenam V630; alienus I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote94anc#sdfootnote94anc" 94 iudices] iudices nos korr. aus iudices SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote95anc#sdfootnote95anc" 95 vestrorum korr. aus rum O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote96anc#sdfootnote96anc" 96 nullis V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote97anc#sdfootnote97anc" 97 aut infamis persona] persona aut infamis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote98anc#sdfootnote98anc" 98 am Rande Ut cohabitatores inimicorum et omnes laici repellantur ab accusatione episcopi I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote99anc#sdfootnote99anc" 99 am Rande Simul habitantes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote100anc#sdfootnote100anc" 100 cohabitantes] quohabitantes P9629; queo habitantes korr. aus quohabitantes SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote101anc#sdfootnote101anc" 101 inimici I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote102anc#sdfootnote102anc" 102 infestatione P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote103anc#sdfootnote103anc" 103 infestationem blapsemię affectio amicitiae incitare solet. Nec illi in vestras suscipiendi (korr. aus suscipienda) accusatione korr. aus infestationem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote104anc#sdfootnote104anc" 104 inimicitiae SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote105anc#sdfootnote105anc" 105 incitare korr. aus incitari SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote106anc#sdfootnote106anc" 106 sunt suscipiendi] possunt suscipi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote107anc#sdfootnote107anc" 107 suspiciendi korr. aus suspiendi O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote108anc#sdfootnote108anc" 108 qui vos] quos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote109anc#sdfootnote109anc" 109 suam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote110anc#sdfootnote110anc" 110 sua nolunt recipere infamatione] suam volunt recipere infamationem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote111anc#sdfootnote111anc" 111 volunt P9629; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote112anc#sdfootnote112anc" 112 am Rande Accusationem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote113anc#sdfootnote113anc" 113 infamationem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote114anc#sdfootnote114anc" 114 Nulli korr. aus Nullus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote115anc#sdfootnote115anc" 115 etenim SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote116anc#sdfootnote116anc" 116 anathematizati korr. aus anathema SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote117anc#sdfootnote117anc" 117 suscipiantur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote118anc#sdfootnote118anc" 118 credantur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote119anc#sdfootnote119anc" 119 dicitur I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote120anc#sdfootnote120anc" 120 conscribuntur korr. aus scribuntur O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote121anc#sdfootnote121anc" 121 am Rande A consortio fidelium alienatres (!) VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote122anc#sdfootnote122anc" 122 quos korr. aus quo V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote123anc#sdfootnote123anc" 123 anathematizaverunt aut] anathematizaverunt et korr. aus anathematizaverunt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote124anc#sdfootnote124anc" 124 am Rande De ordine accusantis P9629; am Rande Ut scriptam accusationem nemo suscipiat I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote125anc#sdfootnote125anc" 125 illius P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote126anc#sdfootnote126anc" 126 desiderant SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote127anc#sdfootnote127anc" 127 poterit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote128anc#sdfootnote128anc" 128 Nullum P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote129anc#sdfootnote129anc" 129 aut SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote130anc#sdfootnote130anc" 130 inrequirendi V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote131anc#sdfootnote131anc" 131 accipiat korr. aus accipi accipiat V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote132anc#sdfootnote132anc" 132 am Rande Purganda VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote133anc#sdfootnote133anc" 133 am Rande Nulli metropolitani aut alii episcopi appellentur primates V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote134anc#sdfootnote134anc" 134 appellentur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote135anc#sdfootnote135anc" 135 nisi hi korr. aus nisi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote136anc#sdfootnote136anc" 136 hi fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote137anc#sdfootnote137anc" 137 nisi hi qui primas sedes tenent, et quorum civitates antiqui primates fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote138anc#sdfootnote138anc" 138 prima P9629; N442
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote139anc#sdfootnote139anc" 139 corum I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote140anc#sdfootnote140anc" 140 censuerunt korr. aus censerunt O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote141anc#sdfootnote141anc" 141 am Rande primates P9629; am Rande Qui aliis sint primates alii archiepiscopi I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote142anc#sdfootnote142anc" 142 am Rande obtinuerunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote143anc#sdfootnote143anc" 143 aut fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote144anc#sdfootnote144anc" 144 statutę korr. aus statu VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote145anc#sdfootnote145anc" 145 In fehlt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote146anc#sdfootnote146anc" 146 ipsi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote147anc#sdfootnote147anc" 147 propter SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote148anc#sdfootnote148anc" 148 episcorum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote149anc#sdfootnote149anc" 149 am Rande Nunciande VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote150anc#sdfootnote150anc" 150 accusationes] accusationes episcoporum V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote151anc#sdfootnote151anc" 151 am Rande Peragi fieri VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote152anc#sdfootnote152anc" 152 prohibere P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote153anc#sdfootnote153anc" 153 poterit V630; P9629; potuerint I83; SG670; poterunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote154anc#sdfootnote154anc" 154 debent ab korr. aus debent N442
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote155anc#sdfootnote155anc" 155 cusatoribus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote156anc#sdfootnote156anc" 156 tam O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote157anc#sdfootnote157anc" 157 am Rande Discordantes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote158anc#sdfootnote158anc" 158 cohertentur I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote159anc#sdfootnote159anc" 159 am Rande Episcopos ab omnibus comprovincialibus audiendos P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote160anc#sdfootnote160anc" 160 comprovincialium] in provintialium P9629; comprovincialium korr. aus provincialium N442
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote161anc#sdfootnote161anc" 161 sunt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote162anc#sdfootnote162anc" 162 ut P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote163anc#sdfootnote163anc" 163 episcopo fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote164anc#sdfootnote164anc" 164 provinciae vero] provintiarum ero SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote165anc#sdfootnote165anc" 165 am Rande Procedat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote166anc#sdfootnote166anc" 166 am Rande quod accusatis neganda est licentia accusandi priusquam ab accusationibus solvantur I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote167anc#sdfootnote167anc" 167 omnes P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote168anc#sdfootnote168anc" 168 Nisi ad korr. aus Nisi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote169anc#sdfootnote169anc" 169 ad sedem apostolicam] a sede apostolica VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote170anc#sdfootnote170anc" 170 et] Sed et korr. aus et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote171anc#sdfootnote171anc" 171 neganda est korr. aus neganda P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote172anc#sdfootnote172anc" 172 accusantibus V630; accusantis P9629; accusatis korr. aus accusantis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote173anc#sdfootnote173anc" 173 se korr. aus sine P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote174anc#sdfootnote174anc" 174 am Rande Purgaverint VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote175anc#sdfootnote175anc" 175 am Rande Colligati VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote176anc#sdfootnote176anc" 176 probaverint korr. aus probaverit P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote177anc#sdfootnote177anc" 177 am Rande De personis accusatorum I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote178anc#sdfootnote178anc" 178 deberet SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote179anc#sdfootnote179anc" 179 am Rande Mali perversi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote180anc#sdfootnote180anc" 180 eius SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote181anc#sdfootnote181anc" 181 am Rande Manifestatio accusdatio
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote182anc#sdfootnote182anc" 182 irretiti korr. aus irretium SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote183anc#sdfootnote183anc" 183 debent korr. aus debet SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote184anc#sdfootnote184anc" 184 am Rande suscipi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote185anc#sdfootnote185anc" 185 Nec korr. aus Ne SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote186anc#sdfootnote186anc" 186 hesterna korr. aus externa V630; SG670; externa O93; P9629; I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote187anc#sdfootnote187anc" 187 am Rande Tertia die VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote188anc#sdfootnote188anc" 188 am Rande Clericus non accuset episcopum suum P9629; am Rande Non liceat clericos accusare episcopos N442; VD38 (clericos] CLERICUS); am Rande De clericis qui episcopum accusaverit quia a gradu decidere et curie sit tradendus I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote189anc#sdfootnote189anc" 189 vero N442; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote190anc#sdfootnote190anc" 190 et a korr. aus et VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote191anc#sdfootnote191anc" 191 gradu debet korr. aus gradu P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote192anc#sdfootnote192anc" 192 ac curie korr. aus accusarie VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote193anc#sdfootnote193anc" 193 serviendi P9629; feriendus korr. aus serviendus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote194anc#sdfootnote194anc" 194 am Rande Laici non disponant res ecclesie P9629; am Rande Quod laicis de ecclesiasticis facultatibus disponendi aliquid non legitur attributa facultas VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote195anc#sdfootnote195anc" 195 Laici VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote196anc#sdfootnote196anc" 196 religiosi korr. aus religisi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote197anc#sdfootnote197anc" 197 sunt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote198anc#sdfootnote198anc" 198 nulli V630; VD38; nullo P9629; nullis korr. aus nulli SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote199anc#sdfootnote199anc" 199 de korr. aus d O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote200anc#sdfootnote200anc" 200 deponendi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote201anc#sdfootnote201anc" 201 am Rande Data concessa VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote202anc#sdfootnote202anc" 202 quia korr. aus qui O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote203anc#sdfootnote203anc" 203 infamare I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote204anc#sdfootnote204anc" 204 am Rande Criminari VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote205anc#sdfootnote205anc" 205 lacerare VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote206anc#sdfootnote206anc" 206 Idcirco apostoli korr. aus Idcirco P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote207anc#sdfootnote207anc" 207 ac korr. aus a O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote208anc#sdfootnote208anc" 208 am Rande Affligere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote209anc#sdfootnote209anc" 209 facilem] faciles in V630; I83; facile VD38; facile in P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote210anc#sdfootnote210anc" 210 episcoporum] episcopos I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote211anc#sdfootnote211anc" 211 am Rande Quod episcopi throni dei vocantur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote212anc#sdfootnote212anc" 212 ideo] ideo enim P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote213anc#sdfootnote213anc" 213 turbari VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote214anc#sdfootnote214anc" 214 ipso P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote215anc#sdfootnote215anc" 215 nuum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote216anc#sdfootnote216anc" 216 adnunciet O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote217anc#sdfootnote217anc" 217 am Rande Hic dicit qui non possunt accusare I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote218anc#sdfootnote218anc" 218 et fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote219anc#sdfootnote219anc" 219 eos accusare korr. aus accusare eos O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote220anc#sdfootnote220anc" 220 vitae VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote221anc#sdfootnote221anc" 221 inquirerenda N442
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote222anc#sdfootnote222anc" 222 obiciunt korr. aus abiciunt V630; abiciunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote223anc#sdfootnote223anc" 223 pertrantanda VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote224anc#sdfootnote224anc" 224 quam] quam ut korr. aus quam P9629; quam ut SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote225anc#sdfootnote225anc" 225 am Rande Accusatorum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote226anc#sdfootnote226anc" 226 impetitorum V630; praedictorum korr. aus peditorum P9629; impeccatorum VD38; praedictorum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote227anc#sdfootnote227anc" 227 fides I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote228anc#sdfootnote228anc" 228 eorum fehlt V630; I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote229anc#sdfootnote229anc" 229 quisquam korr. aus quisquis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote230anc#sdfootnote230anc" 230 am Rande Crimina contra doctorem non suscipientur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote231anc#sdfootnote231anc" 231 portandi korr. aus portan I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote232anc#sdfootnote232anc" 232 am Rande affligendi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote233anc#sdfootnote233anc" 233 infirmandi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote234anc#sdfootnote234anc" 234 Caritas autem non est ambitiosa, non aemulatur, non inflatur, non quaerit, quae sua sunt, sed quae Iesu Christi fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote235anc#sdfootnote235anc" 235 am Rande Cupiditate plena VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote236anc#sdfootnote236anc" 236 am Rande Invidet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote237anc#sdfootnote237anc" 237 non korr. aus no P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote238anc#sdfootnote238anc" 238 desiderant VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote239anc#sdfootnote239anc" 239 animam suam] anima sua O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote240anc#sdfootnote240anc" 240 vobis VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote241anc#sdfootnote241anc" 241 am Rande Claudimus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote242anc#sdfootnote242anc" 242 summopere debent omnes korr. aus summopere P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote243anc#sdfootnote243anc" 243 nec I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote244anc#sdfootnote244anc" 244 am Rande uppositis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote245anc#sdfootnote245anc" 245 dampnantur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote246anc#sdfootnote246anc" 246 enim korr. aus autem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote247anc#sdfootnote247anc" 247 prophetam] prophetam ad SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote248anc#sdfootnote248anc" 248 am Rande Ultionem promittendo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote249anc#sdfootnote249anc" 249 omnia et] et omnia SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote250anc#sdfootnote250anc" 250 am Rande Repulerunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote251anc#sdfootnote251anc" 251 bona fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote252anc#sdfootnote252anc" 252 vaenantis korr. aus vanatis I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote253anc#sdfootnote253anc" 253 Exaguerunt I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote254anc#sdfootnote254anc" 254 igne V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote255anc#sdfootnote255anc" 255 foveam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote256anc#sdfootnote256anc" 256 diriget O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote257anc#sdfootnote257anc" 257 dirigetur in terra korr. aus dirigetur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote258anc#sdfootnote258anc" 258 iniustum V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote259anc#sdfootnote259anc" 259 interitum I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote260anc#sdfootnote260anc" 260 Scio quia dominus faciet] quia dominus scit korr. aus Scit quia dominus
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote261anc#sdfootnote261anc" 261 multa P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote262anc#sdfootnote262anc" 262 suum P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote263anc#sdfootnote263anc" 263 servi sui korr. aus servis suis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote264anc#sdfootnote264anc" 264 lacerentur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote265anc#sdfootnote265anc" 265 perderent O93; P9629; N442; I83; perirent VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote266anc#sdfootnote266anc" 266 am Rande Regulam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote267anc#sdfootnote267anc" 267 norma I83; normam VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote268anc#sdfootnote268anc" 268 am Rande laborat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote269anc#sdfootnote269anc" 269 reciperentur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote270anc#sdfootnote270anc" 270 am Rande Sagittis decretorum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote271anc#sdfootnote271anc" 271 tollerentur N442
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote272anc#sdfootnote272anc" 272 am Rande Calliditates VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote273anc#sdfootnote273anc" 273 suas korr. aus eorum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote274anc#sdfootnote274anc" 274 ipse V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote275anc#sdfootnote275anc" 275 de talibus fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote276anc#sdfootnote276anc" 276 dimergatur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote277anc#sdfootnote277anc" 277 Et Iacobus apostolus inquit: Iudicium sine misericordia illi, qui non fecerit misericordiam fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote278anc#sdfootnote278anc" 278 ait I83; dixit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote279anc#sdfootnote279anc" 279 Et Ioannes apostolus et evangelista ait fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote280anc#sdfootnote280anc" 280 iohannes korr. aus iacobus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote281anc#sdfootnote281anc" 281 Vos tamen korr. aus Vos O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote282anc#sdfootnote282anc" 282 et I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote283anc#sdfootnote283anc" 283 am Rande longe VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote284anc#sdfootnote284anc" 284 more korr. aus morte P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote285anc#sdfootnote285anc" 285 psalmigraphi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote286anc#sdfootnote286anc" 286 psalmografi vocem korr. aus psalmografi N442
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote287anc#sdfootnote287anc" 287 humo I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote288anc#sdfootnote288anc" 288 et fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote289anc#sdfootnote289anc" 289 florebit VD38; floriet korr. aus floret SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote290anc#sdfootnote290anc" 290 positus est] est positus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote291anc#sdfootnote291anc" 291 nocere korr. aus noce VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote292anc#sdfootnote292anc" 292 dominus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote293anc#sdfootnote293anc" 293 quia V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote294anc#sdfootnote294anc" 294 mudo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote295anc#sdfootnote295anc" 295 am Rande Designati VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote296anc#sdfootnote296anc" 296 adminiculis korr. aus admiculis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote297anc#sdfootnote297anc" 297 qui korr. aus quo SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote298anc#sdfootnote298anc" 298 am Rande Dubios Timidos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote299anc#sdfootnote299anc" 299 inveniant I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote300anc#sdfootnote300anc" 300 pastoris korr. aus pastores P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote301anc#sdfootnote301anc" 301 matrem fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote302anc#sdfootnote302anc" 302 sunt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote303anc#sdfootnote303anc" 303 sanctum V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote304anc#sdfootnote304anc" 304 psalmi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote305anc#sdfootnote305anc" 305 his omnibus] omnibus his V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote306anc#sdfootnote306anc" 306 liberabit I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote307anc#sdfootnote307anc" 307 ac I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote308anc#sdfootnote308anc" 308 et fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote309anc#sdfootnote309anc" 309 Flagitata V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote310anc#sdfootnote310anc" 310 ecclesiam pretioso videlicet sanguine suo redemptam, et nos, qui eandem sanctam ecclesiam] ecclesiam quam korr. aus ecclesiam N442; ecclesiam I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote311anc#sdfootnote311anc" 311 pretioso videlicet sanguine suo redemptam, et nos, qui eandem sanctam ecclesiam fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote312anc#sdfootnote312anc" 312 portare korr. aus portari SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote313anc#sdfootnote313anc" 313 am Rande defendere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote314anc#sdfootnote314anc" 314 debemus] dignetur et I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote315anc#sdfootnote315anc" 315 de] et a VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote316anc#sdfootnote316anc" 316 et temptationibus fehlt I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote317anc#sdfootnote317anc" 317 huius fehlt N442
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote318anc#sdfootnote318anc" 318 am Rande maligni VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote319anc#sdfootnote319anc" 319 am Rande liberet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote320anc#sdfootnote320anc" 320 eruat ut korr. aus eruat SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote321anc#sdfootnote321anc" 321 et VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote322anc#sdfootnote322anc" 322 currat korr. aus curat V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote323anc#sdfootnote323anc" 323 gratias VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote324anc#sdfootnote324anc" 324 qod O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote325anc#sdfootnote325anc" 325 am Rande Infructuosi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote326anc#sdfootnote326anc" 326 filiorum filiarumque] filiorumque I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote327anc#sdfootnote327anc" 327 filiarumque fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote328anc#sdfootnote328anc" 328 numera, interlinear o SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote329anc#sdfootnote329anc" 329 revertamur korr. aus revertatur P9629; revertamur korr. aus revertemur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote330anc#sdfootnote330anc" 330 ne I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote331anc#sdfootnote331anc" 331 de fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote332anc#sdfootnote332anc" 332 rei esse] recte I83; rei esse fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote333anc#sdfootnote333anc" 333 Istis I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote334anc#sdfootnote334anc" 334 satanas N442; satas VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote335anc#sdfootnote335anc" 335 atque I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote336anc#sdfootnote336anc" 336 eos V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote337anc#sdfootnote337anc" 337 custodiant et defendant] custodiunt et defendunt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote338anc#sdfootnote338anc" 338 am Rande Cadere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote339anc#sdfootnote339anc" 339 posse dominus] dominus posse korr. aus dominus posse dominus V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote340anc#sdfootnote340anc" 340 dederit korr. aus derit O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote341anc#sdfootnote341anc" 341 vobis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote342anc#sdfootnote342anc" 342 am Rande Auxilium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote343anc#sdfootnote343anc" 343 am Rande Tribuere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote344anc#sdfootnote344anc" 344 am Rande Quamvis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote345anc#sdfootnote345anc" 345 licet] Licet et korr. aus Licet SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote346anc#sdfootnote346anc" 346 am Rande Inimicis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote347anc#sdfootnote347anc" 347 nostris I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote348anc#sdfootnote348anc" 348 simus korr. aus scimus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote349anc#sdfootnote349anc" 349 tribulationes] tribulationes nostre korr. aus tribulationes SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote350anc#sdfootnote350anc" 350 cordis nostri pro vestra et nostra tribulatione fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote351anc#sdfootnote351anc" 351 ovium korr. aus oviom O93; ovium korr. aus omnium P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote352anc#sdfootnote352anc" 352 am Rande Valde VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote353anc#sdfootnote353anc" 353 sunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote354anc#sdfootnote354anc" 354 exsecramus I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote355anc#sdfootnote355anc" 355 nobis I83
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote356anc#sdfootnote356anc" 356 am Rande Servitium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote357anc#sdfootnote357anc" 357 am Rande Sicut VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote358anc#sdfootnote358anc" 358 am Rande Possibilitatem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote359anc#sdfootnote359anc" 359 posse dederit korr. aus possederit V630
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote360anc#sdfootnote360anc" 360 dederit korr. aus derit O93
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote361anc#sdfootnote361anc" 361 am Rande Sedem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote362anc#sdfootnote362anc" 362 sunt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote363anc#sdfootnote363anc" 363 pascuam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote364anc#sdfootnote364anc" 364 sempiterno P9629; N442; VD38; sempiternam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote365anc#sdfootnote365anc" 365 am Rande Societatem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote366anc#sdfootnote366anc" 366 communicationem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote367anc#sdfootnote367anc" 367 am Rande Sanam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote368anc#sdfootnote368anc" 368 am Rande Crescentem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote369anc#sdfootnote369anc" 369 omnipotes P9629
-HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \l "sdfootnote370anc#sdfootnote370anc" 370 conss] conss Explicit VD38; SS SG670
+1 Überschrift] EPISTOLA STEPHANI PAPAE SG670
+2 Plurimum] Primum vel plurimum korr. aus Primum mum P9629
+3 de vestra fehlt VD38
+4 am Rande Frequentior VD38
+5 am Rande Venientium VD38
+6 usque ad nos fratrum fehlt SG670
+7 am Rande Perductus nunciatus VD38
+8 oportuerit VD38
+9 ut fehlt V630; SG670
+10 a fehlt O93; P9629; SG670
+11 sustentari korr. aus suscitari O93
+12 Quapropter] quia propter P9629
+13 am Rande Astutiis VD38
+14 tergaversationibus] tergiversationibus a korr. aus tergiversationibus SG670
+15 venenosa] venenum ac korr. aus venenum a SG670
+16 am Rande Auxilium VD38
+17 impendantur I83; impendatur korr. aus impendantur SG670
+18 hac fehlt I83; SG670
+19 sede] sede eis korr. aus sede SG670
+20 divinam gratiam] divina gratia VD38
+21 gratia VD38
+22 auxilio korr. aus auxilium P9629
+23 perturbatione VD38
+24 am Rande Inverecunda VD38
+25 impudens VD38; impudens korr. aus imprudens SG670
+26 quae a korr. aus quae V630
+27 a fehlt P9629
+28 pręcessoribus korr. aus processoribus SG670
+29 patribus fehlt SG670
+30 am Rande Iterum VD38
+31 reviviscant korr. aus revivescant SG670
+32 nostrae V630; P9629
+33 compellimus VD38
+34 quę ad korr. aus quę SG670
+35 am Rande Cognitionem VD38
+36 notitiam korr. aus notationem V630; notitionem I83; notionem korr. aus notitionem SG670
+37 pervenerint korr. aus pervene N442
+38 derelinquere SG670
+39 am Rande A patribus VD38
+40 Quis korr. aus Qui SG670
+41 am Rande Sustineat VD38
+42 non opem ferendo fehlt I83
+43 am Rande Perturbari VD38
+44 praeponere SG670
+45 am Rande Quicquid in sacratis deo rebus et episcopis iniuste agitur pro sacrilegio reputabitur V630
+46 quam] quam pro korr. aus quam V630
+47 am Rande Voluntate Placito VD38
+48 etiam fehlt SG670
+49 pellemini O93; P9629
+50 facultates vestrasque] facultatesque vestrae korr. aus facultatesque vestras SG670
+51 vestraeque V630; P9629
+52 am Rande Dissipentur VD38
+53 ac depraedentur fehlt VD38; SG670
+54 am Rande Iniuria episcopi sacrilegium est P9629
+55 sacris I83; SG670
+56 deo] id est SG670
+57 episcopis] episcopis et presbyteris korr. aus episcopis O93
+58 am Rande Corrumpi VD38
+59 am Rande Ab aliquo VD38
+60 am Rande Ut nullus episcoporum dum suis fuerit rebus expoliatus aut a sede prorpia pulsus debet accusari V630; am Rande Quod non debeat accusari episcopus suis rebus expoliatus P9629
+61 episcorum VD38
+62 episcoporum] episcoporum aut presbyterorum korr. aus episcoporum O93
+63 aut a korr. aus aut N442
+64 potes P9629
+65 abici P9629
+66 et omnia, quae ei ablata quocumque sunt ingenio legibus redintegrentur, et ipse] et in ipso VD38
+67 sunt fehlt V630
+68 redintegerentur I83
+69 am Rande Ordini VD38
+70 cuncta korr. aus cunta P9629
+71 sibi fehlt SG670
+72 am Rande Inchoatam VD38
+73 accusationem korr. aus occasionem SG670
+74 primates korr. aus primades V630
+75 synodus korr. aus synodum SG670
+76 am Rande Pleniter VD38
+77 am Rande Restaurent VD38
+78 Quia korr. aus Quam P9629; Quia korr. aus Qui ab SG670
+79 fieri fehlt VD38
+80 actorum korr. aus auctorum V630
+81 et P9629
+82 ad aliquos ] aliquis V630; aliquis korr. aus aliquos SG670
+83 aliquos korr. aus aliquos um P9629
+84 caritative bis] caritati verbis I83
+85 am Rande Afflictos VD38
+86 existimant SG670
+87 am Rande Admoneatur VD38
+88 conveniant V630; Conveniantur korr. aus Convetantur P9629; conveniatur VD38
+89 excusationem. Quod, qui praesumpserit, liminibus arceatur korr. aus excusationem O93
+90 am Rande De accusatoribus qui recipiendi sint qui reiciendi VD38
+91 presumserit a korr. aus presumserit N442
+92 am Rande De accusatoribus qui recipiendi sunt quive reiciendi N442; am Rande De non recipiendis in accusatione V630; am Rande Qui sunt qui acusare nequeunt P9629
+93 alienigena korr. aus alienigenam V630; alienus I83; SG670
+94 iudices] iudices nos korr. aus iudices SG670
+95 vestrorum korr. aus rum O93
+96 nullis V630
+97 aut infamis persona] persona aut infamis SG670
+98 am Rande Ut cohabitatores inimicorum et omnes laici repellantur ab accusatione episcopi I83
+99 am Rande Simul habitantes VD38
+100 cohabitantes] quohabitantes P9629; queo habitantes korr. aus quohabitantes SG670
+101 inimici I83
+102 infestatione P9629
+103 infestationem blapsemię affectio amicitiae incitare solet. Nec illi in vestras suscipiendi (korr. aus suscipienda) accusatione korr. aus infestationem VD38
+104 inimicitiae SG670
+105 incitare korr. aus incitari SG670
+106 sunt suscipiendi] possunt suscipi SG670
+107 suspiciendi korr. aus suspiendi O93
+108 qui vos] quos SG670
+109 suam VD38
+110 sua nolunt recipere infamatione] suam volunt recipere infamationem SG670
+111 volunt P9629; VD38; SG670
+112 am Rande Accusationem VD38
+113 infamationem VD38
+114 Nulli korr. aus Nullus SG670
+115 etenim SG670
+116 anathematizati korr. aus anathema SG670
+117 suscipiantur SG670
+118 credantur SG670
+119 dicitur I83
+120 conscribuntur korr. aus scribuntur O93
+121 am Rande A consortio fidelium alienatres (!) VD38
+122 quos korr. aus quo V630
+123 anathematizaverunt aut] anathematizaverunt et korr. aus anathematizaverunt SG670
+124 am Rande De ordine accusantis P9629; am Rande Ut scriptam accusationem nemo suscipiat I83
+125 illius P9629
+126 desiderant SG670
+127 poterit SG670
+128 Nullum P9629
+129 aut SG670
+130 inrequirendi V630
+131 accipiat korr. aus accipi accipiat V630
+132 am Rande Purganda VD38
+133 am Rande Nulli metropolitani aut alii episcopi appellentur primates V630
+134 appellentur SG670
+135 nisi hi korr. aus nisi P9629
+136 hi fehlt V630
+137 nisi hi qui primas sedes tenent, et quorum civitates antiqui primates fehlt VD38
+138 prima P9629; N442
+139 corum I83
+140 censuerunt korr. aus censerunt O93
+141 am Rande primates P9629; am Rande Qui aliis sint primates alii archiepiscopi I83
+142 am Rande obtinuerunt VD38
+143 aut fehlt I83
+144 statutę korr. aus statu VD38
+145 In fehlt P9629
+146 ipsi VD38
+147 propter SG670
+148 episcorum VD38
+149 am Rande Nunciande VD38
+150 accusationes] accusationes episcoporum V630
+151 am Rande Peragi fieri VD38
+152 prohibere P9629
+153 poterit V630; P9629; potuerint I83; SG670; poterunt VD38
+154 debent ab korr. aus debent N442
+155 cusatoribus VD38
+156 tam O93
+157 am Rande Discordantes VD38
+158 cohertentur I83
+159 am Rande Episcopos ab omnibus comprovincialibus audiendos P9629
+160 comprovincialium] in provintialium P9629; comprovincialium korr. aus provincialium N442
+161 sunt P9629
+162 ut P9629
+163 episcopo fehlt V630
+164 provinciae vero] provintiarum ero SG670
+165 am Rande Procedat VD38
+166 am Rande quod accusatis neganda est licentia accusandi priusquam ab accusationibus solvantur I83
+167 omnes P9629
+168 Nisi ad korr. aus Nisi SG670
+169 ad sedem apostolicam] a sede apostolica VD38
+170 et] Sed et korr. aus et SG670
+171 neganda est korr. aus neganda P9629
+172 accusantibus V630; accusantis P9629; accusatis korr. aus accusantis SG670
+173 se korr. aus sine P9629
+174 am Rande Purgaverint VD38
+175 am Rande Colligati VD38
+176 probaverint korr. aus probaverit P9629
+177 am Rande De personis accusatorum I83
+178 deberet SG670
+179 am Rande Mali perversi VD38
+180 eius SG670
+181 am Rande Manifestatio accusdatio
+182 irretiti korr. aus irretium SG670
+183 debent korr. aus debet SG670
+184 am Rande suscipi VD38
+185 Nec korr. aus Ne SG670
+186 hesterna korr. aus externa V630; SG670; externa O93; P9629; I83
+187 am Rande Tertia die VD38
+188 am Rande Clericus non accuset episcopum suum P9629; am Rande Non liceat clericos accusare episcopos N442; VD38 (clericos] CLERICUS); am Rande De clericis qui episcopum accusaverit quia a gradu decidere et curie sit tradendus I83
+189 vero N442; SG670
+190 et a korr. aus et VD38
+191 gradu debet korr. aus gradu P9629
+192 ac curie korr. aus accusarie VD38; SG670
+193 serviendi P9629; feriendus korr. aus serviendus SG670
+194 am Rande Laici non disponant res ecclesie P9629; am Rande Quod laicis de ecclesiasticis facultatibus disponendi aliquid non legitur attributa facultas VD38
+195 Laici VD38
+196 religiosi korr. aus religisi P9629
+197 sunt P9629
+198 nulli V630; VD38; nullo P9629; nullis korr. aus nulli SG670
+199 de korr. aus d O93
+200 deponendi P9629
+201 am Rande Data concessa VD38
+202 quia korr. aus qui O93
+203 infamare I83; VD38; SG670
+204 am Rande Criminari VD38
+205 lacerare VD38; SG670
+206 Idcirco apostoli korr. aus Idcirco P9629
+207 ac korr. aus a O93
+208 am Rande Affligere VD38
+209 facilem] faciles in V630; I83; facile VD38; facile in P9629; SG670
+210 episcoporum] episcopos I83; SG670
+211 am Rande Quod episcopi throni dei vocantur VD38
+212 ideo] ideo enim P9629
+213 turbari VD38
+214 ipso P9629
+215 nuum VD38
+216 adnunciet O93
+217 am Rande Hic dicit qui non possunt accusare I83
+218 et fehlt V630
+219 eos accusare korr. aus accusare eos O93
+220 vitae VD38
+221 inquirerenda N442
+222 obiciunt korr. aus abiciunt V630; abiciunt VD38
+223 pertrantanda VD38
+224 quam] quam ut korr. aus quam P9629; quam ut SG670
+225 am Rande Accusatorum VD38
+226 impetitorum V630; praedictorum korr. aus peditorum P9629; impeccatorum VD38; praedictorum SG670
+227 fides I83; SG670
+228 eorum fehlt V630; I83; SG670
+229 quisquam korr. aus quisquis P9629
+230 am Rande Crimina contra doctorem non suscipientur P9629
+231 portandi korr. aus portan I83
+232 am Rande affligendi VD38
+233 infirmandi P9629
+234 Caritas autem non est ambitiosa, non aemulatur, non inflatur, non quaerit, quae sua sunt, sed quae Iesu Christi fehlt SG670
+235 am Rande Cupiditate plena VD38
+236 am Rande Invidet VD38
+237 non korr. aus no P9629
+238 desiderant VD38
+239 animam suam] anima sua O93
+240 vobis VD38; SG670
+241 am Rande Claudimus VD38
+242 summopere debent omnes korr. aus summopere P9629
+243 nec I83
+244 am Rande uppositis VD38
+245 dampnantur VD38
+246 enim korr. aus autem SG670
+247 prophetam] prophetam ad SG670
+248 am Rande Ultionem promittendo VD38
+249 omnia et] et omnia SG670
+250 am Rande Repulerunt VD38
+251 bona fehlt SG670
+252 vaenantis korr. aus vanatis I83
+253 Exaguerunt I83
+254 igne V630; P9629
+255 foveam SG670
+256 diriget O93
+257 dirigetur in terra korr. aus dirigetur SG670
+258 iniustum V630
+259 interitum I83
+260 Scio quia dominus faciet] quia dominus scit korr. aus Scit quia dominus
+261 multa P9629
+262 suum P9629
+263 servi sui korr. aus servis suis SG670
+264 lacerentur SG670
+265 perderent O93; P9629; N442; I83; perirent VD38
+266 am Rande Regulam VD38
+267 norma I83; normam VD38; SG670
+268 am Rande laborat VD38
+269 reciperentur VD38
+270 am Rande Sagittis decretorum VD38
+271 tollerentur N442
+272 am Rande Calliditates VD38
+273 suas korr. aus eorum SG670
+274 ipse V630
+275 de talibus fehlt SG670
+276 dimergatur SG670
+277 Et Iacobus apostolus inquit: Iudicium sine misericordia illi, qui non fecerit misericordiam fehlt SG670
+278 ait I83; dixit VD38
+279 Et Ioannes apostolus et evangelista ait fehlt VD38
+280 iohannes korr. aus iacobus SG670
+281 Vos tamen korr. aus Vos O93
+282 et I83
+283 am Rande longe VD38
+284 more korr. aus morte P9629
+285 psalmigraphi SG670
+286 psalmografi vocem korr. aus psalmografi N442
+287 humo I83
+288 et fehlt SG670
+289 florebit VD38; floriet korr. aus floret SG670
+290 positus est] est positus SG670
+291 nocere korr. aus noce VD38
+292 dominus SG670
+293 quia V630; P9629
+294 mudo VD38
+295 am Rande Designati VD38
+296 adminiculis korr. aus admiculis P9629
+297 qui korr. aus quo SG670
+298 am Rande Dubios Timidos VD38
+299 inveniant I83
+300 pastoris korr. aus pastores P9629
+301 matrem fehlt SG670
+302 sunt SG670
+303 sanctum V630
+304 psalmi SG670
+305 his omnibus] omnibus his V630
+306 liberabit I83; VD38
+307 ac I83; VD38; SG670
+308 et fehlt V630
+309 Flagitata V630
+310 ecclesiam pretioso videlicet sanguine suo redemptam, et nos, qui eandem sanctam ecclesiam] ecclesiam quam korr. aus ecclesiam N442; ecclesiam I83
+311 pretioso videlicet sanguine suo redemptam, et nos, qui eandem sanctam ecclesiam fehlt SG670
+312 portare korr. aus portari SG670
+313 am Rande defendere VD38
+314 debemus] dignetur et I83; SG670
+315 de] et a VD38
+316 et temptationibus fehlt I83; VD38; SG670
+317 huius fehlt N442
+318 am Rande maligni VD38
+319 am Rande liberet VD38
+320 eruat ut korr. aus eruat SG670
+321 et VD38
+322 currat korr. aus curat V630
+323 gratias VD38
+324 qod O93
+325 am Rande Infructuosi VD38
+326 filiorum filiarumque] filiorumque I83; VD38
+327 filiarumque fehlt SG670
+328 numera, interlinear o SG670
+329 revertamur korr. aus revertatur P9629; revertamur korr. aus revertemur SG670
+330 ne I83; VD38; SG670
+331 de fehlt VD38
+332 rei esse] recte I83; rei esse fehlt SG670
+333 Istis I83; SG670
+334 satanas N442; satas VD38
+335 atque I83; VD38; SG670
+336 eos V630
+337 custodiant et defendant] custodiunt et defendunt SG670
+338 am Rande Cadere VD38
+339 posse dominus] dominus posse korr. aus dominus posse dominus V630
+340 dederit korr. aus derit O93
+341 vobis VD38
+342 am Rande Auxilium VD38
+343 am Rande Tribuere VD38
+344 am Rande Quamvis VD38
+345 licet] Licet et korr. aus Licet SG670
+346 am Rande Inimicis VD38
+347 nostris I83; VD38; SG670
+348 simus korr. aus scimus SG670
+349 tribulationes] tribulationes nostre korr. aus tribulationes SG670
+350 cordis nostri pro vestra et nostra tribulatione fehlt SG670
+351 ovium korr. aus oviom O93; ovium korr. aus omnium P9629
+352 am Rande Valde VD38
+353 sunt VD38
+354 exsecramus I83
+355 nobis I83
+356 am Rande Servitium VD38
+357 am Rande Sicut VD38
+358 am Rande Possibilitatem VD38
+359 posse dederit korr. aus possederit V630
+360 dederit korr. aus derit O93
+361 am Rande Sedem VD38
+362 sunt SG670
+363 pascuam SG670
+364 sempiterno P9629; N442; VD38; sempiternam SG670
+365 am Rande Societatem VD38
+366 communicationem SG670
+367 am Rande Sanam VD38
+368 am Rande Crescentem VD38
+369 omnipotes P9629
+370 conss] conss Explicit VD38; SS SG670
 
 
 
@@ -433,4 +433,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/048_stephanus_plurimum_gaudemu.htm" \
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ecclesia Dei"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/ecclesia-dei" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ecclesia Dei" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Ecclesia Dei
@@ -31,4 +31,3 @@ Dato a Roma, presso San Pietro, il 2 marzo 1871, anno venticinquesimo del Nostro
 
 
 
-PAGE  2

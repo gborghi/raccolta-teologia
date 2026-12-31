@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sapientiae Christianae (die 10 Ianuarii 1890)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/sapientiae-christianae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/sapientiae-christianae" data-author="Leone XIII" data-workhref="works/leone_xiii/sapientiae-christianae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sapientiae Christianae (die 10 Ianuarii 1890)" data-chapter="" data-kind="intro"></span>
 
 
 LITTERAE ENCYCLICAE

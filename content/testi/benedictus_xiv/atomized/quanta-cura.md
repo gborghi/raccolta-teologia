@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quanta Cura"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/quanta-cura" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quanta Cura" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Quanta cura
@@ -27,4 +27,3 @@ Confidiamo poi nel Signore affinché ciascuno, conscio della propria condizione,
 Frattanto, alle Vostre Fraternità impartiamo molto affettuosamente l’Apostolica Benedizione, che dovrà ridondare a vantaggio anche dei popoli affidati alla Vostra cura.
 6.	Vogliamo poi che alle copie o esemplari della presente lettera, anche stampati, firmati di mano di qualche pubblico notaio e muniti del sigillo di qualche personalità che abbia una carica ecclesiastica, sia attribuito assolutamente lo stesso credito, in giudizio e fuori, che si attribuirebbe a questa stessa, se fosse presentata o esibita.
 Roma, presso Santa Maria Maggiore, sotto l’anello del Pescatore, il 30 giugno 1741, anno primo del Nostro Pontificato.
-PAGE  2

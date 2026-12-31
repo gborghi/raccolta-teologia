@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ioannes X"
 author: "Ioannes X"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/ioannes_x/atomized/scheda" data-author="Ioannes X"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ioannes X" data-chapter="" data-kind="intro"></span>
 
 
 Ioannes X. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

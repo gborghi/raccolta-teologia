@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistolae"
 author: "Dionysius Sanctus"
 unitType: work
 parentWork: "works/cyprianus_carthaginensis_sanctus/epistolae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/dionysius_sanctus/atomized/epistolae" data-author="Dionysius Sanctus" data-workhref="works/cyprianus_carthaginensis_sanctus/epistolae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistolae" data-chapter="" data-kind="intro"></span>
 
 
 Dionysius Sanctus, Epistolae. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

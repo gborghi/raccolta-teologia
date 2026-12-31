@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "L'evidente Diminuzione"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/l-evidente-diminuzione" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="L'evidente Diminuzione" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI L’evidente diminuzione
@@ -51,4 +51,3 @@ Dato dal Nostro palazzo apostolico al Quirinale, questo dì 6 agosto 1834.
 
 
 
-PAGE  3

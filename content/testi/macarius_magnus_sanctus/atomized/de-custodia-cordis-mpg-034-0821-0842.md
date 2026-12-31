@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Custodia Cordis (MPG 034 0821 0842)"
 author: "Macarius Magnus Sanctus"
 unitType: work
 parentWork: "works/macarius_magnus_sanctus/de-custodia-cordis-mpg-034-0821-0842"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/macarius_magnus_sanctus/atomized/de-custodia-cordis-mpg-034-0821-0842" data-author="Macarius Magnus Sanctus" data-workhref="works/macarius_magnus_sanctus/de-custodia-cordis-mpg-034-0821-0842"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Custodia Cordis (MPG 034 0821 0842)" data-chapter="" data-kind="intro"></span>
 
 
 0300-0390- Macarius Magnus, Sanctus, De Custodia Cordis (MPG 034 0821 0842). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

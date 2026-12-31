@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Firmissimam constantiam, Epistula Encyclica de rei catholicae in Mexico condicione, d. 28 m. Martii a. 1937"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/firmissimam-constantiam"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/firmissimam-constantiam" data-author="Pio XI" data-workhref="works/pio_xi/firmissimam-constantiam"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Firmissimam constantiam, Epistula Encyclica de rei catholicae in Mexico condicione, d. 28 m. Martii a. 1937" data-chapter="" data-kind="intro"></span>
 
 
 Pio XI, enciclica, 1937-03-28.

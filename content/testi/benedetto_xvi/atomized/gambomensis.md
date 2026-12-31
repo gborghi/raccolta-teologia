@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Petrini muneris: Detracto a dioecesi Ouandoënsi districtu civili vulgo « Plateaux » nova dioecesis in Congo constituitur, Gambomensis appellanda (die altero et vicesimo mensis Februarii, A.D. MMXIII)"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/gambomensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/gambomensis" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/gambomensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Petrini muneris: Detracto a dioecesi Ouandoënsi districtu civili vulgo « Plateaux » nova dioecesis in Congo constituitur, Gambomensis appellanda (die altero et vicesimo mensis Februarii, A.D. MMXIII)" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2013-02-22.

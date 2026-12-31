@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Promulgandi (29 Septembris 1908)"
 author: "Pio X"
 unitType: work
 parentWork: "works/pio_x/de-promulgatione-legum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_x/atomized/de-promulgatione-legum" data-author="Pio X" data-workhref="works/pio_x/de-promulgatione-legum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Promulgandi (29 Septembris 1908)" data-chapter="" data-kind="intro"></span>
 
 
 PIUS EPISCOPUS

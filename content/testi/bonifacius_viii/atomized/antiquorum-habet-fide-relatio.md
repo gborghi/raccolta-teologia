@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Antiquorum Habet Fide Relatio"
 author: "Bonifacius VIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/bonifacius_viii/atomized/antiquorum-habet-fide-relatio" data-author="Bonifacius VIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Antiquorum Habet Fide Relatio" data-chapter="" data-kind="intro"></span>
 
 
 Antiquorum habet fide relatio
@@ -23,4 +23,3 @@ Noi dunque, che secondo i doveri del nostro ufficio, ricerchiamo e procuriamo co
 Stabiliamo che coloro i quali vogliano essere fatti partecipi di simile indulgenza da Noi concessa accedano alle suddette Basiliche, se saranno romani almeno per trenta giorni continui od intercalati ed almeno una volta al giorno; se poi saranno pellegrini o forestieri facciano allo stesso modo per quindici giorni. Ciascuno tanto più meriti e tanto più efficacemente consegna 1’indulgenza se le stesse Basiliche più ampiamente e devotamente frequenterà. A nessun uomo giammai sia lecito in firmare questo pubblico atto della conferma, approvazione, innovazione, concessione e costituzione nostra, né‚ gli sia lecito con temerario ordine contraddirvi. Se poi alcun avrà avuto la presunzione di ciò, sappia che incorrerà nello sdegno di Dio Onnipotente e dei Beati Pietro e Paolo Apostoli.
 Dato in Roma, presso san Pietro il 22 febbraio, anno sesto del Nostro Pontificato.
 
-PAGE  1

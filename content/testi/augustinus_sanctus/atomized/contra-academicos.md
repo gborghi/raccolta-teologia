@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Contra Academicos"
 author: "Augustinus Sanctus"
 unitType: work
 parentWork: "works/augustinus_sanctus/contra-academicos"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/augustinus_sanctus/atomized/contra-academicos" data-author="Augustinus Sanctus" data-workhref="works/augustinus_sanctus/contra-academicos"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Contra Academicos" data-chapter="" data-kind="intro"></span>
 
 
 LIBER PRIMUS
@@ -245,4 +245,3 @@ Alypius Augustino se subicit eumque laudat.
 Auditores adhuc audire cupiunt.
 20. 45. Hic ego, cum illi puerili quodam studio, quod Alypius responsurus non videbatur, quasi fraudatos vultu se ostenderent: Invidetis, inquam arridens, laudibus meis? Sed quoniam de Alypii constantia iam securus nihil eum timeo; ut vos quoque mihi gratias agatis, instruo vos adversus illum qui tantam intentionem vestrae exspectationis offendit. Legite Academicos; et cum ibi victorem (quid enim facilius?) istarum nugarum Ciceronem inveneritis, cogatur iste a vobis hunc nostrum sermonem contra illa invicta defendere. Hanc tibi, Alypi, duram mercedem pro mea falsa laude restituo. Hic cum arrisissent, finem tantae conflictionis, utrum firmissimum nescio, modestius tamen et citius quam speraveram fecimus.
 
-PAGE  32

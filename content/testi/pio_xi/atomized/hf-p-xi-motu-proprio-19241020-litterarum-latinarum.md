@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Latinarum litterarum, Motu Proprio, De peculiari litterarum latinarum schola in Athenaeo Gregoriano constituenda, d. 20 m. Octobris a. 1924, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/hf-p-xi-motu-proprio-19241020-litterarum-latinarum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/hf-p-xi-motu-proprio-19241020-litterarum-latinarum" data-author="Pio XI" data-workhref="works/pio_xi/hf-p-xi-motu-proprio-19241020-litterarum-latinarum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Latinarum litterarum, Motu Proprio, De peculiari litterarum latinarum schola in Athenaeo Gregoriano constituenda, d. 20 m. Octobris a. 1924, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. XI

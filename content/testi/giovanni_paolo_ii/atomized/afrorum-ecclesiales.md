@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bobodiulassensis, Constitutio Apostolica, Nova in Burkina Faso Provincia ecclesiastica conditur, Bobodiulassensis appellanda, quae ad dignitatem archiepiscopalem et metropolitanam evehitur, d. 5 m. Decembris a. 2000, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/afrorum-ecclesiales"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/afrorum-ecclesiales" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/afrorum-ecclesiales"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bobodiulassensis, Constitutio Apostolica, Nova in Burkina Faso Provincia ecclesiastica conditur, Bobodiulassensis appellanda, quae ad dignitatem archiepiscopalem et metropolitanam evehitur, d. 5 m. Decembris a. 2000, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2000-12-05.

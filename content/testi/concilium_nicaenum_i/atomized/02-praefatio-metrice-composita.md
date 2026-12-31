@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "02 Praefatio Metrice Composita"
 author: "Concilium Nicaenum I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_nicaenum_i/atomized/02-praefatio-metrice-composita" data-author="Concilium Nicaenum I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="02 Praefatio Metrice Composita" data-chapter="" data-kind="intro"></span>
 
 
 0325- Concilium Nicænum I - 02 - Praefatio Metrice Composita
@@ -51,4 +51,3 @@ O93, f. 36r; V1341, f. 8ra; E97, f. 244va
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "NASSAVIENSIS, die altero et vicesimo mensis Iunii, anno Domini millesimo nongentesimo nonagesimo nono - Constitutio apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/ad-aptius-cons-evangelizationis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/ad-aptius-cons-evangelizationis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/ad-aptius-cons-evangelizationis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="NASSAVIENSIS, die altero et vicesimo mensis Iunii, anno Domini millesimo nongentesimo nonagesimo nono - Constitutio apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1999-06-22.

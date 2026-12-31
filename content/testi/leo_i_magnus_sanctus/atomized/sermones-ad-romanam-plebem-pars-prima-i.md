@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sermones ad Romanam Plebem-Pars Prima I"
 author: "Leo I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_i_magnus_sanctus/atomized/sermones-ad-romanam-plebem-pars-prima-i" data-author="Leo I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sermones ad Romanam Plebem-Pars Prima I" data-chapter="" data-kind="intro"></span>
 
 
 Leo I Magnus Sanctus, Sermones ad Romanam Plebem-Pars Prima I. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

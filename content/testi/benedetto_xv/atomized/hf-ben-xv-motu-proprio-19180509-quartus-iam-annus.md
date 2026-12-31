@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quartus iam annus, Motu Proprio, Demissa proprae sentibus societatis humanae necessitatibus die XXIX proximi mensis Iunii celebranda, d. 9 m. Maii a. 1918, Benedictus PP. XV"
 author: "Benedetto XV"
 unitType: work
 parentWork: "works/benedetto_xv/hf-ben-xv-motu-proprio-19180509-quartus-iam-annus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xv/atomized/hf-ben-xv-motu-proprio-19180509-quartus-iam-annus" data-author="Benedetto XV" data-workhref="works/benedetto_xv/hf-ben-xv-motu-proprio-19180509-quartus-iam-annus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quartus iam annus, Motu Proprio, Demissa proprae sentibus societatis humanae necessitatibus die XXIX proximi mensis Iunii celebranda, d. 9 m. Maii a. 1918, Benedictus PP. XV" data-chapter="" data-kind="intro"></span>
 
 
 BENEDICTUS PP. XV

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ad pastoralem (5 Aprilis 1902)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/hf-l-xiii-motu-proprio-19020405-ad-pastoralem"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/hf-l-xiii-motu-proprio-19020405-ad-pastoralem" data-author="Leone XIII" data-workhref="works/leone_xiii/hf-l-xiii-motu-proprio-19020405-ad-pastoralem"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ad pastoralem (5 Aprilis 1902)" data-chapter="" data-kind="intro"></span>
 
 
 LEO PP. XIII

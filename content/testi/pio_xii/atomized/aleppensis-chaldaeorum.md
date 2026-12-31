@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Aleppensis Chaldaeorum, die III m. Iulii, A.D. MCMLVII - Pius PP. XII, Constitutio Apostolica"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/aleppensis-chaldaeorum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/aleppensis-chaldaeorum" data-author="Pio XII" data-workhref="works/pio_xii/aleppensis-chaldaeorum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Aleppensis Chaldaeorum, die III m. Iulii, A.D. MCMLVII - Pius PP. XII, Constitutio Apostolica" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, costituzione apostolica, 1957-07-03.

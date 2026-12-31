@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Coloniae Agrippinae — Documenta"
 author: "Concilium Coloniae Agrippinae"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_coloniae_agrippinae/atomized/documenta" data-author="Concilium Coloniae Agrippinae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Coloniae Agrippinae — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0346-0346- Concilium Coloniae Agrippinae - Documenta
@@ -79,4 +79,3 @@ Sed necesse est, ut ipse ueterator, qui tantum molitus est scelus, caelesti plag
 
 
 
-PAGE  2

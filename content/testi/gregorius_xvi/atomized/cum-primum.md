@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Primum"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/cum-primum" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Primum" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Cum primum
@@ -35,4 +35,3 @@ Dato a Roma, presso San Pietro, il 9 giugno 1832, anno secondo del Nostro Pontif
 
 
 
-PAGE  2

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Consilium a Decessore, Motu Proprio, De Pontificia Commissione Vulgatae versioni Bibliorum emendandae, d. 23 m. Novembris a. 1914, Benedictus PP. XV"
 author: "Benedetto XV"
 unitType: work
 parentWork: "works/benedetto_xv/hf-ben-xv-motu-proprio-19141123-consilium-a-decessore"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xv/atomized/hf-ben-xv-motu-proprio-19141123-consilium-a-decessore" data-author="Benedetto XV" data-workhref="works/benedetto_xv/hf-ben-xv-motu-proprio-19141123-consilium-a-decessore"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Consilium a Decessore, Motu Proprio, De Pontificia Commissione Vulgatae versioni Bibliorum emendandae, d. 23 m. Novembris a. 1914, Benedictus PP. XV" data-chapter="" data-kind="intro"></span>
 
 
 BENEDICTUS PP. XV

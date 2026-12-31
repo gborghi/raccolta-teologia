@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Grata Recordatio, Litterae Encyclicae De Mariali Rosario pie recitando, d. 26 septembris 1959, Ioannes PP. XXIII"
 author: "Giovanni XXIII"
 unitType: work
 parentWork: "works/giovanni_xxiii/grata-recordatio"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_xxiii/atomized/grata-recordatio" data-author="Giovanni XXIII" data-workhref="works/giovanni_xxiii/grata-recordatio"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Grata Recordatio, Litterae Encyclicae De Mariali Rosario pie recitando, d. 26 septembris 1959, Ioannes PP. XXIII" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni XXIII, enciclica, 1959-09-26.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Omnem Sollicitudinem"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/omnem-sollicitudinem" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Omnem Sollicitudinem" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Omnem sollicitudinem
@@ -42,4 +42,3 @@ Dato a Roma, presso San Pietro, il 13 maggio 1874, anno ventottesimo del Nostro 
 
 
 
-PAGE  2

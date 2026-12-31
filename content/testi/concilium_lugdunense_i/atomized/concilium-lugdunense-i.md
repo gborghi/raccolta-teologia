@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Lugdunense I"
 author: "Concilium Lugdunense I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_lugdunense_i/atomized/concilium-lugdunense-i" data-author="Concilium Lugdunense I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Lugdunense I" data-chapter="" data-kind="intro"></span>
 
 
 Primo Concilio di Lione
@@ -201,4 +201,3 @@ Chi rimarrà per due mesi (implicato) nella stessa sentenza, da quel momento non
 
 
 
-PAGE  14

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Felicitate quadam (4 Octobris 1897)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/felicitate-quadam"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/felicitate-quadam" data-author="Leone XIII" data-workhref="works/leone_xiii/felicitate-quadam"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Felicitate quadam (4 Octobris 1897)" data-chapter="" data-kind="intro"></span>
 
 
 SANCTISSIMI DOMINI NOSTRI

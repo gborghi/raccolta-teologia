@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sergius I Sanctus"
 author: "Sergius I Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/sergius_i_sanctus/atomized/scheda" data-author="Sergius I Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sergius I Sanctus" data-chapter="" data-kind="intro"></span>
 
 
 Sergius I Sanctus. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

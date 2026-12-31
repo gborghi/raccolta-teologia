@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Miseria Condicionis Humane"
 author: "Innocentius III"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/innocentius_iii/atomized/de-miseria-condicionis-humane" data-author="Innocentius III"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Miseria Condicionis Humane" data-chapter="" data-kind="intro"></span>
 
 
 1198-1216- SS Innocentius III - De miseria condicionis humane
@@ -115,7 +115,8 @@ TERCIA PARS
 [14] DE POTENCIA, SAPIENCIA, ET IUSTICIA IUDICIS  
 [15] DE DIVINO IUDICIO  
 [16] QUOD NICHIL PRODERIT DAMPNANDIS 
-Incipit Liber de Miseria Condicionis Humane Editus a Lothario
+
+Incipit Liber de Miseria Condicionis Humane Editus a Lothario
 
 Incipit Liber  de Miseria  Condicionis  Humane  Editus  a Lothario, Diacono-Cardinali  Sanctorum  Sergii  et Bachii, Qui Postea Innocencius  Papa  Tercius  Appelatus Est. 
 

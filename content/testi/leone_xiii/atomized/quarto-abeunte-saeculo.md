@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quarto abeunte saeculo (die 16 Iulii 1892)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/quarto-abeunte-saeculo"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/quarto-abeunte-saeculo" data-author="Leone XIII" data-workhref="works/leone_xiii/quarto-abeunte-saeculo"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quarto abeunte saeculo (die 16 Iulii 1892)" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA

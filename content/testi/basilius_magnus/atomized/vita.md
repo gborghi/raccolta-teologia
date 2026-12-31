@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Vita"
 author: "Basilius Magnus"
 unitType: work
 parentWork: "works/cyprianus_carthaginensis_sanctus/vita"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/basilius_magnus/atomized/vita" data-author="Basilius Magnus" data-workhref="works/cyprianus_carthaginensis_sanctus/vita"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Vita" data-chapter="" data-kind="intro"></span>
 
 
 0330-0379- Basilius Magnus, Vita. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

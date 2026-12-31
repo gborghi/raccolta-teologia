@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Lateranum II — Documenta"
 author: "Concilium Lateranum II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_lateranum_ii/atomized/documenta" data-author="Concilium Lateranum II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Lateranum II — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 1139- Concilium Lateranum II - Documenta
@@ -196,4 +196,3 @@ Ad haec ordinationes factas a Petro et aliis schismaticis et haereticis evacuamu
 
 
 
-PAGE  1

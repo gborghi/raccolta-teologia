@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Litterae tuae nobis a Hugolino"
 author: "Honorius III"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/honorius_iii/atomized/litterae-tuae-nobis-a-hugolino" data-author="Honorius III"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Litterae tuae nobis a Hugolino" data-chapter="" data-kind="intro"></span>
 
 
 1218-08-27 - SS Honorius III - Litterae tuae nobis a Hugolino

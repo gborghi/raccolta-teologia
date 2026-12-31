@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ancorche Antichissimo"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/ancorche-antichissimo" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ancorche Antichissimo" data-chapter="" data-kind="intro"></span>
 
 
 + Pio VI Ancorché antichissimo
@@ -38,4 +38,3 @@ Dato dal Nostro palazzo apostolico al Quirinale, oggi 5 novembre 1791.
 
 
 
-PAGE  4

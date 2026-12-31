@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Vita"
 author: "Leo I Magnus Sanctus"
 unitType: work
 parentWork: "works/cyprianus_carthaginensis_sanctus/vita"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_i_magnus_sanctus/atomized/vita" data-author="Leo I Magnus Sanctus" data-workhref="works/cyprianus_carthaginensis_sanctus/vita"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Vita" data-chapter="" data-kind="intro"></span>
 
 
 SAN LEONE MAGNO
@@ -27,4 +27,3 @@ E' interessante riconoscere lo stile particolarissimo di questo scrittore e orat
 
 
 
-PAGE  1

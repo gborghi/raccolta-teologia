@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Ueneticum — Documenta"
 author: "Concilium Ueneticum"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_ueneticum/atomized/documenta" data-author="Concilium Ueneticum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Ueneticum — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0461-0461- Concilium Ueneticum - Documenta
@@ -78,4 +78,3 @@ Incolumem coronam uestram ecclesiae suae deus protegat, domni fratres.
 
 
 
-PAGE  1

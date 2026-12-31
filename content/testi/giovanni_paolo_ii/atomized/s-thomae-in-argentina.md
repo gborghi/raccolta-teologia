@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sancti Thomae in Argentina (3 Iulii 1979)"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/s-thomae-in-argentina"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/s-thomae-in-argentina" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/s-thomae-in-argentina"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sancti Thomae in Argentina (3 Iulii 1979)" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1979-07-03.

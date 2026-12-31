@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Constitutio 'Cum Ex Apostolatus'"
 author: "Paulus IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/paulus_iv/atomized/constitutio-cum-ex-apostolatus" data-author="Paulus IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Constitutio 'Cum Ex Apostolatus'" data-chapter="" data-kind="intro"></span>
 
 
 CODICIS IURIS CANONICI FONTES 
@@ -50,4 +50,3 @@ Notae:
 
 
 
-PAGE  4

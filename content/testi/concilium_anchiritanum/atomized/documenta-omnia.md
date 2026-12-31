@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Anchiritanum — Documenta Omnia"
 author: "Concilium Anchiritanum"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_anchiritanum/atomized/documenta-omnia" data-author="Concilium Anchiritanum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Anchiritanum — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0326-0326- Concilium Anchiritanum – Documenta Omnia
@@ -76,4 +76,3 @@ tags:
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Turonense I — Documenta"
 author: "Concilium Turonense I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_turonense_i/atomized/documenta" data-author="Concilium Turonense I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Turonense I — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0461-0461- Concilium Turonense I - Documenta
@@ -97,4 +97,3 @@ Thalasius peccator hanc definitionem domnorum meorum episcoporum ab ipsis ad me 
 
 
 
-PAGE  1

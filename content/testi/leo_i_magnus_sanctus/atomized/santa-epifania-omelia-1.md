@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Santa Epifania-Omelia 1"
 author: "Leo I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_i_magnus_sanctus/atomized/santa-epifania-omelia-1" data-author="Leo I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Santa Epifania-Omelia 1" data-chapter="" data-kind="intro"></span>
 
 
 S.Leone Magno
@@ -37,4 +37,3 @@ Pertanto, dilettissimi, elevate gli animi fedeli alla fulgida grazia della luce 
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In India nova Exarchia Apostolica constituitur Sancti Ephraimi Khadkiensis Syro-Malankarensium appellanda (die 26 Martii 2015)"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/papa-francesco-costituzione-ap-20150326-sancti-ephraimi-khadkiensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/papa-francesco-costituzione-ap-20150326-sancti-ephraimi-khadkiensis" data-author="Francesco" data-workhref="works/francesco/papa-francesco-costituzione-ap-20150326-sancti-ephraimi-khadkiensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In India nova Exarchia Apostolica constituitur Sancti Ephraimi Khadkiensis Syro-Malankarensium appellanda (die 26 Martii 2015)" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, costituzione apostolica, 2015-03-26.

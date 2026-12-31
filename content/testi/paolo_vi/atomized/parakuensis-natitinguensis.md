@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Parakuensis (Natitinguensis), Constitutio Apostolica, Diviso territorio praefecturae apostolicae Parakuensis, nova dioecesis conditur, «Natitinguensis» nomine, d. 10 m. Februarii a. 1964, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/parakuensis-natitinguensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/parakuensis-natitinguensis" data-author="Paolo VI" data-workhref="works/paolo_vi/parakuensis-natitinguensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Parakuensis (Natitinguensis), Constitutio Apostolica, Diviso territorio praefecturae apostolicae Parakuensis, nova dioecesis conditur, «Natitinguensis» nomine, d. 10 m. Februarii a. 1964, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1964-02-10.

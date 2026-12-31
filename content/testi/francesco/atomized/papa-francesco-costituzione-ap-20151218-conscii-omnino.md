@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Canada nova conditur Exarchia Apostolica pro fidelibus catholicis Ecclesiae Antiochenae Syrorum (18 Decembris 2015)"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/papa-francesco-costituzione-ap-20151218-conscii-omnino"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/papa-francesco-costituzione-ap-20151218-conscii-omnino" data-author="Francesco" data-workhref="works/francesco/papa-francesco-costituzione-ap-20151218-conscii-omnino"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Canada nova conditur Exarchia Apostolica pro fidelibus catholicis Ecclesiae Antiochenae Syrorum (18 Decembris 2015)" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, costituzione apostolica, 2015-12-18.

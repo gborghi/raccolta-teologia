@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Martinus I Sanctus Martyr"
 author: "Martinus I Sanctus Martyr"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/martinus_i_sanctus_martyr/atomized/scheda" data-author="Martinus I Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Martinus I Sanctus Martyr" data-chapter="" data-kind="intro"></span>
 
 
 Martinus I Sanctus Martyr. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

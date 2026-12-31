@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Maximae Quidem"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/maximae-quidem" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Maximae Quidem" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Maximae quidem
@@ -31,4 +31,3 @@ Dato a Castel Gandolfo, il 18 agosto 1864, nell’anno decimonono del Nostro Pon
 
 
 
-PAGE  2

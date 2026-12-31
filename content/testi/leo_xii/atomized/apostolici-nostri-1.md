@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Apostolici Nostri-1"
 author: "Leo XII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_xii/atomized/apostolici-nostri-1" data-author="Leo XII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Apostolici Nostri-1" data-chapter="" data-kind="intro"></span>
 
 
 + Leone XII Apostolici nostri /1
@@ -37,4 +37,3 @@ Dato a Roma, presso San Pietro, il 22 dicembre 1828, anno sesto del Nostro Ponti
 
 
 
-PAGE  1

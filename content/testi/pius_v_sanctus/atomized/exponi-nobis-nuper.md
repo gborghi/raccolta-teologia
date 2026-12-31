@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Exponi Nobis Nuper"
 author: "Pius V Sanctus"
 unitType: work
 tags:
@@ -10,10 +10,10 @@ tags:
 <div class="atom-reader" data-work="testi/pius_v_sanctus/atomized/exponi-nobis-nuper" data-author="Pius V Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Exponi Nobis Nuper" data-chapter="" data-kind="intro"></span>
 
 
-1571-07-25- SS Pius V -  HYPERLINK "http://www3.usal.es/alfonsoix/historia/salamanca/coleccion/colec_21.htm" Exponi nobis nuper
+1571-07-25- SS Pius V -  Exponi nobis nuper
 
 
 1571, julio, 25.  Roma.  Breve de Pío V en que confirma la erección real de la Universidad de Lima, con los privilegios de la de Salamanca.
@@ -32,4 +32,3 @@ AGI:	Lima, 543.  Se ha tomado el texto de esta copia.  Facs.: EGUIGUREN, Histori
 
 
 
-PAGE  1

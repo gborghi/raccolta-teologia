@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Praefatio"
 author: "Concilium Bracarense I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_bracarense_i/atomized/praefatio" data-author="Concilium Bracarense I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Praefatio" data-chapter="" data-kind="intro"></span>
 
 
 0563-0563- Concilium Bracarense I - Documenta Omnia
@@ -104,4 +104,3 @@ O93, f. 78rb; W411, f. 127r
 
 
 
-PAGE  2

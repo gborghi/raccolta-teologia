@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Toliarana, Constitutio Apostolica, In Madagascaria nova conditur Provincia ecclesiastica, Toliarana appellanda, quae Sedes ad dignitatem archiepiscopalem et metropolitanam attollitur, d. 14 m. Novembris a. 2003, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/de-universo-dominico"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/de-universo-dominico" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/de-universo-dominico"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Toliarana, Constitutio Apostolica, In Madagascaria nova conditur Provincia ecclesiastica, Toliarana appellanda, quae Sedes ad dignitatem archiepiscopalem et metropolitanam attollitur, d. 14 m. Novembris a. 2003, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2003-11-14.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Officiorum ac munerum (25 Ianuarii 1897)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/officiorum-ac-munerum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/officiorum-ac-munerum" data-author="Leone XIII" data-workhref="works/leone_xiii/officiorum-ac-munerum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Officiorum ac munerum (25 Ianuarii 1897)" data-chapter="" data-kind="intro"></span>
 
 
 SANCTISSIMI DOMINI NOSTRI

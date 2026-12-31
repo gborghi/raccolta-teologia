@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Opera Omnia"
 author: "Concilium Nicaenum II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_nicaenum_ii/atomized/opera-omnia" data-author="Concilium Nicaenum II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Opera Omnia" data-chapter="" data-kind="intro"></span>
 
 
 The Second Council of Nicea, 0787
@@ -739,4 +739,3 @@ from The Seven Ecumenical Councils of the Undivided Church, trans H. R. Percival
 
 
 
-PAGE  63

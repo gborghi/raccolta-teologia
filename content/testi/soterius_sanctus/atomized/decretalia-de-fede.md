@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decretalia de Fede"
 author: "Soterius Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/soterius_sanctus/atomized/decretalia-de-fede" data-author="Soterius Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decretalia de Fede" data-chapter="" data-kind="intro"></span>
 
 
 Soterius Sanctus, Decretalia de Fede. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Celebrationen Magni"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/celebrationen-magni" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Celebrationen Magni" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Celebrationem magni
@@ -48,4 +48,3 @@ Ammirando i loro esempi, siate virtuosi, mostrate l’ansia di carità pastorale
 16.	Siate certi, Venerabili Fratelli, che presso i Popoli Cristiani la forza della Divina Religione è grande, e che l’ardente devozione diffusa nei cuori dei Fedeli per virtù dello Spirito Santo, se è assecondata e alimentata in modo congruo ad opera dei Sacerdoti, e stimolata al momento opportuno, dovrà erompere in fiammate di carità. Per ispirazione di Dio ciò fu ben compreso da molti Re e Principi Cattolici che, accogliendo nell’animo i pii desideri dei loro sudditi, innalzarono a Noi sommesse preghiere perché estendessimo questo Giubileo alle province dei loro domini. Noi non rinunciammo certo ad assecondare, con grande premura, la loro volontà, dopo aver elogiato la loro insigne pietà; pertanto è vostro compito, Venerabili Fratelli, congiungere la vostra opera al loro ardore e anche ai voti Nostri e della Chiesa. Soprattutto in questo momento, mentre ognuno di Voi eleva a Dio Onnipotente, nella Sua Chiesa, pubbliche preghiere per la prosperità e la salute degli stessi Principi Cristiani, è vostro dovere promuovere con le vostre prediche, coi vostri esempi, con le vostre fatiche, la santificazione del vostro gregge affidata sempre alla vostra cura, ma ora raccomandata anche dalla loro particolare sollecitudine. Noi infine invochiamo in soccorso della vostra preziosa opera, Venerabili Fratelli, la grazia della Provvidenza Celeste, e la pace di Dio per i popoli che Voi reggete; e a Voi e ad essi, con tutto l’affetto, impartiamo l’Apostolica Benedizione.
 Dato a Roma, presso Santa Maria Maggiore, il 1° gennaio 1751, undicesimo anno del Nostro Pontificato.
 
-PAGE  1

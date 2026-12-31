@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "The Life Of S Benedict"
 author: "Gregorius I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_i_magnus_sanctus/atomized/the-life-of-s-benedict" data-author="Gregorius I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="The Life Of S Benedict" data-chapter="" data-kind="intro"></span>
 
 
 Gregorius I Magnus Sanctus, The Life Of S Benedict. Sul sito questa opera è segnata in EN.

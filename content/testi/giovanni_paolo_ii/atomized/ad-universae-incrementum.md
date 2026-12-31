@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Emdeberensis, Constitutio Apostolica, In Aethiopia nova Eparchia constituitur nomine Emdeberensis, d. 25 m. Novembris a. 2003, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/ad-universae-incrementum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/ad-universae-incrementum" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/ad-universae-incrementum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Emdeberensis, Constitutio Apostolica, In Aethiopia nova Eparchia constituitur nomine Emdeberensis, d. 25 m. Novembris a. 2003, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2003-11-25.

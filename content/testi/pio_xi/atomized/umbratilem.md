@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Umbratilem, Statuta Ordinis Cartusiensïs, ad normam codicis revisa, definitive approbantur (d. 8 m. Iulii a. 1924)"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/umbratilem"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/umbratilem" data-author="Pio XI" data-workhref="works/pio_xi/umbratilem"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Umbratilem, Statuta Ordinis Cartusiensïs, ad normam codicis revisa, definitive approbantur (d. 8 m. Iulii a. 1924)" data-chapter="" data-kind="intro"></span>
 
 
 PIUS EPISCOPUS

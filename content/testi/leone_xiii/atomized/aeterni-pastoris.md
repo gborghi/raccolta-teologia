@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Aeterni Pastoris (24 Octobris 1899)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/aeterni-pastoris"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/aeterni-pastoris" data-author="Leone XIII" data-workhref="works/leone_xiii/aeterni-pastoris"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Aeterni Pastoris (24 Octobris 1899)" data-chapter="" data-kind="intro"></span>
 
 
 CONSTITUTIO

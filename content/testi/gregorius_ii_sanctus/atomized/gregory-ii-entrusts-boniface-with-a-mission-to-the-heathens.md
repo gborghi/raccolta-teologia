@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Gregory II Entrusts Boniface With A Mission To The Heathens"
 author: "Gregorius II Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_ii_sanctus/atomized/gregory-ii-entrusts-boniface-with-a-mission-to-the-heathens" data-author="Gregorius II Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Gregory II Entrusts Boniface With A Mission To The Heathens" data-chapter="" data-kind="intro"></span>
 
 
 0719-05-15- Gregorius III - Gregory III Entrusts Boniface with a Mission to the Heathens
@@ -32,4 +32,3 @@ Pope Gregory III Entrusts Boniface with a Mission to the Heathens (15 May 719)
 
 
 
-PAGE  1

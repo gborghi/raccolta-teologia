@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Luluaburgensis-Kabindaensis (Mbuji-Mayensis), Constitutio Apostolica, Detractis quibusdam territoriis ab Ecclesiis Luluaburgensi et Kabindaensi, nova dioecesis conditur, «Mbuji-Mayensis» nomine, d. 3 m. Maii a. 1966, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/mbuji-mayensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/mbuji-mayensis" data-author="Paolo VI" data-workhref="works/paolo_vi/mbuji-mayensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Luluaburgensis-Kabindaensis (Mbuji-Mayensis), Constitutio Apostolica, Detractis quibusdam territoriis ab Ecclesiis Luluaburgensi et Kabindaensi, nova dioecesis conditur, «Mbuji-Mayensis» nomine, d. 3 m. Maii a. 1966, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1966-05-03.

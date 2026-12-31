@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Fragmenta deperditorum operum [Schaff]"
 author: "Iraeneus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/iraeneus/atomized/fragmenta-deperditorum-operum" data-author="Iraeneus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Fragmenta deperditorum operum [Schaff]" data-chapter="" data-kind="intro"></span>
 
 
 0130-0202- Iraeneus. Su Documenta Catholica Omnia questa opera c'è in EN, non nella lingua originale.

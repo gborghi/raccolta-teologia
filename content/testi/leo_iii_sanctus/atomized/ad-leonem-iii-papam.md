@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ad Leonem III Papam [Epistola XXIV]"
 author: "Leo III Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_iii_sanctus/atomized/ad-leonem-iii-papam" data-author="Leo III Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ad Leonem III Papam [Epistola XXIV]" data-chapter="" data-kind="intro"></span>
 
 
 0735-0804- Alcuinus - Ad Leonem III Papam [Epistola XXIV]
@@ -44,4 +44,3 @@ Grandia posco quidem, sed charitas grandia novit dare. Poscentem pro filia [a] {
 
 
 
-PAGE  2

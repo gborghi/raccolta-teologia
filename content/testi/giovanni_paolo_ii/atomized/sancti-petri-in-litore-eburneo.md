@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sancti Petri in Litore Eburneo, die tertio et vicesimo mensis Octobris, anno Domini millesimo nongentesimo octogesimo nono - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/sancti-petri-in-litore-eburneo"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/sancti-petri-in-litore-eburneo" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/sancti-petri-in-litore-eburneo"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sancti Petri in Litore Eburneo, die tertio et vicesimo mensis Octobris, anno Domini millesimo nongentesimo octogesimo nono - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1989-10-23.

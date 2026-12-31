@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Taytayensis, die sexto et vicesimo Martii mensis anno Domini bis millesimo secundo - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/taytayensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/taytayensis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/taytayensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Taytayensis, die sexto et vicesimo Martii mensis anno Domini bis millesimo secundo - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2002-03-26.

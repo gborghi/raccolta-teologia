@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bulla 'Gregis Dominici'"
 author: "Sixtus IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/sixtus_iv/atomized/bulla-gregis-dominici" data-author="Sixtus IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bulla 'Gregis Dominici'" data-chapter="" data-kind="intro"></span>
 
 
 1482-04-18- SS Sixtus IV - Bulla ‘Gregis Dominici’
@@ -36,4 +36,3 @@ Duplicata sub eadem data et scripta per eundem scriptorem et taxata ad xxx.
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Informatione Episcoporum"
 author: "Silvester II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/silvester_ii/atomized/de-informatione-episcoporum" data-author="Silvester II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Informatione Episcoporum" data-chapter="" data-kind="intro"></span>
 
 
 0999-1003- Silvester II - De Informatione Episcoporum
@@ -31,4 +31,3 @@ DE INFORMATIONE EPISCOPORUM.
 
 
 
-PAGE  1

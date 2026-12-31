@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Pontificis Maximi acta Pars I Vol 03"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/pontificis-maximi-acta-pars-i-vol-03" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Pontificis Maximi acta Pars I Vol 03" data-chapter="" data-kind="intro"></span>
 
 
 Pius IX Sanctus, Pontificis Maximi acta Pars I Vol 03. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

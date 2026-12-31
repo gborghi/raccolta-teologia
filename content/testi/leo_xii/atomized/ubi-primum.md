@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ubi Primum"
 author: "Leo XII"
 unitType: work
 parentWork: "works/leone_xiii/ubi-primum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_xii/atomized/ubi-primum" data-author="Leo XII" data-workhref="works/leone_xiii/ubi-primum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ubi Primum" data-chapter="" data-kind="intro"></span>
 
 
 + Leone XII Ubi primum
@@ -62,4 +62,3 @@ Dato a Roma, presso Santa Maria Maggiore, il 5 maggio 1824, anno primo del Nostr
 
 
 
-PAGE  4

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sedula cura - De Pontificia Commissione Biblica ordinanda novae leges statuuntur, Litterae Apostolicae Motu Proprio datae, D. 27 m. Iunii a. 1971, Paulus PP.VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/hf-p-vi-motu-proprio-19710627-sedula-cura"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/hf-p-vi-motu-proprio-19710627-sedula-cura" data-author="Paolo VI" data-workhref="works/paolo_vi/hf-p-vi-motu-proprio-19710627-sedula-cura"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sedula cura - De Pontificia Commissione Biblica ordinanda novae leges statuuntur, Litterae Apostolicae Motu Proprio datae, D. 27 m. Iunii a. 1971, Paulus PP.VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, motu proprio, 1971-06-27.

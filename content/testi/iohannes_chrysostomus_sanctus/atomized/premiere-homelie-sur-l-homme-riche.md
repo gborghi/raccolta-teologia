@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Premiere Homelie Sur L'homme Riche"
 author: "Iohannes Chrysostomus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_chrysostomus_sanctus/atomized/premiere-homelie-sur-l-homme-riche" data-author="Iohannes Chrysostomus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Premiere Homelie Sur L'homme Riche" data-chapter="" data-kind="intro"></span>
 
 
 0345-0407- Iohannes Chrysostomus, Sanctus. Su Documenta Catholica Omnia questa opera c'è in FR, non nella lingua originale.

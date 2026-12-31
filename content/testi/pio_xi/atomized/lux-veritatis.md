@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Lux Veritatis, Litterae Encyclicae de Oecumenica Ephesina Synodo Quindecim Ante Saeculis Celebrata, d. 25 m. Decembris a. 1931, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/lux-veritatis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/lux-veritatis" data-author="Pio XI" data-workhref="works/pio_xi/lux-veritatis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Lux Veritatis, Litterae Encyclicae de Oecumenica Ephesina Synodo Quindecim Ante Saeculis Celebrata, d. 25 m. Decembris a. 1931, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 Pio XI, enciclica, 1931-12-25.

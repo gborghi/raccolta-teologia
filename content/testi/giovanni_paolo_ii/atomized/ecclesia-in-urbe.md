@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ecclesia in Urbe - Ioannes Paulus PP.II - Constitutio Apostolica, die I mensis Ianuarii, anno MCMXCVIII"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/ecclesia-in-urbe"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/ecclesia-in-urbe" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/ecclesia-in-urbe"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ecclesia in Urbe - Ioannes Paulus PP.II - Constitutio Apostolica, die I mensis Ianuarii, anno MCMXCVIII" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1998-01-01.

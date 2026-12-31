@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Chinhoyiensis, die duo de tricesima mensis Octobris, anno Domini millesimo nongentesimo octogesimo quinto - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/chinhoyiensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/chinhoyiensis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/chinhoyiensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Chinhoyiensis, die duo de tricesima mensis Octobris, anno Domini millesimo nongentesimo octogesimo quinto - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1985-05-28.

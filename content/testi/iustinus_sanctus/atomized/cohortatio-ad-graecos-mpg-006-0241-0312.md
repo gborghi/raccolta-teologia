@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cohortatio ad Graecos (MPG 006 0241 0312)"
 author: "Iustinus Sanctus"
 unitType: work
 parentWork: "works/iustinus_sanctus/cohortatio-ad-graecos-mpg-006-0241-0312"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iustinus_sanctus/atomized/cohortatio-ad-graecos-mpg-006-0241-0312" data-author="Iustinus Sanctus" data-workhref="works/iustinus_sanctus/cohortatio-ad-graecos-mpg-006-0241-0312"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cohortatio ad Graecos (MPG 006 0241 0312)" data-chapter="" data-kind="intro"></span>
 
 
 0100-0160- Iustinus, Sanctus, Cohortatio ad Graecos (MPG 006 0241 0312). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

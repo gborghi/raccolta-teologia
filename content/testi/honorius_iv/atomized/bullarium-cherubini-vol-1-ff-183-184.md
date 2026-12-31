@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 1 ff 183-184)"
 author: "Honorius IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/honorius_iv/atomized/bullarium-cherubini-vol-1-ff-183-184" data-author="Honorius IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 1 ff 183-184)" data-chapter="" data-kind="intro"></span>
 
 
 Honorius IV, Bullarium (Cherubini vol 1 ff 183-184). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Acta Decretaque"
 author: "Concilium Romanum"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_romanum/atomized/acta-decretaque" data-author="Concilium Romanum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Acta Decretaque" data-chapter="" data-kind="intro"></span>
 
 
 1002-1002- Concilium Romanum - Acta Decretaque
@@ -33,4 +33,3 @@ Praesidente itaque domno Silvestro II, Romanae sedis pontifice, in synodo habita
 
 
 
-PAGE  1

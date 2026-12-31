@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Mens Nostra, Litterae Encyclicae de usu exercitiorum spiritualium magis magisque promovendo, d. 20 m. Decembris a. 1929, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/mens-nostra"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/mens-nostra" data-author="Pio XI" data-workhref="works/pio_xi/mens-nostra"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Mens Nostra, Litterae Encyclicae de usu exercitiorum spiritualium magis magisque promovendo, d. 20 m. Decembris a. 1929, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 LITTERAE ENCYCLICAE

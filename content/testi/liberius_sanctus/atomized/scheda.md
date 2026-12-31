@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Liberius Sanctus"
 author: "Liberius Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/liberius_sanctus/atomized/scheda" data-author="Liberius Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Liberius Sanctus" data-chapter="" data-kind="intro"></span>
 
 
 Liberius Sanctus. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

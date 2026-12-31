@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Profilo Biografico"
 author: "Leo I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_i_magnus_sanctus/atomized/profilo-biografico" data-author="Leo I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Profilo Biografico" data-chapter="" data-kind="intro"></span>
 
 
 SAN LEONE MAGNO
@@ -26,4 +26,3 @@ E' interessante riconoscere lo stile particolarissimo di questo scrittore e orat
 
 
 
-PAGE  1

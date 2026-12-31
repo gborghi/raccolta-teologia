@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Vherubini vol 2 ff 716-718)"
 author: "Innocentius IX"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/innocentius_ix/atomized/bullarium-vherubini-vol-2-ff-716-718" data-author="Innocentius IX"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Vherubini vol 2 ff 716-718)" data-chapter="" data-kind="intro"></span>
 
 
 Innocentius IX, Bullarium (Vherubini vol 2 ff 716-718). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

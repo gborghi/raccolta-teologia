@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decreta ad Episcopos Per Campaniam et Tusciam Constitutos"
 author: "Eusebius Sanctus"
 unitType: work
 tags:
@@ -10,414 +10,414 @@ tags:
 <div class="atom-reader" data-work="testi/eusebius_sanctus/atomized/decreta-ad-episcopos-per-campaniam-et-tusciam-constitutos" data-author="Eusebius Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decreta ad Episcopos Per Campaniam et Tusciam Constitutos" data-chapter="" data-kind="intro"></span>
 
 
 0309-0310- SS Eusebius - Decreta ad Episcopos per Campaniam et Tusciam Constitutos
 
 O93, f. 32ra; N442, f. 68vb; V630, f. 70va; I83, f. 148vb; VD38, 141va; SG670, p. 300a; P9629, f. 44v
 
-EPISTOLA HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote1sym#sdfootnote1sym" 1 CUIUS SUPRA AD EPISCOPOS PER CAMPANIAM ET TUSCIAM CONSTITUTOS DIRECTA HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote2sym#sdfootnote2sym" 2. <N442, f. 69ra> 
+EPISTOLA 1 CUIUS SUPRA AD EPISCOPOS PER CAMPANIAM ET TUSCIAM CONSTITUTOS DIRECTA 2. <N442, f. 69ra> 
 
 Dilectissimis fratribus universis episcopis per Campaniam et Tusciam constitutis Eusebius.
 
-Benedictus dominus deus noster, qui per misericordiam HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote3sym#sdfootnote3sym" 3 suam Romanam ecclesiam beati Petri principis apostolorum sacerdotio di<SG670, p. 300b>tavit nobisque HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote4sym#sdfootnote4sym" 4 viam monstrandam HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote5sym#sdfootnote5sym" 5 circa nos HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote6sym#sdfootnote6sym" 6  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote7sym#sdfootnote7sym" 7 propter HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote8sym#sdfootnote8sym" 8 universalem curam, quae HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote9sym#sdfootnote9sym" 9 nobis propter privilegium HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote10sym#sdfootnote10sym" 10 eiusdem ecclesiae invicem HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote11sym#sdfootnote11sym" 11 caritas HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote12sym#sdfootnote12sym" 12 indulsit HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote13sym#sdfootnote13sym" 13  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote14sym#sdfootnote14sym" 14, qui cohaeremus firmitate HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote15sym#sdfootnote15sym" 15 fidei, iungamur HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote16sym#sdfootnote16sym" 16 quoque votiva HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote17sym#sdfootnote17sym" 17 iucunditate HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote18sym#sdfootnote18sym" 18  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote19sym#sdfootnote19sym" 19 colloquii HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote20sym#sdfootnote20sym" 20, quo HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote21sym#sdfootnote21sym" 21  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote22sym#sdfootnote22sym" 22 facilius dum per litterarum ministeria ad vos usque pertendimus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote23sym#sdfootnote23sym" 23  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote24sym#sdfootnote24sym" 24, etiam cor<I83, f. 149ra>da vestra ad religiosum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote25sym#sdfootnote25sym" 25  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote26sym#sdfootnote26sym" 26 cultum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote27sym#sdfootnote27sym" 27 <VD38, f. 141va> apostolicis admonitionibus incitemus, et dum dilectionis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote28sym#sdfootnote28sym" 28 spei HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote29sym#sdfootnote29sym" 29 nostrae reddimus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote30sym#sdfootnote30sym" 30 velut quoddam debitum, plenum circa deum monstremus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote31sym#sdfootnote31sym" 31 affectum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote32sym#sdfootnote32sym" 32. Iungamus igitur, dilectissimi fratres, continuas HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote33sym#sdfootnote33sym" 33 et humiles preces, et dominum nostrum oris et cordis lacrimis supplicantes iugi HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote34sym#sdfootnote34sym" 34 deprecatione poscamus, ut institutione et opere HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote35sym#sdfootnote35sym" 35 illi, cuius esse membra cupimus, haereamus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote36sym#sdfootnote36sym" 36, nec umquam ab illa via, quae Christus est, devio HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote37sym#sdfootnote37sym" 37  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote38sym#sdfootnote38sym" 38 tramite declinemus, ne ab eo iuste, quem nos impie HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote39sym#sdfootnote39sym" 39 relinquimus, deseramur HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote40sym#sdfootnote40sym" 40  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote41sym#sdfootnote41sym" 41. Quod cum superni favoris HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote42sym#sdfootnote42sym" 42 auxilio ea nobis potest ratione contingere HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote43sym#sdfootnote43sym" 43, si <SG670, p. 301a> apostolica dogmata HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote44sym#sdfootnote44sym" 44, si patrum mandata servemus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote45sym#sdfootnote45sym" 45. Dicit enim dominus noster: Qui diligit me, sermonem meum servabit, et pater meus diliget eum, et ad eum veniemus et HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote46sym#sdfootnote46sym" 46 mansionem apud eum faciemus.
-<SG670, p. 304a> Et HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote47sym#sdfootnote47sym" 47 licet haec HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote48sym#sdfootnote48sym" 48 possint generaliter dicta sufficere, ut vel declinemus errata HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote49sym#sdfootnote49sym" 49 vel custodiamus catholica, ab HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote50sym#sdfootnote50sym" 50 apostolis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote51sym#sdfootnote51sym" 51 tamen eorumque successoribus novimus constitutum criminationes HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote52sym#sdfootnote52sym" 52 adversus doctores non debere suscipere HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote53sym#sdfootnote53sym" 53 nec peregrina HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote54sym#sdfootnote54sym" 54 iudicia fieri neque quemquam HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote55sym#sdfootnote55sym" 55 <VD38, f. 142ra> alterius iudicis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote56sym#sdfootnote56sym" 56 quam sui HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote57sym#sdfootnote57sym" 57 sententia debere constringi HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote58sym#sdfootnote58sym" 58. Caput enim ecclesiae Christus est HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote59sym#sdfootnote59sym" 59, Christi autem vicarii sacerdotes sunt, qui vice HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote60sym#sdfootnote60sym" 60 Christi legatione funguntur in ecclesia. Idcirco quicquid HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote61sym#sdfootnote61sym" 61 ad eorum fit iniuriam, ad Christum perti<V630, f. 70vb>net, qui HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote62sym#sdfootnote62sym" 62 dixit: Qui vos audit, me audit, et qui vos spernit HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote63sym#sdfootnote63sym" 63, me <SG670, p. 304b> spernit, et qui me spernit, spernit eum, qui me misit.
-Ista, fratres, terribilia HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote64sym#sdfootnote64sym" 64 sunt et oppido diligenter consideranda et cavenda, et tam HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote65sym#sdfootnote65sym" 65 propter eos, qui se ipsos aut cupiditate aut avaritia aut invidia perdere moliuntur HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote66sym#sdfootnote66sym" 66, ne in profunda labantur HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote67sym#sdfootnote67sym" 67  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote68sym#sdfootnote68sym" 68, in talia incidant HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote69sym#sdfootnote69sym" 69 mala, quam HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote70sym#sdfootnote70sym" 70 propter persecutores ecclesiae servorumque eius, qui iuxta veritatis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote71sym#sdfootnote71sym" 71 vocem oculos habentes non vident et aures habentes <N442, f. 69rb> non audiunt, nec intellegunt, quae placent HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote72sym#sdfootnote72sym" 72 deo. Sequentes HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote73sym#sdfootnote73sym" 73 in omnibus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote74sym#sdfootnote74sym" 74 apostolicam regulam et praedicantes omnia HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote75sym#sdfootnote75sym" 75 eius constituta ob custodiam episcoporum, <I83, f. 149va> qui columnae ecclesiae a deo dicti sunt, et ceterorum verorum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote76sym#sdfootnote76sym" 76 sacerdotum firmantes cana HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote77sym#sdfootnote77sym" 77  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote78sym#sdfootnote78sym" 78 patrum statuta constituimus iterum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote79sym#sdfootnote79sym" 79 cum omnibus, qui nobiscum sunt episcopis, sicut dudum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote80sym#sdfootnote80sym" 80 decretum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote81sym#sdfootnote81sym" 81 repperimus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote82sym#sdfootnote82sym" 82, ut HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote83sym#sdfootnote83sym" 83 homicidae, <P9629, f. 45r> malefici, fures, <SG670, p. 305a> sacrilegi HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote84sym#sdfootnote84sym" 84, raptores, adulteri, incesti HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote85sym#sdfootnote85sym" 85, venefici, suspecti, <VD38, f. 142rb> criminosi, domestici, periuri, et qui raptum fecerint HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote86sym#sdfootnote86sym" 86 vel falsum testimonium dixerint HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote87sym#sdfootnote87sym" 87  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote88sym#sdfootnote88sym" 88, seu qui ad sortilegos HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote89sym#sdfootnote89sym" 89  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote90sym#sdfootnote90sym" 90 divinosque HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote91sym#sdfootnote91sym" 91  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote92sym#sdfootnote92sym" 92 concurrerint HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote93sym#sdfootnote93sym" 93 similesque HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote94sym#sdfootnote94sym" 94 eorum nullatenus ad accusationem vel ad testimonium erunt admittendi, quia infames HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote95sym#sdfootnote95sym" 95 sunt et iuste repellendi, <O93, f. 32rb> quia funesta HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote96sym#sdfootnote96sym" 96 est vox eorum. Vocem enim funestam in omnibus intercidi HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote97sym#sdfootnote97sym" 97  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote98sym#sdfootnote98sym" 98 potius HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote99sym#sdfootnote99sym" 99 quam audiri oportet.
-Periculum ergo, quod doctoribus imminet HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote100sym#sdfootnote100sym" 100 summopere semper est praecavendum et declinandum, et illi HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote101sym#sdfootnote101sym" 101 sunt a cunctis portandi et custodiendi dicente domino: Quod uni ex minimis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote102sym#sdfootnote102sym" 102 meis fecistis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote103sym#sdfootnote103sym" 103, mihi fecistis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote104sym#sdfootnote104sym" 104.
-Prima enim salus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote105sym#sdfootnote105sym" 105 est rectae HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote106sym#sdfootnote106sym" 106 fidei regulas custodire et HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote107sym#sdfootnote107sym" 107 a constitutis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote108sym#sdfootnote108sym" 108  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote109sym#sdfootnote109sym" 109 patrum nul<I83, f. 149vb>latenus deviare HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote110sym#sdfootnote110sym" 110. Nec potest domini nostri Iesu Christi praetermitti sententia dicentis: Tu HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote111sym#sdfootnote111sym" 111 es Petrus, et super hanc petram aedificabo <SG670, p. 305b> ecclesiam meam, et haec, quae dicta sunt rerum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote112sym#sdfootnote112sym" 112 probantur HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote113sym#sdfootnote113sym" 113 effectibus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote114sym#sdfootnote114sym" 114  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote115sym#sdfootnote115sym" 115, quia HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote116sym#sdfootnote116sym" 116 in sede apostolica extra maculam HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote117sym#sdfootnote117sym" 117 semper est HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote118sym#sdfootnote118sym" 118 catholica servata religio.
-Ideo, carissimi, et vos iuxta sacram scripturam discite benefacere et HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote119sym#sdfootnote119sym" 119 mala HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote120sym#sdfootnote120sym" 120 declinare et patrum regulis imbui, sicut scriptum est HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote121sym#sdfootnote121sym" 121: Fili, si habes, bene HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote122sym#sdfootnote122sym" 122 fac tecum et deo dignas oblationes offer HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote123sym#sdfootnote123sym" 123. Memor esto, quoniam <VD38, f. 142va> mors HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote124sym#sdfootnote124sym" 124 non tardat et testamentum inferorum, quia demonstratum est tibi. Testamentum enim huius mundi morte morietur HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote125sym#sdfootnote125sym" 125. Ante mortem benefac amico tuo, et secundum vires HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote126sym#sdfootnote126sym" 126 tuas exporrigens HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote127sym#sdfootnote127sym" 127 da pauperi HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote128sym#sdfootnote128sym" 128. Non defrauderis a HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote129sym#sdfootnote129sym" 129 die bona et particula boni HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote130sym#sdfootnote130sym" 130 doni non HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote131sym#sdfootnote131sym" 131 te praetereat HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote132sym#sdfootnote132sym" 132  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote133sym#sdfootnote133sym" 133. Nonne HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote134sym#sdfootnote134sym" 134 aliis relinquens HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote135sym#sdfootnote135sym" 135 dolores et labores tuos in divisione sortis? Da et accipe et iustifica animam tuam. Ante obitum tuum operare iustitiam, quoniam HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote136sym#sdfootnote136sym" 136 non est apud inferos <SG670, p. 306a> invenire cibum. Omnis caro sicut fenum veterescit et sicut folium fructificans in arbore viridi. Alia generantur et a<N442, f. 69va>lia deiciuntur HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote137sym#sdfootnote137sym" 137  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote138sym#sdfootnote138sym" 138. <I83, f. 150ra> Sic generatio carnis et sanguinis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote139sym#sdfootnote139sym" 139, alia finitur et alia nascitur. Omne opus corruptibile in fine <V630, f. 71ra> deficiet, et qui illud HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote140sym#sdfootnote140sym" 140 operatur, ibit HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote141sym#sdfootnote141sym" 141 cum ipso. Et omne opus electum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote142sym#sdfootnote142sym" 142 iustificabitur, et qui operatur illud, honorabitur in illo. Beatus vir, qui in sapientia sua morietur HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote143sym#sdfootnote143sym" 143  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote144sym#sdfootnote144sym" 144, et qui in iustitia sua meditabitur, et in sensu cogitabit circumspectionem dei. Qui excogitat vias HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote145sym#sdfootnote145sym" 145 illius in suo HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote146sym#sdfootnote146sym" 146  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote147sym#sdfootnote147sym" 147 corde et in absconsis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote148sym#sdfootnote148sym" 148 illius intellegens erit, vadens post HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote149sym#sdfootnote149sym" 149 illam HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote150sym#sdfootnote150sym" 150 quasi vestigator HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote151sym#sdfootnote151sym" 151, et HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote152sym#sdfootnote152sym" 152 in viis illius HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote153sym#sdfootnote153sym" 153 consistens HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote154sym#sdfootnote154sym" 154, qui respicit per fenestras HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote155sym#sdfootnote155sym" 155 <VD38, f. 142vb> eius et in ianuas HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote156sym#sdfootnote156sym" 156 illius audiens HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote157sym#sdfootnote157sym" 157, qui HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote158sym#sdfootnote158sym" 158 requiescit iuxta domum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote159sym#sdfootnote159sym" 159 illius, et HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote160sym#sdfootnote160sym" 160 in parietibus illius figens palum statuet HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote161sym#sdfootnote161sym" 161  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote162sym#sdfootnote162sym" 162 casulam suam HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote163sym#sdfootnote163sym" 163 ad HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote164sym#sdfootnote164sym" 164 ma<SG670, p. 306b>nus illius, et requiescunt in casula illius bona per aevum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote165sym#sdfootnote165sym" 165. Statuet filios suos sub tegmine HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote166sym#sdfootnote166sym" 166  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote167sym#sdfootnote167sym" 167 illius HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote168sym#sdfootnote168sym" 168, et sub ramis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote169sym#sdfootnote169sym" 169 illius morabitur, protegetur sub tegmine HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote170sym#sdfootnote170sym" 170 illius a fervore HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote171sym#sdfootnote171sym" 171 et in gloria eius requiescet. Qui timet dominum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote172sym#sdfootnote172sym" 172, faciet illud, et qui <I83, f. 150rb> continens HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote173sym#sdfootnote173sym" 173 est iustitiae, appraehendet illam, et HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote174sym#sdfootnote174sym" 174 obviabit HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote175sym#sdfootnote175sym" 175 illi quasi mater honorificata, et quasi mulier a virginitate suscipiet illum. Cibabit HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote176sym#sdfootnote176sym" 176  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote177sym#sdfootnote177sym" 177 illum pane HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote178sym#sdfootnote178sym" 178 vitae et intellectus, et aqua sapientiae salutaris potabit HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote179sym#sdfootnote179sym" 179 illum, et firmabitur in illo et non flectetur HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote180sym#sdfootnote180sym" 180, et continebit illum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote181sym#sdfootnote181sym" 181 et non confundetur HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote182sym#sdfootnote182sym" 182 et inaltabit HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote183sym#sdfootnote183sym" 183 illum apud proximos suos, et in medio ecclesiae aperiet os HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote184sym#sdfootnote184sym" 184 illius et implebit HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote185sym#sdfootnote185sym" 185 illum spiritu HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote186sym#sdfootnote186sym" 186 sapientiae et intellectus, et stolam HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote187sym#sdfootnote187sym" 187 gloriae vestiet HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote188sym#sdfootnote188sym" 188 illum, iocunditatem HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote189sym#sdfootnote189sym" 189  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote190sym#sdfootnote190sym" 190 et exultationem thesaurizabit HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote191sym#sdfootnote191sym" 191  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote192sym#sdfootnote192sym" 192 super illum, et nomine HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote193sym#sdfootnote193sym" 193 aeterno HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote194sym#sdfootnote194sym" 194 hereditabit HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote195sym#sdfootnote195sym" 195 illum. Homines stulti non appraehendent HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote196sym#sdfootnote196sym" 196 illam et homines sensati obviabunt illi, homines HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote197sym#sdfootnote197sym" 197 stulti non videbunt <SG670, p. 307a> illam, longe enim abest HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote198sym#sdfootnote198sym" 198 a superbia et dolo. Viri mendaces non erunt illius memores, et viri veraces HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote199sym#sdfootnote199sym" 199 in<VD38, f. 143ra>venientur HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote200sym#sdfootnote200sym" 200 in illa et successum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote201sym#sdfootnote201sym" 201  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote202sym#sdfootnote202sym" 202 habebunt usque ad inspectionem HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote203sym#sdfootnote203sym" 203 dei. Non est speciosa HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote204sym#sdfootnote204sym" 204  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote205sym#sdfootnote205sym" 205 laus in ore HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote206sym#sdfootnote206sym" 206 peccatoris HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote207sym#sdfootnote207sym" 207, quoniam a deo perfecta est sapientia. Sapientiae HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote208sym#sdfootnote208sym" 208 enim dei HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote209sym#sdfootnote209sym" 209 stabit HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote210sym#sdfootnote210sym" 210 laus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote211sym#sdfootnote211sym" 211 et in ore fi<I83, f. 150va>deli abundabit, et dominator dabit eam illi. Non dixeris: Per deum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote212sym#sdfootnote212sym" 212 abest, quae odit enim, ne feceris. Non dicas HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote213sym#sdfootnote213sym" 213: Ille me HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote214sym#sdfootnote214sym" 214 implantavit HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote215sym#sdfootnote215sym" 215  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote216sym#sdfootnote216sym" 216, non enim necessarii sunt illi homines impii. Omne exsecramentum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote217sym#sdfootnote217sym" 217  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote218sym#sdfootnote218sym" 218 erroris odit deus et non erit amabile timentibus illum. Deus ab initio constituit hominem et reliquit illum in manu consilii sui, adiecit mandata <N442, f. 69vb> et praecepta sua. Si volueris, mandata conservabunt HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote219sym#sdfootnote219sym" 219 te et in perpetuum fidem <SG670, p. 307b> placitam HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote220sym#sdfootnote220sym" 220 facere HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote221sym#sdfootnote221sym" 221.
-Apposuit tibi HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote222sym#sdfootnote222sym" 222 aquam et ignem, ad quod volueris, porrige HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote223sym#sdfootnote223sym" 223 manum tuam HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote224sym#sdfootnote224sym" 224. Ante hominem vita HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote225sym#sdfootnote225sym" 225 et mors, bonum et malum, quod HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote226sym#sdfootnote226sym" 226 placuerit ei, dabitur illi, quoniam multa sapientia HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote227sym#sdfootnote227sym" 227 dei et fortis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote228sym#sdfootnote228sym" 228 in HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote229sym#sdfootnote229sym" 229 potentia, <O93, f. 32va> videns omnes sine intermissione. Oculi dei HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote230sym#sdfootnote230sym" 230 et HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote231sym#sdfootnote231sym" 231 timentes HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote232sym#sdfootnote232sym" 232 eum, et ipse cognoscit HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote233sym#sdfootnote233sym" 233 omnem HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote234sym#sdfootnote234sym" 234 operam HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote235sym#sdfootnote235sym" 235 hominis. Nemini mandavit impie agere et HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote236sym#sdfootnote236sym" 236 nemini dedit spatium peccandi. Non enim concupiscit HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote237sym#sdfootnote237sym" 237 multitudinem HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote238sym#sdfootnote238sym" 238 filiorum infidelium HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote239sym#sdfootnote239sym" 239 et inutilium HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote240sym#sdfootnote240sym" 240. <VD38, f. 143rb> Ne iocunderis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote241sym#sdfootnote241sym" 241 in filiis impiis, si HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote242sym#sdfootnote242sym" 242 multiplicentur HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote243sym#sdfootnote243sym" 243, <I83, f. 150vb> ne HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote244sym#sdfootnote244sym" 244 oblecteris HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote245sym#sdfootnote245sym" 245 super ipsos, si non est ti<V630, f. 71rb>mor dei cum illis. Non credas vitae illorum et ne HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote246sym#sdfootnote246sym" 246 respexeris in labores illorum. Melior est enim unus timens deum, quam mille filii impii. Et utile HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote247sym#sdfootnote247sym" 247 mori HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote248sym#sdfootnote248sym" 248 sine filiis, quam relinquere filios impios. Ab uno sensato inhabitabitur patria et a tribus impiis deseretur HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote249sym#sdfootnote249sym" 249. Multa alia vidit oculus meus, <P9629, f. 45v> et fortiora horum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote250sym#sdfootnote250sym" 250 audivit auris mea. In HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote251sym#sdfootnote251sym" 251 synagoga peccantium exardebit ignis, in gente incredibili exardescet ira. Non exoraverunt pro peccatis suis antiqui gigantes HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote252sym#sdfootnote252sym" 252, qui destruxerunt HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote253sym#sdfootnote253sym" 253 confidentes suae HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote254sym#sdfootnote254sym" 254 virtuti, et non pepercit peregrinationi illorum, <SG670, p. 301a> sed percussit eos HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote255sym#sdfootnote255sym" 255  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote256sym#sdfootnote256sym" 256 et HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote257sym#sdfootnote257sym" 257 exsecratus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote258sym#sdfootnote258sym" 258 est illos HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote259sym#sdfootnote259sym" 259 prae HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote260sym#sdfootnote260sym" 260 superbia HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote261sym#sdfootnote261sym" 261 verbi HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote262sym#sdfootnote262sym" 262 illorum. Non misertus est illis gentem totam perdens et extollentes HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote263sym#sdfootnote263sym" 263 se in suis peccatis. Et HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote264sym#sdfootnote264sym" 264 sicut sexcenta milia peditum, qui congregati HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote265sym#sdfootnote265sym" 265 sunt HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote266sym#sdfootnote266sym" 266, duritiam HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote267sym#sdfootnote267sym" 267 cordis sui, et si unus fuisset cervicatus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote268sym#sdfootnote268sym" 268  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote269sym#sdfootnote269sym" 269, mirum, si fuisset immunis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote270sym#sdfootnote270sym" 270. Misericordia enim et ira est cum illo, potens exoratio et effundens iram secundum misericordiam <VD38, f. 143va> suam. Sic HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote271sym#sdfootnote271sym" 271 corruptio HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote272sym#sdfootnote272sym" 272 illius hominis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote273sym#sdfootnote273sym" 273, secundum opera sua iudicatur. Non effugiet in rapina peccator et non retardabit sufferentiam HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote274sym#sdfootnote274sym" 274  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote275sym#sdfootnote275sym" 275 mi<I83, f. 151ra>sericordiam HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote276sym#sdfootnote276sym" 276 facientis. Omnis misericordia HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote277sym#sdfootnote277sym" 277 faciet locum unicuique secundum meritum operum suorum et secundum intellectum peregrinationis. Non dicas: A deo abscon<SG670, p. 301b>dar et ex summo HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote278sym#sdfootnote278sym" 278 quis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote279sym#sdfootnote279sym" 279 mei memorabitur? In populo magno non agnoscar HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote280sym#sdfootnote280sym" 280. Quae est enim anima mea in tam immensa HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote281sym#sdfootnote281sym" 281 creatura? Ecce HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote282sym#sdfootnote282sym" 282 caelum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote283sym#sdfootnote283sym" 283  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote284sym#sdfootnote284sym" 284 et caeli caelorum, abyssus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote285sym#sdfootnote285sym" 285 et universa terra, et quae in eis sunt, in conspectu illius commovebuntur montes simul et colles et fundamenta terrae, et cum conspexerit HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote286sym#sdfootnote286sym" 286  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote287sym#sdfootnote287sym" 287 illa HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote288sym#sdfootnote288sym" 288 deus, tremore HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote289sym#sdfootnote289sym" 289 concutientur HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote290sym#sdfootnote290sym" 290. Et in omnibus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote291sym#sdfootnote291sym" 291 his insensatum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote292sym#sdfootnote292sym" 292  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote293sym#sdfootnote293sym" 293 est cor, et omne cor intellegitur ab illo, <N442, f. 70ra> et vias illius, quis intellegit et procellam HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote294sym#sdfootnote294sym" 294, quam nec oculus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote295sym#sdfootnote295sym" 295 vidit hominis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote296sym#sdfootnote296sym" 296? Nam plurima opera illius sunt in absconsis, sed opera HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote297sym#sdfootnote297sym" 297 iustitiae eius HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote298sym#sdfootnote298sym" 298, quis enuntiabit HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote299sym#sdfootnote299sym" 299 aut quis sustinebit HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote300sym#sdfootnote300sym" 300? Longe enim est HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote301sym#sdfootnote301sym" 301 testamentum a HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote302sym#sdfootnote302sym" 302 quibusdam et interrogatio hominum in consummatione HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote303sym#sdfootnote303sym" 303 est. Qui minoratur corde, cogitat mala HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote304sym#sdfootnote304sym" 304, et vir imprudens et errans HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote305sym#sdfootnote305sym" 305 cogitat stulta.
-Omnis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote306sym#sdfootnote306sym" 306  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote307sym#sdfootnote307sym" 307 ergo, fratres, sermo malus ex o<VD38, f. 143vb>re vestro non procedat HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote308sym#sdfootnote308sym" 308, <SG670, p. 302a> sed si quis bonus est ad aedificationem opportunitatis, ut det gratiam audientibus. Et nolite con<I83, f. 151rb>tristare spiritum sanctum dei, in quo signati estis in diem HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote309sym#sdfootnote309sym" 309 redemptionis. Omnis amaritudo et ira et indignatio et clamor et blasphemia HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote310sym#sdfootnote310sym" 310 tollatur a vobis cum omni malicia. Estote autem invicem benigni HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote311sym#sdfootnote311sym" 311, mi<V630, f. 71va>sericordes HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote312sym#sdfootnote312sym" 312, donantes invicem, sicut et HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote313sym#sdfootnote313sym" 313 deus in Christo donavit vobis. Estote ergo imitatores mei HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote314sym#sdfootnote314sym" 314 sicut filii carissimi, et ambulate in dilectione, sicut et Christus dilexit nos et tradidit semetipsum pro nobis oblationem et hostiam deo in odorem HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote315sym#sdfootnote315sym" 315 suavitatis.
-Fornicatio HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote316sym#sdfootnote316sym" 316  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote317sym#sdfootnote317sym" 317 autem et omnis immundicia HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote318sym#sdfootnote318sym" 318 aut avaritia nec nominetur in vobis, sicut decet sanctos, aut turpitudo aut stultiloquium aut scurrilitas, quae ad rem non pertinet HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote319sym#sdfootnote319sym" 319, sed magis gratiarum actio. Hoc enim HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote320sym#sdfootnote320sym" 320 scitote intellegentes, quod omnis fornicator HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote321sym#sdfootnote321sym" 321 aut immundus aut avarus, quod est idolorum servitus, non habet heredi<SG670, p. 302b>tatem in regno Christi et dei.
-Nemo vos seducat inanibus verbis. Propter haec enim venit ira dei in filios diffidentiae. Nolite ergo effici participes eorum. <VD38, f. 144ra> Eratis enim aliquando tenebrae HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote322sym#sdfootnote322sym" 322, nunc autem <I83, f. 151va> lux HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote323sym#sdfootnote323sym" 323 in domino, ut filii HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote324sym#sdfootnote324sym" 324 lucis ambulate. Fructus enim lucis est in omni bonitate et iustitia et veritate probantes, quid HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote325sym#sdfootnote325sym" 325 sit beneplacitum deo. Et nolite communicare HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote326sym#sdfootnote326sym" 326 operibus infructuosis tenebrarum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote327sym#sdfootnote327sym" 327, magis autem redarguite. Quae enim in HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote328sym#sdfootnote328sym" 328 occulto fiunt ab ipsis, turpe est et dicere. Omnia autem, quae arguuntur, a lumine HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote329sym#sdfootnote329sym" 329 manifestantur. Omne enim, quod manifestatur, lumen est. Propter quod dicit: Surge, qui dormis et exsurge a mortuis, et illuminabit tibi Christus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote330sym#sdfootnote330sym" 330. Videte itaque, fratres, quomodo caute ambuletis, non quasi insipientes HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote331sym#sdfootnote331sym" 331, sed ut sapientes, redimentes tempus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote332sym#sdfootnote332sym" 332, quoniam dies HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote333sym#sdfootnote333sym" 333 mali sunt. Propterea nolite fieri impru<SG670, p. 303a>dentes, sed intelle<O93, f. 32vb>gentes, quae sit voluntas domini HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote334sym#sdfootnote334sym" 334. Et nolite inebriari vino, in quo est luxuria HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote335sym#sdfootnote335sym" 335, sed implemini HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote336sym#sdfootnote336sym" 336 spiritu HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote337sym#sdfootnote337sym" 337 loquentes vobismetipsis in psalmis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote338sym#sdfootnote338sym" 338 et hymnis et canticis spiritalibus cantantes HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote339sym#sdfootnote339sym" 339 et psallentes HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote340sym#sdfootnote340sym" 340 in cordibus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote341sym#sdfootnote341sym" 341 vestris domino, gratias agentes semper pro omnibus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote342sym#sdfootnote342sym" 342 <I83, f. 151vb> in nomi<N442, f. 70rb>ne domini nostri Iesu Christi deo et patri subiecti <VD38, f. 144rb> invicem in timore Christi.
-Crucis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote343sym#sdfootnote343sym" 343 ergo domini nostri Iesu Christi, quae HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote344sym#sdfootnote344sym" 344 nuper HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote345sym#sdfootnote345sym" 345 nobis gubernacula sanctae Romanae ecclesiae HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote346sym#sdfootnote346sym" 346 tenentibus quinto Nonas Maias inventa est, in praedicto HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote347sym#sdfootnote347sym" 347 kalendarum die inventionis festum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote348sym#sdfootnote348sym" 348 vobis sollemniter HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote349sym#sdfootnote349sym" 349 celebrare mandamus.
-Similiter HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote350sym#sdfootnote350sym" 350 et hereticos omnes, quicumque dei HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote351sym#sdfootnote351sym" 351 gratia convertuntur et in HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote352sym#sdfootnote352sym" 352 sanctae trinitatis nomine credentes baptizati HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote353sym#sdfootnote353sym" 353 sunt, Romanae ecclesiae regulam tenentes, per manus impositionem reconciliari praecipimus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote354sym#sdfootnote354sym" 354.
-<SG670, p. 303b> Manus HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote355sym#sdfootnote355sym" 355 impositionis sacramentum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote356sym#sdfootnote356sym" 356 magna venera<V630, f. 71vb>tione HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote357sym#sdfootnote357sym" 357 tenendum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote358sym#sdfootnote358sym" 358 est, quae ab aliis perfici HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote359sym#sdfootnote359sym" 359 non potest nisi a HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote360sym#sdfootnote360sym" 360 summis sacerdotibus nec tempore HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote361sym#sdfootnote361sym" 361 apostolorum ab aliis quam ab ipsis apostolis legitur aut scitur HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote362sym#sdfootnote362sym" 362  HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote363sym#sdfootnote363sym" 363 peracta esse, neque HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote364sym#sdfootnote364sym" 364 ab aliis, sicut iam dictum est, quam HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote365sym#sdfootnote365sym" 365 ab illis, qui eorum locum tenent, umquam perfici HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote366sym#sdfootnote366sym" 366 potest aut fieri debet. Nam si aliter praesumptum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote367sym#sdfootnote367sym" 367 fuerit, irritum HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote368sym#sdfootnote368sym" 368 habeatur et vacuum, nec inter ecclesiastica HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote369sym#sdfootnote369sym" 369 umquam reputabuntur HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote370sym#sdfootnote370sym" 370 sacramenta.
-De cetero, fratres, gau<I83, f. 152ra>dete in domino et exultate, ut sancti spiritus gratia illuminati <P9629, f. 46r> et confortati vos vestrosque <VD38, f. 144va> ad pascua aeternae vitae pervenire atque perducere adminiculante HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote371sym#sdfootnote371sym" 371 domino valeatis HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote372sym#sdfootnote372sym" 372. Gratia domini nostri Iesu Christi et caritas HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote373sym#sdfootnote373sym" 373 dei et communicatio HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote374sym#sdfootnote374sym" 374 spiritus sancti sit semper cum omnibus vobis. Amen. <SG670, p. 304a> 
+Benedictus dominus deus noster, qui per misericordiam 3 suam Romanam ecclesiam beati Petri principis apostolorum sacerdotio di<SG670, p. 300b>tavit nobisque 4 viam monstrandam 5 circa nos 6  7 propter 8 universalem curam, quae 9 nobis propter privilegium 10 eiusdem ecclesiae invicem 11 caritas 12 indulsit 13  14, qui cohaeremus firmitate 15 fidei, iungamur 16 quoque votiva 17 iucunditate 18  19 colloquii 20, quo 21  22 facilius dum per litterarum ministeria ad vos usque pertendimus 23  24, etiam cor<I83, f. 149ra>da vestra ad religiosum 25  26 cultum 27 <VD38, f. 141va> apostolicis admonitionibus incitemus, et dum dilectionis 28 spei 29 nostrae reddimus 30 velut quoddam debitum, plenum circa deum monstremus 31 affectum 32. Iungamus igitur, dilectissimi fratres, continuas 33 et humiles preces, et dominum nostrum oris et cordis lacrimis supplicantes iugi 34 deprecatione poscamus, ut institutione et opere 35 illi, cuius esse membra cupimus, haereamus 36, nec umquam ab illa via, quae Christus est, devio 37  38 tramite declinemus, ne ab eo iuste, quem nos impie 39 relinquimus, deseramur 40  41. Quod cum superni favoris 42 auxilio ea nobis potest ratione contingere 43, si <SG670, p. 301a> apostolica dogmata 44, si patrum mandata servemus 45. Dicit enim dominus noster: Qui diligit me, sermonem meum servabit, et pater meus diliget eum, et ad eum veniemus et 46 mansionem apud eum faciemus.
+<SG670, p. 304a> Et 47 licet haec 48 possint generaliter dicta sufficere, ut vel declinemus errata 49 vel custodiamus catholica, ab 50 apostolis 51 tamen eorumque successoribus novimus constitutum criminationes 52 adversus doctores non debere suscipere 53 nec peregrina 54 iudicia fieri neque quemquam 55 <VD38, f. 142ra> alterius iudicis 56 quam sui 57 sententia debere constringi 58. Caput enim ecclesiae Christus est 59, Christi autem vicarii sacerdotes sunt, qui vice 60 Christi legatione funguntur in ecclesia. Idcirco quicquid 61 ad eorum fit iniuriam, ad Christum perti<V630, f. 70vb>net, qui 62 dixit: Qui vos audit, me audit, et qui vos spernit 63, me <SG670, p. 304b> spernit, et qui me spernit, spernit eum, qui me misit.
+Ista, fratres, terribilia 64 sunt et oppido diligenter consideranda et cavenda, et tam 65 propter eos, qui se ipsos aut cupiditate aut avaritia aut invidia perdere moliuntur 66, ne in profunda labantur 67  68, in talia incidant 69 mala, quam 70 propter persecutores ecclesiae servorumque eius, qui iuxta veritatis 71 vocem oculos habentes non vident et aures habentes <N442, f. 69rb> non audiunt, nec intellegunt, quae placent 72 deo. Sequentes 73 in omnibus 74 apostolicam regulam et praedicantes omnia 75 eius constituta ob custodiam episcoporum, <I83, f. 149va> qui columnae ecclesiae a deo dicti sunt, et ceterorum verorum 76 sacerdotum firmantes cana 77  78 patrum statuta constituimus iterum 79 cum omnibus, qui nobiscum sunt episcopis, sicut dudum 80 decretum 81 repperimus 82, ut 83 homicidae, <P9629, f. 45r> malefici, fures, <SG670, p. 305a> sacrilegi 84, raptores, adulteri, incesti 85, venefici, suspecti, <VD38, f. 142rb> criminosi, domestici, periuri, et qui raptum fecerint 86 vel falsum testimonium dixerint 87  88, seu qui ad sortilegos 89  90 divinosque 91  92 concurrerint 93 similesque 94 eorum nullatenus ad accusationem vel ad testimonium erunt admittendi, quia infames 95 sunt et iuste repellendi, <O93, f. 32rb> quia funesta 96 est vox eorum. Vocem enim funestam in omnibus intercidi 97  98 potius 99 quam audiri oportet.
+Periculum ergo, quod doctoribus imminet 100 summopere semper est praecavendum et declinandum, et illi 101 sunt a cunctis portandi et custodiendi dicente domino: Quod uni ex minimis 102 meis fecistis 103, mihi fecistis 104.
+Prima enim salus 105 est rectae 106 fidei regulas custodire et 107 a constitutis 108  109 patrum nul<I83, f. 149vb>latenus deviare 110. Nec potest domini nostri Iesu Christi praetermitti sententia dicentis: Tu 111 es Petrus, et super hanc petram aedificabo <SG670, p. 305b> ecclesiam meam, et haec, quae dicta sunt rerum 112 probantur 113 effectibus 114  115, quia 116 in sede apostolica extra maculam 117 semper est 118 catholica servata religio.
+Ideo, carissimi, et vos iuxta sacram scripturam discite benefacere et 119 mala 120 declinare et patrum regulis imbui, sicut scriptum est 121: Fili, si habes, bene 122 fac tecum et deo dignas oblationes offer 123. Memor esto, quoniam <VD38, f. 142va> mors 124 non tardat et testamentum inferorum, quia demonstratum est tibi. Testamentum enim huius mundi morte morietur 125. Ante mortem benefac amico tuo, et secundum vires 126 tuas exporrigens 127 da pauperi 128. Non defrauderis a 129 die bona et particula boni 130 doni non 131 te praetereat 132  133. Nonne 134 aliis relinquens 135 dolores et labores tuos in divisione sortis? Da et accipe et iustifica animam tuam. Ante obitum tuum operare iustitiam, quoniam 136 non est apud inferos <SG670, p. 306a> invenire cibum. Omnis caro sicut fenum veterescit et sicut folium fructificans in arbore viridi. Alia generantur et a<N442, f. 69va>lia deiciuntur 137  138. <I83, f. 150ra> Sic generatio carnis et sanguinis 139, alia finitur et alia nascitur. Omne opus corruptibile in fine <V630, f. 71ra> deficiet, et qui illud 140 operatur, ibit 141 cum ipso. Et omne opus electum 142 iustificabitur, et qui operatur illud, honorabitur in illo. Beatus vir, qui in sapientia sua morietur 143  144, et qui in iustitia sua meditabitur, et in sensu cogitabit circumspectionem dei. Qui excogitat vias 145 illius in suo 146  147 corde et in absconsis 148 illius intellegens erit, vadens post 149 illam 150 quasi vestigator 151, et 152 in viis illius 153 consistens 154, qui respicit per fenestras 155 <VD38, f. 142vb> eius et in ianuas 156 illius audiens 157, qui 158 requiescit iuxta domum 159 illius, et 160 in parietibus illius figens palum statuet 161  162 casulam suam 163 ad 164 ma<SG670, p. 306b>nus illius, et requiescunt in casula illius bona per aevum 165. Statuet filios suos sub tegmine 166  167 illius 168, et sub ramis 169 illius morabitur, protegetur sub tegmine 170 illius a fervore 171 et in gloria eius requiescet. Qui timet dominum 172, faciet illud, et qui <I83, f. 150rb> continens 173 est iustitiae, appraehendet illam, et 174 obviabit 175 illi quasi mater honorificata, et quasi mulier a virginitate suscipiet illum. Cibabit 176  177 illum pane 178 vitae et intellectus, et aqua sapientiae salutaris potabit 179 illum, et firmabitur in illo et non flectetur 180, et continebit illum 181 et non confundetur 182 et inaltabit 183 illum apud proximos suos, et in medio ecclesiae aperiet os 184 illius et implebit 185 illum spiritu 186 sapientiae et intellectus, et stolam 187 gloriae vestiet 188 illum, iocunditatem 189  190 et exultationem thesaurizabit 191  192 super illum, et nomine 193 aeterno 194 hereditabit 195 illum. Homines stulti non appraehendent 196 illam et homines sensati obviabunt illi, homines 197 stulti non videbunt <SG670, p. 307a> illam, longe enim abest 198 a superbia et dolo. Viri mendaces non erunt illius memores, et viri veraces 199 in<VD38, f. 143ra>venientur 200 in illa et successum 201  202 habebunt usque ad inspectionem 203 dei. Non est speciosa 204  205 laus in ore 206 peccatoris 207, quoniam a deo perfecta est sapientia. Sapientiae 208 enim dei 209 stabit 210 laus 211 et in ore fi<I83, f. 150va>deli abundabit, et dominator dabit eam illi. Non dixeris: Per deum 212 abest, quae odit enim, ne feceris. Non dicas 213: Ille me 214 implantavit 215  216, non enim necessarii sunt illi homines impii. Omne exsecramentum 217  218 erroris odit deus et non erit amabile timentibus illum. Deus ab initio constituit hominem et reliquit illum in manu consilii sui, adiecit mandata <N442, f. 69vb> et praecepta sua. Si volueris, mandata conservabunt 219 te et in perpetuum fidem <SG670, p. 307b> placitam 220 facere 221.
+Apposuit tibi 222 aquam et ignem, ad quod volueris, porrige 223 manum tuam 224. Ante hominem vita 225 et mors, bonum et malum, quod 226 placuerit ei, dabitur illi, quoniam multa sapientia 227 dei et fortis 228 in 229 potentia, <O93, f. 32va> videns omnes sine intermissione. Oculi dei 230 et 231 timentes 232 eum, et ipse cognoscit 233 omnem 234 operam 235 hominis. Nemini mandavit impie agere et 236 nemini dedit spatium peccandi. Non enim concupiscit 237 multitudinem 238 filiorum infidelium 239 et inutilium 240. <VD38, f. 143rb> Ne iocunderis 241 in filiis impiis, si 242 multiplicentur 243, <I83, f. 150vb> ne 244 oblecteris 245 super ipsos, si non est ti<V630, f. 71rb>mor dei cum illis. Non credas vitae illorum et ne 246 respexeris in labores illorum. Melior est enim unus timens deum, quam mille filii impii. Et utile 247 mori 248 sine filiis, quam relinquere filios impios. Ab uno sensato inhabitabitur patria et a tribus impiis deseretur 249. Multa alia vidit oculus meus, <P9629, f. 45v> et fortiora horum 250 audivit auris mea. In 251 synagoga peccantium exardebit ignis, in gente incredibili exardescet ira. Non exoraverunt pro peccatis suis antiqui gigantes 252, qui destruxerunt 253 confidentes suae 254 virtuti, et non pepercit peregrinationi illorum, <SG670, p. 301a> sed percussit eos 255  256 et 257 exsecratus 258 est illos 259 prae 260 superbia 261 verbi 262 illorum. Non misertus est illis gentem totam perdens et extollentes 263 se in suis peccatis. Et 264 sicut sexcenta milia peditum, qui congregati 265 sunt 266, duritiam 267 cordis sui, et si unus fuisset cervicatus 268  269, mirum, si fuisset immunis 270. Misericordia enim et ira est cum illo, potens exoratio et effundens iram secundum misericordiam <VD38, f. 143va> suam. Sic 271 corruptio 272 illius hominis 273, secundum opera sua iudicatur. Non effugiet in rapina peccator et non retardabit sufferentiam 274  275 mi<I83, f. 151ra>sericordiam 276 facientis. Omnis misericordia 277 faciet locum unicuique secundum meritum operum suorum et secundum intellectum peregrinationis. Non dicas: A deo abscon<SG670, p. 301b>dar et ex summo 278 quis 279 mei memorabitur? In populo magno non agnoscar 280. Quae est enim anima mea in tam immensa 281 creatura? Ecce 282 caelum 283  284 et caeli caelorum, abyssus 285 et universa terra, et quae in eis sunt, in conspectu illius commovebuntur montes simul et colles et fundamenta terrae, et cum conspexerit 286  287 illa 288 deus, tremore 289 concutientur 290. Et in omnibus 291 his insensatum 292  293 est cor, et omne cor intellegitur ab illo, <N442, f. 70ra> et vias illius, quis intellegit et procellam 294, quam nec oculus 295 vidit hominis 296? Nam plurima opera illius sunt in absconsis, sed opera 297 iustitiae eius 298, quis enuntiabit 299 aut quis sustinebit 300? Longe enim est 301 testamentum a 302 quibusdam et interrogatio hominum in consummatione 303 est. Qui minoratur corde, cogitat mala 304, et vir imprudens et errans 305 cogitat stulta.
+Omnis 306  307 ergo, fratres, sermo malus ex o<VD38, f. 143vb>re vestro non procedat 308, <SG670, p. 302a> sed si quis bonus est ad aedificationem opportunitatis, ut det gratiam audientibus. Et nolite con<I83, f. 151rb>tristare spiritum sanctum dei, in quo signati estis in diem 309 redemptionis. Omnis amaritudo et ira et indignatio et clamor et blasphemia 310 tollatur a vobis cum omni malicia. Estote autem invicem benigni 311, mi<V630, f. 71va>sericordes 312, donantes invicem, sicut et 313 deus in Christo donavit vobis. Estote ergo imitatores mei 314 sicut filii carissimi, et ambulate in dilectione, sicut et Christus dilexit nos et tradidit semetipsum pro nobis oblationem et hostiam deo in odorem 315 suavitatis.
+Fornicatio 316  317 autem et omnis immundicia 318 aut avaritia nec nominetur in vobis, sicut decet sanctos, aut turpitudo aut stultiloquium aut scurrilitas, quae ad rem non pertinet 319, sed magis gratiarum actio. Hoc enim 320 scitote intellegentes, quod omnis fornicator 321 aut immundus aut avarus, quod est idolorum servitus, non habet heredi<SG670, p. 302b>tatem in regno Christi et dei.
+Nemo vos seducat inanibus verbis. Propter haec enim venit ira dei in filios diffidentiae. Nolite ergo effici participes eorum. <VD38, f. 144ra> Eratis enim aliquando tenebrae 322, nunc autem <I83, f. 151va> lux 323 in domino, ut filii 324 lucis ambulate. Fructus enim lucis est in omni bonitate et iustitia et veritate probantes, quid 325 sit beneplacitum deo. Et nolite communicare 326 operibus infructuosis tenebrarum 327, magis autem redarguite. Quae enim in 328 occulto fiunt ab ipsis, turpe est et dicere. Omnia autem, quae arguuntur, a lumine 329 manifestantur. Omne enim, quod manifestatur, lumen est. Propter quod dicit: Surge, qui dormis et exsurge a mortuis, et illuminabit tibi Christus 330. Videte itaque, fratres, quomodo caute ambuletis, non quasi insipientes 331, sed ut sapientes, redimentes tempus 332, quoniam dies 333 mali sunt. Propterea nolite fieri impru<SG670, p. 303a>dentes, sed intelle<O93, f. 32vb>gentes, quae sit voluntas domini 334. Et nolite inebriari vino, in quo est luxuria 335, sed implemini 336 spiritu 337 loquentes vobismetipsis in psalmis 338 et hymnis et canticis spiritalibus cantantes 339 et psallentes 340 in cordibus 341 vestris domino, gratias agentes semper pro omnibus 342 <I83, f. 151vb> in nomi<N442, f. 70rb>ne domini nostri Iesu Christi deo et patri subiecti <VD38, f. 144rb> invicem in timore Christi.
+Crucis 343 ergo domini nostri Iesu Christi, quae 344 nuper 345 nobis gubernacula sanctae Romanae ecclesiae 346 tenentibus quinto Nonas Maias inventa est, in praedicto 347 kalendarum die inventionis festum 348 vobis sollemniter 349 celebrare mandamus.
+Similiter 350 et hereticos omnes, quicumque dei 351 gratia convertuntur et in 352 sanctae trinitatis nomine credentes baptizati 353 sunt, Romanae ecclesiae regulam tenentes, per manus impositionem reconciliari praecipimus 354.
+<SG670, p. 303b> Manus 355 impositionis sacramentum 356 magna venera<V630, f. 71vb>tione 357 tenendum 358 est, quae ab aliis perfici 359 non potest nisi a 360 summis sacerdotibus nec tempore 361 apostolorum ab aliis quam ab ipsis apostolis legitur aut scitur 362  363 peracta esse, neque 364 ab aliis, sicut iam dictum est, quam 365 ab illis, qui eorum locum tenent, umquam perfici 366 potest aut fieri debet. Nam si aliter praesumptum 367 fuerit, irritum 368 habeatur et vacuum, nec inter ecclesiastica 369 umquam reputabuntur 370 sacramenta.
+De cetero, fratres, gau<I83, f. 152ra>dete in domino et exultate, ut sancti spiritus gratia illuminati <P9629, f. 46r> et confortati vos vestrosque <VD38, f. 144va> ad pascua aeternae vitae pervenire atque perducere adminiculante 371 domino valeatis 372. Gratia domini nostri Iesu Christi et caritas 373 dei et communicatio 374 spiritus sancti sit semper cum omnibus vobis. Amen. <SG670, p. 304a> 
 
-Data VIII HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote375sym#sdfootnote375sym" 375 Kal. Septembr. Constante HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote376sym#sdfootnote376sym" 376 v. c. cons HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote377sym#sdfootnote377sym" 377. EXPLICIT HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote378sym#sdfootnote378sym" 378.
+Data VIII 375 Kal. Septembr. Constante 376 v. c. cons 377. EXPLICIT 378.
 
 O93, f. 32vb; N442, f. 70vb; V630, f. 71vb; I83, f. 152ra; VD38, f. 144va; P9629, f. 46r; SG670, p. 304a
 
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote1anc#sdfootnote1anc" 1 Überschrift] EPISTOLA EUSEBII PAPAE QUOD INVENTIO CRUCIS DOMINICAE SIT CELEBRANDA (CELEBRANDA korr. aus CELEBRANA SG670) FESTIVE SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote2anc#sdfootnote2anc" 2 DIRECTAM I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote3anc#sdfootnote3anc" 3 misericordia SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote4anc#sdfootnote4anc" 4 interlinear quo SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote5anc#sdfootnote5anc" 5 monstrando korr. aus monstrandam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote6anc#sdfootnote6anc" 6 vos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote7anc#sdfootnote7anc" 7 nos propter universalem curam, quae nobis korr. aus nos I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote8anc#sdfootnote8anc" 8 propter fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote9anc#sdfootnote9anc" 9 quam VD38; quam korr. aus quę SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote10anc#sdfootnote10anc" 10 am Rande Specialem dignitatem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote11anc#sdfootnote11anc" 11 invice korr. aus invicem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote12anc#sdfootnote12anc" 12 caritatis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote13anc#sdfootnote13anc" 13 am Rande Tribuit dedit contulit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote14anc#sdfootnote14anc" 14 indulsit] indulsit ut korr. aus indulsit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote15anc#sdfootnote15anc" 15 firmitatem korr. aus caritatem O93
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote16anc#sdfootnote16anc" 16 iungamur korr. aus vincamur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote17anc#sdfootnote17anc" 17 am Rande Desiderat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote18anc#sdfootnote18anc" 18 am Rande suavitate leticia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote19anc#sdfootnote19anc" 19 iucunditate korr. aus iucuditate VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote20anc#sdfootnote20anc" 20 conloquii korr. aus conloquii con P9629; conconloquis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote21anc#sdfootnote21anc" 21 interlinear ut VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote22anc#sdfootnote22anc" 22 quod I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote23anc#sdfootnote23anc" 23 am Rande pervenimus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote24anc#sdfootnote24anc" 24 pertingimus I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote25anc#sdfootnote25anc" 25 am Rande pium sanctum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote26anc#sdfootnote26anc" 26 religiosum korr. aus regiosum P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote27anc#sdfootnote27anc" 27 am Rande servitutem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote28anc#sdfootnote28anc" 28 dilectionis] dilectionis et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote29anc#sdfootnote29anc" 29 spe] spe in VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote30anc#sdfootnote30anc" 30 reddimus korr. aus reddidimus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote31anc#sdfootnote31anc" 31 monstremus korr. aus monstramus V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote32anc#sdfootnote32anc" 32 am Rande Devocionem voluntatem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote33anc#sdfootnote33anc" 33 am Rande assiduas VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote34anc#sdfootnote34anc" 34 am Rande cotidiana VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote35anc#sdfootnote35anc" 35 operatione korr. aus opere P9629; cooperatione SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote36anc#sdfootnote36anc" 36 am Rande Iungamur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote37anc#sdfootnote37anc" 37 am Rande pervio sinistro contrario VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote38anc#sdfootnote38anc" 38 devio korr. aus deviae V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote39anc#sdfootnote39anc" 39 impie korr. aus piae V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote40anc#sdfootnote40anc" 40 am Rande derelinquamur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote41anc#sdfootnote41anc" 41 desecramur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote42anc#sdfootnote42anc" 42 fautoris korr. aus factoris SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote43anc#sdfootnote43anc" 43 am Rande accidere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote44anc#sdfootnote44anc" 44 am Rande doctrinas VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote45anc#sdfootnote45anc" 45 servamus V630; I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote46anc#sdfootnote46anc" 46 ac V630; N442
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote47anc#sdfootnote47anc" 47 Et licet haec possint – Nemini mandavit impie agere] nach der Datierungszeile SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote48anc#sdfootnote48anc" 48 haec] haec si I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote49anc#sdfootnote49anc" 49 am Rande Male acta cum errore patrata VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote50anc#sdfootnote50anc" 50 am Rande Criminationes adversus doctores non debere suscipere nec peregrina iudicia fieri V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote51anc#sdfootnote51anc" 51 apostolis korr. aus apostolus<P9629, f. 4>
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote52anc#sdfootnote52anc" 52 am Rande Iniuria sacerdotum ad christum pertinet P9629; am Rande Criminum accusationes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote53anc#sdfootnote53anc" 53 suscipi korr. aus sussipi VD38; suscipi korr. aus suscipere SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote54anc#sdfootnote54anc" 54 am Rande extranea VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote55anc#sdfootnote55anc" 55 am Rande Hoc ipsum require in epistola papae innocentii V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote56anc#sdfootnote56anc" 56 iudicis quam] iudicis nisi korr. aus iudicis V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote57anc#sdfootnote57anc" 57 suis I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote58anc#sdfootnote58anc" 58 contringi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote59anc#sdfootnote59anc" 59 est fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote60anc#sdfootnote60anc" 60 vice korr. aus ce P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote61anc#sdfootnote61anc" 61 quicquid korr. aus quiquid P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote62anc#sdfootnote62anc" 62 qui korr. aus qua V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote63anc#sdfootnote63anc" 63 am Rande Despicit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote64anc#sdfootnote64anc" 64 am Rande Timenda terrorem inferentia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote65anc#sdfootnote65anc" 65 tamen SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote66anc#sdfootnote66anc" 66 am Rande praeparant VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote67anc#sdfootnote67anc" 67 am Rande cadant VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote68anc#sdfootnote68anc" 68 labantur] labantur aut V630; labantur et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote69anc#sdfootnote69anc" 69 am Rande corruant VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote70anc#sdfootnote70anc" 70 qua P9629; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote71anc#sdfootnote71anc" 71 veritatis korr. aus veritas VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote72anc#sdfootnote72anc" 72 placente korr. aus placent P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote73anc#sdfootnote73anc" 73 sequente O93; Sequentes korr. aus Sequente N442
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote74anc#sdfootnote74anc" 74 omnibus] omnibus ne P9629; N442
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote75anc#sdfootnote75anc" 75 omnia eius] eius omnia V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote76anc#sdfootnote76anc" 76 verorum korr. aus virorum V630; virorum korr. aus verorum I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote77anc#sdfootnote77anc" 77 am Rande Antiqua vetera VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote78anc#sdfootnote78anc" 78 arcana korr. aus cana P9629; canonica korr. aus cano N442; arcana, interlinear antiqua SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote79anc#sdfootnote79anc" 79 am Rande De testibus et accusatoribus I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote80anc#sdfootnote80anc" 80 am Rande Ante prius VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote81anc#sdfootnote81anc" 81 am Rande Statutum iudicatum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote82anc#sdfootnote82anc" 82 am Rande invenimus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote83anc#sdfootnote83anc" 83 am Rande De infamis personis V630; am Rande Hi acusare non possunt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote84anc#sdfootnote84anc" 84 am Rande Sacrarum rerum fures VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote85anc#sdfootnote85anc" 85 am Rande Incesti sunt qui in proximis crimina committunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote86anc#sdfootnote86anc" 86 fecerunt korr. aus fecerint V630; I83; fecerint korr. aus fecerit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote87anc#sdfootnote87anc" 87 interlinear u SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote88anc#sdfootnote88anc" 88 dixerunt korr. aus dixerint V630; dixerint korr. aus dixerit P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote89anc#sdfootnote89anc" 89 am Rande Sortilegi sunt qui per sortem occulta querunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote90anc#sdfootnote90anc" 90 sortilogos O93; VD38; interlinear vel o V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote91anc#sdfootnote91anc" 91 am Rande Divini sunt qui parte demonum incantando futura praedicunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote92anc#sdfootnote92anc" 92 divinosque korr. aus divininosque SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote93anc#sdfootnote93anc" 93 concurrerunt korr. aus concurrerint V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote94anc#sdfootnote94anc" 94 similesque korr. aus similisque P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote95anc#sdfootnote95anc" 95 am Rande Repraehensibiles VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote96anc#sdfootnote96anc" 96 am Rande Mortifera perniciosa crudelis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote97anc#sdfootnote97anc" 97 am Rande Intercludi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote98anc#sdfootnote98anc" 98 interdici V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote99anc#sdfootnote99anc" 99 potius korr. aus potius potius SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote100anc#sdfootnote100anc" 100 am Rande Instat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote101anc#sdfootnote101anc" 101 illis I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote102anc#sdfootnote102anc" 102 minis V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote103anc#sdfootnote103anc" 103 fecistis korr. aus fecisti P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote104anc#sdfootnote104anc" 104 fecisti P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote105anc#sdfootnote105anc" 105 ali I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote106anc#sdfootnote106anc" 106 recti P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote107anc#sdfootnote107anc" 107 et a korr. aus et I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote108anc#sdfootnote108anc" 108 am Rande Decretis praeceptis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote109anc#sdfootnote109anc" 109 constitutis korr. aus constitis N442
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote110anc#sdfootnote110anc" 110 am Rande Declinare recedere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote111anc#sdfootnote111anc" 111 am Rande De eo quod dicit super hanc petram aedificabo I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote112anc#sdfootnote112anc" 112 rerum korr. aus reum V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote113anc#sdfootnote113anc" 113 am Rande Confirmantur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote114anc#sdfootnote114anc" 114 am Rande Perfectionibus impletionibus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote115anc#sdfootnote115anc" 115 affectibus O93; P9629; effectu SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote116anc#sdfootnote116anc" 116 qui VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote117anc#sdfootnote117anc" 117 macula I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote118anc#sdfootnote118anc" 118 est fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote119anc#sdfootnote119anc" 119 et] et a korr. aus et P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote120anc#sdfootnote120anc" 120 mala korr. aus male P9629; mala] a malo SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote121anc#sdfootnote121anc" 121 est fehlt N442
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote122anc#sdfootnote122anc" 122 bene fac tecum] benefactum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote123anc#sdfootnote123anc" 123 offer korr. aus offerri P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote124anc#sdfootnote124anc" 124 mros P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote125anc#sdfootnote125anc" 125 mortebitur korr. aus mortetur P9629; morientur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote126anc#sdfootnote126anc" 126 am Rande possibilitates VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote127anc#sdfootnote127anc" 127 exporgens SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote128anc#sdfootnote128anc" 128 pauperibus I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote129anc#sdfootnote129anc" 129 a die] adit N442
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote130anc#sdfootnote130anc" 130 boni korr. aus bona V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote131anc#sdfootnote131anc" 131 n O93
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote132anc#sdfootnote132anc" 132 am Rande Transeat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote133anc#sdfootnote133anc" 133 depraetereat I83; terreat SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote134anc#sdfootnote134anc" 134 Ne SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote135anc#sdfootnote135anc" 135 relinques N442; VD38; relinquas SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote136anc#sdfootnote136anc" 136 quam I83; quia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote137anc#sdfootnote137anc" 137 am Rande Proiciuntur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote138anc#sdfootnote138anc" 138 deiciuntur korr. aus eiciuntur O93; deiciuntur korr. aus deciuntur V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote139anc#sdfootnote139anc" 139 sanguinis korr. aus saguinis N442
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote140anc#sdfootnote140anc" 140 illo V630; I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote141anc#sdfootnote141anc" 141 obit N442
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote142anc#sdfootnote142anc" 142 am Rande Probatum perfectum nobile VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote143anc#sdfootnote143anc" 143 am Rande vel morabitur V630; am Rande Perseverabit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote144anc#sdfootnote144anc" 144 morabitur N442; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote145anc#sdfootnote145anc" 145 am Rande Acciones VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote146anc#sdfootnote146anc" 146 suo fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote147anc#sdfootnote147anc" 147 suo corde] corde suo I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote148anc#sdfootnote148anc" 148 am Rande Secretis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote149anc#sdfootnote149anc" 149 per SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote150anc#sdfootnote150anc" 150 illa SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote151anc#sdfootnote151anc" 151 am Rande Inquisitor VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote152anc#sdfootnote152anc" 152 et in korr. aus et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote153anc#sdfootnote153anc" 153 illius consistens, qui respicit per fenestram eius et in ianuas illius] illius consistens, qui respicit per fenestras eius et in ianuas korr. aus illius V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote154anc#sdfootnote154anc" 154 am Rande manens VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote155anc#sdfootnote155anc" 155 fenestram V630; P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote156anc#sdfootnote156anc" 156 ianuis korr. aus ianuas SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote157anc#sdfootnote157anc" 157 audiens korr. aus audtens P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote158anc#sdfootnote158anc" 158 qui fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote159anc#sdfootnote159anc" 159 domu O93
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote160anc#sdfootnote160anc" 160 et in parietibus illius fehlt N442; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote161anc#sdfootnote161anc" 161 am Rande Ponet aedificat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote162anc#sdfootnote162anc" 162 Statuit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote163anc#sdfootnote163anc" 163 suam korr. aus suam suam I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote164anc#sdfootnote164anc" 164 am Rande Iuxta manus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote165anc#sdfootnote165anc" 165 am Rande Sęculum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote166anc#sdfootnote166anc" 166 am Rande protectione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote167anc#sdfootnote167anc" 167 iecmine P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote168anc#sdfootnote168anc" 168 illius, et sub ramis illius morabitur, protegetur sub ramis illius korr. aus illius V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote169anc#sdfootnote169anc" 169 ramis korr. aus ramas P9629; ramis korr. aus raminis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote170anc#sdfootnote170anc" 170 ramis V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote171anc#sdfootnote171anc" 171 am Rande ardore libidinis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote172anc#sdfootnote172anc" 172 deum I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote173anc#sdfootnote173anc" 173 continen V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote174anc#sdfootnote174anc" 174 et obviabit illi quasi mater honorificata et quasi mulier a virginitate suscipiet illum fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote175anc#sdfootnote175anc" 175 obviavit V630; P9629; I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote176anc#sdfootnote176anc" 176 Cibavit O93; V630; P9629; I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote177anc#sdfootnote177anc" 177 Cibabit illum] Cibavit illum korr. aus Cibavit V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote178anc#sdfootnote178anc" 178 pane korr. aus panem V630; SG670; panem I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote179anc#sdfootnote179anc" 179 potavit O93; V630; P9629; I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote180anc#sdfootnote180anc" 180 am Rande Conturbabitur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote181anc#sdfootnote181anc" 181 illum et non confundetur et exaltabit illum korr. aus illum I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote182anc#sdfootnote182anc" 182 fundetur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote183anc#sdfootnote183anc" 183 exaltabit P9629; N442; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote184anc#sdfootnote184anc" 184 os fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote185anc#sdfootnote185anc" 185 implevit V630; P9629; I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote186anc#sdfootnote186anc" 186 spiritu fehlt VD38; spiritu korr. aus spiritus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote187anc#sdfootnote187anc" 187 stola VD38; stola korr. aus stolam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote188anc#sdfootnote188anc" 188 vestivet korr. aus vestiget SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote189anc#sdfootnote189anc" 189 am Rande leticiam sinceritatem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote190anc#sdfootnote190anc" 190 Iocunditatem korr. aus Iocuditatem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote191anc#sdfootnote191anc" 191 am Rande Recondet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote192anc#sdfootnote192anc" 192 thesaurizavit O93; P9629; V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote193anc#sdfootnote193anc" 193 nomine korr. aus nomini V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote194anc#sdfootnote194anc" 194 ęterno korr. aus ęteno SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote195anc#sdfootnote195anc" 195 hereditavit V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote196anc#sdfootnote196anc" 196 apprehenderunt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote197anc#sdfootnote197anc" 197 homines stulti korr. aus homines N442
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote198anc#sdfootnote198anc" 198 am Rande Recedit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote199anc#sdfootnote199anc" 199 veraces] non mendaces korr. aus mendaces SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote200anc#sdfootnote200anc" 200 inveniuntur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote201anc#sdfootnote201anc" 201 am Rande Felicitatem ingressum
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote202anc#sdfootnote202anc" 202 successunt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote203anc#sdfootnote203anc" 203 am Rande Visionem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote204anc#sdfootnote204anc" 204 am Rande pulchra VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote205anc#sdfootnote205anc" 205 suspectiosa O93
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote206anc#sdfootnote206anc" 206 opere V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote207anc#sdfootnote207anc" 207 peccatoris korr. aus peccatores SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote208anc#sdfootnote208anc" 208 Sapientia V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote209anc#sdfootnote209anc" 209 dei fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote210anc#sdfootnote210anc" 210 am Rande Permanebit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote211anc#sdfootnote211anc" 211 laus et korr. aus laus O93
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote212anc#sdfootnote212anc" 212 dominum O93
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote213anc#sdfootnote213anc" 213 dices V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote214anc#sdfootnote214anc" 214 me fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote215anc#sdfootnote215anc" 215 am Rande humiliavit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote216anc#sdfootnote216anc" 216 implanavit V630; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote217anc#sdfootnote217anc" 217 am Rande Abominationem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote218anc#sdfootnote218anc" 218 exsacramentum P9629; excrementum korr. aus exsecrementum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote219anc#sdfootnote219anc" 219 conservabunt te] conservabunte P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote220anc#sdfootnote220anc" 220 placidam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote221anc#sdfootnote221anc" 221 facient VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote222anc#sdfootnote222anc" 222 tibi korr. aus ibi O93; ibi V630; I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote223anc#sdfootnote223anc" 223 am Rande Extende VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote224anc#sdfootnote224anc" 224 tuam fehlt V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote225anc#sdfootnote225anc" 225 vitam I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote226anc#sdfootnote226anc" 226 quod, interlinear s SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote227anc#sdfootnote227anc" 227 patientia V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote228anc#sdfootnote228anc" 228 fortis in] fortis korr. aus fortis in P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote229anc#sdfootnote229anc" 229 in fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote230anc#sdfootnote230anc" 230 domini V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote231anc#sdfootnote231anc" 231 ad V630; P9629; in VD38; super SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote232anc#sdfootnote232anc" 232 am Rande super timentes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote233anc#sdfootnote233anc" 233 cognoscet SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote234anc#sdfootnote234anc" 234 omnem operam] omnia opera SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote235anc#sdfootnote235anc" 235 am Rande Studium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote236anc#sdfootnote236anc" 236 et nemini dedit spatium peccandi Non enim concupiscit multitudinem filiorum infidelium et inutilium Ne iocunderis in filiis impiis si multiplicentur ne oblecteris super ipsos si non est timor dei cum illis Non credas vitae illorum et ne respexeris in labores illorum Melior est enim unus timens deum quam mille filii impii Et utile mori sine filiis quam relinquere filios impios Ab uno sensato inhabitabitur patria et a tribus impiis deseretur Multa alia vidit oculus meus et fortiora horum audivit auris mea In synagoga peccantium exardebit ignis in gente incredibili exardescet ira Non exoraverunt pro peccatis suis antiqui gigantes qui destruxerunt confidentes suae virtuti et non pepercit peregrinationi illorum fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote237anc#sdfootnote237anc" 237 am Rande Desiderat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote238anc#sdfootnote238anc" 238 multitudines korr., aus multitudinis V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote239anc#sdfootnote239anc" 239 fidelium I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote240anc#sdfootnote240anc" 240 inutilum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote241anc#sdfootnote241anc" 241 am Rande Lęteris VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote242anc#sdfootnote242anc" 242 sed O93; si korr. aus sed P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote243anc#sdfootnote243anc" 243 multiplicentur korr. aus multiplicetur P9629; N442
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote244anc#sdfootnote244anc" 244 nec korr. aus ne V630; nec N442
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote245anc#sdfootnote245anc" 245 am Rande Gaudeas delecteris VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote246anc#sdfootnote246anc" 246 non V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote247anc#sdfootnote247anc" 247 utile] utile est VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote248anc#sdfootnote248anc" 248 mori korr. aus moris P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote249anc#sdfootnote249anc" 249 am Rande Derelinquetur deserta efficietur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote250anc#sdfootnote250anc" 250 horum korr. aus oram P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote251anc#sdfootnote251anc" 251 am Rande In congregatione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote252anc#sdfootnote252anc" 252 gignantes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote253anc#sdfootnote253anc" 253 destruxerunt] destructi sunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote254anc#sdfootnote254anc" 254 sua I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote255anc#sdfootnote255anc" 255 illos, interlinear id est sodomitas SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote256anc#sdfootnote256anc" 256 illos N442; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote257anc#sdfootnote257anc" 257 in N442
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote258anc#sdfootnote258anc" 258 am Rande Abominatus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote259anc#sdfootnote259anc" 259 illos] illos et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote260anc#sdfootnote260anc" 260 pro I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote261anc#sdfootnote261anc" 261 superbia korr. aus superbi N442
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote262anc#sdfootnote262anc" 262 verbi fehlt N442; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote263anc#sdfootnote263anc" 263 extollentem VD38; extollentes korr. aus extollens SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote264anc#sdfootnote264anc" 264 Et sicut] sicut et korr. aus et sicut SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote265anc#sdfootnote265anc" 265 congregati sunt korr. aus congregantis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote266anc#sdfootnote266anc" 266 sunt] sunt in SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote267anc#sdfootnote267anc" 267 duritia korr. aus duritiam V630; duritam] in duricia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote268anc#sdfootnote268anc" 268 am Rande percussus mortuus VD38; interlinear durę cervicis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote269anc#sdfootnote269anc" 269 cervicatur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote270anc#sdfootnote270anc" 270 am Rande Alienus a superbia vel duricia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote271anc#sdfootnote271anc" 271 Sic korr. aus Si V630; Si P9629; I83; VD38;
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote272anc#sdfootnote272anc" 272 correptio SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote273anc#sdfootnote273anc" 273 Homo SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote274anc#sdfootnote274anc" 274 am Rande paciencia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote275anc#sdfootnote275anc" 275 sufferentia V630; P9629; VD38; sufferentia korr. aus sufferentiam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote276anc#sdfootnote276anc" 276 misericordia V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote277anc#sdfootnote277anc" 277 misericordia korr. aus msericordia N442
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote278anc#sdfootnote278anc" 278 summo korr. aus summ P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote279anc#sdfootnote279anc" 279 quis] quis sunt korr. aus qui sunt V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote280anc#sdfootnote280anc" 280 agnoscar korr. aus agnoscatur P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote281anc#sdfootnote281anc" 281 am Rande Magna VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote282anc#sdfootnote282anc" 282 et V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote283anc#sdfootnote283anc" 283 caeli I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote284anc#sdfootnote284anc" 284 caelum et fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote285anc#sdfootnote285anc" 285 am Rande Aquarum profunditas VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote286anc#sdfootnote286anc" 286 am Rande Viderit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote287anc#sdfootnote287anc" 287 conspexerit korr. aus conspexerint V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote288anc#sdfootnote288anc" 288 illam V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote289anc#sdfootnote289anc" 289 more VD38; timore SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote290anc#sdfootnote290anc" 290 concucientur korr. aus concientur I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote291anc#sdfootnote291anc" 291 omnibus his korr. aus omnibus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote292anc#sdfootnote292anc" 292 am Rande Insipiens stultum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote293anc#sdfootnote293anc" 293 insensatum korr. aus inscensatum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote294anc#sdfootnote294anc" 294 am Rande Commocionem furorem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote295anc#sdfootnote295anc" 295 oculus korr. aus oculos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote296anc#sdfootnote296anc" 296 hominis? Nam plurima opera illius sunt in absconsis, sed opera iustitiae eius (V630: illius), quis enarrabit aut quis sustinebit korr. aus hominis V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote297anc#sdfootnote297anc" 297 opera iustitie korr. aus opera P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote298anc#sdfootnote298anc" 298 illius V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote299anc#sdfootnote299anc" 299 enarrabit V630; enuntiabit] enim abit P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote300anc#sdfootnote300anc" 300 sustinebit korr. aus sustinibit P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote301anc#sdfootnote301anc" 301 est fehlt N442
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote302anc#sdfootnote302anc" 302 a fehlt V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote303anc#sdfootnote303anc" 303 am Rande In finem quia tunc omnia peccata manifestantur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote304anc#sdfootnote304anc" 304 malum I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote305anc#sdfootnote305anc" 305 tardus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote306anc#sdfootnote306anc" 306 Omnis korr. aus Omnes V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote307anc#sdfootnote307anc" 307 Omnis ergo fratres] Ergo fratres Omnis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote308anc#sdfootnote308anc" 308 procedat korr. aus procedit V630; procedit I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote309anc#sdfootnote309anc" 309 diae I83; die VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote310anc#sdfootnote310anc" 310 am Rande Maledictio correptio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote311anc#sdfootnote311anc" 311 am Rande Largitores VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote312anc#sdfootnote312anc" 312 am Rande Miseriis aliorum esse pacientes et elemosinas tribuentes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote313anc#sdfootnote313anc" 313 et fehlt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote314anc#sdfootnote314anc" 314 dei V630; P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote315anc#sdfootnote315anc" 315 orem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote316anc#sdfootnote316anc" 316 am Rande Fornicatio specialis est corporis corruptio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote317anc#sdfootnote317anc" 317 Fornicatio korr. aus Fornicationem V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote318anc#sdfootnote318anc" 318 am Rande Inmundicia est quae fit alio quali modo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote319anc#sdfootnote319anc" 319 pertinent VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote320anc#sdfootnote320anc" 320 autem I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote321anc#sdfootnote321anc" 321 fornicator korr. aus fornicatio SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote322anc#sdfootnote322anc" 322 am Rande Infides peccatores VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote323anc#sdfootnote323anc" 323 am Rande hoc est fideles VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote324anc#sdfootnote324anc" 324 fili P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote325anc#sdfootnote325anc" 325 quod SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote326anc#sdfootnote326anc" 326 am Rande participare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote327anc#sdfootnote327anc" 327 am Rande peccatorum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote328anc#sdfootnote328anc" 328 in occulto fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote329anc#sdfootnote329anc" 329 am Rande Ipsa redargutio id est repraehensio lumen dicitur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote330anc#sdfootnote330anc" 330 Christus fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote331anc#sdfootnote331anc" 331 insipientes korr. aus pientes I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote332anc#sdfootnote332anc" 332 tempus korr. aus tempos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote333anc#sdfootnote333anc" 333 am Rande Non enim sunt dies mali quia omnis creatura dei bona sed homines sunt mali quorum malicia sordidantur dies VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote334anc#sdfootnote334anc" 334 dei I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote335anc#sdfootnote335anc" 335 luxoria P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote336anc#sdfootnote336anc" 336 impleamini korr. aus implemini V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote337anc#sdfootnote337anc" 337 spiritu] spiritu sancto I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote338anc#sdfootnote338anc" 338 salmis P9629; spalmis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote339anc#sdfootnote339anc" 339 am Rande DE RECONCILIATIONE QUAE FIERI NON DEBET NISI AB EPISCOPIS VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote340anc#sdfootnote340anc" 340 sallentes P9629; spallentes SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote341anc#sdfootnote341anc" 341 cor SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote342anc#sdfootnote342anc" 342 omnibus korr. aus omnibus hominibus I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote343anc#sdfootnote343anc" 343 am Rande De crucis inventione V630; am Rande De inventione sanctae crucis P9629; I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote344anc#sdfootnote344anc" 344 quę korr. aus qui V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote345anc#sdfootnote345anc" 345 am Rande Moderno tempore VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote346anc#sdfootnote346anc" 346 ecclescie VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote347anc#sdfootnote347anc" 347 praedicto korr. aus praedicta P9629; praedicta I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote348anc#sdfootnote348anc" 348 am Rande id est festivitate VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote349anc#sdfootnote349anc" 349 am Rande honorifice VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote350anc#sdfootnote350anc" 350 am Rande Heretici qui in nomine sanctę trinitatis babtizati sunt per manus impositionem reconcilientur V630; am Rande De heriticis reconciliandis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote351anc#sdfootnote351anc" 351 dei fehlt I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote352anc#sdfootnote352anc" 352 in fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote353anc#sdfootnote353anc" 353 baptizati korr. aus bapti V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote354anc#sdfootnote354anc" 354 praecipimus korr. aus praecimus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote355anc#sdfootnote355anc" 355 am Rande Quod manus impositio ab aliis perfici non potest nisi a summis sacerdotibus V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote356anc#sdfootnote356anc" 356 am Rande Misterium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote357anc#sdfootnote357anc" 357 am Rande Honore VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote358anc#sdfootnote358anc" 358 am Rande Servandum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote359anc#sdfootnote359anc" 359 perfici non] perfici korr. aus perfici non V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote360anc#sdfootnote360anc" 360 a korr. aus ad P9629; ad VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote361anc#sdfootnote361anc" 361 temporibus korr. aus temp SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote362anc#sdfootnote362anc" 362 am Rande Cognoscitur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote363anc#sdfootnote363anc" 363 scitur korr. aus ficitur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote364anc#sdfootnote364anc" 364 am Rande De manus inpositione P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote365anc#sdfootnote365anc" 365 quam ab illis, qui eorum locum tenent, umquam korr. aus quę ab aliis V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote366anc#sdfootnote366anc" 366 perfici korr. aus perfici non V630
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote367anc#sdfootnote367anc" 367 praesum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote368anc#sdfootnote368anc" 368 am Rande Inane VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote369anc#sdfootnote369anc" 369 ecclesiastica umquam] ecclesiasticum quam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote370anc#sdfootnote370anc" 370 reputabitur VD38; reputantur korr. aus reputatur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote371anc#sdfootnote371anc" 371 am Rande Auxiliante VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote372anc#sdfootnote372anc" 372 valeatis korr. aus voleatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote373anc#sdfootnote373anc" 373 caritas dei korr. aus caritas O93
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote374anc#sdfootnote374anc" 374 am Rande Societas participatio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote375anc#sdfootnote375anc" 375 VIII korr. aus LVIII P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote376anc#sdfootnote376anc" 376 constantem O93; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote377anc#sdfootnote377anc" 377 conss V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \l "sdfootnote378anc#sdfootnote378anc" 378 EXPLICIT fehlt N442; V630
+1 Überschrift] EPISTOLA EUSEBII PAPAE QUOD INVENTIO CRUCIS DOMINICAE SIT CELEBRANDA (CELEBRANDA korr. aus CELEBRANA SG670) FESTIVE SG670
+2 DIRECTAM I83
+3 misericordia SG670
+4 interlinear quo SG670
+5 monstrando korr. aus monstrandam SG670
+6 vos SG670
+7 nos propter universalem curam, quae nobis korr. aus nos I83
+8 propter fehlt V630
+9 quam VD38; quam korr. aus quę SG670
+10 am Rande Specialem dignitatem VD38
+11 invice korr. aus invicem SG670
+12 caritatis SG670
+13 am Rande Tribuit dedit contulit VD38
+14 indulsit] indulsit ut korr. aus indulsit SG670
+15 firmitatem korr. aus caritatem O93
+16 iungamur korr. aus vincamur SG670
+17 am Rande Desiderat VD38
+18 am Rande suavitate leticia VD38
+19 iucunditate korr. aus iucuditate VD38
+20 conloquii korr. aus conloquii con P9629; conconloquis VD38
+21 interlinear ut VD38
+22 quod I83
+23 am Rande pervenimus VD38
+24 pertingimus I83; SG670
+25 am Rande pium sanctum VD38
+26 religiosum korr. aus regiosum P9629
+27 am Rande servitutem VD38
+28 dilectionis] dilectionis et SG670
+29 spe] spe in VD38
+30 reddimus korr. aus reddidimus SG670
+31 monstremus korr. aus monstramus V630
+32 am Rande Devocionem voluntatem VD38
+33 am Rande assiduas VD38
+34 am Rande cotidiana VD38
+35 operatione korr. aus opere P9629; cooperatione SG670
+36 am Rande Iungamur VD38
+37 am Rande pervio sinistro contrario VD38
+38 devio korr. aus deviae V630
+39 impie korr. aus piae V630
+40 am Rande derelinquamur VD38
+41 desecramur P9629
+42 fautoris korr. aus factoris SG670
+43 am Rande accidere VD38
+44 am Rande doctrinas VD38
+45 servamus V630; I83
+46 ac V630; N442
+47 Et licet haec possint – Nemini mandavit impie agere] nach der Datierungszeile SG670
+48 haec] haec si I83; SG670
+49 am Rande Male acta cum errore patrata VD38
+50 am Rande Criminationes adversus doctores non debere suscipere nec peregrina iudicia fieri V630
+51 apostolis korr. aus apostolus<P9629, f. 4>
+52 am Rande Iniuria sacerdotum ad christum pertinet P9629; am Rande Criminum accusationes VD38
+53 suscipi korr. aus sussipi VD38; suscipi korr. aus suscipere SG670
+54 am Rande extranea VD38
+55 am Rande Hoc ipsum require in epistola papae innocentii V630
+56 iudicis quam] iudicis nisi korr. aus iudicis V630
+57 suis I83
+58 contringi VD38
+59 est fehlt VD38
+60 vice korr. aus ce P9629
+61 quicquid korr. aus quiquid P9629
+62 qui korr. aus qua V630
+63 am Rande Despicit VD38
+64 am Rande Timenda terrorem inferentia VD38
+65 tamen SG670
+66 am Rande praeparant VD38
+67 am Rande cadant VD38
+68 labantur] labantur aut V630; labantur et SG670
+69 am Rande corruant VD38
+70 qua P9629; VD38; SG670
+71 veritatis korr. aus veritas VD38
+72 placente korr. aus placent P9629
+73 sequente O93; Sequentes korr. aus Sequente N442
+74 omnibus] omnibus ne P9629; N442
+75 omnia eius] eius omnia V630
+76 verorum korr. aus virorum V630; virorum korr. aus verorum I83
+77 am Rande Antiqua vetera VD38
+78 arcana korr. aus cana P9629; canonica korr. aus cano N442; arcana, interlinear antiqua SG670
+79 am Rande De testibus et accusatoribus I83
+80 am Rande Ante prius VD38
+81 am Rande Statutum iudicatum VD38
+82 am Rande invenimus VD38
+83 am Rande De infamis personis V630; am Rande Hi acusare non possunt P9629
+84 am Rande Sacrarum rerum fures VD38
+85 am Rande Incesti sunt qui in proximis crimina committunt VD38
+86 fecerunt korr. aus fecerint V630; I83; fecerint korr. aus fecerit VD38
+87 interlinear u SG670
+88 dixerunt korr. aus dixerint V630; dixerint korr. aus dixerit P9629
+89 am Rande Sortilegi sunt qui per sortem occulta querunt VD38
+90 sortilogos O93; VD38; interlinear vel o V630
+91 am Rande Divini sunt qui parte demonum incantando futura praedicunt VD38
+92 divinosque korr. aus divininosque SG670
+93 concurrerunt korr. aus concurrerint V630; SG670
+94 similesque korr. aus similisque P9629
+95 am Rande Repraehensibiles VD38
+96 am Rande Mortifera perniciosa crudelis VD38
+97 am Rande Intercludi VD38
+98 interdici V630
+99 potius korr. aus potius potius SG670
+100 am Rande Instat VD38
+101 illis I83
+102 minis V630
+103 fecistis korr. aus fecisti P9629
+104 fecisti P9629
+105 ali I83
+106 recti P9629
+107 et a korr. aus et I83
+108 am Rande Decretis praeceptis VD38
+109 constitutis korr. aus constitis N442
+110 am Rande Declinare recedere VD38
+111 am Rande De eo quod dicit super hanc petram aedificabo I83
+112 rerum korr. aus reum V630
+113 am Rande Confirmantur VD38
+114 am Rande Perfectionibus impletionibus VD38
+115 affectibus O93; P9629; effectu SG670
+116 qui VD38
+117 macula I83
+118 est fehlt V630
+119 et] et a korr. aus et P9629
+120 mala korr. aus male P9629; mala] a malo SG670
+121 est fehlt N442
+122 bene fac tecum] benefactum SG670
+123 offer korr. aus offerri P9629
+124 mros P9629
+125 mortebitur korr. aus mortetur P9629; morientur VD38
+126 am Rande possibilitates VD38
+127 exporgens SG670
+128 pauperibus I83; VD38; SG670
+129 a die] adit N442
+130 boni korr. aus bona V630
+131 n O93
+132 am Rande Transeat VD38
+133 depraetereat I83; terreat SG670
+134 Ne SG670
+135 relinques N442; VD38; relinquas SG670
+136 quam I83; quia VD38
+137 am Rande Proiciuntur VD38
+138 deiciuntur korr. aus eiciuntur O93; deiciuntur korr. aus deciuntur V630
+139 sanguinis korr. aus saguinis N442
+140 illo V630; I83
+141 obit N442
+142 am Rande Probatum perfectum nobile VD38
+143 am Rande vel morabitur V630; am Rande Perseverabit VD38
+144 morabitur N442; VD38; SG670
+145 am Rande Acciones VD38
+146 suo fehlt SG670
+147 suo corde] corde suo I83
+148 am Rande Secretis VD38
+149 per SG670
+150 illa SG670
+151 am Rande Inquisitor VD38
+152 et in korr. aus et SG670
+153 illius consistens, qui respicit per fenestram eius et in ianuas illius] illius consistens, qui respicit per fenestras eius et in ianuas korr. aus illius V630
+154 am Rande manens VD38
+155 fenestram V630; P9629; SG670
+156 ianuis korr. aus ianuas SG670
+157 audiens korr. aus audtens P9629
+158 qui fehlt SG670
+159 domu O93
+160 et in parietibus illius fehlt N442; I83; VD38; SG670
+161 am Rande Ponet aedificat VD38
+162 Statuit VD38
+163 suam korr. aus suam suam I83
+164 am Rande Iuxta manus VD38
+165 am Rande Sęculum VD38
+166 am Rande protectione VD38
+167 iecmine P9629
+168 illius, et sub ramis illius morabitur, protegetur sub ramis illius korr. aus illius V630
+169 ramis korr. aus ramas P9629; ramis korr. aus raminis SG670
+170 ramis V630
+171 am Rande ardore libidinis VD38
+172 deum I83; VD38
+173 continen V630
+174 et obviabit illi quasi mater honorificata et quasi mulier a virginitate suscipiet illum fehlt SG670
+175 obviavit V630; P9629; I83
+176 Cibavit O93; V630; P9629; I83; SG670
+177 Cibabit illum] Cibavit illum korr. aus Cibavit V630
+178 pane korr. aus panem V630; SG670; panem I83
+179 potavit O93; V630; P9629; I83
+180 am Rande Conturbabitur VD38
+181 illum et non confundetur et exaltabit illum korr. aus illum I83
+182 fundetur P9629
+183 exaltabit P9629; N442; I83; VD38; SG670
+184 os fehlt V630
+185 implevit V630; P9629; I83; SG670
+186 spiritu fehlt VD38; spiritu korr. aus spiritus SG670
+187 stola VD38; stola korr. aus stolam SG670
+188 vestivet korr. aus vestiget SG670
+189 am Rande leticiam sinceritatem VD38
+190 Iocunditatem korr. aus Iocuditatem SG670
+191 am Rande Recondet VD38
+192 thesaurizavit O93; P9629; V630
+193 nomine korr. aus nomini V630
+194 ęterno korr. aus ęteno SG670
+195 hereditavit V630; P9629
+196 apprehenderunt SG670
+197 homines stulti korr. aus homines N442
+198 am Rande Recedit VD38
+199 veraces] non mendaces korr. aus mendaces SG670
+200 inveniuntur SG670
+201 am Rande Felicitatem ingressum
+202 successunt P9629
+203 am Rande Visionem VD38
+204 am Rande pulchra VD38
+205 suspectiosa O93
+206 opere V630
+207 peccatoris korr. aus peccatores SG670
+208 Sapientia V630; P9629
+209 dei fehlt V630
+210 am Rande Permanebit VD38
+211 laus et korr. aus laus O93
+212 dominum O93
+213 dices V630; P9629
+214 me fehlt SG670
+215 am Rande humiliavit VD38
+216 implanavit V630; I83; VD38; SG670
+217 am Rande Abominationem VD38
+218 exsacramentum P9629; excrementum korr. aus exsecrementum SG670
+219 conservabunt te] conservabunte P9629
+220 placidam VD38
+221 facient VD38
+222 tibi korr. aus ibi O93; ibi V630; I83
+223 am Rande Extende VD38
+224 tuam fehlt V630; P9629
+225 vitam I83
+226 quod, interlinear s SG670
+227 patientia V630
+228 fortis in] fortis korr. aus fortis in P9629
+229 in fehlt SG670
+230 domini V630
+231 ad V630; P9629; in VD38; super SG670
+232 am Rande super timentes VD38
+233 cognoscet SG670
+234 omnem operam] omnia opera SG670
+235 am Rande Studium VD38
+236 et nemini dedit spatium peccandi Non enim concupiscit multitudinem filiorum infidelium et inutilium Ne iocunderis in filiis impiis si multiplicentur ne oblecteris super ipsos si non est timor dei cum illis Non credas vitae illorum et ne respexeris in labores illorum Melior est enim unus timens deum quam mille filii impii Et utile mori sine filiis quam relinquere filios impios Ab uno sensato inhabitabitur patria et a tribus impiis deseretur Multa alia vidit oculus meus et fortiora horum audivit auris mea In synagoga peccantium exardebit ignis in gente incredibili exardescet ira Non exoraverunt pro peccatis suis antiqui gigantes qui destruxerunt confidentes suae virtuti et non pepercit peregrinationi illorum fehlt SG670
+237 am Rande Desiderat VD38
+238 multitudines korr., aus multitudinis V630
+239 fidelium I83
+240 inutilum VD38
+241 am Rande Lęteris VD38
+242 sed O93; si korr. aus sed P9629
+243 multiplicentur korr. aus multiplicetur P9629; N442
+244 nec korr. aus ne V630; nec N442
+245 am Rande Gaudeas delecteris VD38
+246 non V630
+247 utile] utile est VD38
+248 mori korr. aus moris P9629
+249 am Rande Derelinquetur deserta efficietur VD38
+250 horum korr. aus oram P9629
+251 am Rande In congregatione VD38
+252 gignantes VD38
+253 destruxerunt] destructi sunt VD38
+254 sua I83
+255 illos, interlinear id est sodomitas SG670
+256 illos N442; I83; VD38; SG670
+257 in N442
+258 am Rande Abominatus VD38
+259 illos] illos et SG670
+260 pro I83; SG670
+261 superbia korr. aus superbi N442
+262 verbi fehlt N442; SG670
+263 extollentem VD38; extollentes korr. aus extollens SG670
+264 Et sicut] sicut et korr. aus et sicut SG670
+265 congregati sunt korr. aus congregantis P9629
+266 sunt] sunt in SG670
+267 duritia korr. aus duritiam V630; duritam] in duricia VD38
+268 am Rande percussus mortuus VD38; interlinear durę cervicis SG670
+269 cervicatur P9629
+270 am Rande Alienus a superbia vel duricia VD38
+271 Sic korr. aus Si V630; Si P9629; I83; VD38;
+272 correptio SG670
+273 Homo SG670
+274 am Rande paciencia VD38
+275 sufferentia V630; P9629; VD38; sufferentia korr. aus sufferentiam SG670
+276 misericordia V630
+277 misericordia korr. aus msericordia N442
+278 summo korr. aus summ P9629
+279 quis] quis sunt korr. aus qui sunt V630
+280 agnoscar korr. aus agnoscatur P9629
+281 am Rande Magna VD38
+282 et V630
+283 caeli I83; VD38
+284 caelum et fehlt SG670
+285 am Rande Aquarum profunditas VD38
+286 am Rande Viderit VD38
+287 conspexerit korr. aus conspexerint V630
+288 illam V630
+289 more VD38; timore SG670
+290 concucientur korr. aus concientur I83
+291 omnibus his korr. aus omnibus SG670
+292 am Rande Insipiens stultum VD38
+293 insensatum korr. aus inscensatum SG670
+294 am Rande Commocionem furorem VD38
+295 oculus korr. aus oculos VD38
+296 hominis? Nam plurima opera illius sunt in absconsis, sed opera iustitiae eius (V630: illius), quis enarrabit aut quis sustinebit korr. aus hominis V630
+297 opera iustitie korr. aus opera P9629
+298 illius V630
+299 enarrabit V630; enuntiabit] enim abit P9629
+300 sustinebit korr. aus sustinibit P9629
+301 est fehlt N442
+302 a fehlt V630; P9629
+303 am Rande In finem quia tunc omnia peccata manifestantur VD38
+304 malum I83; VD38; SG670
+305 tardus SG670
+306 Omnis korr. aus Omnes V630
+307 Omnis ergo fratres] Ergo fratres Omnis SG670
+308 procedat korr. aus procedit V630; procedit I83
+309 diae I83; die VD38
+310 am Rande Maledictio correptio VD38
+311 am Rande Largitores VD38
+312 am Rande Miseriis aliorum esse pacientes et elemosinas tribuentes VD38
+313 et fehlt P9629
+314 dei V630; P9629; SG670
+315 orem VD38
+316 am Rande Fornicatio specialis est corporis corruptio VD38
+317 Fornicatio korr. aus Fornicationem V630
+318 am Rande Inmundicia est quae fit alio quali modo VD38
+319 pertinent VD38
+320 autem I83; SG670
+321 fornicator korr. aus fornicatio SG670
+322 am Rande Infides peccatores VD38
+323 am Rande hoc est fideles VD38
+324 fili P9629
+325 quod SG670
+326 am Rande participare VD38
+327 am Rande peccatorum VD38
+328 in occulto fehlt V630
+329 am Rande Ipsa redargutio id est repraehensio lumen dicitur VD38
+330 Christus fehlt SG670
+331 insipientes korr. aus pientes I83
+332 tempus korr. aus tempos SG670
+333 am Rande Non enim sunt dies mali quia omnis creatura dei bona sed homines sunt mali quorum malicia sordidantur dies VD38
+334 dei I83
+335 luxoria P9629
+336 impleamini korr. aus implemini V630
+337 spiritu] spiritu sancto I83
+338 salmis P9629; spalmis SG670
+339 am Rande DE RECONCILIATIONE QUAE FIERI NON DEBET NISI AB EPISCOPIS VD38
+340 sallentes P9629; spallentes SG670
+341 cor SG670
+342 omnibus korr. aus omnibus hominibus I83
+343 am Rande De crucis inventione V630; am Rande De inventione sanctae crucis P9629; I83
+344 quę korr. aus qui V630
+345 am Rande Moderno tempore VD38
+346 ecclescie VD38
+347 praedicto korr. aus praedicta P9629; praedicta I83; SG670
+348 am Rande id est festivitate VD38
+349 am Rande honorifice VD38
+350 am Rande Heretici qui in nomine sanctę trinitatis babtizati sunt per manus impositionem reconcilientur V630; am Rande De heriticis reconciliandis P9629
+351 dei fehlt I83; VD38
+352 in fehlt I83
+353 baptizati korr. aus bapti V630
+354 praecipimus korr. aus praecimus VD38
+355 am Rande Quod manus impositio ab aliis perfici non potest nisi a summis sacerdotibus V630
+356 am Rande Misterium VD38
+357 am Rande Honore VD38
+358 am Rande Servandum VD38
+359 perfici non] perfici korr. aus perfici non V630
+360 a korr. aus ad P9629; ad VD38
+361 temporibus korr. aus temp SG670
+362 am Rande Cognoscitur VD38
+363 scitur korr. aus ficitur VD38
+364 am Rande De manus inpositione P9629
+365 quam ab illis, qui eorum locum tenent, umquam korr. aus quę ab aliis V630
+366 perfici korr. aus perfici non V630
+367 praesum SG670
+368 am Rande Inane VD38
+369 ecclesiastica umquam] ecclesiasticum quam VD38
+370 reputabitur VD38; reputantur korr. aus reputatur SG670
+371 am Rande Auxiliante VD38
+372 valeatis korr. aus voleatis VD38
+373 caritas dei korr. aus caritas O93
+374 am Rande Societas participatio VD38
+375 VIII korr. aus LVIII P9629
+376 constantem O93; P9629
+377 conss V630; P9629
+378 EXPLICIT fehlt N442; V630
 
 
 
@@ -426,4 +426,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/065_eusebius_benedictus_dominu.htm" \
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Nuper"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/cum-nuper" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Nuper" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Cum nuper
@@ -43,4 +43,3 @@ Dato a Roma, presso San Pietro, il 20 gennaio 1858, anno dodicesimo del Nostro P
 
 
 
-PAGE  3

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sacrosancta Tridentina Synodus (16 Iulii 1905)"
 author: "Pio X"
 unitType: work
 parentWork: "works/pio_x/hf-p-x-motu-proprio-19050716-sacrosancta-tridentina-synodus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_x/atomized/hf-p-x-motu-proprio-19050716-sacrosancta-tridentina-synodus" data-author="Pio X" data-workhref="works/pio_x/hf-p-x-motu-proprio-19050716-sacrosancta-tridentina-synodus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sacrosancta Tridentina Synodus (16 Iulii 1905)" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. X

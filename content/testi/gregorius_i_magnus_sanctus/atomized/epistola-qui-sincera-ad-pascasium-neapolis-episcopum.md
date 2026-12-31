@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola 'Qui Sincera' ad Pascasium Neapolis Episcopum"
 author: "Gregorius I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_i_magnus_sanctus/atomized/epistola-qui-sincera-ad-pascasium-neapolis-episcopum" data-author="Gregorius I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola 'Qui Sincera' ad Pascasium Neapolis Episcopum" data-chapter="" data-kind="intro"></span>
 
 
 0590-0604- SS Gregorius I Magnus, Epistola Qui Sincera ad Pascasium Neapolis Episcopum
@@ -35,4 +35,3 @@ Perciò la tua fraternità, per quanto con l'aiuto di Dio potrà, li sproni con 
 
 
 
-PAGE  1

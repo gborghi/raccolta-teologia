@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Oratio Contra Turcos"
 author: "Pius II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ii/atomized/oratio-contra-turcos" data-author="Pius II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Oratio Contra Turcos" data-chapter="" data-kind="intro"></span>
 
 
 1458-1464- Pius II - Oratio Contra Turcos
@@ -46,4 +46,3 @@ Verum neque imperator neque rex Franciae neque princeps alius eo superior in Tur
 
 
 
-PAGE  3

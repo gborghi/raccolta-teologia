@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Nuper Pro"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/nuper-pro" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Nuper Pro" data-chapter="" data-kind="intro"></span>
 
 
 + Pio VI Nuper pro
@@ -31,4 +31,3 @@ Dato a Roma, presso San Pietro, sotto l’anello del Pescatore, il 6 marzo 1779,
 
 
 
-PAGE  1

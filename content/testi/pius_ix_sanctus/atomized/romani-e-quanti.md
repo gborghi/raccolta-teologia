@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Romani. e Quanti"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/romani-e-quanti" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Romani. e Quanti" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Romani, e quanti
@@ -32,4 +32,3 @@ Dato a Roma, presso Santa Maria Maggiore, il 14 marzo 1848, anno secondo del Nos
 
 
 
-PAGE  1

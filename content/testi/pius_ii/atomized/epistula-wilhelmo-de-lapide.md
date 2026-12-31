@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistula Wilhelmo de Lapide [1444-06-01]"
 author: "Pius II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ii/atomized/epistula-wilhelmo-de-lapide" data-author="Pius II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistula Wilhelmo de Lapide [1444-06-01]" data-chapter="" data-kind="intro"></span>
 
 
 1444-06-01- Piccolominus Enea [postea Pius II] - Epistula Wilhelmo de Lapide
@@ -33,4 +33,3 @@ ex Vienna, 1. Kalendis junii 1444.
 
 
 
-PAGE  1

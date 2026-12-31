@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Pisauren, Costitutio apostolica, In Italia constituitur Provincia Ecclesiastica Pisaurensis, cuius metropolitana Ecclesia erit Sedes eiusdem nominis, eodemque tempore Ecclesiasticarum Provinciarum Piceni nova fit ordinatio, d. 11 m. 03 a. 2000, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/quo-maiori"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/quo-maiori" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/quo-maiori"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Pisauren, Costitutio apostolica, In Italia constituitur Provincia Ecclesiastica Pisaurensis, cuius metropolitana Ecclesia erit Sedes eiusdem nominis, eodemque tempore Ecclesiasticarum Provinciarum Piceni nova fit ordinatio, d. 11 m. 03 a. 2000, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2000-03-11.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistolae Vagantes"
 author: "Gregorius VII Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_vii_sanctus/atomized/epistolae-vagantes" data-author="Gregorius VII Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistolae Vagantes" data-chapter="" data-kind="intro"></span>
 
 
 GREGORIUS VII: Epistolae Vagantes
@@ -263,4 +263,3 @@ Licet noua consuetudo aecclesiae, nulla fulta auctoritate, numeret inter ieiunia
 
 
 
-PAGE  1

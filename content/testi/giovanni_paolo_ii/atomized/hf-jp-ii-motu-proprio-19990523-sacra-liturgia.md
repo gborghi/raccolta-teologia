@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sacra liturgia, Litterae Apostolicae Motu Proprio datae, d. 23 m. Maii a. 1999, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/hf-jp-ii-motu-proprio-19990523-sacra-liturgia"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/hf-jp-ii-motu-proprio-19990523-sacra-liturgia" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/hf-jp-ii-motu-proprio-19990523-sacra-liturgia"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sacra liturgia, Litterae Apostolicae Motu Proprio datae, d. 23 m. Maii a. 1999, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, motu proprio, 1999-05-23.

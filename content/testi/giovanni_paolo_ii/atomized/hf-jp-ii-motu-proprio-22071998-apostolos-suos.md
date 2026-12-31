@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Apostolos Suos - Ioannes Paulus PP.II - Motu Proprio (die XXI mensis Maii, anno MCMXCVIII)"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/hf-jp-ii-motu-proprio-22071998-apostolos-suos"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/hf-jp-ii-motu-proprio-22071998-apostolos-suos" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/hf-jp-ii-motu-proprio-22071998-apostolos-suos"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Apostolos Suos - Ioannes Paulus PP.II - Motu Proprio (die XXI mensis Maii, anno MCMXCVIII)" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, motu proprio, 1998-07-22.

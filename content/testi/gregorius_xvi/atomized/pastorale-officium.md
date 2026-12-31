@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Pastorale Officium"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/pastorale-officium" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Pastorale Officium" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Pastorale officium
@@ -31,4 +31,3 @@ Dato a Roma, presso Santa Maria Maggiore, sotto l’anello del Pescatore, il 3 l
 
 
 
-PAGE  1

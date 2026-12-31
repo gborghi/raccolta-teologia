@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Taxa S Cancellariae Apostolicae AD 1651 Index"
 author: "Innocentius X"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/innocentius_x/atomized/taxa-s-cancellariae-apostolicae-ad-1651-index" data-author="Innocentius X"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Taxa S Cancellariae Apostolicae AD 1651 Index" data-chapter="" data-kind="intro"></span>
 
 
 Innocentius X, Taxa S Cancellariae Apostolicae AD 1651 Index. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

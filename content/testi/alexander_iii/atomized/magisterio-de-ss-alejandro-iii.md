@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Magisterio de SS Alejandro III"
 author: "Alexander III"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/alexander_iii/atomized/magisterio-de-ss-alejandro-iii" data-author="Alexander III"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Magisterio de SS Alejandro III" data-chapter="" data-kind="intro"></span>
 
 
 Alexander III, Magisterio de SS Alejandro III. Sul sito questa opera è segnata in ES.

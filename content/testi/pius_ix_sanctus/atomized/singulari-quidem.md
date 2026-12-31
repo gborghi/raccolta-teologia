@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Singulari Quidem"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/singulari-quidem" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Singulari Quidem" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Singulari quidem
@@ -43,4 +43,3 @@ Dato a Roma, presso San Pietro, il 17 marzo 1856, nel decimo anno del Nostro Pon
 
 
 
-PAGE  6

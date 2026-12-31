@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Constitutio Apostolica “Praedicate Evangelium” de Curia Romana eiusque servitio pro Ecclesia in mundo (die XIX mensis Martii, anno MMXXII)"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/20220319-costituzione-ap-praedicate-evangelium"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/20220319-costituzione-ap-praedicate-evangelium" data-author="Francesco" data-workhref="works/francesco/20220319-costituzione-ap-praedicate-evangelium"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Constitutio Apostolica “Praedicate Evangelium” de Curia Romana eiusque servitio pro Ecclesia in mundo (die XIX mensis Martii, anno MMXXII)" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, costituzione apostolica, data non letta nell'url.

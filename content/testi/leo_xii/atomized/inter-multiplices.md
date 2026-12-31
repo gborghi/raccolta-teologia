@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Inter Multiplices"
 author: "Leo XII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_xii/atomized/inter-multiplices" data-author="Leo XII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Inter Multiplices" data-chapter="" data-kind="intro"></span>
 
 
 + Leone XII Inter multiplices
@@ -34,4 +34,3 @@ Dato a Roma, presso San Pietro, sotto l’anello del Pescatore, il 20 marzo 1827
 
 
 
-PAGE  1

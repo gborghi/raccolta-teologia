@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quel Dio"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/quel-dio" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quel Dio" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Quel Dio
@@ -36,4 +36,3 @@ Dato a Roma, presso Santa Maria Maggiore, il 5 aprile 1831, anno primo del Nostr
 
 
 
-PAGE  2

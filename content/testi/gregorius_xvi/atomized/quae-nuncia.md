@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quae Nuncia"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/quae-nuncia" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quae Nuncia" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Quae nuncia
@@ -31,4 +31,3 @@ Dato a Roma, presso Santa Maria Maggiore, sotto l’anello del Pescatore, il 4 a
 
 
 
-PAGE  1

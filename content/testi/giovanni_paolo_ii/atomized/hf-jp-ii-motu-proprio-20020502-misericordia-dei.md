@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Litterae Apostolicae Motu proprio datae Misericordia Dei"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/hf-jp-ii-motu-proprio-20020502-misericordia-dei"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/hf-jp-ii-motu-proprio-20020502-misericordia-dei" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/hf-jp-ii-motu-proprio-20020502-misericordia-dei"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Litterae Apostolicae Motu proprio datae Misericordia Dei" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, motu proprio, 2002-05-02.

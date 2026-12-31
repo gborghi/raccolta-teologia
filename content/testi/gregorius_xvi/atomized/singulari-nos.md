@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Singulari Nos"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/singulari-nos" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Singulari Nos" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Singulari Nos
@@ -37,4 +37,3 @@ Dato a Roma, presso San Pietro, il 25 giugno 1834, anno quarto del Nostro Pontif
 
 
 
-PAGE  2

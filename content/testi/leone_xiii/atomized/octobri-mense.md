@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Octobri mense (die 22 Septembris 1891)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/octobri-mense"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/octobri-mense" data-author="Leone XIII" data-workhref="works/leone_xiii/octobri-mense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Octobri mense (die 22 Septembris 1891)" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA ENCYCLICA

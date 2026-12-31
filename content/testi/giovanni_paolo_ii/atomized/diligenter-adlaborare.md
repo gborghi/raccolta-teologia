@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Baghiopolitana, Constitutio Apostolica, Vicariatus Apostolicus Baghiopolitanus ad gradum dignitatemque dioecesis evehitur quae eodem modo appellabitur, d. 10 m. Iulii a. 2004, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/diligenter-adlaborare"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/diligenter-adlaborare" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/diligenter-adlaborare"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Baghiopolitana, Constitutio Apostolica, Vicariatus Apostolicus Baghiopolitanus ad gradum dignitatemque dioecesis evehitur quae eodem modo appellabitur, d. 10 m. Iulii a. 2004, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2004-07-10.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Auctorem Fidei"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/auctorem-fidei" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Auctorem Fidei" data-chapter="" data-kind="intro"></span>
 
 
 + Pio VI Auctorem fidei
@@ -485,4 +485,3 @@ Dato a Roma, presso Santa Maria Maggiore, l’anno dell’Incarnazione di Nostro
 
 
 
-PAGE  18

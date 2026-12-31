@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bulla 'Quam Ardenti'"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/bulla-quam-ardenti" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bulla 'Quam Ardenti'" data-chapter="" data-kind="intro"></span>
 
 
 1752-03-25- SS Benedictus XIV – Bulla ‘Quam Ardenti’
@@ -77,4 +77,3 @@ Cajetanus Amatus.
 
 
 
-PAGE  1

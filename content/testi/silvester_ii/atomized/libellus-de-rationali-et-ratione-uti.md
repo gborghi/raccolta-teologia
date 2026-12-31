@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Libellus de Rationali et Ratione Uti"
 author: "Silvester II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/silvester_ii/atomized/libellus-de-rationali-et-ratione-uti" data-author="Silvester II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Libellus de Rationali et Ratione Uti" data-chapter="" data-kind="intro"></span>
 
 
 0999-1003- Silvester II - Libellus De Rationali Et Ratione Uti
@@ -86,4 +86,3 @@ XVII. Et quoniam, ut arbitror, plane demonstratum est quomodo Ratione uti praedi
 
 
 
-PAGE  1

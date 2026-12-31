@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Religiosi"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/cum-religiosi" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Religiosi" data-chapter="" data-kind="intro"></span>
 
 
 1754-06-26- SS Benedictus XIV - CumReligiosi
@@ -49,4 +49,3 @@ Given at Castelgandolfo on the 26th of June 1754 in the fourteenth year of Our P
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Probe Noscitis"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/probe-noscitis" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Probe Noscitis" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Probe noscitis
@@ -36,4 +36,3 @@ Dato a Roma, presso San Pietro, il 17 maggio 1852, nell’anno sesto del Nostro 
 
 
 
-PAGE  2

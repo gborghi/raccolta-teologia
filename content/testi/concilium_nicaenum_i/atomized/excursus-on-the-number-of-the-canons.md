@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Excursus on The Number Of The Canons"
 author: "Concilium Nicaenum I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_nicaenum_i/atomized/excursus-on-the-number-of-the-canons" data-author="Concilium Nicaenum I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Excursus on The Number Of The Canons" data-chapter="" data-kind="intro"></span>
 
 
 0325- Concilio di Nicea I – Excursus on the number of the canons
@@ -222,4 +222,3 @@ Of the election of a procurator of the poor, and of his duties.
 
 
 
-PAGE  1

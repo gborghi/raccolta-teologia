@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Hymno Trisagio (MPG 95 0021 0066)"
 author: "Iohannes Damascenus Sanctus"
 unitType: work
 parentWork: "works/iohannes_damascenus_sanctus/de-hymno-trisagio-mpg-95-0021-0066"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_damascenus_sanctus/atomized/de-hymno-trisagio-mpg-95-0021-0066" data-author="Iohannes Damascenus Sanctus" data-workhref="works/iohannes_damascenus_sanctus/de-hymno-trisagio-mpg-95-0021-0066"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Hymno Trisagio (MPG 95 0021 0066)" data-chapter="" data-kind="intro"></span>
 
 
 0675-0749- Iohannes Damascenus, Sanctus, De Hymno Trisagio (MPG 95 0021 0066). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

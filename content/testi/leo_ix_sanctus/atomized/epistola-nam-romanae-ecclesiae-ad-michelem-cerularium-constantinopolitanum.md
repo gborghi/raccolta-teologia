@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola 'Nam Romanae Ecclesiae' ad Michelem Cerularium Constantinopolitanum"
 author: "Leo IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_ix_sanctus/atomized/epistola-nam-romanae-ecclesiae-ad-michelem-cerularium-constantinopolitanum" data-author="Leo IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola 'Nam Romanae Ecclesiae' ad Michelem Cerularium Constantinopolitanum" data-chapter="" data-kind="intro"></span>
 
 
 Leo IX Sanctus, Epistola 'Nam Romanae Ecclesiae' ad Michelem Cerularium Constantinopolitanum. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

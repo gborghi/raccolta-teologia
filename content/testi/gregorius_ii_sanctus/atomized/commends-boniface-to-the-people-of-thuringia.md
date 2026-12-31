@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Commends Boniface To The People Of Thuringia"
 author: "Gregorius II Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_ii_sanctus/atomized/commends-boniface-to-the-people-of-thuringia" data-author="Gregorius II Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Commends Boniface To The People Of Thuringia" data-chapter="" data-kind="intro"></span>
 
 
 0724-12-01- SS Gregorius II - Commends Boniface to the People of Thuringia
@@ -33,4 +33,3 @@ Build him a house, therefore, where he can dwell as your father and bishop; buil
 
 
 
-PAGE  1

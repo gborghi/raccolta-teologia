@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Caelestis Pastor"
 author: "Innocentius XI Beatus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/innocentius_xi_beatus/atomized/caelestis-pastor" data-author="Innocentius XI Beatus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Caelestis Pastor" data-chapter="" data-kind="intro"></span>
 
 
 Dalla Costituzione "Caelestis Pastor"
@@ -89,4 +89,3 @@ Errori quietistici di Miguel de Molinos
 68. Non c’è nessuna facoltà o giurisdizione al mondo per prescrivere che si manifestino le lettere del direttore spirituale che riguardano l’interno dell’anima: e perciò bisogna riconoscere che questo è un insulto del diavolo.
 [Censura:] Queste proposizioni quindi, come eretiche [3 13-15 41-53], sospette [vicine all’eresia: 21 23 57 60s; in odore di eresia: 2 4-10 12 16-19 31s 35s 55s 58], erronee [4-6 8-10 13-19 21s 24 32 35 41-53 58], scandalose [6 9-11 14-20 24s 30-52 54 58-60 63s 66], blasfeme [10 14s 41-53 60], offensive per le orecchie pie [6 30 58], temerarie [11 14s 17-20 23s 26s 30- 35 38s 41-68], atte a dissolvere la disciplina cristiana [10 16 21s 24s 31 35 38s 41-52 59 65s], eversive [68], sediziose [65] rispettivamente ... condanniamo ... . Condanniamo inoltre ... tutti i libri e tutte le opere in qualunque luogo e in qualunque lingua stampate, e anche tutti i manoscritti dello stesso Miguel de Molinos.
 
-PAGE  4

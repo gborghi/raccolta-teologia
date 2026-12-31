@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Psalmus Contra Partem Donati"
 author: "Augustinus Sanctus"
 unitType: work
 parentWork: "works/augustinus_sanctus/psalmus-contra-partem-donati"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/augustinus_sanctus/atomized/psalmus-contra-partem-donati" data-author="Augustinus Sanctus" data-workhref="works/augustinus_sanctus/psalmus-contra-partem-donati"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Psalmus Contra Partem Donati" data-chapter="" data-kind="intro"></span>
 
 
 AUGUSTINUS HIPPONENSIS
@@ -56,7 +56,7 @@ Propter hoc Dominus noster
 voluit nos praemonere
 10
 comparans regnum caelorum
-reticulo misso in mare  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N1" 1.
+reticulo misso in mare  1.
  
 Congregavit multos pisces
 omne genus hinc et inde,
@@ -71,7 +71,7 @@ Quisquis novit Evangelium,
 recognoscat cum timore.
 15
 Videt reticulum Ecclesiam,
-videt hoc saeculum mare  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N2" 2;
+videt hoc saeculum mare  2;
  
 genus autem mixtum piscis,
 iustus est cum peccatore;
@@ -119,13 +119,13 @@ quia possint causam Librorum
 excusare de timore,
  
 quo Petrus Christum negavit,
-dum terreretur de morte  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N3" 3.
+dum terreretur de morte  3.
 30
 Modo quo pacto excusabunt
 factum altare contra altare?
  
 Et pace Christi conscissa
-ut spem ponant in homine  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N4" 4,
+ut spem ponant in homine  4,
  
 quod persecutio non fecit,
 ipsi fecerunt in pace.
@@ -146,7 +146,7 @@ a pseudoprophetis istis,
 qui nos quaerunt devorare.
  
 Maledictum cor lupinum
-contegunt ovina pelle  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N5" 5.
+contegunt ovina pelle  5.
  
 Nomen iusti ovina pellis,
 schisma est in lupino corde.
@@ -230,7 +230,7 @@ modo verum iudicate.
  
 60
 Ecce quam bonum et iocundum
-fratres in unum habitare  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N6" 6.
+fratres in unum habitare  6.
  
 Audite vocem prophetae
 ut sitis in unitate.
@@ -443,7 +443,7 @@ quasi vos aliquis vetet iam
 recedere ab errore.
  
 Sed superbia vos ligavit
-in cathedra pestilentiae  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N7" 7.
+in cathedra pestilentiae  7.
  
  
  
@@ -562,7 +562,7 @@ haec probatur permisisse,
 fustes et ignes privatos
 et insaniam sine lege.
  
-Quia scriptum est: Reconde gladium  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N8" 8
+Quia scriptum est: Reconde gladium  8
 scelus non putant in fuste
  
 non ut homo non moriatur,
@@ -575,7 +575,7 @@ Sed tamen si miserentur
 occidunt et uno fuste.
  
 Fustes Israeles vocant
-quod Deus dixit cum honore  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N9" 9,
+quod Deus dixit cum honore  9,
  
 ut plus vastent ipsum nomen
 quam corpus quod caedunt inde.
@@ -614,7 +614,7 @@ Dixit Ezechiel sanctus
 quosdam consignatos esse,
  
 qui gemunt peccata fratrum
-et non separantur inde  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N10" 10.
+et non separantur inde  10.
  
 Sic nos propter malos fratres
 non separemur a matre,
@@ -641,10 +641,10 @@ Iohannes Baptista dixit
 tunc ad Iudaeos aperte,
  
 quod hos tamquam aream suam
-nosset Christus ventilare  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N11" 11.
+nosset Christus ventilare  11.
 180
 Misit in messem operarios
-discipulos praedicare  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N12" 12,
+discipulos praedicare  12,
  
 per quos area collecta est
 et ventilata de cruce.
@@ -652,16 +652,16 @@ et ventilata de cruce.
 Tunc iusti tamquam frumentum
 Ecclesiam impleverunt caste
  
-vendentes quae possidebant  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N13" 13
+vendentes quae possidebant  13
 et mundo dicentes vale.
  
 Illi tamquam semen erant,
-quod toto dispersum est orbe  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N14" 14
+quod toto dispersum est orbe  14
 185
 ut alia surgeret messis,
 quae ventilanda est in fine,
  
-et crescit inter zizania  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N15" 15,
+et crescit inter zizania  15,
 quia sunt haereses ubique;
  
 huius palea sunt iniusti,
@@ -686,7 +686,7 @@ Certe et prior habebat sanctos,
 sicut ostendunt Scripturae.
  
 Nam et septem milia virorum
-Deus se dixit reliquisse  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N16" 16,
+Deus se dixit reliquisse  16,
  
 et sacerdotes et reges
 multi iusti sunt in lege.
@@ -701,7 +701,7 @@ Multa scelera admittebat
 iniquus populus ille,
  
 idolis sacrificatum est,
-tot occisi sunt prophetae  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N17" 17,
+tot occisi sunt prophetae  17,
  
 et nemo tamen iustorum
 recessit ab unitate.
@@ -731,7 +731,7 @@ quae per orbem totum crescit,
 plura debet sustinere.
 205
 Habet iam Domini exemplum
-et in Iuda traditore  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N18" 18.
+et in Iuda traditore  18.
  
 Hunc inter bonos ferebat,
 hunc misit et praedicare.
@@ -743,7 +743,7 @@ quia qui iudici credebant
 non curabant de praecone.
  
 Quando dedit sanctam cenam,
-nec tunc illum exclusit inde  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N19" 19,
+nec tunc illum exclusit inde  19,
 210
 et posset per illum tradi,
 etiam si inde exisset ante.
@@ -785,7 +785,7 @@ Quid ab eis acceperunt,
 si non habebant quid dare?
  
 Legite quomodo adulter
-puniatur in sancta lege  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N20" 20;
+puniatur in sancta lege  20;
  
 non enim dicere potest,
 quia peccavit a timore.
@@ -800,7 +800,7 @@ qui nondum eramus vel nati
 in illa persecutione?
  
 Et scriptum est peccata patrum
-ad iustos non pertinere  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N21" 21;
+ad iustos non pertinere  21;
  
 sed nemo dat fructum bonum
 si praecisus est de vite.
@@ -848,7 +848,7 @@ et in ordine illo patrum
 quis cui successit videte:
 240
 ipsa est petra quam non vincunt
-superbae inferorum portae  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N22" 22
+superbae inferorum portae  22
  
  
  
@@ -926,10 +926,10 @@ iterum enim respondemus:
 Hoc fecissetis et ante.
  
 Non enim peiores erant
-illo Iuda traditore  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N23" 23,
+illo Iuda traditore  23,
  
 cum quo Apostoli acceperunt
-primum sacramentum cenae  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N24" 24,
+primum sacramentum cenae  24,
  
 cum tanti sceleris reum
 inter se iam scirent esse;
@@ -983,7 +983,7 @@ Ego Catholica dicor
 et vos de Donati parte.
  
 Iussit me apostolus Paulus
-pro regibus mundi orare  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N25" 25;
+pro regibus mundi orare  25;
 280
 vos invidetis quod reges
 iam sunt in christiana fide.
@@ -998,7 +998,7 @@ et obliti estis Prophetas,
 qui illud praedixerunt ante,
  
 quod gentium reges magni
-missuri essent dona Ecclesiae  HYPERLINK "http://www.sant-agostino.it/latino/salmo_contro_donato/salmo_contro_donato_note.htm" \l "N26" 26.
+missuri essent dona Ecclesiae  26.
 285
 Quae dona cum respuistis,
 ostendistis vos non esse
@@ -1071,4 +1071,3 @@ nos damus, exigit ille.
 25 - Cf 1 Tim 2, 1-2.
 26 - Cf Ps 71, 10.
 
-PAGE  7

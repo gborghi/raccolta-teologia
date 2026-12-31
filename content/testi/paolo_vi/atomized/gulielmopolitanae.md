@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Gulielmopolitanae et Paramariboënsis, Constitutio Apostolica, Dioeceses Gulielmopolitana et Paramariboënsis, adhuc Sedi Apostolicae directo subiectae, metropolitanae Sedi Portus Hispaniae suffraganeae declarantur, d. 29 m. Iulii a. 1968, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/gulielmopolitanae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/gulielmopolitanae" data-author="Paolo VI" data-workhref="works/paolo_vi/gulielmopolitanae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Gulielmopolitanae et Paramariboënsis, Constitutio Apostolica, Dioeceses Gulielmopolitana et Paramariboënsis, adhuc Sedi Apostolicae directo subiectae, metropolitanae Sedi Portus Hispaniae suffraganeae declarantur, d. 29 m. Iulii a. 1968, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1968-07-29.

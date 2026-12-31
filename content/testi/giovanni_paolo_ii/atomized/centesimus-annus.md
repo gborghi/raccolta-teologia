@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Centesimus annus, Litterae Encyclicae saeculo ipso encyclis ab editis Litteris Rerum Novarum transacto, I Maii MCMXCI, Ioannes Paulus PP.II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/centesimus-annus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/centesimus-annus" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/centesimus-annus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Centesimus annus, Litterae Encyclicae saeculo ipso encyclis ab editis Litteris Rerum Novarum transacto, I Maii MCMXCI, Ioannes Paulus PP.II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, enciclica, 1991-05-01.

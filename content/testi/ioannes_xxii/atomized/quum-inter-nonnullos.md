@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quum Inter Nonnullos"
 author: "Ioannes XXII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/ioannes_xxii/atomized/quum-inter-nonnullos" data-author="Ioannes XXII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quum Inter Nonnullos" data-chapter="" data-kind="intro"></span>
 
 
 1323-11-12- Ioannis XXII - Quum inter nonnullos
@@ -52,4 +52,3 @@ Ioannis XXII
 
 
 
-PAGE  1

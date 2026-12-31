@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bulla 'In Apostolatus Culmine'"
 author: "Paulus III"
 unitType: work
 tags:
@@ -10,10 +10,10 @@ tags:
 <div class="atom-reader" data-work="testi/paulus_iii/atomized/bulla-in-apostolatus-culmine" data-author="Paulus III"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bulla 'In Apostolatus Culmine'" data-chapter="" data-kind="intro"></span>
 
 
-1538-10-28- Paulus III – Bulla ‘ HYPERLINK "http://www3.usal.es/alfonsoix/historia/salamanca/coleccion/colec_19.htm" In apostolatus culmine’
+1538-10-28- Paulus III – Bulla ‘ In apostolatus culmine’
 
 
 1538, octubre, 28.  Roma.  Bula de fundación de la Universidad de Santo Domingo (Isla Española), en el convento de los dominicos, expedida por Pauto III.
@@ -33,4 +33,3 @@ El original se ha perdido.  Se conserva el fiat autógrafo del papa a la súplic
 
 
 
-PAGE  1

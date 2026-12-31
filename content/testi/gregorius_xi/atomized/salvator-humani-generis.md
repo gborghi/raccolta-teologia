@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Salvator Humani Generis"
 author: "Gregorius XI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xi/atomized/salvator-humani-generis" data-author="Gregorius XI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Salvator Humani Generis" data-chapter="" data-kind="intro"></span>
 
 
 Salvator humani generis
@@ -29,4 +29,3 @@ A tutti i fedeli cristiani Noi ordiniamo, mediante scritti apostolici, di non fa
 (12) L'erede non è tenuto a rispondere del furto o della rapina perpetrata da colui cui succede nell'eredità: questo è erroneo per lo meno nel foro della coscienza.
 [Censura: gli scritti siano condannati in quanto] falsi, temerari, iniqui e ingiusti, e in alcune parti anche eretici e scismatici, risultando contrari ai buoni costumi e pericolosi per le anime.
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Gravissimi Supremi"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/gravissimi-supremi" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Gravissimi Supremi" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Gravissimum supremi
@@ -36,4 +36,3 @@ Il ponderoso ministero del Supremo Apostolato, che Ci fu conferito senza merito,
 18.	Poniamo fine a questa Lettera, perché non sembri un po’ troppo lunga, mettendovi sotto gli occhi l’esempio del Santo Re Giosafat. I Sacerdoti, come ministri, andavano incontro al Re vincitore e "insegnavano al popolo di Giuda avendo il libro della legge del Signore, e percorrevano tutte le città di Giuda ed erudivano il popolo" (2Cr 17,9). Né bastò al Re l’opera dei Sacerdoti, ma egli stesso si recò presso il popolo di Bersabea "fino al monte Efraim e li richiamò al Signore, Dio dei loro padri" (2Cr 19,4), come viene detto al cap. 19. Stabilite di imitarlo; e non solo mandate i Sacerdoti attraverso le Diocesi, ma voi stessi percorretele tutte le volte che problemi più gravi ve lo permettano. Così il popolo, toccato dalla vostra presenza e dalla vostra virtù, sarà più infervorato ad imboccare la strada del Signore. Se c’è da sopportare qualche incomodo, commuoverete Dio più facilmente a questa condizione, che non vi faccia pagare per la negligenza con cui trascuraste di visitare la Diocesi – restando in Sede – quando era necessario: ciò che sappiamo per certo essere accaduto ad alcuni di voi. E non mancheranno i provvedimenti della Provvidenza Apostolica a questo male che si trascina nel tempo. Frattanto non tralasceremo di ricordare Voi e il vostro gregge, tutte le volte che celebreremo all’altare.
 A Voi e al Popolo affidato alle Vostre cure, impartiamo di cuore la Benedizione Apostolica.
 Dato a Roma, presso Santa Maria Maggiore, l’8 settembre 1745, anno sesto del Nostro Pontificato.
-PAGE  3

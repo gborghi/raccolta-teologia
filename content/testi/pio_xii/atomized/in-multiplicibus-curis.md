@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Multiplicibus curis, die XXIV m. Octobris, A.D. MCMXLVIII - Pius PP. XII, Epistula Encyclica"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/in-multiplicibus-curis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/in-multiplicibus-curis" data-author="Pio XII" data-workhref="works/pio_xii/in-multiplicibus-curis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Multiplicibus curis, die XXIV m. Octobris, A.D. MCMXLVIII - Pius PP. XII, Epistula Encyclica" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 1948-10-24.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Valde solliciti, die XXX m. Novembris A.D. MCMLII - Pius PP. XII, Motu Proprio"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/hf-p-xii-motu-proprio-19521130-valde-solliciti"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/hf-p-xii-motu-proprio-19521130-valde-solliciti" data-author="Pio XII" data-workhref="works/pio_xii/hf-p-xii-motu-proprio-19521130-valde-solliciti"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Valde solliciti, die XXX m. Novembris A.D. MCMLII - Pius PP. XII, Motu Proprio" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, motu proprio, 1952-11-30.

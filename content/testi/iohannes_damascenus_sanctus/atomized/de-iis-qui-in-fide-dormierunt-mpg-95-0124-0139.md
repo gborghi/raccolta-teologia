@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Iis Qui in Fide Dormierunt (MPG 95 0124 0139)"
 author: "Iohannes Damascenus Sanctus"
 unitType: work
 parentWork: "works/iohannes_damascenus_sanctus/de-iis-qui-in-fide-dormierunt-mpg-95-0124-0139"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_damascenus_sanctus/atomized/de-iis-qui-in-fide-dormierunt-mpg-95-0124-0139" data-author="Iohannes Damascenus Sanctus" data-workhref="works/iohannes_damascenus_sanctus/de-iis-qui-in-fide-dormierunt-mpg-95-0124-0139"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Iis Qui in Fide Dormierunt (MPG 95 0124 0139)" data-chapter="" data-kind="intro"></span>
 
 
 0675-0749- Iohannes Damascenus, Sanctus, De Iis Qui in Fide Dormierunt (MPG 95 0124 0139). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

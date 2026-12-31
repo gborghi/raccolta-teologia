@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quae Honorem Conditoris Omnium"
 author: "Innocentius IV"
 unitType: work
 tags:
@@ -10,10 +10,10 @@ tags:
 <div class="atom-reader" data-work="testi/innocentius_iv/atomized/quae-honorem-conditoris-omnium" data-author="Innocentius IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quae Honorem Conditoris Omnium" data-chapter="" data-kind="intro"></span>
 
 
-1247-10-01- SS Innocentius IV -  HYPERLINK "http://www.papalencyclicals.net/Innoc04/i4carmrl.htm" Quae Honorem Conditoris Omnium
+1247-10-01- SS Innocentius IV -  Quae Honorem Conditoris Omnium
 
 Whatever Is for the Honor of the Creator of All 
 Quae honorem conditoris omnium 
@@ -88,4 +88,3 @@ Given at Lyons of the first of October in the fifth year of our pontificate.
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Mirificus eventus - Constitutio apostolica"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/mirificus-eventus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/mirificus-eventus" data-author="Paolo VI" data-workhref="works/paolo_vi/mirificus-eventus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Mirificus eventus - Constitutio apostolica" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1965-12-07.

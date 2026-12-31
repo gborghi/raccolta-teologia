@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Apostolica Constitutio 'Quo Graviora'"
 author: "Leo XII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_xii/atomized/apostolica-constitutio-quo-graviora" data-author="Leo XII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Apostolica Constitutio 'Quo Graviora'" data-chapter="" data-kind="intro"></span>
 
 
 1826-03-13- SS Leo XII - Quo Graviora
@@ -91,4 +91,3 @@ For the perpetual remembrance of the matter.
 
 
 
-PAGE  1

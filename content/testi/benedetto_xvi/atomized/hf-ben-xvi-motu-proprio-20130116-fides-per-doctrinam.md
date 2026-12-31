@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Fides per doctrinam, die XVI mensis Ianuarii, anno Domini MMXIII - Benedictus XVI, Motu proprio"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/hf-ben-xvi-motu-proprio-20130116-fides-per-doctrinam"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/hf-ben-xvi-motu-proprio-20130116-fides-per-doctrinam" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/hf-ben-xvi-motu-proprio-20130116-fides-per-doctrinam"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Fides per doctrinam, die XVI mensis Ianuarii, anno Domini MMXIII - Benedictus XVI, Motu proprio" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, motu proprio, 2013-01-16.

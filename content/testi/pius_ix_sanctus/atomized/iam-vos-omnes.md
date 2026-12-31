@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Iam Vos Omnes"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/iam-vos-omnes" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Iam Vos Omnes" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Iam vos omnes
@@ -33,4 +33,3 @@ Dato a Roma, presso San Pietro, il 13 settembre 1868, ventitreesimo anno del Nos
 
 
 
-PAGE  2

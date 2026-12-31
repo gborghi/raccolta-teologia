@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Constitutiones (Cherubini vol 4 ff 295-295)"
 author: "Urbanus VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/urbanus_vi/atomized/constitutiones-cherubini-vol-4-ff-295-295" data-author="Urbanus VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Constitutiones (Cherubini vol 4 ff 295-295)" data-chapter="" data-kind="intro"></span>
 
 
 Urbanus VI, Constitutiones (Cherubini vol 4 ff 295-295). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

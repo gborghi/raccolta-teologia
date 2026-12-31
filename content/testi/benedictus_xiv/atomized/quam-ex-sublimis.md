@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quam Ex Sublimis"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/quam-ex-sublimis" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quam Ex Sublimis" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Quam ex sublimi
@@ -28,4 +28,3 @@ Per il resto, Venerabili Fratelli, Diletti Figli, Noi vi accompagniamo con le st
 Pertanto, conforme al principio della saggezza Apostolica e della Nostra Autorità, coerente soprattutto nel procurare la salute delle anime, principio da Noi accolto e a ciascuno di voi prescritto, vedete quanto grande sia l’impegno della missione apostolica a ciascuno di voi congiunto: per esso adoperatevi, in modo che attraverso continui travagli, vigilanza e sollecitudine pastorale, possiate ottenere che non perisca nessuno dei fedeli di Cristo a voi affidati e dei quali si dovrà render ragione al Supremo Principe dei Pastori ed eterno giudice; che tutti conseguano l’eterna salvezza e che a voi sia attribuita da Dio, giusto rimuneratore, la mercede dovuta ai vostri meriti. Noi frattanto, Venerabili Fratelli, diletti Figli, con l’aiuto del presidio celeste, con tanto affetto impartiamo l’Apostolica Benedizione anche ai popoli delle vostre Diocesi.
 7.	Vogliamo poi che, ricevutala presente lettera o anche copie stampate di essa e sottoscritte dal Prefetto e dal Segretario (in carica secondo le circostanze) della Congregazione dei Venerabili Fratelli Nostri Cardinali di Santa Romana Chiesa preposti agli uffici di Propaganda della Fede e munite del sigillo della stessa Congregazione, si presti ad esse la stessa fede che si presterebbe a questa stessa presente Lettera se fosse esibita o mostrata.
 Dato a Roma, presso Santa Maria Maggiore, sotto l’anello del Pescatore, il giorno 8 agosto 1755, nell’anno decimoquinto del Nostro Pontificato.
-PAGE  3

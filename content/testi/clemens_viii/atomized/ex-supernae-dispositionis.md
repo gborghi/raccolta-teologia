@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ex Supernae Dispositionis"
 author: "Clemens VIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_viii/atomized/ex-supernae-dispositionis" data-author="Clemens VIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ex Supernae Dispositionis" data-chapter="" data-kind="intro"></span>
 
 
 1595, octubre, 7. Frascati. Bula de aprobación de la Universidad de México, otorgada por Clemente VIII, con los privilegios de Salamanca y demás universidades hispánicas.
@@ -26,4 +26,3 @@ AGI: Patronato, 183, ramo 1º, orig. perg., de donde se ha tomado el texto. Ed.:
 
 
 
-PAGE  1

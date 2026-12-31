@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Summo Iugiter"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/summo-iugiter" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Summo Iugiter" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Summo iugiter
@@ -51,4 +51,3 @@ Dato a Roma, presso San Pietro, sotto l’anello del Pescatore, il 27 maggio 183
 
 
 
-PAGE  3

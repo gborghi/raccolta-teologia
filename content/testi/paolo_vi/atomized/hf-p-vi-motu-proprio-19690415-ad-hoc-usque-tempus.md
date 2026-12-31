@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ad hoc usque tempus - Iuridicae quaedam Patrum Cardinalium rationes definiuntur quoad suos Titulos vel Diaconias in Urbe, Litterae Apostolicae Motu Proprio datae, Die 15 m. Aprilis a. 1969, Paulus PP.VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/hf-p-vi-motu-proprio-19690415-ad-hoc-usque-tempus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/hf-p-vi-motu-proprio-19690415-ad-hoc-usque-tempus" data-author="Paolo VI" data-workhref="works/paolo_vi/hf-p-vi-motu-proprio-19690415-ad-hoc-usque-tempus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ad hoc usque tempus - Iuridicae quaedam Patrum Cardinalium rationes definiuntur quoad suos Titulos vel Diaconias in Urbe, Litterae Apostolicae Motu Proprio datae, Die 15 m. Aprilis a. 1969, Paulus PP.VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, motu proprio, 1969-04-15.

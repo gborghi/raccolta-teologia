@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistolae et Diplomata [001-205]"
 author: "Silvester II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/silvester_ii/atomized/epistolae-et-diplomata" data-author="Silvester II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistolae et Diplomata [001-205]" data-chapter="" data-kind="intro"></span>
 
 
 0999-1003- Silvester II - Epistolae Et Diplomata [001-205]
@@ -600,7 +600,7 @@ EPISTOLA CLXXV. AD E. ARCHIEPISCOPUM TREVIRENSEM.
 Pervenit, beatissime Pater, gladius usque ad animam: gladiis hostium undique perstringimur. Hinc fide promissa regibus Francorum urgemur. Hinc potestati principis Caroli regnum ad se revocantis addicti, permutare dominos, aut exsules fieri cogimur. Hoc solum spei superest, quod vos praescia divinitas germanitate quadam nobis devinxit, et ut  invicem onera portemus effecit. Ad vos itaque confugimus tanquam ad rectum praesidium, tanquam ad aram prudentiae, tanquam ad divinarum atque humanarum legum interpretes. Eruntque perlata consulta filiis vestris coelestia oracula.
 
 EPISTOLA CLXXVI. G. SAL. DICIT R. SIBI DILECTO.
-Grandia quidem poscis, dulcissime frater, sed tuis meritis non indebita. Nam quid est tam optabile quod benevolentia tua non promereatur? quid tam humile quod conferri amicis haec tempora sinant? Itaque cum tibi desit artifex medendi, nobis remediorum materia, supersedimus describere ea quae medicorum peritissimi utilia judicaverint vitiato jecori. Quem morbum tu corrupte postuma, nostri  apostema, Celsus Cornelius a Graecis <NOBR>ἡπατικόν</NOBR> dicit appellari.
+Grandia quidem poscis, dulcissime frater, sed tuis meritis non indebita. Nam quid est tam optabile quod benevolentia tua non promereatur? quid tam humile quod conferri amicis haec tempora sinant? Itaque cum tibi desit artifex medendi, nobis remediorum materia, supersedimus describere ea quae medicorum peritissimi utilia judicaverint vitiato jecori. Quem morbum tu corrupte postuma, nostri  apostema, Celsus Cornelius a Graecis ἡπατικόν dicit appellari.
 
 EPISTOLA CLXXVII. AD ROMULFUM ABBATEM SENONENSEM.
 Magno curarum pondere in momento temporis alleviatum iri existimamus deliberationibus nostris ad utile et honestum aeque inflexis. Quod utique puris affectibus vestris in divina speculatione ut coeptum, ita consummandum est. Sicque aptiori loco mutua perfruendum charitate
@@ -735,4 +735,3 @@ EPISTOLA CCXVI. AD ARNULFUM REMENSEM ARCHIEPISCOPUM.
 
 
 
-PAGE  1

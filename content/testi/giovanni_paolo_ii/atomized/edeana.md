@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Edeana, die altero et vicesimo mensis Martii, anno Domini millesimo nongentesimo nonagesimo tertio - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/edeana"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/edeana" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/edeana"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Edeana, die altero et vicesimo mensis Martii, anno Domini millesimo nongentesimo nonagesimo tertio - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1993-03-22.

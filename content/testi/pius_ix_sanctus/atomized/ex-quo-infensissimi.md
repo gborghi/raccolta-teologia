@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ex Quo Infensissimi"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/ex-quo-infensissimi" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ex Quo Infensissimi" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Ex quo infensissimi
@@ -28,4 +28,3 @@ Dato a Roma, presso San Pietro, sotto l’anello del Pescatore, il 14 novembre 1
 
 
 
-PAGE  1

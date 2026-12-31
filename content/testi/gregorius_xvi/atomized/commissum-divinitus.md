@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Commissum Divinitus"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/commissum-divinitus" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Commissum Divinitus" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Commissum divinitus
@@ -62,4 +62,3 @@ Dato a Roma, presso San Pietro, il 17 maggio 1835, anno quinto del Nostro Pontif
 
 
 
-PAGE  5

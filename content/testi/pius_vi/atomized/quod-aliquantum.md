@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quod Aliquantum"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/quod-aliquantum" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quod Aliquantum" data-chapter="" data-kind="intro"></span>
 
 
 + Pio VI Quod aliquantum
@@ -81,4 +81,3 @@ Dato a Roma, presso San Pietro, sotto l’anello del Pescatore, il 10 marzo 1791
 
 
 
-PAGE  17

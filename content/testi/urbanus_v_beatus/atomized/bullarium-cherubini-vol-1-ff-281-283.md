@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 1 ff 281-283)"
 author: "Urbanus V Beatus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/urbanus_v_beatus/atomized/bullarium-cherubini-vol-1-ff-281-283" data-author="Urbanus V Beatus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 1 ff 281-283)" data-chapter="" data-kind="intro"></span>
 
 
 Urbanus V Beatus, Bullarium (Cherubini vol 1 ff 281-283). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

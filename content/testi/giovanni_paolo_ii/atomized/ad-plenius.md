@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Maralalensis, Constitutio Apostolica, In Kenia nova conditur dioecesis Maralalensis, d. 15 m. Iunii a. 2001, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/ad-plenius"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/ad-plenius" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/ad-plenius"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Maralalensis, Constitutio Apostolica, In Kenia nova conditur dioecesis Maralalensis, d. 15 m. Iunii a. 2001, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2001-06-15.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Summi Apostolatus"
 author: "Clemens XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_xiv/atomized/cum-summi-apostolatus" data-author="Clemens XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Summi Apostolatus" data-chapter="" data-kind="intro"></span>
 
 
 Clemente XIV 1769-1774

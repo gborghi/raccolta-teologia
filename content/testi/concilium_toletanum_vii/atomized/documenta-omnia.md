@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Toletanum VII — Documenta Omnia"
 author: "Concilium Toletanum VII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_toletanum_vii/atomized/documenta-omnia" data-author="Concilium Toletanum VII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Toletanum VII — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0646-0646- Concilium Toletanum VII - Documenta Omnia
@@ -459,4 +459,3 @@ O93, f. 81va; V630, f. 149vb; W411, f. 136v; V1341, f. 85vb; E97, f. 324va
 
 
 
-PAGE  10

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Perusinae, Constitutio Apostolica, Provincia ecclesiastica Perusina in Italia conditur, d. 15 m. Augusti a. 1972, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/perusinae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/perusinae" data-author="Paolo VI" data-workhref="works/paolo_vi/perusinae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Perusinae, Constitutio Apostolica, Provincia ecclesiastica Perusina in Italia conditur, d. 15 m. Augusti a. 1972, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1972-08-15.

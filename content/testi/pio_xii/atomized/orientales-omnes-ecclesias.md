@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Orientales omnes Ecclesias, Litterae Encyclicae, CCCL elapsis annis, ex quo Ruthenorum Ecclesia Apostolicae Sedi feliciter coagmentata est, d. 23 m. Decembris a. 1945, Pius PP. XII"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/orientales-omnes-ecclesias"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/orientales-omnes-ecclesias" data-author="Pio XII" data-workhref="works/pio_xii/orientales-omnes-ecclesias"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Orientales omnes Ecclesias, Litterae Encyclicae, CCCL elapsis annis, ex quo Ruthenorum Ecclesia Apostolicae Sedi feliciter coagmentata est, d. 23 m. Decembris a. 1945, Pius PP. XII" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 1945-12-23.

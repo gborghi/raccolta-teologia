@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Exhortatio ad Sponsam Christi"
 author: "Athanasius Sanctus"
 unitType: work
 parentWork: "works/athanasius_sanctus/exhortatio-ad-sponsam-christi"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/athanasius_sanctus/atomized/exhortatio-ad-sponsam-christi" data-author="Athanasius Sanctus" data-workhref="works/athanasius_sanctus/exhortatio-ad-sponsam-christi"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Exhortatio ad Sponsam Christi" data-chapter="" data-kind="intro"></span>
 
 
 0295-0373- Athanasius Alexandrinus - Exhortatio ad sponsam Christi
@@ -79,4 +79,3 @@ Explicit.
 
 
 
-PAGE  1

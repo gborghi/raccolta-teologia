@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Gloriosam Ecclesiam"
 author: "Ioannes XXII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/ioannes_xxii/atomized/gloriosam-ecclesiam" data-author="Ioannes XXII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Gloriosam Ecclesiam" data-chapter="" data-kind="intro"></span>
 
 
 Costituzione "Gloriosam Ecclesiam"
@@ -42,4 +42,3 @@ La Chiesa e i sacramenti, contro i fraticelli
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Eugenius II"
 author: "Eugenius II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/eugenius_ii/atomized/scheda" data-author="Eugenius II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Eugenius II" data-chapter="" data-kind="intro"></span>
 
 
 Eugenius II. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

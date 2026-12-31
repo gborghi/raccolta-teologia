@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Spes non confundit - Bulla Indictionis Iubilaei Ordinarii Anni MMXXV (die nono mensis Maii, in Sollemnitate Ascensionis Domini, anno bismillesimo vicesimo quarto)"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/20240509-spes-non-confundit-bolla-giubileo2025"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/20240509-spes-non-confundit-bolla-giubileo2025" data-author="Francesco" data-workhref="works/francesco/20240509-spes-non-confundit-bolla-giubileo2025"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Spes non confundit - Bulla Indictionis Iubilaei Ordinarii Anni MMXXV (die nono mensis Maii, in Sollemnitate Ascensionis Domini, anno bismillesimo vicesimo quarto)" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, bolla, data non letta nell'url.

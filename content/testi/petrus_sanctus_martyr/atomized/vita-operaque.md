@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Vita Operaque"
 author: "Petrus Sanctus Martyr"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/petrus_sanctus_martyr/atomized/vita-operaque" data-author="Petrus Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Vita Operaque" data-chapter="" data-kind="intro"></span>
 
 
 Petrus Sanctus Martyr, Vita Operaque. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

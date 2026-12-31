@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Invicti athletae Christi, die XVI m. Maii, A.D. MDCCCCLVII - Pius PP. XII, Litterae Encyclicae"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/invicti-athletae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/invicti-athletae" data-author="Pio XII" data-workhref="works/pio_xii/invicti-athletae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Invicti athletae Christi, die XVI m. Maii, A.D. MDCCCCLVII - Pius PP. XII, Litterae Encyclicae" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 1957-05-16.

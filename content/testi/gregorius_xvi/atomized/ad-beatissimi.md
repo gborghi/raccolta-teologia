@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ad Beatissimi"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/ad-beatissimi" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ad Beatissimi" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Ad beatissimi
@@ -31,4 +31,3 @@ Dato a Roma, presso San Pietro, sotto l’anello del Pescatore, il 17 luglio 183
 
 
 
-PAGE  1

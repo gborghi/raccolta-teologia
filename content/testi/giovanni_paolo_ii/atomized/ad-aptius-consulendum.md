@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "CARAGUATATUBENSIS, die tertio mensis Martii, anno Domini millesimo nongentesimo nonagesimo nono - Constitutio Apostolica - Ioannnes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/ad-aptius-consulendum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/ad-aptius-consulendum" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/ad-aptius-consulendum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="CARAGUATATUBENSIS, die tertio mensis Martii, anno Domini millesimo nongentesimo nonagesimo nono - Constitutio Apostolica - Ioannnes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1999-03-03.

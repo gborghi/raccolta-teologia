@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quod Hoc Ineunte"
 author: "Leo XII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_xii/atomized/quod-hoc-ineunte" data-author="Leo XII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quod Hoc Ineunte" data-chapter="" data-kind="intro"></span>
 
 
 + Leone XII Quod hoc ineunte
@@ -53,4 +53,3 @@ Leone XII esorta i Vescovi a collaborare, affinché l’iniziativa penitenziale 
 
 
 
-PAGE  4

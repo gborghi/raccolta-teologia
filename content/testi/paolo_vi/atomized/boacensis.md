@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Boacensis (2 aprile 1977)"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/boacensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/boacensis" data-author="Paolo VI" data-workhref="works/paolo_vi/boacensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Boacensis (2 aprile 1977)" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1977-04-02.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Portus Blairensis, die altera et vicesima mensis Iunii, anno Domini millesimo nongentesimo octogesimo quarto - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/portus-blairensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/portus-blairensis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/portus-blairensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Portus Blairensis, die altera et vicesima mensis Iunii, anno Domini millesimo nongentesimo octogesimo quarto - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1984-06-22.

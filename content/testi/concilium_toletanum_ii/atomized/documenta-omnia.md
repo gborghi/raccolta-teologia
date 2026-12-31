@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Toletanum II — Documenta Omnia"
 author: "Concilium Toletanum II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_toletanum_ii/atomized/documenta-omnia" data-author="Concilium Toletanum II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Toletanum II — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0527-0527- ConciliumToletanum II - Documenta Omnia
@@ -269,4 +269,3 @@ O93, f. 69va; V630, f. 132rb; W411, f. 103r; V1341, f. 64rb; E97, f. 305va
 
 
 
-PAGE  6

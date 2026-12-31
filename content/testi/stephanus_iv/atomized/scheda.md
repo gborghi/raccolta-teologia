@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Stephanus IV"
 author: "Stephanus IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/stephanus_iv/atomized/scheda" data-author="Stephanus IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Stephanus IV" data-chapter="" data-kind="intro"></span>
 
 
 Stephanus IV. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

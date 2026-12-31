@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Ephesenum"
 author: "Concilium Ephesenum"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_ephesenum/atomized/concilium-ephesenum" data-author="Concilium Ephesenum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Ephesenum" data-chapter="" data-kind="intro"></span>
 
 
 Concilio di Efeso 
@@ -104,4 +104,3 @@ Note
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bulla 'Sollicitudo Pastoralis'"
 author: "Innocentius XI Beatus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/innocentius_xi_beatus/atomized/bulla-sollicitudo-pastoralis" data-author="Innocentius XI Beatus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bulla 'Sollicitudo Pastoralis'" data-chapter="" data-kind="intro"></span>
 
 
 Sollicitudo pastoralis
@@ -32,7 +32,7 @@ Datum Romae, apud S. Petrum, sub annulo Piscatoris, die xx novembris MDCLXXIX, p
 
 
 Paragraph numbers, do not appear in the latin text, but were added by the translator of the english text..
-Source: The Franciscan Archive  HYPERLINK "http://www.franciscan-archive.org/" \t "_blank" http://www.franciscan-archive.org/
+Source: The Franciscan Archive  http://www.franciscan-archive.org/
 
 
 
@@ -45,4 +45,3 @@ Source: The Franciscan Archive  HYPERLINK "http://www.franciscan-archive.org/" \
 
 
 
-PAGE  2

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Memoriale Rituum"
 author: "Benedictus XIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiii/atomized/memoriale-rituum" data-author="Benedictus XIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Memoriale Rituum" data-chapter="" data-kind="intro"></span>
 
 
 Benedictus XIII, Memoriale Rituum. Sul sito questa opera è segnata in FR.

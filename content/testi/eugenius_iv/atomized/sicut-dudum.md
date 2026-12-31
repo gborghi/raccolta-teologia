@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sicut Dudum"
 author: "Eugenius IV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/eugenius_iv/atomized/sicut-dudum" data-author="Eugenius IV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sicut Dudum" data-chapter="" data-kind="intro"></span>
 
 
 1435-01-13- SS Eugenius IV - Sicut Dudum
@@ -38,4 +38,3 @@ Source: Appendix B of Fr. Joel S. Panzer's book, "The Popes and Slavery" (Societ
 
 
 
-PAGE  1

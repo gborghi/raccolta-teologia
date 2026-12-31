@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Nigeria nova conditur dioecesis Pankshinensis (18 Martii 2014)"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/papa-francesco-costituzione-ap-20140318-pankshinensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/papa-francesco-costituzione-ap-20140318-pankshinensis" data-author="Francesco" data-workhref="works/francesco/papa-francesco-costituzione-ap-20140318-pankshinensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Nigeria nova conditur dioecesis Pankshinensis (18 Martii 2014)" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, costituzione apostolica, 2014-03-18.

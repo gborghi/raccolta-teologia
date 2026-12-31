@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Techimanensis, d. XXVIII m. Decembris, A.D. MMVII - Constitutio Apostolica, Benedictus XVI"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/techimanensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/techimanensis" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/techimanensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Techimanensis, d. XXVIII m. Decembris, A.D. MMVII - Constitutio Apostolica, Benedictus XVI" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2007-12-28.

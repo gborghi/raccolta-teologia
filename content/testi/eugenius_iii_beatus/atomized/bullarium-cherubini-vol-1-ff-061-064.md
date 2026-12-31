@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 1 ff 061-064)"
 author: "Eugenius III Beatus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/eugenius_iii_beatus/atomized/bullarium-cherubini-vol-1-ff-061-064" data-author="Eugenius III Beatus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 1 ff 061-064)" data-chapter="" data-kind="intro"></span>
 
 
 Eugenius III Beatus, Bullarium (Cherubini vol 1 ff 061-064). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

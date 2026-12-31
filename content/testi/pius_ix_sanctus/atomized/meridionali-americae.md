@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Meridionali Americae"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/meridionali-americae" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Meridionali Americae" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Meridionali Americae
@@ -30,4 +30,3 @@ Dato a Roma, presso San Pietro, il 30 settembre 1865, anno ventesimo del Nostro 
 
 
 
-PAGE  1

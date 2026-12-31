@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Tridentinum"
 author: "Concilium Tridentinum"
 unitType: work
 tags:
@@ -10,14 +10,14 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_tridentinum/atomized/concilium-tridentinum" data-author="Concilium Tridentinum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Tridentinum" data-chapter="" data-kind="intro"></span>
 
 
 Concilio di Trento
 25 sessioni dal 13 dicembre 1545 al 4 dicembre 1563 in tre periodi: I-VIII sessione a Trento 1545-47 (IX-XI sessione a Bologna 1547) tutte sotto Papa Paolo III (1534-1549); XII-XVI sessione a Trento 1551-52 sotto Papa Giulio III (1550-1555); XVII-XXV sessione a Trento sotto Papa Pio IV (1559-1565).
 Dottrina sulla Scrittura e la tradizione, peccato originale e giustificazione, sacramenti e sacrificio della messa, culto dei Santi. Decreti di riforma. 
 
-HYPERLINK "http://www.totustuus.biz/users/concili/trentoa.htm" I-VI sessione (1545-1547) HYPERLINK "http://www.totustuus.biz/users/concili/trentob.htm" VII-XI sessione (1547) HYPERLINK "http://www.totustuus.biz/users/concili/trentoc.htm" XII-XVI sessione (1551-1552) HYPERLINK "http://www.totustuus.biz/users/concili/trentod.htm" XVII-XXII sessione (1562-1563) HYPERLINK "http://www.totustuus.biz/users/concili/trentoe.htm" XXIII-XXIV sessione (1563) HYPERLINK "http://www.totustuus.biz/users/concili/trentof.htm" XXV sessione (1563)
+I-VI sessione (1545-1547) VII-XI sessione (1547) XII-XVI sessione (1551-1552) XVII-XXII sessione (1562-1563) XXIII-XXIV sessione (1563) XXV sessione (1563)
 
 SESSIONE I (13 dicembre 1545)
 (Decreto di inizio del concilio).
@@ -1300,4 +1300,3 @@ Note
 
 
 
-PAGE  6

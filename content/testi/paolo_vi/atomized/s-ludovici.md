@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "S. Ludovici Senegalensis, Constitutio Apostolica, Praefectura apostolica S. Ludovici Senegalensis ad gradum dioecesis extollitur, iisdem nomine atque finibus, d. 15 m. Februarii a. 1966, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/s-ludovici"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/s-ludovici" data-author="Paolo VI" data-workhref="works/paolo_vi/s-ludovici"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="S. Ludovici Senegalensis, Constitutio Apostolica, Praefectura apostolica S. Ludovici Senegalensis ad gradum dioecesis extollitur, iisdem nomine atque finibus, d. 15 m. Februarii a. 1966, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1966-02-15.

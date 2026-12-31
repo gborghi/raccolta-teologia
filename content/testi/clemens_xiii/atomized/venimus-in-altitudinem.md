@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Venimus in Altitudinem"
 author: "Clemens XIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_xiii/atomized/venimus-in-altitudinem" data-author="Clemens XIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Venimus in Altitudinem" data-chapter="" data-kind="intro"></span>
 
 
 + Clemente XIII

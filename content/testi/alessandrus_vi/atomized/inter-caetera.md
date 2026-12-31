@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Inter Caetera"
 author: "Alessandrus VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/alessandrus_vi/atomized/inter-caetera" data-author="Alessandrus VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Inter Caetera" data-chapter="" data-kind="intro"></span>
 
 
 Bolla "Inter caetera" 
@@ -24,4 +24,3 @@ E noi nominiamo e deleghiamo voi, e i vostri suddetti eredi e successori, signor
 Noi confidiamo in Lui, da cui procedono imperi e governi e ogni cosa buona, e nel vostro intraprendere, con la guida del Signore, questa impresa santa e lodevole, in breve tempo le vostre difficoltà e sfide raggiungeranno l’esito più felice, per la felicità e la gloria di tutta la cristianità. Ma poiché sarebbe difficile inviare queste lettere a tutti i luoghi che si vorrebbero, desideriamo, e con simile accordo e conoscenza decretiamo che copie di esse, firmate dalla mano di un pubblico notaio a questo incaricato, e sigillate con il sigillo di un ufficiale ecclesiastico o della corte ecclesiastica, venga osservato nella corte e fuori lo stesso rispetto che dovrebbe essere attribuito altrove a queste lettere se venissero mostrate o esibite. Perciò non consentite ad alcuno di infrangere o contravvenire con grave baldanza questa nostra raccomandazione, esortazione, richiesta, dono, premio, assegnazione, costituzione, delega, decreto, mandato, proibizione e volontà. Se qualcuno presumesse di attentarvi, sia noto a costui che incorrerà nella maledizione di Dio onnipotente e dei santi apostoli Pietro e Paolo.
 Dato a Roma, San Pietro, nell'anno dell'incarnazione di nostro Signore, 1493, il quattro di maggio, primo anno del nostro pontificato.
 
-PAGE  2

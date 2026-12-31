@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Urbis (Templum S. Francisci a Paula ad Montes), Constitutio Apostolica, Templum S. Francisci a Paula ad Montes Cardinaliciae Diaconiae titolo decoratur, d. 7 m. Iunii a. 1967, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/urb-templ-s-francisci"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/urb-templ-s-francisci" data-author="Paolo VI" data-workhref="works/paolo_vi/urb-templ-s-francisci"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Urbis (Templum S. Francisci a Paula ad Montes), Constitutio Apostolica, Templum S. Francisci a Paula ad Montes Cardinaliciae Diaconiae titolo decoratur, d. 7 m. Iunii a. 1967, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1967-06-07.

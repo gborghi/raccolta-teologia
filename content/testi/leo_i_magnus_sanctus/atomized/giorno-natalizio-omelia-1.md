@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Giorno Natalizio-Omelia 1"
 author: "Leo I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_i_magnus_sanctus/atomized/giorno-natalizio-omelia-1" data-author="Leo I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Giorno Natalizio-Omelia 1" data-chapter="" data-kind="intro"></span>
 
 
 San Leone Magno
@@ -28,4 +28,3 @@ Mentre voi progredite di continuo nella via della salvezza, l'anima mia magnific
 
 
 
-PAGE  1

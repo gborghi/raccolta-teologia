@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistolae (MPG 052 0527 0790)"
 author: "Iohannes Chrysostomus Sanctus"
 unitType: work
 parentWork: "works/iohannes_chrysostomus_sanctus/epistolae-mpg-052-0527-0790"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_chrysostomus_sanctus/atomized/epistolae-mpg-052-0527-0790" data-author="Iohannes Chrysostomus Sanctus" data-workhref="works/iohannes_chrysostomus_sanctus/epistolae-mpg-052-0527-0790"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistolae (MPG 052 0527 0790)" data-chapter="" data-kind="intro"></span>
 
 
 0345-0407- Iohannes Chrysostomus, Sanctus, Epistolae (MPG 052 0527 0790). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Dakarensis (Thiesina), Constitutio Apostolica, Quibusdam detractis territoriis ab archidioecesi Dakarensi, nova conditur dioecesis, «Thiesina» nomine, d. 6 m. Februarii a. 1969, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/thiesinae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/thiesinae" data-author="Paolo VI" data-workhref="works/paolo_vi/thiesinae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Dakarensis (Thiesina), Constitutio Apostolica, Quibusdam detractis territoriis ab archidioecesi Dakarensi, nova conditur dioecesis, «Thiesina» nomine, d. 6 m. Februarii a. 1969, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1969-02-06.

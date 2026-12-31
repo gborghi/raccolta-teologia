@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sancti Leonis De Amazones (S. Ioseph De Amazones), Constitutio Apostolica, A Vicariatu Apostolico S. Leonis De Amazones pars seiungitur, ex qua nova erigitur Praefectura Apostolica sub nomine S. Ioseph De Amazones, d. 13 m. Iulii a. 1945, Pius PP. XII"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/sancti-leonis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/sancti-leonis" data-author="Pio XII" data-workhref="works/pio_xii/sancti-leonis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sancti Leonis De Amazones (S. Ioseph De Amazones), Constitutio Apostolica, A Vicariatu Apostolico S. Leonis De Amazones pars seiungitur, ex qua nova erigitur Praefectura Apostolica sub nomine S. Ioseph De Amazones, d. 13 m. Iulii a. 1945, Pius PP. XII" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, costituzione apostolica, 1945-07-13.

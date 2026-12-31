@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Tra le Principali Macchinazioni"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/tra-le-principali-macchinazioni" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Tra le Principali Macchinazioni" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Tra le principali macchinazioni
@@ -40,4 +40,3 @@ Dato in Roma, presso San Pietro, il dì 8 Maggio 1844, l'anno XIV del Nostro Pon
 
 
 
-PAGE  4

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Two Epistles Concerning Virginity"
 author: "Clemens I Sanctus Martyr"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_i_sanctus_martyr/atomized/two-epistles-concerning-virginity" data-author="Clemens I Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Two Epistles Concerning Virginity" data-chapter="" data-kind="intro"></span>
 
 
 0088-0097- SS Clemens I [Clemens Romanus] - Two Epistles Concerning Virginity

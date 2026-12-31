@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Maslacense — Documenta"
 author: "Concilium Maslacense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_maslacense/atomized/documenta" data-author="Concilium Maslacense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Maslacense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0679-0680- Concilium Maslacense - Documenta
@@ -32,4 +32,3 @@ Ideo nos una cum consilio supra scriptorum pontefecum uel procerum nostrorum con
 
 
 
-PAGE  1

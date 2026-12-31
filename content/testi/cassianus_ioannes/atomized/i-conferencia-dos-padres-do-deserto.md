@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "I Conferencia Dos Padres Do Deserto"
 author: "Cassianus Ioannes"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/cassianus_ioannes/atomized/i-conferencia-dos-padres-do-deserto" data-author="Cassianus Ioannes"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="I Conferencia Dos Padres Do Deserto" data-chapter="" data-kind="intro"></span>
 
 
 0360-0435- Cassianus Ioannes. Su Documenta Catholica Omnia questa opera c'è in PT, non nella lingua originale.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 3 ff 171-372)"
 author: "Paulus V"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/paulus_v/atomized/bullarium-cherubini-vol-3-ff-171-372" data-author="Paulus V"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 3 ff 171-372)" data-chapter="" data-kind="intro"></span>
 
 
 Paulus V, Bullarium (Cherubini vol 3 ff 171-372). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

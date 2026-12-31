@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sermones Panegyrici in Solemnitates (MPG 049 0351 0417)"
 author: "Iohannes Chrysostomus Sanctus"
 unitType: work
 parentWork: "works/iohannes_chrysostomus_sanctus/sermones-panegyrici-in-solemnitates-mpg-049-0351-0417"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_chrysostomus_sanctus/atomized/sermones-panegyrici-in-solemnitates-mpg-049-0351-0417" data-author="Iohannes Chrysostomus Sanctus" data-workhref="works/iohannes_chrysostomus_sanctus/sermones-panegyrici-in-solemnitates-mpg-049-0351-0417"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sermones Panegyrici in Solemnitates (MPG 049 0351 0417)" data-chapter="" data-kind="intro"></span>
 
 
 0345-0407- Iohannes Chrysostomus, Sanctus, Sermones Panegyrici in Solemnitates (MPG 049 0351 0417). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

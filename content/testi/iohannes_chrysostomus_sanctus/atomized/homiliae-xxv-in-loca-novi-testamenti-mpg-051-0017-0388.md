@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Homiliae XXV in Loca Novi Testamenti (MPG 051 0017 0388)"
 author: "Iohannes Chrysostomus Sanctus"
 unitType: work
 parentWork: "works/iohannes_chrysostomus_sanctus/homiliae-xxv-in-loca-novi-testamenti-mpg-051-0017-0388"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_chrysostomus_sanctus/atomized/homiliae-xxv-in-loca-novi-testamenti-mpg-051-0017-0388" data-author="Iohannes Chrysostomus Sanctus" data-workhref="works/iohannes_chrysostomus_sanctus/homiliae-xxv-in-loca-novi-testamenti-mpg-051-0017-0388"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Homiliae XXV in Loca Novi Testamenti (MPG 051 0017 0388)" data-chapter="" data-kind="intro"></span>
 
 
 0345-0407- Iohannes Chrysostomus, Sanctus, Homiliae XXV in Loca Novi Testamenti (MPG 051 0017 0388). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

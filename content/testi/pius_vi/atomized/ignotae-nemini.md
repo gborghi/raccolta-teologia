@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ignotae Nemini"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/ignotae-nemini" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ignotae Nemini" data-chapter="" data-kind="intro"></span>
 
 
 + Pio VI Ignotae nemini
@@ -38,4 +38,3 @@ Dato a Roma, presso San Pietro, il 21 novembre 1792, anno diciottesimo del Nostr
 
 
 
-PAGE  2

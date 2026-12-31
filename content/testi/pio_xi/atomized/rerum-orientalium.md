@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Rerum Orientalium, Litterae Encyclicae de studiis rerum orientalium provehendis, d. 8 m. Septembris a. 1928, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/rerum-orientalium"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/rerum-orientalium" data-author="Pio XI" data-workhref="works/pio_xi/rerum-orientalium"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Rerum Orientalium, Litterae Encyclicae de studiis rerum orientalium provehendis, d. 8 m. Septembris a. 1928, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. XI

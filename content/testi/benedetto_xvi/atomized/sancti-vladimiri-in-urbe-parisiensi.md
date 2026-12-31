@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Qui in beati: Exarchia Apostolica pro fidelibus Ucrainis ritus Byzantini in Gallia commorantibus ad gradum Eparchiae evehitur nomine Sancti Vladimiri Magni in urbe Parisiensi pro Ucrainis ritus Byzantini (die undevicesimo mensis Ianuarii, A.D. MMIII)"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/sancti-vladimiri-in-urbe-parisiensi"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/sancti-vladimiri-in-urbe-parisiensi" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/sancti-vladimiri-in-urbe-parisiensi"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Qui in beati: Exarchia Apostolica pro fidelibus Ucrainis ritus Byzantini in Gallia commorantibus ad gradum Eparchiae evehitur nomine Sancti Vladimiri Magni in urbe Parisiensi pro Ucrainis ritus Byzantini (die undevicesimo mensis Ianuarii, A.D. MMIII)" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2013-01-19.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quia Propter"
 author: "Urbanus II Beatus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/urbanus_ii_beatus/atomized/quia-propter" data-author="Urbanus II Beatus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quia Propter" data-chapter="" data-kind="intro"></span>
 
 
 Quia propter
@@ -23,4 +23,3 @@ Se poi si celebrerà un Concilio ti darò mandato di inviare a me quanti e quali
 Il Signore onnipotente diriga i tuoi atti a suo beneplacito, e, assolto dai peccati, ti conduca alla vita eterna.
 Dato a Salerno, per mano di Giovanni, Cardinale Diacono di Santa Romana Chiesa, il 5 luglio (1098), settima edizione, anno 10 del nostro Pontificato. 
 
-PAGE  1

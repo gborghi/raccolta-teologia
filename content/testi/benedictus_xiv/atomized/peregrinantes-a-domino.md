@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Peregrinantes A Domino"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/peregrinantes-a-domino" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Peregrinantes A Domino" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Peregrinantes a Domino
@@ -33,4 +33,3 @@ Nel pellegrinaggio di questa vita, mentre lontani da Dio andiamo alla ricerca di
 15.	E perché la presente Lettera pervenga più facilmente a conoscenza di tutti i Fedeli, in qualunque luogo si trovino, vogliamo che alle copie di essa, anche stampate, sottoscritte di mano di un pubblico Notaio e corroborate col sigillo di persona costituita in Dignità Ecclesiastica, si presti la stessa fede che si darebbe alla presente se fosse esibita e mostrata.
 16.	A nessun uomo, pertanto, sia permesso infrangere o con azione temeraria andare contro questa pagina della Nostra pubblicazione, promulgazione, concessione, esortazione, preghiera e volontà. E se qualcuno osasse tentare ciò, sappia che incorrerà nell’indignazione di Dio Onnipotente e dei suoi Beati Apostoli Pietro e Paolo.
 Dato in Roma, presso Santa Maria Maggiore, nell’anno dell’Incarnazione del Signore 1749, il 5 maggio, anno nono del Nostro Pontificato.
-PAGE  4

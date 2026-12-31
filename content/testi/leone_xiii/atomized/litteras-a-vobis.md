@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Litteras a vobis (die 2 Iulii 1894)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/litteras-a-vobis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/litteras-a-vobis" data-author="Leone XIII" data-workhref="works/leone_xiii/litteras-a-vobis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Litteras a vobis (die 2 Iulii 1894)" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Caiesensis (Ieremiopolitanae), Constitutio Apostolica, Detractis quibusdam territoriis a dioecesi Caiesensi alia conditur, nomine «Ieremiopolitana», d. 20 m. Aprilis a. 1972, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/ieremiopolitanae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/ieremiopolitanae" data-author="Paolo VI" data-workhref="works/paolo_vi/ieremiopolitanae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Caiesensis (Ieremiopolitanae), Constitutio Apostolica, Detractis quibusdam territoriis a dioecesi Caiesensi alia conditur, nomine «Ieremiopolitana», d. 20 m. Aprilis a. 1972, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1972-04-20.

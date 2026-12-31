@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sessioni"
 author: "Concilium Vaticanum I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_vaticanum_i/atomized/sessioni" data-author="Concilium Vaticanum I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sessioni" data-chapter="" data-kind="intro"></span>
 
 
 Concilio Vaticano Primo
@@ -163,4 +163,3 @@ NOTE
 
 
 
-PAGE  11

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decreta Supra Benigno Episcopo Directa"
 author: "Felix I Sanctus Martyr"
 unitType: work
 tags:
@@ -10,213 +10,213 @@ tags:
 <div class="atom-reader" data-work="testi/felix_i_sanctus_martyr/atomized/decreta-supra-benigno-episcopo-directa" data-author="Felix I Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decreta Supra Benigno Episcopo Directa" data-chapter="" data-kind="intro"></span>
 
 
 0269-0274- SS Felix I - Decreta supra Benigno Episcopo Directa
 
 O93, f. 26ra; N442, f. 57, rb; V630, f. 59va; I83. f. 124va; VD38, f. 118rb; SG670, p. 247 (246)b; P9629, f. 33v
 
-CUIUS HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote1sym#sdfootnote1sym" 1 SUPRA BENIGNO EPISCOPO DIRECTA. <V630, f. 59vb> 
+CUIUS 1 SUPRA BENIGNO EPISCOPO DIRECTA. <V630, f. 59vb> 
 
-Dilectissimo fratri Benigno episcopo Felix coepiscopus HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote2sym#sdfootnote2sym" 2 in domino salutem.
+Dilectissimo fratri Benigno episcopo Felix coepiscopus 2 in domino salutem.
 
-Suscipientes HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote3sym#sdfootnote3sym" 3 fraternitatis HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote4sym#sdfootnote4sym" 4 tuae epistolas, quibus me super fidei documentis, quae HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote5sym#sdfootnote5sym" 5 ab aliis habebantur aliter HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote6sym#sdfootnote6sym" 6, quam rectae fidei contineant HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote7sym#sdfootnote7sym" 7 sacramenta HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote8sym#sdfootnote8sym" 8, prout dominus <SG670, p. 248a> dedit, pro fraternitatis amore respondere <VD38, f. 118rb> non resultavimus HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote9sym#sdfootnote9sym" 9  HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote10sym#sdfootnote10sym" 10.
-Semper enim dubia et maiora negotia HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote11sym#sdfootnote11sym" 11 terminum ab hac sancta sede HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote12sym#sdfootnote12sym" 12 a tempore apostolorum, qui eam suis documentis instruxerunt HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote13sym#sdfootnote13sym" 13, accipere HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote14sym#sdfootnote14sym" 14 consueverunt, et ideo tu recte fecisti, quod huius sanctae sedis consultis te ceterosque firmari et instrui voluisti.
-<I83, f. 124vb> Continebantur HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote15sym#sdfootnote15sym" 15  HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote16sym#sdfootnote16sym" 16 enim litterae tuae fratrumque tuorum, quod quidam HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote17sym#sdfootnote17sym" 17 dicunt filium non posse HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote18sym#sdfootnote18sym" 18 proprie videre patrem, quia scriptum est: Deum HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote19sym#sdfootnote19sym" 19 nemo vidit umquam. Et alii HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote20sym#sdfootnote20sym" 20 fingunt HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote21sym#sdfootnote21sym" 21, ideo minor HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote22sym#sdfootnote22sym" 22 est filius HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote23sym#sdfootnote23sym" 23 patri HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote24sym#sdfootnote24sym" 24, quoniam pater illi perhibet testimonium. Quidam autem HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote25sym#sdfootnote25sym" 25 garriunt HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote26sym#sdfootnote26sym" 26, quod ideo pater maior est, quia ipse HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote27sym#sdfootnote27sym" 27 invisibilis dicitur, filius vero visibilis comprobatur HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote28sym#sdfootnote28sym" 28. Hi enim ignorantes divinarum scripturarum et apostolorum iura HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote29sym#sdfootnote29sym" 29 ex proprio aut adulterino HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote30sym#sdfootnote30sym" 30 sensu talia fabricant et seducere corda fidelium quaerunt. Nos vero ad ipsius fontis originem redeamus, ex quo filium patrem HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote31sym#sdfootnote31sym" 31 semper videre potuisse vel posse evidentioribus HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote32sym#sdfootnote32sym" 32 testimoniis HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote33sym#sdfootnote33sym" 33 de veteris et <VD38, f. 118vb> novi <SG670, p. 248b> instrumenti HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote34sym#sdfootnote34sym" 34  HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote35sym#sdfootnote35sym" 35 litteris doceamus HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote36sym#sdfootnote36sym" 36 Salomone docente HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote37sym#sdfootnote37sym" 37: Est tecum sapientia, quae novit opera tua, quae affuit HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote38sym#sdfootnote38sym" 38 tibi, cum faceres orbem terrarum, et ipsa novit, <P9629, f. 34r> quid sit placitum HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote39sym#sdfootnote39sym" 39  HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote40sym#sdfootnote40sym" 40 oculis tuis. Et dominus in evangelio: Nemo novit filium nisi pater, neque patrem HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote41sym#sdfootnote41sym" 41 quis HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote42sym#sdfootnote42sym" 42 novit nisi filius et, cui HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote43sym#sdfootnote43sym" 43 voluerit filius revelare HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote44sym#sdfootnote44sym" 44. Et iterum: Deum nemo vidit umquam, <N442, f. 57va> nisi unige<I83, f. 125ra>nitus filius, qui est in sinu patris, ipse narravit. Et iterum Iudaeis dicit: Vos non nostis HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote45sym#sdfootnote45sym" 45 eum, ego autem novi eum. Quod si dixero, quia HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote46sym#sdfootnote46sym" 46 non novi eum, ero similis vobis mendax. Item HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote47sym#sdfootnote47sym" 47 ibi HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote48sym#sdfootnote48sym" 48: Qui ex deo est, hic novit deum HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote49sym#sdfootnote49sym" 49. Et iterum: Ego novi eum, quia HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote50sym#sdfootnote50sym" 50 ab ipso sum. Ecce docuimus, quia semper videt filius patrem. Quomodo adstruunt HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote51sym#sdfootnote51sym" 51 eum patrem non posse videre, in cuius sinu noscitur HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote52sym#sdfootnote52sym" 52 permanere?
-<O93, f. 26rb> Si sereno sensu divinas recenseas HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote53sym#sdfootnote53sym" 53  HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote54sym#sdfootnote54sym" 54 scripturas, invenies HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote55sym#sdfootnote55sym" 55 non solum patrem filio testimonium HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote56sym#sdfootnote56sym" 56 perhibentem sed totam simul inseparabilem HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote57sym#sdfootnote57sym" 57 trinitatem ipso domino protestante, qui ait: Ego <V630, f. 60ra> sum, <VD38, f. 118vb> qui testimo<SG670, p. 249a>nium HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote58sym#sdfootnote58sym" 58 perhibeo de meipso, et testimonium perhibet HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote59sym#sdfootnote59sym" 59 de me pater, qui misit me. Et iterum: Si ego testimonium perhibeo de meipso, testimonium meum verum est, quia scio HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote60sym#sdfootnote60sym" 60, unde venio et HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote61sym#sdfootnote61sym" 61 quo vado. Et de spiritu sancto: Cum venerit paraclitus spiritus HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote62sym#sdfootnote62sym" 62 veritatis, ille testimonium perhibet HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote63sym#sdfootnote63sym" 63 de me.
-Intende HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote64sym#sdfootnote64sym" 64, quaeso, intende, quoniam in quibus una testificationis HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote65sym#sdfootnote65sym" 65 virtus ostenditur, nullus ab alio neque potior HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote66sym#sdfootnote66sym" 66 neque inferior HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote67sym#sdfootnote67sym" 67 iudicatur. Saepius HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote68sym#sdfootnote68sym" 68 ista HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote69sym#sdfootnote69sym" 69 iam <I83, f. 125rb> diximus, quia HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote70sym#sdfootnote70sym" 70 secundum hominis formam filius visibilis dicitur, secundum deitatis vero substantiam invisibilis HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote71sym#sdfootnote71sym" 71 praedicatur Paulo apostolo attestante HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote72sym#sdfootnote72sym" 72: O altitudo, inquit, sapientiae et HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote73sym#sdfootnote73sym" 73 scientiae dei, quam incompraehensibilia sunt iudicia eius et investigabiles viae HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote74sym#sdfootnote74sym" 74 eius. Et in Isaia: Cui similem aestimatis eum, cum sit ipse invisibilis? Et item apostolus: Mihi autem minimo omnium HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote75sym#sdfootnote75sym" 75 sanctorum data est gratia haec in gentibus evangelizare investigabiles divitias HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote76sym#sdfootnote76sym" 76 Christi et illuminare omnes, quae sit dispositio <VD38, f. 119ra> sacramenti HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote77sym#sdfootnote77sym" 77 <SG670, p. 249b> absconditi a saeculis, in quibus omnia creavit. Item ipse: Qui est, ait, imago dei invisibilis. Et ad Colosenses: Ego Paulus minister HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote78sym#sdfootnote78sym" 78, qui nunc gaudeo in passionibus meis pro vobis et suppleo HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote79sym#sdfootnote79sym" 79, quae desunt HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote80sym#sdfootnote80sym" 80, tribulationum Christi in carne mea pro corpore eius, <N442, f. 57vb> quod est ecclesia, cuius factus sum ego minister secundum dispensationem HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote81sym#sdfootnote81sym" 81 dei in ministerium HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote82sym#sdfootnote82sym" 82 Christi, quod absconditum fuit a saeculis et a HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote83sym#sdfootnote83sym" 83 generationibus HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote84sym#sdfootnote84sym" 84. Item ibi HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote85sym#sdfootnote85sym" 85: Ut consolentur corda eorum in caritate, in omnes divitias adimpletionis HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote86sym#sdfootnote86sym" 86 intellectus, <I83, f. 125va> in agnitione HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote87sym#sdfootnote87sym" 87 mysterii, quod est Christus, in quo sunt omnes thesauri sapientiae HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote88sym#sdfootnote88sym" 88 et scientiae HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote89sym#sdfootnote89sym" 89 absconditi. Et in psalmo HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote90sym#sdfootnote90sym" 90 LXXVI: In mari HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote91sym#sdfootnote91sym" 91 est HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote92sym#sdfootnote92sym" 92 via HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote93sym#sdfootnote93sym" 93 tua et semitae tuae in aquis multis et vestigia tua non cognoscentur. Et in Salomone HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote94sym#sdfootnote94sym" 94: Sapientiam dei praecedentem omnia, quis investigavit HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote95sym#sdfootnote95sym" 95? Item ibi HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote96sym#sdfootnote96sym" 96: Radix sapientiae, cui revelata est, et astucias HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote97sym#sdfootnote97sym" 97  HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote98sym#sdfootnote98sym" 98 illius, quis agnovit HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote99sym#sdfootnote99sym" 99? Item HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote100sym#sdfootnote100sym" 100 ibi HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote101sym#sdfootnote101sym" 101: Disciplina HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote102sym#sdfootnote102sym" 102 sapientiae, cui mani<SG670, p. 250a>festata est et multipli<VD38, f. 119rb>cationem ingressus illius, quis intellexit? Item ibi HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote103sym#sdfootnote103sym" 103: Quoniam mirabilia sunt opera domini solius et gloriosa et absconsa HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote104sym#sdfootnote104sym" 104 et opera illius invisa HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote105sym#sdfootnote105sym" 105 hominibus.
-Ecce sicut pater invisibilis est, ita etiam et filius invenitur. Quomodo ergo ab illis, qui hoc dicunt, quod mandastis HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote106sym#sdfootnote106sym" 106, in eo, quod HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote107sym#sdfootnote107sym" 107 nobis carnaliter se videri dignatus est patri HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote108sym#sdfootnote108sym" 108 inferior HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote109sym#sdfootnote109sym" 109 iudicatur? Talibus nolite cre<V630, f. 60rb>dere, vos et alios ab eorum HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote110sym#sdfootnote110sym" 110 sensu avertere HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote111sym#sdfootnote111sym" 111 docete. Vos ergo servite domino in timore, et exultate HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote112sym#sdfootnote112sym" 112 ei in HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote113sym#sdfootnote113sym" 113 tremore. Appraehendite disciplinam, ne pereatis de via <I83, f. 125vb> iusta.
-Haec vero apostolorum est viva HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote114sym#sdfootnote114sym" 114 traditio, haec vera HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote115sym#sdfootnote115sym" 115 caritas, quae praedicanda est et veraciter diligenda HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote116sym#sdfootnote116sym" 116 ac fovenda atque fiducialiter ab omnibus tenenda. Haec HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote117sym#sdfootnote117sym" 117 sancta et apostolica mater omnium ecclesiarum Christi ecclesia, quae per dei omnipotentis gratiam HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote118sym#sdfootnote118sym" 118 a tramite HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote119sym#sdfootnote119sym" 119 apostolicae traditionis numquam errasse probabitur HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote120sym#sdfootnote120sym" 120, nec HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote121sym#sdfootnote121sym" 121 hereticis novitatibus depravanda suc<SG670, p. 250b>cubuit HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote122sym#sdfootnote122sym" 122  HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote123sym#sdfootnote123sym" 123, sed HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote124sym#sdfootnote124sym" 124, ut in exordio normam fidei christianae percepit ab auctoribus suis apostolorum <VD38, f. 119va> Christi principibus HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote125sym#sdfootnote125sym" 125 illibata HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote126sym#sdfootnote126sym" 126 finetenus HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote127sym#sdfootnote127sym" 127 manet secundum ipsius domini salvatoris divinam pollicitationem HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote128sym#sdfootnote128sym" 128, qui suorum discipulorum principi in suis fatus HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote129sym#sdfootnote129sym" 129  HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote130sym#sdfootnote130sym" 130 est evangeliis: Petre, inquiens, ecce satan HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote131sym#sdfootnote131sym" 131 expetivit, ut cribraret HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote132sym#sdfootnote132sym" 132  HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote133sym#sdfootnote133sym" 133 vos sicut, qui cribrat triticum. Ego autem pro te rogavi HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote134sym#sdfootnote134sym" 134, ut non deficiat HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote135sym#sdfootnote135sym" 135 fides tua, et tu aliquando HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote136sym#sdfootnote136sym" 136 confirma fratres tuos.
-Consideret itaque vestra HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote137sym#sdfootnote137sym" 137 excellens HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote138sym#sdfootnote138sym" 138 prudentia, quam bonum sit persistere HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote139sym#sdfootnote139sym" 139 in dispensatione HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote140sym#sdfootnote140sym" 140  HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote141sym#sdfootnote141sym" 141 vobis credita et in fide recta atque hereticis et aemulis HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote142sym#sdfootnote142sym" 142 Christi repugnare HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote143sym#sdfootnote143sym" 143  HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote144sym#sdfootnote144sym" 144  HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote145sym#sdfootnote145sym" 145 numquam a veritatis tramite declinare, quoniam dominus et salvator HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote146sym#sdfootnote146sym" 146 omnium, cuius <I83, f. 126ra> fides est, <N442, f. 58ra> qui pro HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote147sym#sdfootnote147sym" 147 nobis mori non dubitavit et proprio nos suo HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote148sym#sdfootnote148sym" 148 redemit sanguine, qui HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote149sym#sdfootnote149sym" 149 fidem beati HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote150sym#sdfootnote150sym" 150 Petri non defecturam promisit et confirmare eum fratres <P9629, f. 34v> suos HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote151sym#sdfootnote151sym" 151 admonuit, quod apostolicos pontifices meae exiguitatis HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote152sym#sdfootnote152sym" 152 praedecessores HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote153sym#sdfootnote153sym" 153 confidenter fecisse semper cunctis est cognitum. Quorum et pusillitas HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote154sym#sdfootnote154sym" 154 mea, <SG670, p. 250a> licet impar HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote155sym#sdfootnote155sym" 155 et minima, pro suscepto tamen divina dignatione ministerio pedissequa HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote156sym#sdfootnote156sym" 156 <VD38, f. 120rb> cupit exsistere. Vae enim erit nobis, qui huius <O93, f. 26va> ministerii onus susceptum habemus, si veritatem salvatoris nostri Iesu Christi, quam apostoli praedicaverunt, praedicare HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote157sym#sdfootnote157sym" 157 neglexerimus. Vae erit HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote158sym#sdfootnote158sym" 158 nobis, si silentio veritatem oppresserimus, qui HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote159sym#sdfootnote159sym" 159 erogare nummulariis iubemur HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote160sym#sdfootnote160sym" 160, id HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote161sym#sdfootnote161sym" 161 est, christianos populos iubere HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote162sym#sdfootnote162sym" 162 et docere. Quid HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote163sym#sdfootnote163sym" 163 in HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote164sym#sdfootnote164sym" 164 ipsius Christi futuro dicturi sumus examine, si sermonum HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote165sym#sdfootnote165sym" 165 eius veritatem confundimus HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote166sym#sdfootnote166sym" 166 praedicare? Quid erit de nobis, cum de commissis nobis animabus et de officio suscepto rationem iustus iudex Christus deus noster districtam exegerit?
-Ideo, <V630, f. 60va> fratres, hortor dilectionem vestram, obtestor et moneo, ut, qua debetis et potes<I83, f. 126rb>tis sollicitudine HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote167sym#sdfootnote167sym" 167, vigiletis ad investigandos HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote168sym#sdfootnote168sym" 168 hereticos et inimicos sanctae dei ecclesiae et HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote169sym#sdfootnote169sym" 169 a sanis mentibus, ne pestis haec latius divulgetur, severitate HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote170sym#sdfootnote170sym" 170, qua HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote171sym#sdfootnote171sym" 171 potestis pro viribus exstirpetis, quoniam, ut HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote172sym#sdfootnote172sym" 172 habebit HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote173sym#sdfootnote173sym" 173 a deo dignae remunerationis HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote174sym#sdfootnote174sym" 174 praemium, qui diligen<SG670, p. 250b>tius, quod ad salutem commissae sibi plebis HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote175sym#sdfootnote175sym" 175 proficiat, fuerit exsecutus HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote176sym#sdfootnote176sym" 176, ita ante tribunal domini de reatu neglegentiae HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote177sym#sdfootnote177sym" 177 <VD38, f. 120ra> se non poterit excusare, quicumque plebem suam contra sacrilegae HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote178sym#sdfootnote178sym" 178 persuasionis HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote179sym#sdfootnote179sym" 179  HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote180sym#sdfootnote180sym" 180 auctores noluerit custodire.
+Suscipientes 3 fraternitatis 4 tuae epistolas, quibus me super fidei documentis, quae 5 ab aliis habebantur aliter 6, quam rectae fidei contineant 7 sacramenta 8, prout dominus <SG670, p. 248a> dedit, pro fraternitatis amore respondere <VD38, f. 118rb> non resultavimus 9  10.
+Semper enim dubia et maiora negotia 11 terminum ab hac sancta sede 12 a tempore apostolorum, qui eam suis documentis instruxerunt 13, accipere 14 consueverunt, et ideo tu recte fecisti, quod huius sanctae sedis consultis te ceterosque firmari et instrui voluisti.
+<I83, f. 124vb> Continebantur 15  16 enim litterae tuae fratrumque tuorum, quod quidam 17 dicunt filium non posse 18 proprie videre patrem, quia scriptum est: Deum 19 nemo vidit umquam. Et alii 20 fingunt 21, ideo minor 22 est filius 23 patri 24, quoniam pater illi perhibet testimonium. Quidam autem 25 garriunt 26, quod ideo pater maior est, quia ipse 27 invisibilis dicitur, filius vero visibilis comprobatur 28. Hi enim ignorantes divinarum scripturarum et apostolorum iura 29 ex proprio aut adulterino 30 sensu talia fabricant et seducere corda fidelium quaerunt. Nos vero ad ipsius fontis originem redeamus, ex quo filium patrem 31 semper videre potuisse vel posse evidentioribus 32 testimoniis 33 de veteris et <VD38, f. 118vb> novi <SG670, p. 248b> instrumenti 34  35 litteris doceamus 36 Salomone docente 37: Est tecum sapientia, quae novit opera tua, quae affuit 38 tibi, cum faceres orbem terrarum, et ipsa novit, <P9629, f. 34r> quid sit placitum 39  40 oculis tuis. Et dominus in evangelio: Nemo novit filium nisi pater, neque patrem 41 quis 42 novit nisi filius et, cui 43 voluerit filius revelare 44. Et iterum: Deum nemo vidit umquam, <N442, f. 57va> nisi unige<I83, f. 125ra>nitus filius, qui est in sinu patris, ipse narravit. Et iterum Iudaeis dicit: Vos non nostis 45 eum, ego autem novi eum. Quod si dixero, quia 46 non novi eum, ero similis vobis mendax. Item 47 ibi 48: Qui ex deo est, hic novit deum 49. Et iterum: Ego novi eum, quia 50 ab ipso sum. Ecce docuimus, quia semper videt filius patrem. Quomodo adstruunt 51 eum patrem non posse videre, in cuius sinu noscitur 52 permanere?
+<O93, f. 26rb> Si sereno sensu divinas recenseas 53  54 scripturas, invenies 55 non solum patrem filio testimonium 56 perhibentem sed totam simul inseparabilem 57 trinitatem ipso domino protestante, qui ait: Ego <V630, f. 60ra> sum, <VD38, f. 118vb> qui testimo<SG670, p. 249a>nium 58 perhibeo de meipso, et testimonium perhibet 59 de me pater, qui misit me. Et iterum: Si ego testimonium perhibeo de meipso, testimonium meum verum est, quia scio 60, unde venio et 61 quo vado. Et de spiritu sancto: Cum venerit paraclitus spiritus 62 veritatis, ille testimonium perhibet 63 de me.
+Intende 64, quaeso, intende, quoniam in quibus una testificationis 65 virtus ostenditur, nullus ab alio neque potior 66 neque inferior 67 iudicatur. Saepius 68 ista 69 iam <I83, f. 125rb> diximus, quia 70 secundum hominis formam filius visibilis dicitur, secundum deitatis vero substantiam invisibilis 71 praedicatur Paulo apostolo attestante 72: O altitudo, inquit, sapientiae et 73 scientiae dei, quam incompraehensibilia sunt iudicia eius et investigabiles viae 74 eius. Et in Isaia: Cui similem aestimatis eum, cum sit ipse invisibilis? Et item apostolus: Mihi autem minimo omnium 75 sanctorum data est gratia haec in gentibus evangelizare investigabiles divitias 76 Christi et illuminare omnes, quae sit dispositio <VD38, f. 119ra> sacramenti 77 <SG670, p. 249b> absconditi a saeculis, in quibus omnia creavit. Item ipse: Qui est, ait, imago dei invisibilis. Et ad Colosenses: Ego Paulus minister 78, qui nunc gaudeo in passionibus meis pro vobis et suppleo 79, quae desunt 80, tribulationum Christi in carne mea pro corpore eius, <N442, f. 57vb> quod est ecclesia, cuius factus sum ego minister secundum dispensationem 81 dei in ministerium 82 Christi, quod absconditum fuit a saeculis et a 83 generationibus 84. Item ibi 85: Ut consolentur corda eorum in caritate, in omnes divitias adimpletionis 86 intellectus, <I83, f. 125va> in agnitione 87 mysterii, quod est Christus, in quo sunt omnes thesauri sapientiae 88 et scientiae 89 absconditi. Et in psalmo 90 LXXVI: In mari 91 est 92 via 93 tua et semitae tuae in aquis multis et vestigia tua non cognoscentur. Et in Salomone 94: Sapientiam dei praecedentem omnia, quis investigavit 95? Item ibi 96: Radix sapientiae, cui revelata est, et astucias 97  98 illius, quis agnovit 99? Item 100 ibi 101: Disciplina 102 sapientiae, cui mani<SG670, p. 250a>festata est et multipli<VD38, f. 119rb>cationem ingressus illius, quis intellexit? Item ibi 103: Quoniam mirabilia sunt opera domini solius et gloriosa et absconsa 104 et opera illius invisa 105 hominibus.
+Ecce sicut pater invisibilis est, ita etiam et filius invenitur. Quomodo ergo ab illis, qui hoc dicunt, quod mandastis 106, in eo, quod 107 nobis carnaliter se videri dignatus est patri 108 inferior 109 iudicatur? Talibus nolite cre<V630, f. 60rb>dere, vos et alios ab eorum 110 sensu avertere 111 docete. Vos ergo servite domino in timore, et exultate 112 ei in 113 tremore. Appraehendite disciplinam, ne pereatis de via <I83, f. 125vb> iusta.
+Haec vero apostolorum est viva 114 traditio, haec vera 115 caritas, quae praedicanda est et veraciter diligenda 116 ac fovenda atque fiducialiter ab omnibus tenenda. Haec 117 sancta et apostolica mater omnium ecclesiarum Christi ecclesia, quae per dei omnipotentis gratiam 118 a tramite 119 apostolicae traditionis numquam errasse probabitur 120, nec 121 hereticis novitatibus depravanda suc<SG670, p. 250b>cubuit 122  123, sed 124, ut in exordio normam fidei christianae percepit ab auctoribus suis apostolorum <VD38, f. 119va> Christi principibus 125 illibata 126 finetenus 127 manet secundum ipsius domini salvatoris divinam pollicitationem 128, qui suorum discipulorum principi in suis fatus 129  130 est evangeliis: Petre, inquiens, ecce satan 131 expetivit, ut cribraret 132  133 vos sicut, qui cribrat triticum. Ego autem pro te rogavi 134, ut non deficiat 135 fides tua, et tu aliquando 136 confirma fratres tuos.
+Consideret itaque vestra 137 excellens 138 prudentia, quam bonum sit persistere 139 in dispensatione 140  141 vobis credita et in fide recta atque hereticis et aemulis 142 Christi repugnare 143  144  145 numquam a veritatis tramite declinare, quoniam dominus et salvator 146 omnium, cuius <I83, f. 126ra> fides est, <N442, f. 58ra> qui pro 147 nobis mori non dubitavit et proprio nos suo 148 redemit sanguine, qui 149 fidem beati 150 Petri non defecturam promisit et confirmare eum fratres <P9629, f. 34v> suos 151 admonuit, quod apostolicos pontifices meae exiguitatis 152 praedecessores 153 confidenter fecisse semper cunctis est cognitum. Quorum et pusillitas 154 mea, <SG670, p. 250a> licet impar 155 et minima, pro suscepto tamen divina dignatione ministerio pedissequa 156 <VD38, f. 120rb> cupit exsistere. Vae enim erit nobis, qui huius <O93, f. 26va> ministerii onus susceptum habemus, si veritatem salvatoris nostri Iesu Christi, quam apostoli praedicaverunt, praedicare 157 neglexerimus. Vae erit 158 nobis, si silentio veritatem oppresserimus, qui 159 erogare nummulariis iubemur 160, id 161 est, christianos populos iubere 162 et docere. Quid 163 in 164 ipsius Christi futuro dicturi sumus examine, si sermonum 165 eius veritatem confundimus 166 praedicare? Quid erit de nobis, cum de commissis nobis animabus et de officio suscepto rationem iustus iudex Christus deus noster districtam exegerit?
+Ideo, <V630, f. 60va> fratres, hortor dilectionem vestram, obtestor et moneo, ut, qua debetis et potes<I83, f. 126rb>tis sollicitudine 167, vigiletis ad investigandos 168 hereticos et inimicos sanctae dei ecclesiae et 169 a sanis mentibus, ne pestis haec latius divulgetur, severitate 170, qua 171 potestis pro viribus exstirpetis, quoniam, ut 172 habebit 173 a deo dignae remunerationis 174 praemium, qui diligen<SG670, p. 250b>tius, quod ad salutem commissae sibi plebis 175 proficiat, fuerit exsecutus 176, ita ante tribunal domini de reatu neglegentiae 177 <VD38, f. 120ra> se non poterit excusare, quicumque plebem suam contra sacrilegae 178 persuasionis 179  180 auctores noluerit custodire.
 
-Data Non. Febr. Claudio HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote181sym#sdfootnote181sym" 181 et Paterno vv. HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote182sym#sdfootnote182sym" 182 cc. conss.
+Data Non. Febr. Claudio 181 et Paterno vv. 182 cc. conss.
 
 O93, f. 26va; N442, f. 58ra; V630, f. 60va; I83, f. 126rb; VD38, f. 120ra; SG670, p. 250b; P9629, f. 34v
 
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote1anc#sdfootnote1anc" 1 Überschrift] EPISTOLA FELICIS PAPAE SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote2anc#sdfootnote2anc" 2 episcopus V630; SG670; quoepiscopo I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote3anc#sdfootnote3anc" 3 Suscipiens VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote4anc#sdfootnote4anc" 4 fraternitatis korr. aus fraternitati VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote5anc#sdfootnote5anc" 5 quae ab korr. aus quae SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote6anc#sdfootnote6anc" 6 aliter korr. aus liter SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote7anc#sdfootnote7anc" 7 conveniunt I83; conveniant korr. aus conveniunt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote8anc#sdfootnote8anc" 8 sacramentis korr. aus sacramenta SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote9anc#sdfootnote9anc" 9 am Rande Repugnavimus renuimus contraciximus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote10anc#sdfootnote10anc" 10 resultavimus korr. aus sultavimus V630
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote11anc#sdfootnote11anc" 11 am Rande causae VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote12anc#sdfootnote12anc" 12 sede] sede querebatur korr. aus sede SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote13anc#sdfootnote13anc" 13 instruxerunt korr. aus instuxerunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote14anc#sdfootnote14anc" 14 accipere consueverunt fehlt I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote15anc#sdfootnote15anc" 15 am Rande De his qui dicunt filium non posse proprie videre patrem V630
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote16anc#sdfootnote16anc" 16 Continebant korr. aus Continebantur V630; Continebant VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote17anc#sdfootnote17anc" 17 quidam korr. aus qidam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote18anc#sdfootnote18anc" 18 possunt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote19anc#sdfootnote19anc" 19 dominum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote20anc#sdfootnote20anc" 20 aliis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote21anc#sdfootnote21anc" 21 am Rande componunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote22anc#sdfootnote22anc" 22 minor est filius] minorē filium korr. aus minorē filius SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote23anc#sdfootnote23anc" 23 filius fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote24anc#sdfootnote24anc" 24 patre V630; P9629; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote25anc#sdfootnote25anc" 25 autem] autem aut P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote26anc#sdfootnote26anc" 26 am Rande deridendo clamant docent VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote27anc#sdfootnote27anc" 27 ipse invisibilis] invisibilis ipse V630
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote28anc#sdfootnote28anc" 28 cōnprobantur V630
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote29anc#sdfootnote29anc" 29 am Rande leges institutiones VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote30anc#sdfootnote30anc" 30 adulterino korr. aus adulteriono I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote31anc#sdfootnote31anc" 31 patre V630; pater O93; P9629; I83; patrem korr. aus pater SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote32anc#sdfootnote32anc" 32 am Rande manifestioribus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote33anc#sdfootnote33anc" 33 testimonii V630; I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote34anc#sdfootnote34anc" 34 am Rande testamenti VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote35anc#sdfootnote35anc" 35 instrumentis V630; I83; instrumenti korr. aus instrumentis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote36anc#sdfootnote36anc" 36 doceamur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote37anc#sdfootnote37anc" 37 dicente I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote38anc#sdfootnote38anc" 38 affuit] affuit et korr. aus affuit est SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote39anc#sdfootnote39anc" 39 am Rande apertum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote40anc#sdfootnote40anc" 40 placitum] placitum in SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote41anc#sdfootnote41anc" 41 patrem korr. aus patre VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote42anc#sdfootnote42anc" 42 quis novit korr. aus quis novit quis novit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote43anc#sdfootnote43anc" 43 qui P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote44anc#sdfootnote44anc" 44 revelari V630; I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote45anc#sdfootnote45anc" 45 nostis korr. aus ostis V630
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote46anc#sdfootnote46anc" 46 quia fehlt V630; quiaa korr. aus quia P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote47anc#sdfootnote47anc" 47 Item] Dixit enim SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote48anc#sdfootnote48anc" 48 alibi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote49anc#sdfootnote49anc" 49 eum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote50anc#sdfootnote50anc" 50 qui P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote51anc#sdfootnote51anc" 51 am Rande Docent VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote52anc#sdfootnote52anc" 52 noscitur] nos scitur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote53anc#sdfootnote53anc" 53 am Rande Relegas Rememoras Revolvas VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote54anc#sdfootnote54anc" 54 recenseamus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote55anc#sdfootnote55anc" 55 inveniemus korr. aus inveniens SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote56anc#sdfootnote56anc" 56 testimonium korr. aus testimonio V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote57anc#sdfootnote57anc" 57 inseparabilem korr. aus inparabilem N442
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote58anc#sdfootnote58anc" 58 testimonio P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote59anc#sdfootnote59anc" 59 perhibet de me pater korr. aus perhibet P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote60anc#sdfootnote60anc" 60 scito V630
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote61anc#sdfootnote61anc" 61 aut V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote62anc#sdfootnote62anc" 62 spiritus fehlt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote63anc#sdfootnote63anc" 63 perhibebit N442; VD38; perhibebit korr. aus perhibet SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote64anc#sdfootnote64anc" 64 Intende korr. aus Intendo P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote65anc#sdfootnote65anc" 65 am Rande affirmationis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote66anc#sdfootnote66anc" 66 am Rande Maior aut melior VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote67anc#sdfootnote67anc" 67 am Rande Minor VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote68anc#sdfootnote68anc" 68 interlinear Sed prius ista SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote69anc#sdfootnote69anc" 69 iusta SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote70anc#sdfootnote70anc" 70 qui I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote71anc#sdfootnote71anc" 71 invisibilis] minus visibilis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote72anc#sdfootnote72anc" 72 testante VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote73anc#sdfootnote73anc" 73 et scientiae dei fehlt N442
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote74anc#sdfootnote74anc" 74 am Rande opera VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote75anc#sdfootnote75anc" 75 omnium fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote76anc#sdfootnote76anc" 76 divitia I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote77anc#sdfootnote77anc" 77 sacrament VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote78anc#sdfootnote78anc" 78 minister] minister vester korr. aus minister SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote79anc#sdfootnote79anc" 79 am Rande Impleo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote80anc#sdfootnote80anc" 80 desunt korr. aus deest SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote81anc#sdfootnote81anc" 81 am Rande Ordinationem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote82anc#sdfootnote82anc" 82 ministerio korr. aus ministerium SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote83anc#sdfootnote83anc" 83 a fehlt I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote84anc#sdfootnote84anc" 84 generationibus korr. aus gerationibus N442; generationibus korr. aus generatiobus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote85anc#sdfootnote85anc" 85 alibi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote86anc#sdfootnote86anc" 86 adimpletionis korr. aus adimpletiones P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote87anc#sdfootnote87anc" 87 agnitionem V630; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote88anc#sdfootnote88anc" 88 am Rande Sapientia est divinarum rerum cognitio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote89anc#sdfootnote89anc" 89 am Rande Scientia est humanarum rerum cognitio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote90anc#sdfootnote90anc" 90 salmo P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote91anc#sdfootnote91anc" 91 mari korr. aus maria V630
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote92anc#sdfootnote92anc" 92 est fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote93anc#sdfootnote93anc" 93 via tua] viae tuae V630; I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote94anc#sdfootnote94anc" 94 salamone P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote95anc#sdfootnote95anc" 95 investigabitur V630; investigabit P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote96anc#sdfootnote96anc" 96 alibi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote97anc#sdfootnote97anc" 97 am Rande subtilitates VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote98anc#sdfootnote98anc" 98 astutia I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote99anc#sdfootnote99anc" 99 agnovit korr. aus agnovitur V630
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote100anc#sdfootnote100anc" 100 Item ibi fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote101anc#sdfootnote101anc" 101 alibi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote102anc#sdfootnote102anc" 102 ibi Disciplina sapientiae, cui manifestata est et multiplicationem ingressus illius, quis intellexit? Item ibi] alibi Disciplina sapientiae, cui manifestata est et multiplicationem ingressus illius, quis intellexit? Item alibi korr. aus alibi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote103anc#sdfootnote103anc" 103 alibi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote104anc#sdfootnote104anc" 104 abscondita P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote105anc#sdfootnote105anc" 105 am Rande non visa incognita VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote106anc#sdfootnote106anc" 106 mandatis V630; mandastis korr. aus mandatis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote107anc#sdfootnote107anc" 107 quod] quod a korr. aus quod P9629; quod a SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote108anc#sdfootnote108anc" 108 patre VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote109anc#sdfootnote109anc" 109 inferior] inferior non SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote110anc#sdfootnote110anc" 110 eorum] eorum se korr. aus eorum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote111anc#sdfootnote111anc" 111 am Rande Recedere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote112anc#sdfootnote112anc" 112 exaltate I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote113anc#sdfootnote113anc" 113 cum V630; P9629; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote114anc#sdfootnote114anc" 114 am Rande vera et fortis viva quia vivificat peccantes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote115anc#sdfootnote115anc" 115 vero I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote116anc#sdfootnote116anc" 116 diligenda korr. aus diligentia SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote117anc#sdfootnote117anc" 117 Haec] Hęc habet korr. aus Hęc SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote118anc#sdfootnote118anc" 118 gratiam korr. aus gratia SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote119anc#sdfootnote119anc" 119 am Rande A rectitudine VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote120anc#sdfootnote120anc" 120 probatur korr. aus probabitur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote121anc#sdfootnote121anc" 121 nec] nec ab V630
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote122anc#sdfootnote122anc" 122 am Rande Inclinatur ceciit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote123anc#sdfootnote123anc" 123 succumbit korr. aus succubuit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote124anc#sdfootnote124anc" 124 sed ut] sed sicut korr. aus sed SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote125anc#sdfootnote125anc" 125 pricipibus I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote126anc#sdfootnote126anc" 126 am Rande Incorrupta VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote127anc#sdfootnote127anc" 127 am Rande usque in finem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote128anc#sdfootnote128anc" 128 am Rande promissionem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote129anc#sdfootnote129anc" 129 am Rande Locutus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote130anc#sdfootnote130anc" 130 fatus korr. aus factus O93; V630; SG670; factus P9629; I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote131anc#sdfootnote131anc" 131 satanas N442
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote132anc#sdfootnote132anc" 132 am Rande Dispergeret VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote133anc#sdfootnote133anc" 133 cribaret VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote134anc#sdfootnote134anc" 134 rogavi korr. aus rogavit P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote135anc#sdfootnote135anc" 135 deficiat korr. aus deficiet P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote136anc#sdfootnote136anc" 136 aliquando] aliquando conversus korr. aus aliquando SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote137anc#sdfootnote137anc" 137 vestra korr. aus vestram SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote138anc#sdfootnote138anc" 138 am Rande praecellens VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote139anc#sdfootnote139anc" 139 am Rande perseverare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote140anc#sdfootnote140anc" 140 am Rande Ministerio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote141anc#sdfootnote141anc" 141 dispensationem I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote142anc#sdfootnote142anc" 142 am Rande Inimicis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote143anc#sdfootnote143anc" 143 am Rande Resistere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote144anc#sdfootnote144anc" 144 pugnare I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote145anc#sdfootnote145anc" 145 repugnare] repugnare et N442; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote146anc#sdfootnote146anc" 146 salvator] salvator est VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote147anc#sdfootnote147anc" 147 pro fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote148anc#sdfootnote148anc" 148 suo fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote149anc#sdfootnote149anc" 149 qui fehlt I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote150anc#sdfootnote150anc" 150 beati] beati beati O93
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote151anc#sdfootnote151anc" 151 suos korr. aus vos V630
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote152anc#sdfootnote152anc" 152 am Rande parvitatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote153anc#sdfootnote153anc" 153 praecessores I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote154anc#sdfootnote154anc" 154 pusillitas korr. aus pusillitatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote155anc#sdfootnote155anc" 155 am Rande Inequalis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote156anc#sdfootnote156anc" 156 am Rande Imitatrix VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote157anc#sdfootnote157anc" 157 praedicare fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote158anc#sdfootnote158anc" 158 erit nobis korr. aus erit P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote159anc#sdfootnote159anc" 159 quam korr. aus qui V630
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote160anc#sdfootnote160anc" 160 iubemus I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote161anc#sdfootnote161anc" 161 id est] ide P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote162anc#sdfootnote162anc" 162 iuvare korr. aus iubere V630; inbuere I83; VD38; iuvare SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote163anc#sdfootnote163anc" 163 Quid in korr. aus Quid SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote164anc#sdfootnote164anc" 164 in fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote165anc#sdfootnote165anc" 165 sermonem V630
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote166anc#sdfootnote166anc" 166 confundimur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote167anc#sdfootnote167anc" 167 am Rande Diligentia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote168anc#sdfootnote168anc" 168 am Rande Inquirendos VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote169anc#sdfootnote169anc" 169 et a korr. aus et P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote170anc#sdfootnote170anc" 170 am Rande Asperitate VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote171anc#sdfootnote171anc" 171 qua korr. aus qa SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote172anc#sdfootnote172anc" 172 ut fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote173anc#sdfootnote173anc" 173 habebit korr. aus haec V630
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote174anc#sdfootnote174anc" 174 remunerationis korr. aus remunerationes V630
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote175anc#sdfootnote175anc" 175 plebis korr. aus plebi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote176anc#sdfootnote176anc" 176 am Rande Impleverit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote177anc#sdfootnote177anc" 177 neglegentiae korr. aus neglegintiae P9629
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote178anc#sdfootnote178anc" 178 am Rande perfide VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote179anc#sdfootnote179anc" 179 am Rande Deceptionis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote180anc#sdfootnote180anc" 180 persuasiones I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote181anc#sdfootnote181anc" 181 claudiano I83
-HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \l "sdfootnote182anc#sdfootnote182anc" 182 vv. cc.] v. c. SG670
+1 Überschrift] EPISTOLA FELICIS PAPAE SG670
+2 episcopus V630; SG670; quoepiscopo I83
+3 Suscipiens VD38
+4 fraternitatis korr. aus fraternitati VD38
+5 quae ab korr. aus quae SG670
+6 aliter korr. aus liter SG670
+7 conveniunt I83; conveniant korr. aus conveniunt SG670
+8 sacramentis korr. aus sacramenta SG670
+9 am Rande Repugnavimus renuimus contraciximus VD38
+10 resultavimus korr. aus sultavimus V630
+11 am Rande causae VD38
+12 sede] sede querebatur korr. aus sede SG670
+13 instruxerunt korr. aus instuxerunt VD38
+14 accipere consueverunt fehlt I83; SG670
+15 am Rande De his qui dicunt filium non posse proprie videre patrem V630
+16 Continebant korr. aus Continebantur V630; Continebant VD38; SG670
+17 quidam korr. aus qidam SG670
+18 possunt P9629
+19 dominum VD38
+20 aliis VD38
+21 am Rande componunt VD38
+22 minor est filius] minorē filium korr. aus minorē filius SG670
+23 filius fehlt VD38
+24 patre V630; P9629; I83; VD38; SG670
+25 autem] autem aut P9629
+26 am Rande deridendo clamant docent VD38
+27 ipse invisibilis] invisibilis ipse V630
+28 cōnprobantur V630
+29 am Rande leges institutiones VD38
+30 adulterino korr. aus adulteriono I83
+31 patre V630; pater O93; P9629; I83; patrem korr. aus pater SG670
+32 am Rande manifestioribus VD38
+33 testimonii V630; I83
+34 am Rande testamenti VD38
+35 instrumentis V630; I83; instrumenti korr. aus instrumentis SG670
+36 doceamur SG670
+37 dicente I83; VD38; SG670
+38 affuit] affuit et korr. aus affuit est SG670
+39 am Rande apertum VD38
+40 placitum] placitum in SG670
+41 patrem korr. aus patre VD38
+42 quis novit korr. aus quis novit quis novit VD38
+43 qui P9629
+44 revelari V630; I83
+45 nostis korr. aus ostis V630
+46 quia fehlt V630; quiaa korr. aus quia P9629
+47 Item] Dixit enim SG670
+48 alibi P9629
+49 eum SG670
+50 qui P9629
+51 am Rande Docent VD38
+52 noscitur] nos scitur SG670
+53 am Rande Relegas Rememoras Revolvas VD38
+54 recenseamus SG670
+55 inveniemus korr. aus inveniens SG670
+56 testimonium korr. aus testimonio V630; SG670
+57 inseparabilem korr. aus inparabilem N442
+58 testimonio P9629
+59 perhibet de me pater korr. aus perhibet P9629
+60 scito V630
+61 aut V630; P9629
+62 spiritus fehlt P9629
+63 perhibebit N442; VD38; perhibebit korr. aus perhibet SG670
+64 Intende korr. aus Intendo P9629
+65 am Rande affirmationis VD38
+66 am Rande Maior aut melior VD38
+67 am Rande Minor VD38
+68 interlinear Sed prius ista SG670
+69 iusta SG670
+70 qui I83; VD38
+71 invisibilis] minus visibilis SG670
+72 testante VD38
+73 et scientiae dei fehlt N442
+74 am Rande opera VD38
+75 omnium fehlt SG670
+76 divitia I83
+77 sacrament VD38
+78 minister] minister vester korr. aus minister SG670
+79 am Rande Impleo VD38
+80 desunt korr. aus deest SG670
+81 am Rande Ordinationem VD38
+82 ministerio korr. aus ministerium SG670
+83 a fehlt I83; VD38; SG670
+84 generationibus korr. aus gerationibus N442; generationibus korr. aus generatiobus SG670
+85 alibi P9629
+86 adimpletionis korr. aus adimpletiones P9629
+87 agnitionem V630; SG670
+88 am Rande Sapientia est divinarum rerum cognitio VD38
+89 am Rande Scientia est humanarum rerum cognitio VD38
+90 salmo P9629
+91 mari korr. aus maria V630
+92 est fehlt I83
+93 via tua] viae tuae V630; I83
+94 salamone P9629
+95 investigabitur V630; investigabit P9629
+96 alibi P9629
+97 am Rande subtilitates VD38
+98 astutia I83
+99 agnovit korr. aus agnovitur V630
+100 Item ibi fehlt SG670
+101 alibi P9629
+102 ibi Disciplina sapientiae, cui manifestata est et multiplicationem ingressus illius, quis intellexit? Item ibi] alibi Disciplina sapientiae, cui manifestata est et multiplicationem ingressus illius, quis intellexit? Item alibi korr. aus alibi P9629
+103 alibi P9629
+104 abscondita P9629
+105 am Rande non visa incognita VD38
+106 mandatis V630; mandastis korr. aus mandatis SG670
+107 quod] quod a korr. aus quod P9629; quod a SG670
+108 patre VD38
+109 inferior] inferior non SG670
+110 eorum] eorum se korr. aus eorum SG670
+111 am Rande Recedere VD38
+112 exaltate I83
+113 cum V630; P9629; I83; VD38; SG670
+114 am Rande vera et fortis viva quia vivificat peccantes VD38
+115 vero I83
+116 diligenda korr. aus diligentia SG670
+117 Haec] Hęc habet korr. aus Hęc SG670
+118 gratiam korr. aus gratia SG670
+119 am Rande A rectitudine VD38
+120 probatur korr. aus probabitur SG670
+121 nec] nec ab V630
+122 am Rande Inclinatur ceciit VD38
+123 succumbit korr. aus succubuit SG670
+124 sed ut] sed sicut korr. aus sed SG670
+125 pricipibus I83
+126 am Rande Incorrupta VD38
+127 am Rande usque in finem VD38
+128 am Rande promissionem VD38
+129 am Rande Locutus VD38
+130 fatus korr. aus factus O93; V630; SG670; factus P9629; I83
+131 satanas N442
+132 am Rande Dispergeret VD38
+133 cribaret VD38
+134 rogavi korr. aus rogavit P9629
+135 deficiat korr. aus deficiet P9629; SG670
+136 aliquando] aliquando conversus korr. aus aliquando SG670
+137 vestra korr. aus vestram SG670
+138 am Rande praecellens VD38
+139 am Rande perseverare VD38
+140 am Rande Ministerio VD38
+141 dispensationem I83
+142 am Rande Inimicis VD38
+143 am Rande Resistere VD38
+144 pugnare I83
+145 repugnare] repugnare et N442; VD38; SG670
+146 salvator] salvator est VD38
+147 pro fehlt I83
+148 suo fehlt I83
+149 qui fehlt I83; SG670
+150 beati] beati beati O93
+151 suos korr. aus vos V630
+152 am Rande parvitatis VD38
+153 praecessores I83; SG670
+154 pusillitas korr. aus pusillitatis VD38
+155 am Rande Inequalis VD38
+156 am Rande Imitatrix VD38
+157 praedicare fehlt SG670
+158 erit nobis korr. aus erit P9629
+159 quam korr. aus qui V630
+160 iubemus I83
+161 id est] ide P9629
+162 iuvare korr. aus iubere V630; inbuere I83; VD38; iuvare SG670
+163 Quid in korr. aus Quid SG670
+164 in fehlt I83
+165 sermonem V630
+166 confundimur VD38
+167 am Rande Diligentia VD38
+168 am Rande Inquirendos VD38
+169 et a korr. aus et P9629
+170 am Rande Asperitate VD38
+171 qua korr. aus qa SG670
+172 ut fehlt SG670
+173 habebit korr. aus haec V630
+174 remunerationis korr. aus remunerationes V630
+175 plebis korr. aus plebi SG670
+176 am Rande Impleverit VD38
+177 neglegentiae korr. aus neglegintiae P9629
+178 am Rande perfide VD38
+179 am Rande Deceptionis VD38
+180 persuasiones I83
+181 claudiano I83
+182 vv. cc.] v. c. SG670
 
 
 
@@ -225,4 +225,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/055_felix_suscipientes_fratern.htm" \
 
 
 
-PAGE  1

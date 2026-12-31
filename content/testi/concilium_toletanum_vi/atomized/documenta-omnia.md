@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Toletanum VI — Documenta Omnia"
 author: "Concilium Toletanum VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_toletanum_vi/atomized/documenta-omnia" data-author="Concilium Toletanum VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Toletanum VI — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0638-0638- Concilium Toletanum VI - Documenta Omnia
@@ -757,4 +757,3 @@ O93, f. 80va; V630, f. 148rb; W411, f. 133v; V1341, f. 83vb; E97, f. 322vb
 
 
 
-PAGE  17

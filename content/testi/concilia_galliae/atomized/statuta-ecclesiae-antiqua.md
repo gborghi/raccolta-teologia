@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Statuta Ecclesiae Antiqua"
 author: "Concilia Galliae"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilia_galliae/atomized/statuta-ecclesiae-antiqua" data-author="Concilia Galliae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Statuta Ecclesiae Antiqua" data-chapter="" data-kind="intro"></span>
 
 
 0475-0475- Concilia Galliae - Statuta Ecclesiae Antiqua
@@ -249,4 +249,3 @@ Qui cum benedictionem acceperint, eadem nocte, pro reuerentia ipsius benediction
 
 
 
-PAGE  1

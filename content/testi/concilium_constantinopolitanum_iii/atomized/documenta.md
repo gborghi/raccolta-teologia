@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Constantinopolitanum III — Documenta"
 author: "Concilium Constantinopolitanum III"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_constantinopolitanum_iii/atomized/documenta" data-author="Concilium Constantinopolitanum III"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Constantinopolitanum III — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0680- Concilium Constantinopolitanum III - Documenta
@@ -68,4 +68,3 @@ Qui vero praesumpserint fidem alteram componere vel proferre vel docere vel trad
 
 
 
-PAGE  1

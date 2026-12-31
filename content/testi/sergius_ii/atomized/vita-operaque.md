@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Vita Operaque [Mansi. Conciliorum Amplissima Collectio]"
 author: "Sergius II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/sergius_ii/atomized/vita-operaque" data-author="Sergius II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Vita Operaque [Mansi. Conciliorum Amplissima Collectio]" data-chapter="" data-kind="intro"></span>
 
 
 0844-0847- Sergius II - Vita Operaque [Mansi, Conciliorum amplissima Collectio]
@@ -110,4 +110,3 @@ Qui beatissimus pontifex, postquam sedem Romanam et apostolicam annis tribus glo
 
 
 
-PAGE  1

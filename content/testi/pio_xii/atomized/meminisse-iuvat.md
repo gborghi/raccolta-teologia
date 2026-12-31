@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Meminisse iuvat, die XIV m. Iulii, A.D. MDCCCCLVIII - Pius PP. XII, Litterae Encyclicae"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/meminisse-iuvat"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/meminisse-iuvat" data-author="Pio XII" data-workhref="works/pio_xii/meminisse-iuvat"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Meminisse iuvat, die XIV m. Iulii, A.D. MDCCCCLVIII - Pius PP. XII, Litterae Encyclicae" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 1958-07-14.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De infantibus praemature abreptis [Schaff]"
 author: "Gregorius Nyssenus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_nyssenus_sanctus/atomized/de-infantibus-praemature-abreptis" data-author="Gregorius Nyssenus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De infantibus praemature abreptis [Schaff]" data-chapter="" data-kind="intro"></span>
 
 
 0330-0395- Gregorius Nyssenus, Sanctus. Su Documenta Catholica Omnia questa opera c'è in EN, non nella lingua originale.

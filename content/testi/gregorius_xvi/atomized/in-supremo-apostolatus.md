@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Supremo Apostolatus"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/in-supremo-apostolatus" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Supremo Apostolatus" data-chapter="" data-kind="intro"></span>
 
 
 1839-12-03- SS Gregorius XVI - In Supremo Apostolatus
@@ -38,4 +38,3 @@ We reprove, then, by virtue of Our Apostolic Authority, all the practices abovem
 
 
 
-PAGE  1

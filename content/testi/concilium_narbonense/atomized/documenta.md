@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Narbonense — Documenta"
 author: "Concilium Narbonense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_narbonense/atomized/documenta" data-author="Concilium Narbonense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Narbonense — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0589-0589- Concilium Narbonense - Documenta
@@ -105,4 +105,3 @@ Agripinus de ciuitate loteba in xristi nomine episcopus, in has constitutiones i
 
 
 
-PAGE  3

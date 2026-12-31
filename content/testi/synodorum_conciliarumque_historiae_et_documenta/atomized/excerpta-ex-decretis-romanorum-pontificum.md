@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Excerpta Ex Decretis Romanorum Pontificum"
 author: "Synodorum Conciliarumque Historiae et Documenta"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/synodorum_conciliarumque_historiae_et_documenta/atomized/excerpta-ex-decretis-romanorum-pontificum" data-author="Synodorum Conciliarumque Historiae et Documenta"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Excerpta Ex Decretis Romanorum Pontificum" data-chapter="" data-kind="intro"></span>
 
 
 Synodorum Conciliarumque Historiae et Documenta, Excerpta Ex Decretis Romanorum Pontificum. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

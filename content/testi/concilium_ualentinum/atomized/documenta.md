@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Ualentinum — Documenta"
 author: "Concilium Ualentinum"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_ualentinum/atomized/documenta" data-author="Concilium Ualentinum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Ualentinum — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 0529-0529- Concilium Ualentinum -Documenta
@@ -46,4 +46,3 @@ Donante christo paulatim ecclesiarum antistites receperunt, quod optauerat diabo
 
 
 
-PAGE  1

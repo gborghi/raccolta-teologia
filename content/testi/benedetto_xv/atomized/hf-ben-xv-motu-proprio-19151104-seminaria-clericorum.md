@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Seminaria Clericorum, Motu proprio, Nova conditur Sacra Congregatio « De Seminariis et de Studiorum Universitatibus », d. 4 m. Novembris a. 1915, Benedictus PP. XV"
 author: "Benedetto XV"
 unitType: work
 parentWork: "works/benedetto_xv/hf-ben-xv-motu-proprio-19151104-seminaria-clericorum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xv/atomized/hf-ben-xv-motu-proprio-19151104-seminaria-clericorum" data-author="Benedetto XV" data-workhref="works/benedetto_xv/hf-ben-xv-motu-proprio-19151104-seminaria-clericorum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Seminaria Clericorum, Motu proprio, Nova conditur Sacra Congregatio « De Seminariis et de Studiorum Universitatibus », d. 4 m. Novembris a. 1915, Benedictus PP. XV" data-chapter="" data-kind="intro"></span>
 
 
 BENEDICTUS PP. XV

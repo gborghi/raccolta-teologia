@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Catanduven, Costitutio apostolica, In Brasilia nova conditur dioecesis Catanduvensis, d. 9 m. Februarii a. 2000, Ioannes Paolus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/venerabiles-frates"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/venerabiles-frates" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/venerabiles-frates"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Catanduven, Costitutio apostolica, In Brasilia nova conditur dioecesis Catanduvensis, d. 9 m. Februarii a. 2000, Ioannes Paolus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2000-02-09.

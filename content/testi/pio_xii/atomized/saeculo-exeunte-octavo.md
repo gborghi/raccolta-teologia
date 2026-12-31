@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Saeculo exeunte octavo, Saeculo Exeunte VIII a Lusitania proprii iuris facta, III vero ab eadem in libertatem restituta, apostolica missionalium opera enixe lusitanis commendantur, d. 13 m. Iunii a. 1940, Pius PP. XII"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/saeculo-exeunte-octavo"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/saeculo-exeunte-octavo" data-author="Pio XII" data-workhref="works/pio_xii/saeculo-exeunte-octavo"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Saeculo exeunte octavo, Saeculo Exeunte VIII a Lusitania proprii iuris facta, III vero ab eadem in libertatem restituta, apostolica missionalium opera enixe lusitanis commendantur, d. 13 m. Iunii a. 1940, Pius PP. XII" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 1940-06-13.

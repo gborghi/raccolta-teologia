@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Optime Noscitis"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/optime-noscitis" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Optime Noscitis" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Optime noscitis
@@ -35,4 +35,3 @@ Dato a Roma, presso San Pietro, il 20 marzo 1854, anno ottavo del Nostro Pontifi
 
 
 
-PAGE  2

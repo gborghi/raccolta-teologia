@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Caritas Domini: Vicariatus Apostolicus conditur in Columbia, Portus Leguizamensis-Solanensis appellandus (die uno et vicesimo mensis Februarii, A.D. MMXIII)"
 author: "Benedetto XVI"
 unitType: work
 parentWork: "works/benedetto_xvi/portus-leguizamensis-solanensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xvi/atomized/portus-leguizamensis-solanensis" data-author="Benedetto XVI" data-workhref="works/benedetto_xvi/portus-leguizamensis-solanensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Caritas Domini: Vicariatus Apostolicus conditur in Columbia, Portus Leguizamensis-Solanensis appellandus (die uno et vicesimo mensis Februarii, A.D. MMXIII)" data-chapter="" data-kind="intro"></span>
 
 
 Benedetto XVI, costituzione apostolica, 2013-02-21.

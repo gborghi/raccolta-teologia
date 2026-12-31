@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Dilectissima nobis, Epistulae Encyclicae ad E.mos PP. DD. Franciscum S. R. E. Presb. Card. Vidal et Barraquer Archiepiscopum Tarraconensem, Eustachium S. R. E. Presb. Card. Ilundain et Esteban Archiepiscopum Hispalensem, ceterisque RR. PP. DD. archiepiscopis et episcopis atque universo clero et populo Hispaniae: de iniusta rei catholtcae condicione in Hispania, d. 3 m. Iunii a. 1933, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/dilectissima-nobis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/dilectissima-nobis" data-author="Pio XI" data-workhref="works/pio_xi/dilectissima-nobis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Dilectissima nobis, Epistulae Encyclicae ad E.mos PP. DD. Franciscum S. R. E. Presb. Card. Vidal et Barraquer Archiepiscopum Tarraconensem, Eustachium S. R. E. Presb. Card. Ilundain et Esteban Archiepiscopum Hispalensem, ceterisque RR. PP. DD. archiepiscopis et episcopis atque universo clero et populo Hispaniae: de iniusta rei catholtcae condicione in Hispania, d. 3 m. Iunii a. 1933, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 Pio XI, enciclica, 1933-06-03.

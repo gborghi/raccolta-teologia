@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ingruentium malorum, die XV m. Septembris, A.D. MDCCCCLI - Pius PP. XII, Epistula Encyclica"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/ingruentium-malorum"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/ingruentium-malorum" data-author="Pio XII" data-workhref="works/pio_xii/ingruentium-malorum"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ingruentium malorum, die XV m. Septembris, A.D. MDCCCCLI - Pius PP. XII, Epistula Encyclica" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 1951-09-15.

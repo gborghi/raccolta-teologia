@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Pro Pastorali"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/cum-pro-pastorali" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Pro Pastorali" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Cum pro pastorali
@@ -29,4 +29,3 @@ Nello stesso tempo,Venerabili Fratelli, Noi invochiamo con supplici voti il padr
 
 
 
-PAGE  2

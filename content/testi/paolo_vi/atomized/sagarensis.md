@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bhopalensis (Sagarensis), Constitutio Apostolica, Quibusdam detractis territoriis ex archidioecesi Bhopalensi, novus conditur exarchatus apostolicus, nomine «Sagarensis», d. 29 m. Iulii a. 1968, Paulus PP. VI"
 author: "Paolo VI"
 unitType: work
 parentWork: "works/paolo_vi/sagarensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/paolo_vi/atomized/sagarensis" data-author="Paolo VI" data-workhref="works/paolo_vi/sagarensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bhopalensis (Sagarensis), Constitutio Apostolica, Quibusdam detractis territoriis ex archidioecesi Bhopalensi, novus conditur exarchatus apostolicus, nomine «Sagarensis», d. 29 m. Iulii a. 1968, Paulus PP. VI" data-chapter="" data-kind="intro"></span>
 
 
 Paolo VI, costituzione apostolica, 1968-07-29.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Inter Praeteritos"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/inter-praeteritos" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Inter Praeteritos" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Inter praeteritos
@@ -177,4 +177,3 @@ Parte X
 91.	Ed ecco quanto, o diletti Figli, abbiamo creduto necessario esporvi, affinché, in seguito alle nostre fatiche, avendo ridotto in compendio lo scioglimento delle maggiori controversie nate in altre occasioni e tolte di mezzo dalle nostre Costituzioni fatte per l’Anno Santo, siate in grado di poter esattamente, come vivamente v’inculchiamo, adempiere il vostro ministero. Al qual fine crediamo ancora possa contribuire l’altra nostra Lettera Enciclica del 26 giugno di quest’anno sopra la preparazione all’Anno Santo, che pure vi raccomandiamo di leggere e di considerare. Né dovete affatto meravigliarvi se in questa nostra presente Lettera ci siamo per lo più avvalsi d’Autori moderni, non avendo imitato il padre di famiglia, che estrae dal proprio tesoro "nova et vetera", in quanto – essendo le controversie state suscitate per lo più da autori moderni, e da coloro che hanno scritto sopra l’Anno Santo – ci è parso più opportuno avvalerci in particolare di essi.
 Intanto, abbracciandoVi, con pienezza paterna di cuore, Vi diamo l’Apostolica Benedizione.
 Dato a Roma, presso Santa Maria Maggiore, il 3 dicembre 1749, anno decimo del Nostro Pontificato.
-PAGE  23

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola ad Turibium"
 author: "Leo I Magnus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_i_magnus_sanctus/atomized/epistola-ad-turibium" data-author="Leo I Magnus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola ad Turibium" data-chapter="" data-kind="intro"></span>
 
 
 Leo I Magnus Sanctus, Epistola ad Turibium. Sul sito questa opera è segnata in FR.

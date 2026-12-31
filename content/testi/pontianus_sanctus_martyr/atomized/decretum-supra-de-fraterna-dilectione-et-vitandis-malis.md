@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decretum Supra de Fraterna Dilectione et Vitandis Malis"
 author: "Pontianus Sanctus Martyr"
 unitType: work
 tags:
@@ -10,237 +10,237 @@ tags:
 <div class="atom-reader" data-work="testi/pontianus_sanctus_martyr/atomized/decretum-supra-de-fraterna-dilectione-et-vitandis-malis" data-author="Pontianus Sanctus Martyr"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decretum Supra de Fraterna Dilectione et Vitandis Malis" data-chapter="" data-kind="intro"></span>
 
 
 0230-0235- SS Pontianus - Decretum supra de Fraterna Dilectione et Vitandis Malis
 
 O93, f. 17rb; N442, f. 41rb; V630, f. 42vb; I83, f. 88vb; VD38, f. 91rb; SG670, p. 166a; P9629, f. 17r
 
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote1sym#sdfootnote1sym" 1CUIUS HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote2sym#sdfootnote2sym" 2  HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote3sym#sdfootnote3sym" 3 SUPRA DE FRATERNA DILECTIONE ET VITANDIS MALIS.
+1 CUIUS 2  3 SUPRA DE FRATERNA DILECTIONE ET VITANDIS MALIS.
 
-Pontianus sanctae et universalis ecclesiae episcopus omnibus recte dominum colentibus et divinum cultum HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote4sym#sdfootnote4sym" 4 amantibus salutem. <SG670, p. 166b> 
+Pontianus sanctae et universalis ecclesiae episcopus omnibus recte dominum colentibus et divinum cultum 4 amantibus salutem. <SG670, p. 166b> 
 
-Gloria in excelsis HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote5sym#sdfootnote5sym" 5 deo et in terra pax hominibus bonae voluntatis. Haec verba, carissimi, non hominum sunt, sed angelorum HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote6sym#sdfootnote6sym" 6, et non humano sensu excogitata, sed ab angelis in ortu HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote7sym#sdfootnote7sym" 7 salvatoris annuntiata, <VD38, f. 80va> quibus indubitanter ab omnibus intellegi <I83, f. 89ra> potest, quod non malae voluntatis HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote8sym#sdfootnote8sym" 8, sed bonae HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote9sym#sdfootnote9sym" 9 pax sit a domino data. Unde et dominus per prophetam loquitur dicens: Quam bonus Israel HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote10sym#sdfootnote10sym" 10 deus his, qui mundo HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote11sym#sdfootnote11sym" 11 sunt HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote12sym#sdfootnote12sym" 12 corde. Mei autem pene vacillavere HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote13sym#sdfootnote13sym" 13  HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote14sym#sdfootnote14sym" 14 pedes, pene effusi sunt gressus mei, quia aemulatus HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote15sym#sdfootnote15sym" 15 sum contra iniquos pacem impiorum videns. <P9629, f. 17v> De bonis vero ipsa per se veritas ait: [Beati mundo corde, quoniam ipsi deum videbunt. Mundi e]nim non HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote16sym#sdfootnote16sym" 16 sunt corde, qui mala cogitant aut no[civa adversus fratres suos, quia nihil mali] vult, qui fidelis est. Fidelis ergo homo magis amat aud[ire, quae oportet, quam] dicere HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote17sym#sdfootnote17sym" 17, quae HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote18sym#sdfootnote18sym" 18 non oportet. Et si quis fidelis est, videat HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote19sym#sdfootnote19sym" 19 ne mala HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote20sym#sdfootnote20sym" 20 loquatur, aut cui[quam insidias ponat.]
-In hoc ergo discernuntur <SG670, p. 167a> filii dei et filii diaboli. Filii namque dei semper cogitant et agere contendunt HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote21sym#sdfootnote21sym" 21, quae dei sunt, et fratres indesinenter adiuvant et nulli <V630, f. 43ra> nocere volunt, et filii diaboli econtra HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote22sym#sdfootnote22sym" 22 mala et nociva semper meditantur, quia opera eorum mala sunt. De quibus loquitur dominus per Hieremiam prophetam dicens: Loquere iudicia mea cum eis super omni HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote23sym#sdfootnote23sym" 23 malicia eorum. Propterea iudi<N442, f. 41va>cio HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote24sym#sdfootnote24sym" 24 contendam HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote25sym#sdfootnote25sym" 25  HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote26sym#sdfootnote26sym" 26 adhuc vobiscum, <I83, f. 89rb> ait dominus, et cum filiis vestris disceptabo HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote27sym#sdfootnote27sym" 27  HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote28sym#sdfootnote28sym" 28. Ecce ego fin<VD38, f. 80vb>go HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote29sym#sdfootnote29sym" 29 contra vos malum et cogito contra vos cogitationem. Haec, fratres, valde sunt timenda et ab omnibus cavenda, quoniam, super quem iudicium dei ceciderit, non exiet impunitus HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote30sym#sdfootnote30sym" 30. Et ideo unusquisque praevideat, ne hoc machinetur HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote31sym#sdfootnote31sym" 31 aut agat in fratrem, quod ipse pati noluerit, et nec in suspicionem veniat homo fidelis, ut dicat aut faciat HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote32sym#sdfootnote32sym" 32 ea HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote33sym#sdfootnote33sym" 33, quae pati HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote34sym#sdfootnote34sym" 34 non vult.
-Unde HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote35sym#sdfootnote35sym" 35 suspectos et HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote36sym#sdfootnote36sym" 36 inimicos aut facile litigantes HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote37sym#sdfootnote37sym" 37, et eos, qui non sunt bonae conversationis, aut quorum vita est accusabilis HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote38sym#sdfootnote38sym" 38, et qui rectam <SG670, p. 167b> non tenent et docent fidem, <O93, f. 17va> accusatores HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote39sym#sdfootnote39sym" 39 et antecessores HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote40sym#sdfootnote40sym" 40 nostri apostolica repulerunt auctoritate, et nos submovemus HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote41sym#sdfootnote41sym" 41 atque temporibus futuris excludimus, ne libenter labi possint, quos HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote42sym#sdfootnote42sym" 42 nos tenere et salvare debemus, ne, quod absit HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote43sym#sdfootnote43sym" 43, praedictum dei HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote44sym#sdfootnote44sym" 44 iudicium notandum HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote45sym#sdfootnote45sym" 45 super utrosque veniat et HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote46sym#sdfootnote46sym" 46 nos eorum vitio HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote47sym#sdfootnote47sym" 47, quod deus avertat HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote48sym#sdfootnote48sym" 48, pereamus. Scriptum est enim: Rectorem te posuerunt. Curam HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote49sym#sdfootnote49sym" 49 illorum habe, ut laeteris propter illos et ornamentum gratiae accipias HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote50sym#sdfootnote50sym" 50 coronam et dignationem consequaris corrogationis HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote51sym#sdfootnote51sym" 51. Verbum enim HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote52sym#sdfootnote52sym" 52 nequam immutabit HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote53sym#sdfootnote53sym" 53 cor, ex quo quattuor <VD38, f. 81ra> partes oriuntur: bonum <I83, f. 89va> et malum, vita et mors, et HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote54sym#sdfootnote54sym" 54 dominatrix HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote55sym#sdfootnote55sym" 55 eorum est assidua HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote56sym#sdfootnote56sym" 56  HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote57sym#sdfootnote57sym" 57 lingua. Pro talibus praedicti HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote58sym#sdfootnote58sym" 58 vitandi admodum HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote59sym#sdfootnote59sym" 59 sunt, et priusquam praedictae enucleatim examinentur opiniones et ab eis HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote60sym#sdfootnote60sym" 60 alieni HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote61sym#sdfootnote61sym" 61 inveniantur, non sunt suscipiendi, quoniam sacrificium salutare est attendere mandatis et discedere ab omni iniquitate.
-Beneplacitum est domino recedere ab HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote62sym#sdfootnote62sym" 62 iniquitate et laudatio recedere ab iniustitia, quoniam scriptum est: Dilige proximum et coniungere HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote63sym#sdfootnote63sym" 63 fidem HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote64sym#sdfootnote64sym" 64 cum HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote65sym#sdfootnote65sym" 65 illo, <SG670, p. 168a> quoniam, si denudaberis HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote66sym#sdfootnote66sym" 66  HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote67sym#sdfootnote67sym" 67 absconsa illius, non HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote68sym#sdfootnote68sym" 68 persequeris post eum. Sicut enim homo, qui perdit amicum HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote69sym#sdfootnote69sym" 69 suum, sic qui perdit amicitiam proximi sui, et sicut, qui dimittit avem de manu sua, sic HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote70sym#sdfootnote70sym" 70 dereliquisti proximum tuum, et non eum capies. Non illum sequaris, quoniam longe abest HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote71sym#sdfootnote71sym" 71. Effugit enim quasi capra HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote72sym#sdfootnote72sym" 72 de laqueo, quoniam vulnerata est anima eius HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote73sym#sdfootnote73sym" 73. Ultra HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote74sym#sdfootnote74sym" 74 eum non poteris colligari HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote75sym#sdfootnote75sym" 75, et maledicta est concordatio. Denudare HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote76sym#sdfootnote76sym" 76 autem amici mysteria HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote77sym#sdfootnote77sym" 77 desperatio HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote78sym#sdfootnote78sym" 78  HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote79sym#sdfootnote79sym" 79 est animae infi<V630, f. 43rb>delis. Annuens HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote80sym#sdfootnote80sym" 80  HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote81sym#sdfootnote81sym" 81 oculo fabricat iniqua, et nemo <N442, f. 41vb> eum abiciet. In conspectu oculorum tuorum condulcabit HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote82sym#sdfootnote82sym" 82  HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote83sym#sdfootnote83sym" 83 os suum et super sermones tuos admirabitur. Novissime autem pervertet HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote84sym#sdfootnote84sym" 84 <VD38, f. 81rb> os suum et in verbis tuis da<I83, f. 89vb>bit scandalum. Multa audivi et non coaequavi ei et dominus odiet HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote85sym#sdfootnote85sym" 85 illum. Qui in altum mittit lapidem, super caput HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote86sym#sdfootnote86sym" 86 eius cadit HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote87sym#sdfootnote87sym" 87, et plaga HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote88sym#sdfootnote88sym" 88 dolosi HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote89sym#sdfootnote89sym" 89 dividet vulnera. Qui HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote90sym#sdfootnote90sym" 90 fodit HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote91sym#sdfootnote91sym" 91 foveam HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote92sym#sdfootnote92sym" 92, decidet HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote93sym#sdfootnote93sym" 93 in illam, et qui statuit lapidem proximo, offendet HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote94sym#sdfootnote94sym" 94 in eo HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote95sym#sdfootnote95sym" 95, et qui laqueum alio HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote96sym#sdfootnote96sym" 96 ponit, peribit in illo. Facienti nequissimum consilium super <SG670, p. 168b> ipsum devolvetur, et non agnoscet HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote97sym#sdfootnote97sym" 97, unde adveniet HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote98sym#sdfootnote98sym" 98 illi. Illusio HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote99sym#sdfootnote99sym" 99 et improperium superborum et vindicta sicut leo insidiabitur illi HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote100sym#sdfootnote100sym" 100. Laqueo peribunt HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote101sym#sdfootnote101sym" 101, qui oblectantur HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote102sym#sdfootnote102sym" 102  HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote103sym#sdfootnote103sym" 103 casu iustorum. Dolor autem consumet illos, antequam moriantur. Ira HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote104sym#sdfootnote104sym" 104 et furor utraque exsecrabilia, et vir peccator continens erit illorum. Qui vindicari vult, a deo inveniet vindictam HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote105sym#sdfootnote105sym" 105, et peccata illius servans servabit. Relinque HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote106sym#sdfootnote106sym" 106 proximo tuo nocenti HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote107sym#sdfootnote107sym" 107 te, et tunc deprecanti HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote108sym#sdfootnote108sym" 108 tibi peccata HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote109sym#sdfootnote109sym" 109 solventur. Homo homini servat iram, et a deo quaerit medelam? In hominem similem sibi non habet misericordiam HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote110sym#sdfootnote110sym" 110 et de peccatis suis deprecatur altissimum? <P9629, f. 18r> Ipse, dum caro sit, [servat iram et propitiationem petit a deo? Quis exorabi]t pro delictis <I83, f. 90ra> illius? Memento novissimorum et desine inimicari HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote111sym#sdfootnote111sym" 111, <VD38, f. 81va> tabitudo HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote112sym#sdfootnote112sym" 112  HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote113sym#sdfootnote113sym" 113 enim et mors immin[ent HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote114sym#sdfootnote114sym" 114 mandatis.] Memorare HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote115sym#sdfootnote115sym" 115 timorem dei HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote116sym#sdfootnote116sym" 116, et non irascaris proximo. Memorare HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote117sym#sdfootnote117sym" 117 testamenti HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote118sym#sdfootnote118sym" 118 altissimi et despice [ignorantiam proximi.] Abstine te a HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote119sym#sdfootnote119sym" 119 lite HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote120sym#sdfootnote120sym" 120, et minues HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote121sym#sdfootnote121sym" 121 peccata. <SG670, p. 169a> Homo enim HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote122sym#sdfootnote122sym" 122 iracundus incendit HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote123sym#sdfootnote123sym" 123 litem, et vir peccator turbabit amicos HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote124sym#sdfootnote124sym" 124, et in medio pacem habentium immittet HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote125sym#sdfootnote125sym" 125 inimicitiam. Secundum enim ligna HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote126sym#sdfootnote126sym" 126 silvae, sic ignis exardescit HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote127sym#sdfootnote127sym" 127, et secundum virtu<O93, f. 17vb>tem HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote128sym#sdfootnote128sym" 128 hominis iracundia illius erit, et secundum substantiam HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote129sym#sdfootnote129sym" 129 suam exaltabit HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote130sym#sdfootnote130sym" 130 iram suam. Certamen festinatum incendet ignem, et lis HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote131sym#sdfootnote131sym" 131 festinans effundet sanguinem et lingua HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote132sym#sdfootnote132sym" 132 testificans HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote133sym#sdfootnote133sym" 133 adducet mortem. Si sufflaveris, quasi ignis exardebit HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote134sym#sdfootnote134sym" 134, et si spueris super illam, exstinguetur et utraque ex ore proficiscuntur HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote135sym#sdfootnote135sym" 135. Susurro HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote136sym#sdfootnote136sym" 136 et bilinguis HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote137sym#sdfootnote137sym" 137 maledictus, multos HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote138sym#sdfootnote138sym" 138 enim HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote139sym#sdfootnote139sym" 139 turbavit HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote140sym#sdfootnote140sym" 140 pacem habentes. Lingua tertia multos commovit et dispersit illos a HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote141sym#sdfootnote141sym" 141 gente in gentem. Civitates munitas HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote142sym#sdfootnote142sym" 142 divitum destruxit HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote143sym#sdfootnote143sym" 143 et domos magna<I83, f. 90rb>torum effodit HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote144sym#sdfootnote144sym" 144, virtutes populorum concidit et gentes fortes dis<V630, f. 43va>solvit. Lingua tertia mulieres HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote145sym#sdfootnote145sym" 145 viri<N442, f. 42ra>tas HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote146sym#sdfootnote146sym" 146  HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote147sym#sdfootnote147sym" 147 eiecit HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote148sym#sdfootnote148sym" 148 et privavit HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote149sym#sdfootnote149sym" 149 illas de laboribus suis. Qui respicit illam, non habebit requiem nec habitabit cum requie. Flagelli plaga livorem HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote150sym#sdfootnote150sym" 150  HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote151sym#sdfootnote151sym" 151 <VD38, f. 81vb> facit, plaga autem linguae comminuit ossa. <SG670, p. 169b> Multi ceciderunt in ore gladii, sed non sic, quomodo, qui interierunt per linguam suam. Beatus, qui tectus est a lingua HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote152sym#sdfootnote152sym" 152 nequam HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote153sym#sdfootnote153sym" 153  HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote154sym#sdfootnote154sym" 154, et qui in iracundiam HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote155sym#sdfootnote155sym" 155 illius non transivit HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote156sym#sdfootnote156sym" 156 et qui non attraxit iugum eius HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote157sym#sdfootnote157sym" 157 et vinculis illius non est ligatus. Iugum enim illius iugum ferreum HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote158sym#sdfootnote158sym" 158 est et vinculum illius vinculum aereum HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote159sym#sdfootnote159sym" 159 est. Mors illius mors nequissima, et utilis HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote160sym#sdfootnote160sym" 160 potius inferus HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote161sym#sdfootnote161sym" 161 quam illa. Perseverantia illius non permanebit, sed obtinebit vias iniustorum HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote162sym#sdfootnote162sym" 162, et flamma sua non comburet iustos. Qui derelinquunt HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote163sym#sdfootnote163sym" 163 deum, incidunt in illam, et exardescet in illis et non exstinguetur, et immittetur in illos quasi leo et quasi pardus laedet illos. Sepi aures tuas HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote164sym#sdfootnote164sym" 164 spinis et noli audire linguam nequam, et ori tuo facito HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote165sym#sdfootnote165sym" 165 ostia et seras auribus tuis. Aurum tuum et argentum confla, et verbis tuis facito <I83, f. 90va> stateram HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote166sym#sdfootnote166sym" 166 et frenos ori tuo rectos, et attende, ne forte labaris HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote167sym#sdfootnote167sym" 167 in lingua tua et cadas in conspectu inimicorum insidiantium tibi, et sit casus <VD38, f. 82ra> tuus insanabilis in mortem HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote168sym#sdfootnote168sym" 168. Non tardes converti ad dominum, et HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote169sym#sdfootnote169sym" 169 ne HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote170sym#sdfootnote170sym" 170 differas de die in diem. Subito enim veniet ira illius, et in tempore vindictae disperdet te. Noli anxius esse in divitiis iniustis, nihil enim <SG670, p. 170a> proderunt HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote171sym#sdfootnote171sym" 171 tibi in die obductionis HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote172sym#sdfootnote172sym" 172 et vindictae. Non ventiles te in omnem ventum HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote173sym#sdfootnote173sym" 173, et non eas in omni via. Sic enim peccator probatur duplici lingua. Esto firmus in via dei, et in veritate sensus tui et HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote174sym#sdfootnote174sym" 174 scientia, et prosequatur te verbum pacis et iustitiae. Esto mansuetus ad audiendum verbum, ut HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote175sym#sdfootnote175sym" 175 intellegas, et cum sapientia fer responsum verum. Si est tibi intellectus, responde proximo, sin autem HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote176sym#sdfootnote176sym" 176, sit HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote177sym#sdfootnote177sym" 177 manus tua super os tuum, ne capiaris in verbo indisciplinato HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote178sym#sdfootnote178sym" 178 et confundaris. Honor et gloria in sermone sensati, lingua HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote179sym#sdfootnote179sym" 179 imprudentis HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote180sym#sdfootnote180sym" 180 subversio HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote181sym#sdfootnote181sym" 181 ipsius. Non appelleris susurro, et lingua tua capiaris et confundaris. Super furem enim est HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote182sym#sdfootnote182sym" 182 confusio et poenitentia, et denotatio HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote183sym#sdfootnote183sym" 183 pessima super bilinguem, susurratori HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote184sym#sdfootnote184sym" 184 autem odium et inimicitia et contumelia. Iustifica pusillum HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote185sym#sdfootnote185sym" 185 et magnum similiter. Noli HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote186sym#sdfootnote186sym" 186 fieri pro amico inimicus proximo. <VD38, f. 82ra> Imprope<V630, f. 43vb>rium enim et contumeliam malus hereditabit et omnis peccator invidus et bilinguis HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote187sym#sdfootnote187sym" 187. Non te ex<N442, f. 42rb>tollas in cogitatione animae tuae velut taurus HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote188sym#sdfootnote188sym" 188, ne forte elidatur HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote189sym#sdfootnote189sym" 189 virtus tua per stultitiam, et folia tua comedet HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote190sym#sdfootnote190sym" 190 <SG670, p. 170b> et fructus tuos HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote191sym#sdfootnote191sym" 191 perdet HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote192sym#sdfootnote192sym" 192, et relinqueris velut HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote193sym#sdfootnote193sym" 193 lignum aridum in heremo. Anima HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote194sym#sdfootnote194sym" 194 enim nequam disperdit HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote195sym#sdfootnote195sym" 195, qui se habet, et HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote196sym#sdfootnote196sym" 196 in gaudium inimici dat illum et deducit in sortem HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote197sym#sdfootnote197sym" 197 impiorum.
-Carissimi, oppressos erigere studete HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote198sym#sdfootnote198sym" 198 et necesse habentes HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote199sym#sdfootnote199sym" 199 semper HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote200sym#sdfootnote200sym" 200 adiuvate, quoniam, qui fratrem afflictum HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote201sym#sdfootnote201sym" 201 relevat HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote202sym#sdfootnote202sym" 202, appraehensum eripit, merentem consolatur, ab illo sibi retribui, cui totum impendit, non dubitet, qui ait: Quod uni ex minimis HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote203sym#sdfootnote203sym" 203 meis fecistis HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote204sym#sdfootnote204sym" 204, mihi fecistis. Taliter enim bona indesinenter agere studete, ut fructum boni operis et hic HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote205sym#sdfootnote205sym" 205 con<I83, f. 91ra>sequamini, et in futuro gratia dei perfruamini, quatenus caelestis regni aulam introire postea mereamini.
+Gloria in excelsis 5 deo et in terra pax hominibus bonae voluntatis. Haec verba, carissimi, non hominum sunt, sed angelorum 6, et non humano sensu excogitata, sed ab angelis in ortu 7 salvatoris annuntiata, <VD38, f. 80va> quibus indubitanter ab omnibus intellegi <I83, f. 89ra> potest, quod non malae voluntatis 8, sed bonae 9 pax sit a domino data. Unde et dominus per prophetam loquitur dicens: Quam bonus Israel 10 deus his, qui mundo 11 sunt 12 corde. Mei autem pene vacillavere 13  14 pedes, pene effusi sunt gressus mei, quia aemulatus 15 sum contra iniquos pacem impiorum videns. <P9629, f. 17v> De bonis vero ipsa per se veritas ait: [Beati mundo corde, quoniam ipsi deum videbunt. Mundi e]nim non 16 sunt corde, qui mala cogitant aut no[civa adversus fratres suos, quia nihil mali] vult, qui fidelis est. Fidelis ergo homo magis amat aud[ire, quae oportet, quam] dicere 17, quae 18 non oportet. Et si quis fidelis est, videat 19 ne mala 20 loquatur, aut cui[quam insidias ponat.]
+In hoc ergo discernuntur <SG670, p. 167a> filii dei et filii diaboli. Filii namque dei semper cogitant et agere contendunt 21, quae dei sunt, et fratres indesinenter adiuvant et nulli <V630, f. 43ra> nocere volunt, et filii diaboli econtra 22 mala et nociva semper meditantur, quia opera eorum mala sunt. De quibus loquitur dominus per Hieremiam prophetam dicens: Loquere iudicia mea cum eis super omni 23 malicia eorum. Propterea iudi<N442, f. 41va>cio 24 contendam 25  26 adhuc vobiscum, <I83, f. 89rb> ait dominus, et cum filiis vestris disceptabo 27  28. Ecce ego fin<VD38, f. 80vb>go 29 contra vos malum et cogito contra vos cogitationem. Haec, fratres, valde sunt timenda et ab omnibus cavenda, quoniam, super quem iudicium dei ceciderit, non exiet impunitus 30. Et ideo unusquisque praevideat, ne hoc machinetur 31 aut agat in fratrem, quod ipse pati noluerit, et nec in suspicionem veniat homo fidelis, ut dicat aut faciat 32 ea 33, quae pati 34 non vult.
+Unde 35 suspectos et 36 inimicos aut facile litigantes 37, et eos, qui non sunt bonae conversationis, aut quorum vita est accusabilis 38, et qui rectam <SG670, p. 167b> non tenent et docent fidem, <O93, f. 17va> accusatores 39 et antecessores 40 nostri apostolica repulerunt auctoritate, et nos submovemus 41 atque temporibus futuris excludimus, ne libenter labi possint, quos 42 nos tenere et salvare debemus, ne, quod absit 43, praedictum dei 44 iudicium notandum 45 super utrosque veniat et 46 nos eorum vitio 47, quod deus avertat 48, pereamus. Scriptum est enim: Rectorem te posuerunt. Curam 49 illorum habe, ut laeteris propter illos et ornamentum gratiae accipias 50 coronam et dignationem consequaris corrogationis 51. Verbum enim 52 nequam immutabit 53 cor, ex quo quattuor <VD38, f. 81ra> partes oriuntur: bonum <I83, f. 89va> et malum, vita et mors, et 54 dominatrix 55 eorum est assidua 56  57 lingua. Pro talibus praedicti 58 vitandi admodum 59 sunt, et priusquam praedictae enucleatim examinentur opiniones et ab eis 60 alieni 61 inveniantur, non sunt suscipiendi, quoniam sacrificium salutare est attendere mandatis et discedere ab omni iniquitate.
+Beneplacitum est domino recedere ab 62 iniquitate et laudatio recedere ab iniustitia, quoniam scriptum est: Dilige proximum et coniungere 63 fidem 64 cum 65 illo, <SG670, p. 168a> quoniam, si denudaberis 66  67 absconsa illius, non 68 persequeris post eum. Sicut enim homo, qui perdit amicum 69 suum, sic qui perdit amicitiam proximi sui, et sicut, qui dimittit avem de manu sua, sic 70 dereliquisti proximum tuum, et non eum capies. Non illum sequaris, quoniam longe abest 71. Effugit enim quasi capra 72 de laqueo, quoniam vulnerata est anima eius 73. Ultra 74 eum non poteris colligari 75, et maledicta est concordatio. Denudare 76 autem amici mysteria 77 desperatio 78  79 est animae infi<V630, f. 43rb>delis. Annuens 80  81 oculo fabricat iniqua, et nemo <N442, f. 41vb> eum abiciet. In conspectu oculorum tuorum condulcabit 82  83 os suum et super sermones tuos admirabitur. Novissime autem pervertet 84 <VD38, f. 81rb> os suum et in verbis tuis da<I83, f. 89vb>bit scandalum. Multa audivi et non coaequavi ei et dominus odiet 85 illum. Qui in altum mittit lapidem, super caput 86 eius cadit 87, et plaga 88 dolosi 89 dividet vulnera. Qui 90 fodit 91 foveam 92, decidet 93 in illam, et qui statuit lapidem proximo, offendet 94 in eo 95, et qui laqueum alio 96 ponit, peribit in illo. Facienti nequissimum consilium super <SG670, p. 168b> ipsum devolvetur, et non agnoscet 97, unde adveniet 98 illi. Illusio 99 et improperium superborum et vindicta sicut leo insidiabitur illi 100. Laqueo peribunt 101, qui oblectantur 102  103 casu iustorum. Dolor autem consumet illos, antequam moriantur. Ira 104 et furor utraque exsecrabilia, et vir peccator continens erit illorum. Qui vindicari vult, a deo inveniet vindictam 105, et peccata illius servans servabit. Relinque 106 proximo tuo nocenti 107 te, et tunc deprecanti 108 tibi peccata 109 solventur. Homo homini servat iram, et a deo quaerit medelam? In hominem similem sibi non habet misericordiam 110 et de peccatis suis deprecatur altissimum? <P9629, f. 18r> Ipse, dum caro sit, [servat iram et propitiationem petit a deo? Quis exorabi]t pro delictis <I83, f. 90ra> illius? Memento novissimorum et desine inimicari 111, <VD38, f. 81va> tabitudo 112  113 enim et mors immin[ent 114 mandatis.] Memorare 115 timorem dei 116, et non irascaris proximo. Memorare 117 testamenti 118 altissimi et despice [ignorantiam proximi.] Abstine te a 119 lite 120, et minues 121 peccata. <SG670, p. 169a> Homo enim 122 iracundus incendit 123 litem, et vir peccator turbabit amicos 124, et in medio pacem habentium immittet 125 inimicitiam. Secundum enim ligna 126 silvae, sic ignis exardescit 127, et secundum virtu<O93, f. 17vb>tem 128 hominis iracundia illius erit, et secundum substantiam 129 suam exaltabit 130 iram suam. Certamen festinatum incendet ignem, et lis 131 festinans effundet sanguinem et lingua 132 testificans 133 adducet mortem. Si sufflaveris, quasi ignis exardebit 134, et si spueris super illam, exstinguetur et utraque ex ore proficiscuntur 135. Susurro 136 et bilinguis 137 maledictus, multos 138 enim 139 turbavit 140 pacem habentes. Lingua tertia multos commovit et dispersit illos a 141 gente in gentem. Civitates munitas 142 divitum destruxit 143 et domos magna<I83, f. 90rb>torum effodit 144, virtutes populorum concidit et gentes fortes dis<V630, f. 43va>solvit. Lingua tertia mulieres 145 viri<N442, f. 42ra>tas 146  147 eiecit 148 et privavit 149 illas de laboribus suis. Qui respicit illam, non habebit requiem nec habitabit cum requie. Flagelli plaga livorem 150  151 <VD38, f. 81vb> facit, plaga autem linguae comminuit ossa. <SG670, p. 169b> Multi ceciderunt in ore gladii, sed non sic, quomodo, qui interierunt per linguam suam. Beatus, qui tectus est a lingua 152 nequam 153  154, et qui in iracundiam 155 illius non transivit 156 et qui non attraxit iugum eius 157 et vinculis illius non est ligatus. Iugum enim illius iugum ferreum 158 est et vinculum illius vinculum aereum 159 est. Mors illius mors nequissima, et utilis 160 potius inferus 161 quam illa. Perseverantia illius non permanebit, sed obtinebit vias iniustorum 162, et flamma sua non comburet iustos. Qui derelinquunt 163 deum, incidunt in illam, et exardescet in illis et non exstinguetur, et immittetur in illos quasi leo et quasi pardus laedet illos. Sepi aures tuas 164 spinis et noli audire linguam nequam, et ori tuo facito 165 ostia et seras auribus tuis. Aurum tuum et argentum confla, et verbis tuis facito <I83, f. 90va> stateram 166 et frenos ori tuo rectos, et attende, ne forte labaris 167 in lingua tua et cadas in conspectu inimicorum insidiantium tibi, et sit casus <VD38, f. 82ra> tuus insanabilis in mortem 168. Non tardes converti ad dominum, et 169 ne 170 differas de die in diem. Subito enim veniet ira illius, et in tempore vindictae disperdet te. Noli anxius esse in divitiis iniustis, nihil enim <SG670, p. 170a> proderunt 171 tibi in die obductionis 172 et vindictae. Non ventiles te in omnem ventum 173, et non eas in omni via. Sic enim peccator probatur duplici lingua. Esto firmus in via dei, et in veritate sensus tui et 174 scientia, et prosequatur te verbum pacis et iustitiae. Esto mansuetus ad audiendum verbum, ut 175 intellegas, et cum sapientia fer responsum verum. Si est tibi intellectus, responde proximo, sin autem 176, sit 177 manus tua super os tuum, ne capiaris in verbo indisciplinato 178 et confundaris. Honor et gloria in sermone sensati, lingua 179 imprudentis 180 subversio 181 ipsius. Non appelleris susurro, et lingua tua capiaris et confundaris. Super furem enim est 182 confusio et poenitentia, et denotatio 183 pessima super bilinguem, susurratori 184 autem odium et inimicitia et contumelia. Iustifica pusillum 185 et magnum similiter. Noli 186 fieri pro amico inimicus proximo. <VD38, f. 82ra> Imprope<V630, f. 43vb>rium enim et contumeliam malus hereditabit et omnis peccator invidus et bilinguis 187. Non te ex<N442, f. 42rb>tollas in cogitatione animae tuae velut taurus 188, ne forte elidatur 189 virtus tua per stultitiam, et folia tua comedet 190 <SG670, p. 170b> et fructus tuos 191 perdet 192, et relinqueris velut 193 lignum aridum in heremo. Anima 194 enim nequam disperdit 195, qui se habet, et 196 in gaudium inimici dat illum et deducit in sortem 197 impiorum.
+Carissimi, oppressos erigere studete 198 et necesse habentes 199 semper 200 adiuvate, quoniam, qui fratrem afflictum 201 relevat 202, appraehensum eripit, merentem consolatur, ab illo sibi retribui, cui totum impendit, non dubitet, qui ait: Quod uni ex minimis 203 meis fecistis 204, mihi fecistis. Taliter enim bona indesinenter agere studete, ut fructum boni operis et hic 205 con<I83, f. 91ra>sequamini, et in futuro gratia dei perfruamini, quatenus caelestis regni aulam introire postea mereamini.
 
-Data III HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote206sym#sdfootnote206sym" 206 Kal. Maii Severo HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote207sym#sdfootnote207sym" 207 et Quintiano HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote208sym#sdfootnote208sym" 208 vv HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote209sym#sdfootnote209sym" 209. cc HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote210sym#sdfootnote210sym" 210. conss.
+Data III 206 Kal. Maii Severo 207 et Quintiano 208 vv 209. cc 210. conss.
 
 O93, f. 17vb; N442, f. 42rb; V630, f. 43vb; I83, f. 91ra; VD38, f. 82rb; SG670, p. 170b; P9629, f. 18r
 
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote1anc#sdfootnote1anc" 1 In P9629 sind einige Passagen des Briefes wegen Beschädigung der Handschrift nicht lesbar; diese sind im Text durch [ ... ] gekennzeichnet
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote2anc#sdfootnote2anc" 2 CUCUS VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote3anc#sdfootnote3anc" 3 Überschrift] EPISTOLA PONTIANI PAPAE SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote4anc#sdfootnote4anc" 4 am Rande religionem servitute VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote5anc#sdfootnote5anc" 5 excelsis deo korr. aus excelsis O93
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote6anc#sdfootnote6anc" 6 angelorum]ab angelis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote7anc#sdfootnote7anc" 7 ortus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote8anc#sdfootnote8anc" 8 voluntati korr. aus voluntatis N442; voluntati korr. aus voluntatis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote9anc#sdfootnote9anc" 9 bona P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote10anc#sdfootnote10anc" 10 Israel deus] deus israel SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote11anc#sdfootnote11anc" 11 recto V630; I83; VD38; SG670; mundi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote12anc#sdfootnote12anc" 12 sunt corde korr. aus sunt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote13anc#sdfootnote13anc" 13 am Rande Motis tremuerunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote14anc#sdfootnote14anc" 14 moti sunt I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote15anc#sdfootnote15anc" 15 am Rande Dolus accensus sum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote16anc#sdfootnote16anc" 16 non korr. aus no N442
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote17anc#sdfootnote17anc" 17 dicere quae korr. aus dicere N442
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote18anc#sdfootnote18anc" 18 quae fehlt O93
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote19anc#sdfootnote19anc" 19 videat korr. aus videa I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote20anc#sdfootnote20anc" 20 male I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote21anc#sdfootnote21anc" 21 am Rande laborant VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote22anc#sdfootnote22anc" 22 contra I83; econtra] et contra VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote23anc#sdfootnote23anc" 23 omnia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote24anc#sdfootnote24anc" 24 iudicio contendam] iudico I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote25anc#sdfootnote25anc" 25 contendam fehlt O93; N442
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote26anc#sdfootnote26anc" 26 contendam adhuc vobiscum] adhuc vobiscum contendam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote27anc#sdfootnote27anc" 27 am Rande Agam altercabo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote28anc#sdfootnote28anc" 28 disceptabunt O93; N442
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote29anc#sdfootnote29anc" 29 fingam V630
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote30anc#sdfootnote30anc" 30 am Rande sine pena VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote31anc#sdfootnote31anc" 31 am Rande tractet VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote32anc#sdfootnote32anc" 32 faciat korr. aus faciet SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote33anc#sdfootnote33anc" 33 ea fehlt N442
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote34anc#sdfootnote34anc" 34 pati non korr. aus pati SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote35anc#sdfootnote35anc" 35 am Rande De accusatoribus V630; am Rande Qui sunt qui acusare nequeunt P9629; De inquirendis accusatoribus I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote36anc#sdfootnote36anc" 36 aut V630; I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote37anc#sdfootnote37anc" 37 am Rande discordantes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote38anc#sdfootnote38anc" 38 am Rande repraehensibilis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote39anc#sdfootnote39anc" 39 accuratores korr. aus accusatores SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote40anc#sdfootnote40anc" 40 antecessoris O93; I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote41anc#sdfootnote41anc" 41 am Rande repellimus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote42anc#sdfootnote42anc" 42 quos nos korr. aus quos I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote43anc#sdfootnote43anc" 43 absit praedictum korr. aus absit V630
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote44anc#sdfootnote44anc" 44 dei fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote45anc#sdfootnote45anc" 45 notandum fehlt N442; notandum] non tantum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote46anc#sdfootnote46anc" 46 Sed SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote47anc#sdfootnote47anc" 47 iuditio P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote48anc#sdfootnote48anc" 48 am Rande repellat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote49anc#sdfootnote49anc" 49 curam korr. aus coram O93
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote50anc#sdfootnote50anc" 50 accipias] accipias et korr. aus accipias V630
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote51anc#sdfootnote51anc" 51 conrogationem V630; correctionis korr. aus conrogationis P9629; correctionis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote52anc#sdfootnote52anc" 52 enim nequam korr. aus enim P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote53anc#sdfootnote53anc" 53 inmutabit korr. aus inmutabis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote54anc#sdfootnote54anc" 54 et fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote55anc#sdfootnote55anc" 55 dominatrix eorum korr. aus dominatrix P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote56anc#sdfootnote56anc" 56 assidua korr. aus assidue I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote57anc#sdfootnote57anc" 57 assidua lingua] studia longa V630; assidua lingua korr. aus studia longa P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote58anc#sdfootnote58anc" 58 praedicti korr. aus praedicta SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote59anc#sdfootnote59anc" 59 am Rande valde VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote60anc#sdfootnote60anc" 60 alienis V630; eis korr. aus alienis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote61anc#sdfootnote61anc" 61 alieni korr. aus aliena P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote62anc#sdfootnote62anc" 62 ab] ab om korr. aus ab P9629; ab omni SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote63anc#sdfootnote63anc" 63 coniunge V630; SG670; iunge VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote64anc#sdfootnote64anc" 64 fide O93
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote65anc#sdfootnote65anc" 65 cum illo quoniam si fehlt O93
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote66anc#sdfootnote66anc" 66 am Rande manifestaveris VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote67anc#sdfootnote67anc" 67 nudaberis O93; denudaveris N442; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote68anc#sdfootnote68anc" 68 am Rande non ibis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote69anc#sdfootnote69anc" 69 amicum korr. aus inimicum P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote70anc#sdfootnote70anc" 70 sic] sic qui korr. aus sic que V630; sic qui P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote71anc#sdfootnote71anc" 71 am Rande recedit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote72anc#sdfootnote72anc" 72 caprea V630; VD38; caprea korr. aus capa SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote73anc#sdfootnote73anc" 73 illius I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote74anc#sdfootnote74anc" 74 Ultra] Ultra enim VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote75anc#sdfootnote75anc" 75 colligari korr. aus colligaris V630; colligare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote76anc#sdfootnote76anc" 76 am Rande manifestare VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote77anc#sdfootnote77anc" 77 am Rande secreta VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote78anc#sdfootnote78anc" 78 deparatio am Rande vel desperatio V630; disperatio I83; VD38; dispensatio SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote79anc#sdfootnote79anc" 79 desperatio est korr. aus desperatio P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote80anc#sdfootnote80anc" 80 am Rande signum faciens VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote81anc#sdfootnote81anc" 81 Annuens korr. aus Annues VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote82anc#sdfootnote82anc" 82 am Rande suave faciat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote83anc#sdfootnote83anc" 83 conculcabit V630; condulcabit korr. aus conculcabit P9629; condulcavit I83; conculcabis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote84anc#sdfootnote84anc" 84 am Rande commutabit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote85anc#sdfootnote85anc" 85 odiet korr. aus audiet I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote86anc#sdfootnote86anc" 86 caput eius] eius caput V630
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote87anc#sdfootnote87anc" 87 cadet V630; N442
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote88anc#sdfootnote88anc" 88 plagis V630
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote89anc#sdfootnote89anc" 89 am Rande fraudulenti VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote90anc#sdfootnote90anc" 90 Qui] Quoniam qui korr. aus Quoniam V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote91anc#sdfootnote91anc" 91 fodit korr. aus fodi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote92anc#sdfootnote92anc" 92 foveam korr. aus foveam et V630
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote93anc#sdfootnote93anc" 93 incidit V630; decidet korr. aus et incidit P9629; decidit I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote94anc#sdfootnote94anc" 94 offendit N442; I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote95anc#sdfootnote95anc" 95 eum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote96anc#sdfootnote96anc" 96 alii korr. aus alio V630; P9629; alii I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote97anc#sdfootnote97anc" 97 cognoscet V630; P9629; N442
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote98anc#sdfootnote98anc" 98 adveniat I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote99anc#sdfootnote99anc" 99 am Rande Deceptio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote100anc#sdfootnote100anc" 100 illis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote101anc#sdfootnote101anc" 101 peribit N442; peribunt korr. aus peribit V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote102anc#sdfootnote102anc" 102 am Rande delectantur gaudent VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote103anc#sdfootnote103anc" 103 ablectantur I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote104anc#sdfootnote104anc" 104 am Rande De iracundis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote105anc#sdfootnote105anc" 105 vitam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote106anc#sdfootnote106anc" 106 am Rande dimitte VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote107anc#sdfootnote107anc" 107 nocenti] nocenti in P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote108anc#sdfootnote108anc" 108 deprecanti korr. aus deprecan O93
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote109anc#sdfootnote109anc" 109 pecca VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote110anc#sdfootnote110anc" 110 misecordiam SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote111anc#sdfootnote111anc" 111 am Rande inimicitiasas (!) exercere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote112anc#sdfootnote112anc" 112 am Rande corruptio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote113anc#sdfootnote113anc" 113 Labitudo SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote114anc#sdfootnote114anc" 114 imminenti N442; I83; imminuunt V630; imminent] imminent in SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote115anc#sdfootnote115anc" 115 am Rande proverbia P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote116anc#sdfootnote116anc" 116 domini I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote117anc#sdfootnote117anc" 117 memorari V630
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote118anc#sdfootnote118anc" 118 testamenti korr. aus testamento VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote119anc#sdfootnote119anc" 119 a lite fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote120anc#sdfootnote120anc" 120 am Rande Discordia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote121anc#sdfootnote121anc" 121 minues korr. aus minue O93
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote122anc#sdfootnote122anc" 122 erit P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote123anc#sdfootnote123anc" 123 am Rande excitat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote124anc#sdfootnote124anc" 124 inimicos N442
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote125anc#sdfootnote125anc" 125 invitat P9629; immittet korr. aus immittit I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote126anc#sdfootnote126anc" 126 ligna korr. aus lingua SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote127anc#sdfootnote127anc" 127 exardescet I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote128anc#sdfootnote128anc" 128 virtutem] virtutem eius SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote129anc#sdfootnote129anc" 129 iram P9629 (auf Rasur); iracundiam I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote130anc#sdfootnote130anc" 130 exultabit I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote131anc#sdfootnote131anc" 131 am Rande discordia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote132anc#sdfootnote132anc" 132 lingua korr. aus ligua O93
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote133anc#sdfootnote133anc" 133 festinans V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote134anc#sdfootnote134anc" 134 ardebit V630
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote135anc#sdfootnote135anc" 135 am Rande exeunt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote136anc#sdfootnote136anc" 136 am Rande Occultus detractor VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote137anc#sdfootnote137anc" 137 am Rande duplex VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote138anc#sdfootnote138anc" 138 multos fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote139anc#sdfootnote139anc" 139 erit korr. aus enim SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote140anc#sdfootnote140anc" 140 turbavit korr. aus turbabit V630; turbabit O93; P9629; I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote141anc#sdfootnote141anc" 141 de SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote142anc#sdfootnote142anc" 142 munitas divitum korr. aus munitas O93
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote143anc#sdfootnote143anc" 143 detruxit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote144anc#sdfootnote144anc" 144 am Rande subvertit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote145anc#sdfootnote145anc" 145 mulieres viritas] mulieres veritas korr. aus mulieres O93
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote146anc#sdfootnote146anc" 146 am Rande fortes sicut viri VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote147anc#sdfootnote147anc" 147 veritas O93; P9629; viritas fehlt V630; veritatis I83; viritas korr. aus veritas VD38; civitatis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote148anc#sdfootnote148anc" 148 elecit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote149anc#sdfootnote149anc" 149 privabit O93; P9629; privavit korr. aus privabit V630
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote150anc#sdfootnote150anc" 150 am Rande maculam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote151anc#sdfootnote151anc" 151 laborem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote152anc#sdfootnote152anc" 152 lingua korr. aus linguam O93
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote153anc#sdfootnote153anc" 153 am Rande Mala VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote154anc#sdfootnote154anc" 154 nequa I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote155anc#sdfootnote155anc" 155 iracundia I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote156anc#sdfootnote156anc" 156 transibit I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote157anc#sdfootnote157anc" 157 eius et vinculis illius non est ligatus. Iugum enim illius iugum ferreum est fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote158anc#sdfootnote158anc" 158 am Rande durum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote159anc#sdfootnote159anc" 159 am Rande forte VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote160anc#sdfootnote160anc" 160 utiles N442; utilis korr. aus utiles SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote161anc#sdfootnote161anc" 161 inferunt N442; inferis P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote162anc#sdfootnote162anc" 162 iustorum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote163anc#sdfootnote163anc" 163 derelincunt P9629; derelinquunt korr. aus derelinqunt N442
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote164anc#sdfootnote164anc" 164 tuas korr. aus spinis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote165anc#sdfootnote165anc" 165 fac I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote166anc#sdfootnote166anc" 166 statera P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote167anc#sdfootnote167anc" 167 am Rande pecces VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote168anc#sdfootnote168anc" 168 morte P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote169anc#sdfootnote169anc" 169 et ne korr. aus et V630
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote170anc#sdfootnote170anc" 170 ne fehlt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote171anc#sdfootnote171anc" 171 proderunt tibi korr. aus tibi proderunt tibi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote172anc#sdfootnote172anc" 172 am Rande confusionis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote173anc#sdfootnote173anc" 173 ventum fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote174anc#sdfootnote174anc" 174 ut korr. aus et V630
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote175anc#sdfootnote175anc" 175 et V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote176anc#sdfootnote176anc" 176 aut P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote177anc#sdfootnote177anc" 177 sit fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote178anc#sdfootnote178anc" 178 indisplinato O93
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote179anc#sdfootnote179anc" 179 linguam P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote180anc#sdfootnote180anc" 180 inprudenti P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote181anc#sdfootnote181anc" 181 am Rande destructio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote182anc#sdfootnote182anc" 182 est fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote183anc#sdfootnote183anc" 183 donatio P9629; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote184anc#sdfootnote184anc" 184 Susurrator P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote185anc#sdfootnote185anc" 185 am Rande parvum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote186anc#sdfootnote186anc" 186 Noli korr. aus Nolite SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote187anc#sdfootnote187anc" 187 bilinguis korr. aus bilingus I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote188anc#sdfootnote188anc" 188 tarus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote189anc#sdfootnote189anc" 189 am Rande frangatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote190anc#sdfootnote190anc" 190 commedes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote191anc#sdfootnote191anc" 191 tuos korr. aus os V630
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote192anc#sdfootnote192anc" 192 perdes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote193anc#sdfootnote193anc" 193 velut korr. aus lut N442
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote194anc#sdfootnote194anc" 194 Animam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote195anc#sdfootnote195anc" 195 disperdit] disperdit eum korr. aus disperdit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote196anc#sdfootnote196anc" 196 et fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote197anc#sdfootnote197anc" 197 fortem P9629; sorte I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote198anc#sdfootnote198anc" 198 stude P9629
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote199anc#sdfootnote199anc" 199 habentes korr. aus habentibus V630; habentibus P9629; I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote200anc#sdfootnote200anc" 200 semper korr. aus sem N442
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote201anc#sdfootnote201anc" 201 lictum, interlinear lapsum O93; relictum P9629; lictum N442; derelictum I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote202anc#sdfootnote202anc" 202 levat I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote203anc#sdfootnote203anc" 203 minis V630
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote204anc#sdfootnote204anc" 204 fecististis I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote205anc#sdfootnote205anc" 205 hic fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote206anc#sdfootnote206anc" 206 III fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote207anc#sdfootnote207anc" 207 severo et korr. aus severo N442
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote208anc#sdfootnote208anc" 208 quintiano korr. aus quintiniano N442; quintiniano I83
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote209anc#sdfootnote209anc" 209 v SG670
-HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \l "sdfootnote210anc#sdfootnote210anc" 210 c SG670
+1 In P9629 sind einige Passagen des Briefes wegen Beschädigung der Handschrift nicht lesbar; diese sind im Text durch [ ... ] gekennzeichnet
+2 CUCUS VD38
+3 Überschrift] EPISTOLA PONTIANI PAPAE SG670
+4 am Rande religionem servitute VD38
+5 excelsis deo korr. aus excelsis O93
+6 angelorum]ab angelis VD38
+7 ortus P9629
+8 voluntati korr. aus voluntatis N442; voluntati korr. aus voluntatis SG670
+9 bona P9629
+10 Israel deus] deus israel SG670
+11 recto V630; I83; VD38; SG670; mundi P9629
+12 sunt corde korr. aus sunt SG670
+13 am Rande Motis tremuerunt VD38
+14 moti sunt I83; SG670
+15 am Rande Dolus accensus sum VD38
+16 non korr. aus no N442
+17 dicere quae korr. aus dicere N442
+18 quae fehlt O93
+19 videat korr. aus videa I83
+20 male I83; SG670
+21 am Rande laborant VD38
+22 contra I83; econtra] et contra VD38
+23 omnia VD38
+24 iudicio contendam] iudico I83; SG670
+25 contendam fehlt O93; N442
+26 contendam adhuc vobiscum] adhuc vobiscum contendam VD38
+27 am Rande Agam altercabo VD38
+28 disceptabunt O93; N442
+29 fingam V630
+30 am Rande sine pena VD38
+31 am Rande tractet VD38
+32 faciat korr. aus faciet SG670
+33 ea fehlt N442
+34 pati non korr. aus pati SG670
+35 am Rande De accusatoribus V630; am Rande Qui sunt qui acusare nequeunt P9629; De inquirendis accusatoribus I83
+36 aut V630; I83; VD38; SG670
+37 am Rande discordantes VD38
+38 am Rande repraehensibilis VD38
+39 accuratores korr. aus accusatores SG670
+40 antecessoris O93; I83
+41 am Rande repellimus VD38
+42 quos nos korr. aus quos I83
+43 absit praedictum korr. aus absit V630
+44 dei fehlt V630
+45 notandum fehlt N442; notandum] non tantum SG670
+46 Sed SG670
+47 iuditio P9629
+48 am Rande repellat VD38
+49 curam korr. aus coram O93
+50 accipias] accipias et korr. aus accipias V630
+51 conrogationem V630; correctionis korr. aus conrogationis P9629; correctionis SG670
+52 enim nequam korr. aus enim P9629
+53 inmutabit korr. aus inmutabis SG670
+54 et fehlt SG670
+55 dominatrix eorum korr. aus dominatrix P9629
+56 assidua korr. aus assidue I83
+57 assidua lingua] studia longa V630; assidua lingua korr. aus studia longa P9629
+58 praedicti korr. aus praedicta SG670
+59 am Rande valde VD38
+60 alienis V630; eis korr. aus alienis P9629
+61 alieni korr. aus aliena P9629
+62 ab] ab om korr. aus ab P9629; ab omni SG670
+63 coniunge V630; SG670; iunge VD38
+64 fide O93
+65 cum illo quoniam si fehlt O93
+66 am Rande manifestaveris VD38
+67 nudaberis O93; denudaveris N442; VD38; SG670
+68 am Rande non ibis VD38
+69 amicum korr. aus inimicum P9629
+70 sic] sic qui korr. aus sic que V630; sic qui P9629
+71 am Rande recedit VD38
+72 caprea V630; VD38; caprea korr. aus capa SG670
+73 illius I83; VD38; SG670
+74 Ultra] Ultra enim VD38
+75 colligari korr. aus colligaris V630; colligare VD38
+76 am Rande manifestare VD38
+77 am Rande secreta VD38
+78 deparatio am Rande vel desperatio V630; disperatio I83; VD38; dispensatio SG670
+79 desperatio est korr. aus desperatio P9629
+80 am Rande signum faciens VD38
+81 Annuens korr. aus Annues VD38
+82 am Rande suave faciat VD38
+83 conculcabit V630; condulcabit korr. aus conculcabit P9629; condulcavit I83; conculcabis SG670
+84 am Rande commutabit VD38
+85 odiet korr. aus audiet I83
+86 caput eius] eius caput V630
+87 cadet V630; N442
+88 plagis V630
+89 am Rande fraudulenti VD38
+90 Qui] Quoniam qui korr. aus Quoniam V630; P9629
+91 fodit korr. aus fodi VD38
+92 foveam korr. aus foveam et V630
+93 incidit V630; decidet korr. aus et incidit P9629; decidit I83
+94 offendit N442; I83; SG670
+95 eum VD38
+96 alii korr. aus alio V630; P9629; alii I83; SG670
+97 cognoscet V630; P9629; N442
+98 adveniat I83; SG670
+99 am Rande Deceptio VD38
+100 illis SG670
+101 peribit N442; peribunt korr. aus peribit V630; P9629
+102 am Rande delectantur gaudent VD38
+103 ablectantur I83
+104 am Rande De iracundis P9629
+105 vitam SG670
+106 am Rande dimitte VD38
+107 nocenti] nocenti in P9629
+108 deprecanti korr. aus deprecan O93
+109 pecca VD38
+110 misecordiam SG670
+111 am Rande inimicitiasas (!) exercere VD38
+112 am Rande corruptio VD38
+113 Labitudo SG670
+114 imminenti N442; I83; imminuunt V630; imminent] imminent in SG670
+115 am Rande proverbia P9629
+116 domini I83; VD38; SG670
+117 memorari V630
+118 testamenti korr. aus testamento VD38
+119 a lite fehlt V630
+120 am Rande Discordia VD38
+121 minues korr. aus minue O93
+122 erit P9629
+123 am Rande excitat VD38
+124 inimicos N442
+125 invitat P9629; immittet korr. aus immittit I83
+126 ligna korr. aus lingua SG670
+127 exardescet I83; SG670
+128 virtutem] virtutem eius SG670
+129 iram P9629 (auf Rasur); iracundiam I83; VD38; SG670
+130 exultabit I83
+131 am Rande discordia VD38
+132 lingua korr. aus ligua O93
+133 festinans V630; P9629
+134 ardebit V630
+135 am Rande exeunt VD38
+136 am Rande Occultus detractor VD38
+137 am Rande duplex VD38
+138 multos fehlt SG670
+139 erit korr. aus enim SG670
+140 turbavit korr. aus turbabit V630; turbabit O93; P9629; I83
+141 de SG670
+142 munitas divitum korr. aus munitas O93
+143 detruxit SG670
+144 am Rande subvertit VD38
+145 mulieres viritas] mulieres veritas korr. aus mulieres O93
+146 am Rande fortes sicut viri VD38
+147 veritas O93; P9629; viritas fehlt V630; veritatis I83; viritas korr. aus veritas VD38; civitatis SG670
+148 elecit SG670
+149 privabit O93; P9629; privavit korr. aus privabit V630
+150 am Rande maculam VD38
+151 laborem SG670
+152 lingua korr. aus linguam O93
+153 am Rande Mala VD38
+154 nequa I83
+155 iracundia I83
+156 transibit I83
+157 eius et vinculis illius non est ligatus. Iugum enim illius iugum ferreum est fehlt SG670
+158 am Rande durum VD38
+159 am Rande forte VD38
+160 utiles N442; utilis korr. aus utiles SG670
+161 inferunt N442; inferis P9629; SG670
+162 iustorum SG670
+163 derelincunt P9629; derelinquunt korr. aus derelinqunt N442
+164 tuas korr. aus spinis VD38
+165 fac I83; SG670
+166 statera P9629
+167 am Rande pecces VD38
+168 morte P9629
+169 et ne korr. aus et V630
+170 ne fehlt P9629
+171 proderunt tibi korr. aus tibi proderunt tibi P9629
+172 am Rande confusionis VD38
+173 ventum fehlt SG670
+174 ut korr. aus et V630
+175 et V630; P9629
+176 aut P9629
+177 sit fehlt V630
+178 indisplinato O93
+179 linguam P9629
+180 inprudenti P9629
+181 am Rande destructio VD38
+182 est fehlt SG670
+183 donatio P9629; VD38
+184 Susurrator P9629
+185 am Rande parvum VD38
+186 Noli korr. aus Nolite SG670
+187 bilinguis korr. aus bilingus I83
+188 tarus VD38
+189 am Rande frangatur VD38
+190 commedes VD38
+191 tuos korr. aus os V630
+192 perdes VD38
+193 velut korr. aus lut N442
+194 Animam VD38
+195 disperdit] disperdit eum korr. aus disperdit SG670
+196 et fehlt SG670
+197 fortem P9629; sorte I83
+198 stude P9629
+199 habentes korr. aus habentibus V630; habentibus P9629; I83
+200 semper korr. aus sem N442
+201 lictum, interlinear lapsum O93; relictum P9629; lictum N442; derelictum I83; SG670
+202 levat I83; SG670
+203 minis V630
+204 fecististis I83
+205 hic fehlt I83
+206 III fehlt I83
+207 severo et korr. aus severo N442
+208 quintiano korr. aus quintiniano N442; quintiniano I83
+209 v SG670
+210 c SG670
 
 
 
@@ -249,4 +249,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/039_pontianus_gloria_in_excels.htm" \
 
 
 
-PAGE  1

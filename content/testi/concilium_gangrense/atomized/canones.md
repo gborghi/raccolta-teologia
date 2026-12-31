@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Canones"
 author: "Concilium Gangrense"
 unitType: work
 parentWork: "works/iohannes_chrysostomus_sanctus/canones"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_gangrense/atomized/canones" data-author="Concilium Gangrense" data-workhref="works/iohannes_chrysostomus_sanctus/canones"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Canones" data-chapter="" data-kind="intro"></span>
 
 
 Concilium Gangrense, Canones. Lingua sul sito: GR. Il file è una scansione, senza strato di testo.

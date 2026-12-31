@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Lacus Carolini, die undetricesimo mensis Ialiarii, anno Domini millesimo nongentesimo octogesimo - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/lacus-carolini"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/lacus-carolini" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/lacus-carolini"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Lacus Carolini, die undetricesimo mensis Ialiarii, anno Domini millesimo nongentesimo octogesimo - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1980-01-29.

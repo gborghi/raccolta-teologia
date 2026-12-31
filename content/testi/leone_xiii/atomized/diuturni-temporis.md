@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Diuturni Temporis (die 5 Septembris 1898)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/diuturni-temporis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/diuturni-temporis" data-author="Leone XIII" data-workhref="works/leone_xiii/diuturni-temporis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Diuturni Temporis (die 5 Septembris 1898)" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decessor Noster (31 Ianuarii 1904)"
 author: "Pio X"
 unitType: work
 parentWork: "works/pio_x/hf-p-x-motu-proprio-19040131-decessor-noster"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_x/atomized/hf-p-x-motu-proprio-19040131-decessor-noster" data-author="Pio X" data-workhref="works/pio_x/hf-p-x-motu-proprio-19040131-decessor-noster"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decessor Noster (31 Ianuarii 1904)" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. X

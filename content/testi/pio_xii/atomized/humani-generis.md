@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Humani generis, die XII m. Augusti - Pius PP. XII, Litterae Encyclicae"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/humani-generis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/humani-generis" data-author="Pio XII" data-workhref="works/pio_xii/humani-generis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Humani generis, die XII m. Augusti - Pius PP. XII, Litterae Encyclicae" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 1950-08-12.

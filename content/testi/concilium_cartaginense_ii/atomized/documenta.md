@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Documenta [Altera Lectio]"
 author: "Concilium Cartaginense II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_cartaginense_ii/atomized/documenta" data-author="Concilium Cartaginense II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Documenta [Altera Lectio]" data-chapter="" data-kind="intro"></span>
 
 
 0397-037- Concilium Carthaginense II -Documenta
@@ -160,4 +160,3 @@ Taluni Autori suggeriscono come data più corretta il 390.
 
 
 
-PAGE  1

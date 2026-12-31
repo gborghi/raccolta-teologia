@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Tierradentroënsis, Costitutio apostolica, Praefectura Apostolica Tierradentroënsis in Columbiae finibus ad statum Vicariatus Apostolici attollitur, d. 17 m. Februarii a. 2000"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/sollicitam-curam"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/sollicitam-curam" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/sollicitam-curam"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Tierradentroënsis, Costitutio apostolica, Praefectura Apostolica Tierradentroënsis in Columbiae finibus ad statum Vicariatus Apostolici attollitur, d. 17 m. Februarii a. 2000" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2000-02-17.

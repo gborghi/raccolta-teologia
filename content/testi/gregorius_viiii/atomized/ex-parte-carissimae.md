@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ex Parte Carissimae"
 author: "Gregorius VIIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_viiii/atomized/ex-parte-carissimae" data-author="Gregorius VIIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ex Parte Carissimae" data-chapter="" data-kind="intro"></span>
 
 
 Gregorius VIIII, Ex Parte Carissimae. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

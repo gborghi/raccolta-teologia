@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De resurrectione [Schaff]"
 author: "Iustinus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/iustinus_sanctus/atomized/de-resurrectione" data-author="Iustinus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De resurrectione [Schaff]" data-chapter="" data-kind="intro"></span>
 
 
 0100-0160- Iustinus, Sanctus. Su Documenta Catholica Omnia questa opera c'è in EN, non nella lingua originale.

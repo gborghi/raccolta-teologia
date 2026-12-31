@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Helerdense — Documenta Omnia"
 author: "Concilium Helerdense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_helerdense/atomized/documenta-omnia" data-author="Concilium Helerdense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Helerdense — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0509-0509- Concilium Helerdense - Documenta Omnia
@@ -310,4 +310,3 @@ O93, f. 67va; V630, f. 129rb; W411, f. 97v; V1341, f. 61ra; E97, f. 302rb
 
 
 
-PAGE  7

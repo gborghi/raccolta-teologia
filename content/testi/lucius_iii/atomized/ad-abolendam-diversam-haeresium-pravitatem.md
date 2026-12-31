@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ad Abolendam Diversam Haeresium Pravitatem"
 author: "Lucius III"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/lucius_iii/atomized/ad-abolendam-diversam-haeresium-pravitatem" data-author="Lucius III"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ad Abolendam Diversam Haeresium Pravitatem" data-chapter="" data-kind="intro"></span>
 
 
 1184-11-04- SS Lucius III - Ad abolendam diversam haeresium pravitatem
@@ -29,4 +29,3 @@ Statuimus insuper, ut comites, barones, rectores et consules civitatum et alioru
 
 
 
-PAGE  2

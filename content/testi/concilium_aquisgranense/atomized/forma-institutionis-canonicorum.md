@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Forma Institutionis Canonicorum [Symphosius Amalarius]"
 author: "Concilium Aquisgranense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_aquisgranense/atomized/forma-institutionis-canonicorum" data-author="Concilium Aquisgranense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Forma Institutionis Canonicorum [Symphosius Amalarius]" data-chapter="" data-kind="intro"></span>
 
 
 0776-0852- Symphosius Amalarius - Forma institutionis canonicorum
@@ -1132,4 +1132,3 @@ Quia sanctarum Scripturarum auctoritatibus liquido demonstratur quod hospitalita
 
 
 
-PAGE  84

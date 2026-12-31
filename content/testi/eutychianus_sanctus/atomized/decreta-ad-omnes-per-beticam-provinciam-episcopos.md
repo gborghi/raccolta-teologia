@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Decreta ad Omnes Per Beticam Provinciam Episcopos"
 author: "Eutychianus Sanctus"
 unitType: work
 tags:
@@ -10,388 +10,388 @@ tags:
 <div class="atom-reader" data-work="testi/eutychianus_sanctus/atomized/decreta-ad-omnes-per-beticam-provinciam-episcopos" data-author="Eutychianus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Decreta ad Omnes Per Beticam Provinciam Episcopos" data-chapter="" data-kind="intro"></span>
 
 
 0275-0283- SS Eutychianus [Euticianus] - Decreta ad omnes per Beticam Provinciam Episcopos
 
 O93, f. 26va; N442, f. 58ra; V630, f. 60va; I83, f. 126vb; VD38, f. 120ra; SG670, p. 250b; P9629, f. 34v
 
-INCIPIUNT HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote1sym#sdfootnote1sym" 1 DECRETA EUTICIANI PAPAE.
+INCIPIUNT 1 DECRETA EUTICIANI PAPAE.
 
-Carissimis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote2sym#sdfootnote2sym" 2 fratribus Iohanni HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote3sym#sdfootnote3sym" 3 et omnibus per Beticam provinciam constitutis episcopis Euticianus episcopus in domino salutem.
+Carissimis 2 fratribus Iohanni 3 et omnibus per Beticam provinciam constitutis episcopis Euticianus episcopus in domino salutem.
 
-Hortatur HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote4sym#sdfootnote4sym" 4 nos aequitas HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote5sym#sdfootnote5sym" 5 postulationis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote6sym#sdfootnote6sym" 6 desiderio fraternitatis tuae gratanter HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote7sym#sdfootnote7sym" 7  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote8sym#sdfootnote8sym" 8 annuere HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote9sym#sdfootnote9sym" 9 et consultis tuis breviter respondere. Et quamvis dilectionem tuam sciam ad omne opus bonum esse devotam, ut tamen efficacior HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote10sym#sdfootnote10sym" 10  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote11sym#sdfootnote11sym" 11  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote12sym#sdfootnote12sym" 12 fiat HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote13sym#sdfootnote13sym" 13 illos, qui sane HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote14sym#sdfootnote14sym" 14 non sapiunt, qualiter HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote15sym#sdfootnote15sym" 15 eos de incarnatio<I83, f. 126va>ne salvatoris HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote16sym#sdfootnote16sym" 16 nostri informare HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote17sym#sdfootnote17sym" 17  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote18sym#sdfootnote18sym" 18 debeas, mandamus.
-Unum igitur hoc immobile HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote19sym#sdfootnote19sym" 19 fundamentum, una HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote20sym#sdfootnote20sym" 20 haec felix fidei petra Petri ore HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote21sym#sdfootnote21sym" 21 confessa: Tu es, inquit, Christus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote22sym#sdfootnote22sym" 22 filius dei vivi, tanta in se argumenta HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote23sym#sdfootnote23sym" 23 sustinens HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote24sym#sdfootnote24sym" 24 veritatis, quantae <SG670, p. 251a> perversitatis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote25sym#sdfootnote25sym" 25 quaestiones HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote26sym#sdfootnote26sym" 26 et infi<N442, f. 58rb>delitatis calumniae HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote27sym#sdfootnote27sym" 27 movebuntur. Iam in ceteris dispensatio voluntatis paternae sit HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote28sym#sdfootnote28sym" 28. <VD38, f. 120rb> Ergo HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote29sym#sdfootnote29sym" 29 partus et corpus postque crux, mors, inferi salus nostra HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote30sym#sdfootnote30sym" 30 est. Humani enim generis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote31sym#sdfootnote31sym" 31 causa dei filius natus ex virgine est HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote32sym#sdfootnote32sym" 32 et spiritu sancto ipso sibi in hac HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote33sym#sdfootnote33sym" 33 operatione famulante HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote34sym#sdfootnote34sym" 34 et sua, dei videlicet, inumbrante virtute, corporis sibi initia consuevit HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote35sym#sdfootnote35sym" 35  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote36sym#sdfootnote36sym" 36 et exordia HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote37sym#sdfootnote37sym" 37 carnis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote38sym#sdfootnote38sym" 38 instituit HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote39sym#sdfootnote39sym" 39  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote40sym#sdfootnote40sym" 40, ut homo factus ex virgine naturam in se carnis acciperet, per quam huius HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote41sym#sdfootnote41sym" 41 admixtionis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote42sym#sdfootnote42sym" 42  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote43sym#sdfootnote43sym" 43 societatem HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote44sym#sdfootnote44sym" 44 sanctificatum in eo universi HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote45sym#sdfootnote45sym" 45 generis humani corpus exsisteret. Et quemadmodum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote46sym#sdfootnote46sym" 46 omnes ipse HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote47sym#sdfootnote47sym" 47 per HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote48sym#sdfootnote48sym" 48 id, quod corporeum se esse HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote49sym#sdfootnote49sym" 49 voluit HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote50sym#sdfootnote50sym" 50, conderentur HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote51sym#sdfootnote51sym" 51, ita rursum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote52sym#sdfootnote52sym" 52  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote53sym#sdfootnote53sym" 53 in HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote54sym#sdfootnote54sym" 54 omnes ipse per id, quod eius HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote55sym#sdfootnote55sym" 55 est invisibile HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote56sym#sdfootnote56sym" 56, referretur HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote57sym#sdfootnote57sym" 57  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote58sym#sdfootnote58sym" 58. Dei HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote59sym#sdfootnote59sym" 59 igitur imago invisibilis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote60sym#sdfootnote60sym" 60 pudorem HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote61sym#sdfootnote61sym" 61 humani exordii HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote62sym#sdfootnote62sym" 62 non recusavit HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote63sym#sdfootnote63sym" 63, <I83, f. 126vb> et per conceptionem, partum, vagitum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote64sym#sdfootnote64sym" 64 et cunas omnesque naturae HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote65sym#sdfootnote65sym" 65 nostrae contume<V630, f. 60vb>lias HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote66sym#sdfootnote66sym" 66 transcurrit HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote67sym#sdfootnote67sym" 67. Quid tandem HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote68sym#sdfootnote68sym" 68 dignum a nobis tantae dignationis affectui HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote69sym#sdfootnote69sym" 69  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote70sym#sdfootnote70sym" 70 rependetur HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote71sym#sdfootnote71sym" 71  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote72sym#sdfootnote72sym" 72? Inenarrabilis a HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote73sym#sdfootnote73sym" 73  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote74sym#sdfootnote74sym" 74 deo ergo originis <SG670, p. 251b> unus unigenitus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote75sym#sdfootnote75sym" 75 deus in corporis humani formam sanctae virginis utero insertus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote76sym#sdfootnote76sym" 76 accrescit, qui HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote77sym#sdfootnote77sym" 77 omnia continet, intra quem et per quem cuncta HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote78sym#sdfootnote78sym" 78 sunt, humani partus lege profertur HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote79sym#sdfootnote79sym" 79. Ad cuius vocem archangeli atque HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote80sym#sdfootnote80sym" 80 angeli HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote81sym#sdfootnote81sym" 81 tremunt, caelum et terra HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote82sym#sdfootnote82sym" 82 et omnia huius mundi resolvuntur HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote83sym#sdfootnote83sym" 83 elementa, vagitus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote84sym#sdfootnote84sym" 84 infantiae auditur HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote85sym#sdfootnote85sym" 85. Qui invisibilis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote86sym#sdfootnote86sym" 86 et incom<VD38, f. 120va>praehensibilis est HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote87sym#sdfootnote87sym" 87, non visu HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote88sym#sdfootnote88sym" 88, sensu tactuque moderandus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote89sym#sdfootnote89sym" 89, cunis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote90sym#sdfootnote90sym" 90 est obvolutus. Haec, si quis indigna deo HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote91sym#sdfootnote91sym" 91 recolit HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote92sym#sdfootnote92sym" 92, tanto se maioris HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote93sym#sdfootnote93sym" 93  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote94sym#sdfootnote94sym" 94 beneficii obnoxium HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote95sym#sdfootnote95sym" 95 confitetur, quanto minus haec dei convenerunt HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote96sym#sdfootnote96sym" 96 maiestati HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote97sym#sdfootnote97sym" 97. Non ille eguit HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote98sym#sdfootnote98sym" 98 homo effici, per quem homo factus est, sed nos eguimus, ut deus caro fieret et habitaret in nobis, id HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote99sym#sdfootnote99sym" 99 est, assumptione carnis unus interna HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote100sym#sdfootnote100sym" 100 universae carnis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote101sym#sdfootnote101sym" 101 incoleret HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote102sym#sdfootnote102sym" 102. Humilitas eius nostra nobilitas est, contumelia HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote103sym#sdfootnote103sym" 103 eius honor HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote104sym#sdfootnote104sym" 104 noster est. Quod ille deus in carne consistens hoc nos vicissim HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote105sym#sdfootnote105sym" 105 in deum ex carne renovati HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote106sym#sdfootnote106sym" 106. <I83, f. 127ra> Nec HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote107sym#sdfootnote107sym" 107  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote108sym#sdfootnote108sym" 108 sic plane HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote109sym#sdfootnote109sym" 109 vitam suam nescit, qui Christum Iesum ut verum deum, ita et verum hominem ignorat, et eiusdem periculi res HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote110sym#sdfootnote110sym" 110  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote111sym#sdfootnote111sym" 111 est Iesum <SG670, p. 252a> Christum vel spiritum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote112sym#sdfootnote112sym" 112 deum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote113sym#sdfootnote113sym" 113 vel carnem HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote114sym#sdfootnote114sym" 114 nostri corporis denegare HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote115sym#sdfootnote115sym" 115. Omnis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote116sym#sdfootnote116sym" 116 ergo HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote117sym#sdfootnote117sym" 117, qui confitebitur me HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote118sym#sdfootnote118sym" 118 coram hominibus, confitebor et ego eum coram patre meo, qui est in caelis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote119sym#sdfootnote119sym" 119. Qui autem negaverit me HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote120sym#sdfootnote120sym" 120 coram hominibus, negabo et ego eum coram <N442, f. 58va> patre meo, qui est in caelis. Haec HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote121sym#sdfootnote121sym" 121 verbum caro factum loquebatur et homo Iesus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote122sym#sdfootnote122sym" 122 Christus dominus maiestatis docebat, mediator ipse in HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote123sym#sdfootnote123sym" 123 se HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote124sym#sdfootnote124sym" 124 ad salutem ecclesiae constitutus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote125sym#sdfootnote125sym" 125, et ipso illo inter deum et ho<O93, f. 26vb>mines HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote126sym#sdfootnote126sym" 126 mediatoris sacramento utrumque HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote127sym#sdfootnote127sym" 127 unus exsistens, dum ipse ex HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote128sym#sdfootnote128sym" 128 unitis in idipsum naturis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote129sym#sdfootnote129sym" 129, naturae HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote130sym#sdfootnote130sym" 130 utriusque res eadem est, ita tamen HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote131sym#sdfootnote131sym" 131, ut HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote132sym#sdfootnote132sym" 132 neutro careret in utroque, ne forte deus esse homo nascendo desineret HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote133sym#sdfootnote133sym" 133  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote134sym#sdfootnote134sym" 134 et homo HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote135sym#sdfootnote135sym" 135 rursum deus manendo non esset. Haec HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote136sym#sdfootnote136sym" 136 itaque humanae beatitudinis fides vera HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote137sym#sdfootnote137sym" 137 est, deum et hominem <VD38, f. 120vb> praedicare, verbum et carnem confiteri neque deum nescire, quod homo sit HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote138sym#sdfootnote138sym" 138, neque carnem ignorare, quod verbum sit HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote139sym#sdfootnote139sym" 139. Natus igitur unigenitus deus ex vir<I83, f. 127rb>gine homo et secundum plenitudinem temporum in se<P9629, f. 35r>metipso HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote140sym#sdfootnote140sym" 140 profuturus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote141sym#sdfootnote141sym" 141 in deum hominem hunc per omnia evangelici sermo<SG670, p. 252b>nis modum tenuit HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote142sym#sdfootnote142sym" 142, ut se dei filium credi doceret et hominis filium praedicaret et admoneret HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote143sym#sdfootnote143sym" 143 loquens et HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote144sym#sdfootnote144sym" 144 gerens HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote145sym#sdfootnote145sym" 145 <V630, f. 61ra> universa HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote146sym#sdfootnote146sym" 146, quae dei sunt, loquens et gerens HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote147sym#sdfootnote147sym" 147  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote148sym#sdfootnote148sym" 148  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote149sym#sdfootnote149sym" 149 deinde deus universa, quae hominis sunt, ita tamen, ut HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote150sym#sdfootnote150sym" 150 in ipso illo utriusque generis sermone HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote151sym#sdfootnote151sym" 151 numquam nisi cum significatione et hominis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote152sym#sdfootnote152sym" 152 locutus et HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote153sym#sdfootnote153sym" 153 dei sit HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote154sym#sdfootnote154sym" 154.
-Hinc HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote155sym#sdfootnote155sym" 155 itaque fallendi HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote156sym#sdfootnote156sym" 156 simplices atque ignorantes hereticis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote157sym#sdfootnote157sym" 157 occasio est, ut HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote158sym#sdfootnote158sym" 158, quae ab eo secundum hominem dicta sunt, dicta esse secundum divinae HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote159sym#sdfootnote159sym" 159 naturae HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote160sym#sdfootnote160sym" 160 infirmitatem mentiantur. Et, quia unus atque HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote161sym#sdfootnote161sym" 161 idem HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote162sym#sdfootnote162sym" 162 est loquens HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote163sym#sdfootnote163sym" 163 omnia, quae loquitur de semetipso, omnia eum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote164sym#sdfootnote164sym" 164 locutum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote165sym#sdfootnote165sym" 165 esse contendant HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote166sym#sdfootnote166sym" 166. Nec HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote167sym#sdfootnote167sym" 167 sane negamus totum illum, qui HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote168sym#sdfootnote168sym" 168 ei manet HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote169sym#sdfootnote169sym" 169 naturae suae esse sermonem. Sed HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote170sym#sdfootnote170sym" 170 si Iesus Christus et homo HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote171sym#sdfootnote171sym" 171 et deus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote172sym#sdfootnote172sym" 172, et neque, cum homo sit, tum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote173sym#sdfootnote173sym" 173 primum deus, neque HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote174sym#sdfootnote174sym" 174 tum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote175sym#sdfootnote175sym" 175, cum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote176sym#sdfootnote176sym" 176 et homo HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote177sym#sdfootnote177sym" 177 et deus, tum non etiam et HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote178sym#sdfootnote178sym" 178 deus, neque post HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote179sym#sdfootnote179sym" 179 hominem in deo non totus homo, totus deus, unum atque idem neces<I83, f. 127va>se est dictorum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote180sym#sdfootnote180sym" 180 eius sacramentum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote181sym#sdfootnote181sym" 181 esse HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote182sym#sdfootnote182sym" 182, quod HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote183sym#sdfootnote183sym" 183 generis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote184sym#sdfootnote184sym" 184, et cum in eo secundum tempus <SG670, p. 253a> discernis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote185sym#sdfootnote185sym" 185 hominem a deo, dei HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote186sym#sdfootnote186sym" 186 tunc atque hominis discernere HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote187sym#sdfootnote187sym" 187  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote188sym#sdfootnote188sym" 188 sermonem, et cum deum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote189sym#sdfootnote189sym" 189 atque hominem in tempore confiteris, dei atque hominis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote190sym#sdfootnote190sym" 190 in tempore dicta diiudica HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote191sym#sdfootnote191sym" 191. Cum vero ex homine et deo rursum totius HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote192sym#sdfootnote192sym" 192 hominis, totius HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote193sym#sdfootnote193sym" 193 iam dei tempus intellegis, si HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote194sym#sdfootnote194sym" 194 quid HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote195sym#sdfootnote195sym" 195 illud HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote196sym#sdfootnote196sym" 196 ad demonstrationem HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote197sym#sdfootnote197sym" 197 temporis dictum est HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote198sym#sdfootnote198sym" 198, tempori coaptato HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote199sym#sdfootnote199sym" 199  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote200sym#sdfootnote200sym" 200, quae dicta sunt, ut, cum aliud sit ante hominem deus, aliud sit homo et deus, <VD38, f. 121ra> aliud sit post hominem et deum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote201sym#sdfootnote201sym" 201, totus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote202sym#sdfootnote202sym" 202 homo et <N442, f. 58vb> totus deus, non confundas HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote203sym#sdfootnote203sym" 203 temporibus et generibus dispensationis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote204sym#sdfootnote204sym" 204 sacramentum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote205sym#sdfootnote205sym" 205, cum pro qualitate generum ac naturarum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote206sym#sdfootnote206sym" 206 alium ei in sacramento hominis necesse est sermonem fuisse HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote207sym#sdfootnote207sym" 207 non natum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote208sym#sdfootnote208sym" 208  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote209sym#sdfootnote209sym" 209, alium adhuc morituro, alium etiam aeterno HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote210sym#sdfootnote210sym" 210.
-Nostri igitur causa haec omnia Iesus Christus gerens HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote211sym#sdfootnote211sym" 211 et corporis nostri homo natus secundum consuetudinem naturae nostrae locutus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote212sym#sdfootnote212sym" 212 est, non tamen omittens HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote213sym#sdfootnote213sym" 213  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote214sym#sdfootnote214sym" 214 naturae suae HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote215sym#sdfootnote215sym" 215 esse, quod deus est. Natum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote216sym#sdfootnote216sym" 216, et HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote217sym#sdfootnote217sym" 217 si in partu et passio<I83, f. 127vb>ne et HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote218sym#sdfootnote218sym" 218 morte naturae nostrae rem HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote219sym#sdfootnote219sym" 219  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote220sym#sdfootnote220sym" 220 peregerit, res tamen ipsa HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote221sym#sdfootnote221sym" 221 omnes virtute HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote222sym#sdfootnote222sym" 222  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote223sym#sdfootnote223sym" 223 naturae suae gessit. Videsne ita deum <SG670, p. 253b> et hominem praedicari, ut mors homini, deo vero carnis excitatio HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote224sym#sdfootnote224sym" 224  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote225sym#sdfootnote225sym" 225 deputetur? Non tamen, ut HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote226sym#sdfootnote226sym" 226 alius sit, qui mortuus est, et alius sit HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote227sym#sdfootnote227sym" 227, per quem mortuus resurgit. Spoliata enim carne Christus est mortuus et rursum Christum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote228sym#sdfootnote228sym" 228 a mortuis excitans idem HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote229sym#sdfootnote229sym" 229 Christus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote230sym#sdfootnote230sym" 230 carnem HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote231sym#sdfootnote231sym" 231 se exspolians HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote232sym#sdfootnote232sym" 232. Naturam dei in virtute resurrectionis intellege HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote233sym#sdfootnote233sym" 233, dispensationem hominis in HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote234sym#sdfootnote234sym" 234 morte agnosce HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote235sym#sdfootnote235sym" 235. Et cum sint HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote236sym#sdfootnote236sym" 236 utraque HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote237sym#sdfootnote237sym" 237 suis gesta naturis, unum tamen Christum Iesum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote238sym#sdfootnote238sym" 238 eum memento esse, qui utrumque est. <V630, f. 61rb> Haec igitur demonstranda a me paucis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote239sym#sdfootnote239sym" 239  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote240sym#sdfootnote240sym" 240 fuerunt, ut HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote241sym#sdfootnote241sym" 241 utriusque naturae formam tractari in domino Iesu Christo meminissemus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote242sym#sdfootnote242sym" 242  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote243sym#sdfootnote243sym" 243, quia, qui manens HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote244sym#sdfootnote244sym" 244 in forma dei formam servi suscepit, ipse HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote245sym#sdfootnote245sym" 245 divinitatem HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote246sym#sdfootnote246sym" 246 nequaquam HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote247sym#sdfootnote247sym" 247 amisit HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote248sym#sdfootnote248sym" 248.
-Ceterum, fratres, hortamur vos, ut moneatis eos converti ad deum. Unde scriptum est: Fili, non tardes converti ad dominum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote249sym#sdfootnote249sym" 249 et HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote250sym#sdfootnote250sym" 250 ne diffe<VD38, f. 121rb>ras HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote251sym#sdfootnote251sym" 251 de die in diem. Subito enim veniet ira illius et in tempore vindictae disperdet te. Noli anxius HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote252sym#sdfootnote252sym" 252 <I83, f. 128ra> esse in divitiis iniustis, nihil proderunt tibi in die obductionis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote253sym#sdfootnote253sym" 253 et vindictae. Non ventiles HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote254sym#sdfootnote254sym" 254 te in omnem HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote255sym#sdfootnote255sym" 255 ventum, et non eas in <SG670, p. 254a> omni via. Sic enim peccator probatur duplici HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote256sym#sdfootnote256sym" 256 lingua. Esto firmus in via dei et in veritate sensus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote257sym#sdfootnote257sym" 257 tui HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote258sym#sdfootnote258sym" 258 et scientia, et prosequatur HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote259sym#sdfootnote259sym" 259 te verbum pacis et iustitiae. Esto mansuetus ad audiendum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote260sym#sdfootnote260sym" 260 verbum dei, ut intellegas et cum sapientia fer HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote261sym#sdfootnote261sym" 261 responsum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote262sym#sdfootnote262sym" 262 verum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote263sym#sdfootnote263sym" 263. Si est tibi intellectus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote264sym#sdfootnote264sym" 264, responde proximo, sin autem, sit manus tua super os tuum, ne capiaris HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote265sym#sdfootnote265sym" 265  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote266sym#sdfootnote266sym" 266 in HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote267sym#sdfootnote267sym" 267 verbo indisciplinato HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote268sym#sdfootnote268sym" 268  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote269sym#sdfootnote269sym" 269 et confundaris. Honor et gloria in sermone sensati HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote270sym#sdfootnote270sym" 270, <O93, f. 27ra> lingua imprudentis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote271sym#sdfootnote271sym" 271 subversio HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote272sym#sdfootnote272sym" 272 illius HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote273sym#sdfootnote273sym" 273. Non appelleris susurro, et lingua tua capiaris et confundaris. Super furem enim est confusio et poenitentia HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote274sym#sdfootnote274sym" 274, et denotatio HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote275sym#sdfootnote275sym" 275 pessima super bilinguem HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote276sym#sdfootnote276sym" 276  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote277sym#sdfootnote277sym" 277, susurratori HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote278sym#sdfootnote278sym" 278 autem odium HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote279sym#sdfootnote279sym" 279 et inimicitia et contu<N442, f. 59ra>melia. Iustifica pusillum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote280sym#sdfootnote280sym" 280 et magnum similiter HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote281sym#sdfootnote281sym" 281. Noli fieri pro amico inimicus proximo. Improperium HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote282sym#sdfootnote282sym" 282 enim et contumeliam malus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote283sym#sdfootnote283sym" 283 hereditabit, et omnis peccator invidus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote284sym#sdfootnote284sym" 284 et bilinguis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote285sym#sdfootnote285sym" 285. Non te extollas in cogitatione animae tuae velut taurus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote286sym#sdfootnote286sym" 286, ne for<I83, f. 128rb>te elidatur HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote287sym#sdfootnote287sym" 287 virtus tua per stultitiam HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote288sym#sdfootnote288sym" 288 et folia tua comedet HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote289sym#sdfootnote289sym" 289 <SG670, p. 254b> et fructus tuos perdet HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote290sym#sdfootnote290sym" 290, et relinqueris HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote291sym#sdfootnote291sym" 291 velut lignum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote292sym#sdfootnote292sym" 292 aridum in heremo. Anima enim nequam HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote293sym#sdfootnote293sym" 293 disperdit HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote294sym#sdfootnote294sym" 294, qui se habet, et in gaudium inimici dat illum et deducit in sortem HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote295sym#sdfootnote295sym" 295 impiorum.
-Talibus vos exhortationibus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote296sym#sdfootnote296sym" 296, fratres, vicissim monetote HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote297sym#sdfootnote297sym" 297  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote298sym#sdfootnote298sym" 298, et bona semper secta<VD38, f. 121va>mini malaque vitate HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote299sym#sdfootnote299sym" 299. Magnis enim studiis secundum beatum apostolum praecavendum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote300sym#sdfootnote300sym" 300 est, ne fides et disciplina HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote301sym#sdfootnote301sym" 301 domini blasphemetur. Et si illa HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote302sym#sdfootnote302sym" 302 nonnumquam sinenda HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote303sym#sdfootnote303sym" 303 sunt, quae, si HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote304sym#sdfootnote304sym" 304 ceterorum constet HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote305sym#sdfootnote305sym" 305 integritas HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote306sym#sdfootnote306sym" 306  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote307sym#sdfootnote307sym" 307, sola nocere non valeant HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote308sym#sdfootnote308sym" 308, illa tamen sunt magnopere HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote309sym#sdfootnote309sym" 309  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote310sym#sdfootnote310sym" 310 praecavenda, quae recipi HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote311sym#sdfootnote311sym" 311 sine manifesta decoloratione HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote312sym#sdfootnote312sym" 312 non possunt, ac HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote313sym#sdfootnote313sym" 313 si HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote314sym#sdfootnote314sym" 314 ea ipsa, quae nullo detrimento HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote315sym#sdfootnote315sym" 315  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote316sym#sdfootnote316sym" 316 aliquotiens HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote317sym#sdfootnote317sym" 317 indulgenda HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote318sym#sdfootnote318sym" 318 creduntur HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote319sym#sdfootnote319sym" 319, vel rerum temporumque co<V630, f. 61va>git intuitus vel acceleratae HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote320sym#sdfootnote320sym" 320 provisionis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote321sym#sdfootnote321sym" 321 respectus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote322sym#sdfootnote322sym" 322 excusant HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote323sym#sdfootnote323sym" 323, quanto magis illa nullatenus sunt mutilanda HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote324sym#sdfootnote324sym" 324  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote325sym#sdfootnote325sym" 325, quae nec ulla necessitas nec ecclesiastica prorsus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote326sym#sdfootnote326sym" 326 extorquet utilitas?
-Idcirco HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote327sym#sdfootnote327sym" 327, fratres, ista praetulimus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote328sym#sdfootnote328sym" 328, ut hae HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote329sym#sdfootnote329sym" 329 species, quas HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote330sym#sdfootnote330sym" 330 non licet offerre super altare iuxta HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote331sym#sdfootnote331sym" 331 con<I83, f. 128va> <SG670, p. 255a>stitutionem apostolorum <P9629, f. 35v> eorumque successorum ad domum sacerdotum deferantur HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote332sym#sdfootnote332sym" 332, et HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote333sym#sdfootnote333sym" 333 a sacerdotibus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote334sym#sdfootnote334sym" 334 benedicantur et per simplicem benedictionem benedicta demum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote335sym#sdfootnote335sym" 335  HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote336sym#sdfootnote336sym" 336 a populis sumantur. Fabae HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote337sym#sdfootnote337sym" 337 tantum et uvae et cetera, quae apostoli constituerunt, super HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote338sym#sdfootnote338sym" 338 altare offerantur.
-Optamus igitur, fratres carissimi, et totis omnipotentem HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote339sym#sdfootnote339sym" 339 dominum HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote340sym#sdfootnote340sym" 340 precibus exoramus, ut dilectionem vestram in amoris sui HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote341sym#sdfootnote341sym" 341 constantiam faciat magis magisque fervescere, atque in pace ecclesiae in una vos concedat manere concordia.
-Admonemus etiam fraternitatem vestram HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote342sym#sdfootnote342sym" 342, ut in commissis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote343sym#sdfootnote343sym" 343 vobis animabus sollerter HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote344sym#sdfootnote344sym" 344 invigiletis animarumque magis lucris <VD38, f. 121vb> quam commodis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote345sym#sdfootnote345sym" 345 vitae praesentis intendatis. In continendis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote346sym#sdfootnote346sym" 346 vero ac disponendis rebus ecclesiasticis diligentes custodes exsistatis, ut omni ex parte susceptum vos condigne HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote347sym#sdfootnote347sym" 347 gessisse HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote348sym#sdfootnote348sym" 348 pastoris officium venturus iudex, cum ad iudicandum venerit, debeat approbare.
-Omnipotens autem deus sua vos protec<SG670, p. 255b>tione custodiat honoremque a deo HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote349sym#sdfootnote349sym" 349 vobis collatum moribus servare concedat at<I83, f. 128vb>que <N442, f. 59rb> cum multiplici fructu animas vobis HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote350sym#sdfootnote350sym" 350 commissas HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote351sym#sdfootnote351sym" 351 ad pascua aeterna adducere sibique HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote352sym#sdfootnote352sym" 352 condigne repraesentare adiuvet vosque inter sanctos et electos suos collocare dignetur.
+Hortatur 4 nos aequitas 5 postulationis 6 desiderio fraternitatis tuae gratanter 7  8 annuere 9 et consultis tuis breviter respondere. Et quamvis dilectionem tuam sciam ad omne opus bonum esse devotam, ut tamen efficacior 10  11  12 fiat 13 illos, qui sane 14 non sapiunt, qualiter 15 eos de incarnatio<I83, f. 126va>ne salvatoris 16 nostri informare 17  18 debeas, mandamus.
+Unum igitur hoc immobile 19 fundamentum, una 20 haec felix fidei petra Petri ore 21 confessa: Tu es, inquit, Christus 22 filius dei vivi, tanta in se argumenta 23 sustinens 24 veritatis, quantae <SG670, p. 251a> perversitatis 25 quaestiones 26 et infi<N442, f. 58rb>delitatis calumniae 27 movebuntur. Iam in ceteris dispensatio voluntatis paternae sit 28. <VD38, f. 120rb> Ergo 29 partus et corpus postque crux, mors, inferi salus nostra 30 est. Humani enim generis 31 causa dei filius natus ex virgine est 32 et spiritu sancto ipso sibi in hac 33 operatione famulante 34 et sua, dei videlicet, inumbrante virtute, corporis sibi initia consuevit 35  36 et exordia 37 carnis 38 instituit 39  40, ut homo factus ex virgine naturam in se carnis acciperet, per quam huius 41 admixtionis 42  43 societatem 44 sanctificatum in eo universi 45 generis humani corpus exsisteret. Et quemadmodum 46 omnes ipse 47 per 48 id, quod corporeum se esse 49 voluit 50, conderentur 51, ita rursum 52  53 in 54 omnes ipse per id, quod eius 55 est invisibile 56, referretur 57  58. Dei 59 igitur imago invisibilis 60 pudorem 61 humani exordii 62 non recusavit 63, <I83, f. 126vb> et per conceptionem, partum, vagitum 64 et cunas omnesque naturae 65 nostrae contume<V630, f. 60vb>lias 66 transcurrit 67. Quid tandem 68 dignum a nobis tantae dignationis affectui 69  70 rependetur 71  72? Inenarrabilis a 73  74 deo ergo originis <SG670, p. 251b> unus unigenitus 75 deus in corporis humani formam sanctae virginis utero insertus 76 accrescit, qui 77 omnia continet, intra quem et per quem cuncta 78 sunt, humani partus lege profertur 79. Ad cuius vocem archangeli atque 80 angeli 81 tremunt, caelum et terra 82 et omnia huius mundi resolvuntur 83 elementa, vagitus 84 infantiae auditur 85. Qui invisibilis 86 et incom<VD38, f. 120va>praehensibilis est 87, non visu 88, sensu tactuque moderandus 89, cunis 90 est obvolutus. Haec, si quis indigna deo 91 recolit 92, tanto se maioris 93  94 beneficii obnoxium 95 confitetur, quanto minus haec dei convenerunt 96 maiestati 97. Non ille eguit 98 homo effici, per quem homo factus est, sed nos eguimus, ut deus caro fieret et habitaret in nobis, id 99 est, assumptione carnis unus interna 100 universae carnis 101 incoleret 102. Humilitas eius nostra nobilitas est, contumelia 103 eius honor 104 noster est. Quod ille deus in carne consistens hoc nos vicissim 105 in deum ex carne renovati 106. <I83, f. 127ra> Nec 107  108 sic plane 109 vitam suam nescit, qui Christum Iesum ut verum deum, ita et verum hominem ignorat, et eiusdem periculi res 110  111 est Iesum <SG670, p. 252a> Christum vel spiritum 112 deum 113 vel carnem 114 nostri corporis denegare 115. Omnis 116 ergo 117, qui confitebitur me 118 coram hominibus, confitebor et ego eum coram patre meo, qui est in caelis 119. Qui autem negaverit me 120 coram hominibus, negabo et ego eum coram <N442, f. 58va> patre meo, qui est in caelis. Haec 121 verbum caro factum loquebatur et homo Iesus 122 Christus dominus maiestatis docebat, mediator ipse in 123 se 124 ad salutem ecclesiae constitutus 125, et ipso illo inter deum et ho<O93, f. 26vb>mines 126 mediatoris sacramento utrumque 127 unus exsistens, dum ipse ex 128 unitis in idipsum naturis 129, naturae 130 utriusque res eadem est, ita tamen 131, ut 132 neutro careret in utroque, ne forte deus esse homo nascendo desineret 133  134 et homo 135 rursum deus manendo non esset. Haec 136 itaque humanae beatitudinis fides vera 137 est, deum et hominem <VD38, f. 120vb> praedicare, verbum et carnem confiteri neque deum nescire, quod homo sit 138, neque carnem ignorare, quod verbum sit 139. Natus igitur unigenitus deus ex vir<I83, f. 127rb>gine homo et secundum plenitudinem temporum in se<P9629, f. 35r>metipso 140 profuturus 141 in deum hominem hunc per omnia evangelici sermo<SG670, p. 252b>nis modum tenuit 142, ut se dei filium credi doceret et hominis filium praedicaret et admoneret 143 loquens et 144 gerens 145 <V630, f. 61ra> universa 146, quae dei sunt, loquens et gerens 147  148  149 deinde deus universa, quae hominis sunt, ita tamen, ut 150 in ipso illo utriusque generis sermone 151 numquam nisi cum significatione et hominis 152 locutus et 153 dei sit 154.
+Hinc 155 itaque fallendi 156 simplices atque ignorantes hereticis 157 occasio est, ut 158, quae ab eo secundum hominem dicta sunt, dicta esse secundum divinae 159 naturae 160 infirmitatem mentiantur. Et, quia unus atque 161 idem 162 est loquens 163 omnia, quae loquitur de semetipso, omnia eum 164 locutum 165 esse contendant 166. Nec 167 sane negamus totum illum, qui 168 ei manet 169 naturae suae esse sermonem. Sed 170 si Iesus Christus et homo 171 et deus 172, et neque, cum homo sit, tum 173 primum deus, neque 174 tum 175, cum 176 et homo 177 et deus, tum non etiam et 178 deus, neque post 179 hominem in deo non totus homo, totus deus, unum atque idem neces<I83, f. 127va>se est dictorum 180 eius sacramentum 181 esse 182, quod 183 generis 184, et cum in eo secundum tempus <SG670, p. 253a> discernis 185 hominem a deo, dei 186 tunc atque hominis discernere 187  188 sermonem, et cum deum 189 atque hominem in tempore confiteris, dei atque hominis 190 in tempore dicta diiudica 191. Cum vero ex homine et deo rursum totius 192 hominis, totius 193 iam dei tempus intellegis, si 194 quid 195 illud 196 ad demonstrationem 197 temporis dictum est 198, tempori coaptato 199  200, quae dicta sunt, ut, cum aliud sit ante hominem deus, aliud sit homo et deus, <VD38, f. 121ra> aliud sit post hominem et deum 201, totus 202 homo et <N442, f. 58vb> totus deus, non confundas 203 temporibus et generibus dispensationis 204 sacramentum 205, cum pro qualitate generum ac naturarum 206 alium ei in sacramento hominis necesse est sermonem fuisse 207 non natum 208  209, alium adhuc morituro, alium etiam aeterno 210.
+Nostri igitur causa haec omnia Iesus Christus gerens 211 et corporis nostri homo natus secundum consuetudinem naturae nostrae locutus 212 est, non tamen omittens 213  214 naturae suae 215 esse, quod deus est. Natum 216, et 217 si in partu et passio<I83, f. 127vb>ne et 218 morte naturae nostrae rem 219  220 peregerit, res tamen ipsa 221 omnes virtute 222  223 naturae suae gessit. Videsne ita deum <SG670, p. 253b> et hominem praedicari, ut mors homini, deo vero carnis excitatio 224  225 deputetur? Non tamen, ut 226 alius sit, qui mortuus est, et alius sit 227, per quem mortuus resurgit. Spoliata enim carne Christus est mortuus et rursum Christum 228 a mortuis excitans idem 229 Christus 230 carnem 231 se exspolians 232. Naturam dei in virtute resurrectionis intellege 233, dispensationem hominis in 234 morte agnosce 235. Et cum sint 236 utraque 237 suis gesta naturis, unum tamen Christum Iesum 238 eum memento esse, qui utrumque est. <V630, f. 61rb> Haec igitur demonstranda a me paucis 239  240 fuerunt, ut 241 utriusque naturae formam tractari in domino Iesu Christo meminissemus 242  243, quia, qui manens 244 in forma dei formam servi suscepit, ipse 245 divinitatem 246 nequaquam 247 amisit 248.
+Ceterum, fratres, hortamur vos, ut moneatis eos converti ad deum. Unde scriptum est: Fili, non tardes converti ad dominum 249 et 250 ne diffe<VD38, f. 121rb>ras 251 de die in diem. Subito enim veniet ira illius et in tempore vindictae disperdet te. Noli anxius 252 <I83, f. 128ra> esse in divitiis iniustis, nihil proderunt tibi in die obductionis 253 et vindictae. Non ventiles 254 te in omnem 255 ventum, et non eas in <SG670, p. 254a> omni via. Sic enim peccator probatur duplici 256 lingua. Esto firmus in via dei et in veritate sensus 257 tui 258 et scientia, et prosequatur 259 te verbum pacis et iustitiae. Esto mansuetus ad audiendum 260 verbum dei, ut intellegas et cum sapientia fer 261 responsum 262 verum 263. Si est tibi intellectus 264, responde proximo, sin autem, sit manus tua super os tuum, ne capiaris 265  266 in 267 verbo indisciplinato 268  269 et confundaris. Honor et gloria in sermone sensati 270, <O93, f. 27ra> lingua imprudentis 271 subversio 272 illius 273. Non appelleris susurro, et lingua tua capiaris et confundaris. Super furem enim est confusio et poenitentia 274, et denotatio 275 pessima super bilinguem 276  277, susurratori 278 autem odium 279 et inimicitia et contu<N442, f. 59ra>melia. Iustifica pusillum 280 et magnum similiter 281. Noli fieri pro amico inimicus proximo. Improperium 282 enim et contumeliam malus 283 hereditabit, et omnis peccator invidus 284 et bilinguis 285. Non te extollas in cogitatione animae tuae velut taurus 286, ne for<I83, f. 128rb>te elidatur 287 virtus tua per stultitiam 288 et folia tua comedet 289 <SG670, p. 254b> et fructus tuos perdet 290, et relinqueris 291 velut lignum 292 aridum in heremo. Anima enim nequam 293 disperdit 294, qui se habet, et in gaudium inimici dat illum et deducit in sortem 295 impiorum.
+Talibus vos exhortationibus 296, fratres, vicissim monetote 297  298, et bona semper secta<VD38, f. 121va>mini malaque vitate 299. Magnis enim studiis secundum beatum apostolum praecavendum 300 est, ne fides et disciplina 301 domini blasphemetur. Et si illa 302 nonnumquam sinenda 303 sunt, quae, si 304 ceterorum constet 305 integritas 306  307, sola nocere non valeant 308, illa tamen sunt magnopere 309  310 praecavenda, quae recipi 311 sine manifesta decoloratione 312 non possunt, ac 313 si 314 ea ipsa, quae nullo detrimento 315  316 aliquotiens 317 indulgenda 318 creduntur 319, vel rerum temporumque co<V630, f. 61va>git intuitus vel acceleratae 320 provisionis 321 respectus 322 excusant 323, quanto magis illa nullatenus sunt mutilanda 324  325, quae nec ulla necessitas nec ecclesiastica prorsus 326 extorquet utilitas?
+Idcirco 327, fratres, ista praetulimus 328, ut hae 329 species, quas 330 non licet offerre super altare iuxta 331 con<I83, f. 128va> <SG670, p. 255a>stitutionem apostolorum <P9629, f. 35v> eorumque successorum ad domum sacerdotum deferantur 332, et 333 a sacerdotibus 334 benedicantur et per simplicem benedictionem benedicta demum 335  336 a populis sumantur. Fabae 337 tantum et uvae et cetera, quae apostoli constituerunt, super 338 altare offerantur.
+Optamus igitur, fratres carissimi, et totis omnipotentem 339 dominum 340 precibus exoramus, ut dilectionem vestram in amoris sui 341 constantiam faciat magis magisque fervescere, atque in pace ecclesiae in una vos concedat manere concordia.
+Admonemus etiam fraternitatem vestram 342, ut in commissis 343 vobis animabus sollerter 344 invigiletis animarumque magis lucris <VD38, f. 121vb> quam commodis 345 vitae praesentis intendatis. In continendis 346 vero ac disponendis rebus ecclesiasticis diligentes custodes exsistatis, ut omni ex parte susceptum vos condigne 347 gessisse 348 pastoris officium venturus iudex, cum ad iudicandum venerit, debeat approbare.
+Omnipotens autem deus sua vos protec<SG670, p. 255b>tione custodiat honoremque a deo 349 vobis collatum moribus servare concedat at<I83, f. 128vb>que <N442, f. 59rb> cum multiplici fructu animas vobis 350 commissas 351 ad pascua aeterna adducere sibique 352 condigne repraesentare adiuvet vosque inter sanctos et electos suos collocare dignetur.
 
-Data pridie HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote353sym#sdfootnote353sym" 353 Idus HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote354sym#sdfootnote354sym" 354 April. Aureliano HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote355sym#sdfootnote355sym" 355 et Marcello vv. HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote356sym#sdfootnote356sym" 356 cc. conss.
+Data pridie 353 Idus 354 April. Aureliano 355 et Marcello vv. 356 cc. conss.
 
 O93, f. 27ra; N442, f. 59rb; V630, f. 61va; I83, f. 128vb; VD38, f. 121vb; SG670, p. 255a; P9629, f. 35v
 
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote1anc#sdfootnote1anc" 1 Überschrift] EPISTOLA EUTICHIANI SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote2anc#sdfootnote2anc" 2 Carissimi P9629; CLARISSIMIS I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote3anc#sdfootnote3anc" 3 iohanni korr. aus iohannes V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote4anc#sdfootnote4anc" 4 am Rande lege caute SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote5anc#sdfootnote5anc" 5 am Rande Rectitudo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote6anc#sdfootnote6anc" 6 am Rande Rogationis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote7anc#sdfootnote7anc" 7 am Rande Letanter VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote8anc#sdfootnote8anc" 8 gratantur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote9anc#sdfootnote9anc" 9 am Rande fovere asensum praebere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote10anc#sdfootnote10anc" 10 am Rande perfectior VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote11anc#sdfootnote11anc" 11 efficacior korr. aus efficior V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote12anc#sdfootnote12anc" 12 efficacior fiat illos korr. aus efficacior SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote13anc#sdfootnote13anc" 13 fiat] fiat ad V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote14anc#sdfootnote14anc" 14 am Rande Recte VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote15anc#sdfootnote15anc" 15 am Rande De incarnatione salvatoris V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote16anc#sdfootnote16anc" 16 salvatoris korr. aus salutaris SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote17anc#sdfootnote17anc" 17 am Rande Docere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote18anc#sdfootnote18anc" 18 informari O93; N442
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote19anc#sdfootnote19anc" 19 mirabile V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote20anc#sdfootnote20anc" 20 humana I83; una] humana et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote21anc#sdfootnote21anc" 21 ore] ore est korr. aus ore SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote22anc#sdfootnote22anc" 22 Christus fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote23anc#sdfootnote23anc" 23 am Rande probationes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote24anc#sdfootnote24anc" 24 sustinent VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote25anc#sdfootnote25anc" 25 perversitatis korr. aus perversitas P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote26anc#sdfootnote26anc" 26 quaestionis I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote27anc#sdfootnote27anc" 27 am Rande Molęstię VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote28anc#sdfootnote28anc" 28 scit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote29anc#sdfootnote29anc" 29 Ego I83; ergo korr. aus ego SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote30anc#sdfootnote30anc" 30 nostra est korr. aus nostrę SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote31anc#sdfootnote31anc" 31 generis korr. aus generi V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote32anc#sdfootnote32anc" 32 est fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote33anc#sdfootnote33anc" 33 hic VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote34anc#sdfootnote34anc" 34 am Rande Serviente VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote35anc#sdfootnote35anc" 35 am Rande Conformavit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote36anc#sdfootnote36anc" 36 consevit V630; P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote37anc#sdfootnote37anc" 37 am Rande primordia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote38anc#sdfootnote38anc" 38 carni I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote39anc#sdfootnote39anc" 39 am Rande Disposuit ordinavit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote40anc#sdfootnote40anc" 40 instruxit SG670; instituit korr. aus intituit P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote41anc#sdfootnote41anc" 41 interlinear vel eius SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote42anc#sdfootnote42anc" 42 am Rande coniunctionis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote43anc#sdfootnote43anc" 43 mixtionis VD38; admixtionis korr. aus amixtionis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote44anc#sdfootnote44anc" 44 sotietate VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote45anc#sdfootnote45anc" 45 universis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote46anc#sdfootnote46anc" 46 am Rande sicut VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote47anc#sdfootnote47anc" 47 ipse] in ipso V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote48anc#sdfootnote48anc" 48 per id quod] qui SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote49anc#sdfootnote49anc" 49 esse voluit] ostendit P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote50anc#sdfootnote50anc" 50 voluit fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote51anc#sdfootnote51anc" 51 condidere ut korr. aus conderentur P9629; condirentur VD38; condiderat SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote52anc#sdfootnote52anc" 52 rursus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote53anc#sdfootnote53anc" 53 rursum in] rursum korr. aus rursum in P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote54anc#sdfootnote54anc" 54 in fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote55anc#sdfootnote55anc" 55 eius est korr. aus eius SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote56anc#sdfootnote56anc" 56 am Rande Divinitatis sacramentum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote57anc#sdfootnote57anc" 57 am Rande Reduceretur Repraesentaretur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote58anc#sdfootnote58anc" 58 reformaret P9629; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote59anc#sdfootnote59anc" 59 Dum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote60anc#sdfootnote60anc" 60 invisibilis korr. aus visibilis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote61anc#sdfootnote61anc" 61 am Rande Confusio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote62anc#sdfootnote62anc" 62 am Rande Inicii VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote63anc#sdfootnote63anc" 63 am Rande Respuit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote64anc#sdfootnote64anc" 64 am Rande planctum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote65anc#sdfootnote65anc" 65 natuturae VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote66anc#sdfootnote66anc" 66 am Rande obprobria VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote67anc#sdfootnote67anc" 67 am Rande Transivit sustinuit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote68anc#sdfootnote68anc" 68 am Rande Ad extremum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote69anc#sdfootnote69anc" 69 am Rande Caritati VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote70anc#sdfootnote70anc" 70 affectu V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote71anc#sdfootnote71anc" 71 am Rande Retribueretur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote72anc#sdfootnote72anc" 72 rependeretur N442; VD38; respondeatur korr. aus responderetur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote73anc#sdfootnote73anc" 73 a korr. aus ad P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote74anc#sdfootnote74anc" 74 a deo ergo] ergo a deo V630; ergo a deo korr. aus ergo ad deo P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote75anc#sdfootnote75anc" 75 unigeniti VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote76anc#sdfootnote76anc" 76 am Rande Immixtus Immissus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote77anc#sdfootnote77anc" 77 qui] Quia qui korr. aus Quia SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote78anc#sdfootnote78anc" 78 omnia VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote79anc#sdfootnote79anc" 79 am Rande producitur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote80anc#sdfootnote80anc" 80 atque angeli fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote81anc#sdfootnote81anc" 81 angeli fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote82anc#sdfootnote82anc" 82 terram V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote83anc#sdfootnote83anc" 83 am Rande Corrumpuntur Reguntur
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote84anc#sdfootnote84anc" 84 vagitu SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote85anc#sdfootnote85anc" 85 auditus I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote86anc#sdfootnote86anc" 86 et] est korr. aus est non SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote87anc#sdfootnote87anc" 87 est non] est korr. aus est non SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote88anc#sdfootnote88anc" 88 visu korr. aus visus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote89anc#sdfootnote89anc" 89 am Rande temperandus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote90anc#sdfootnote90anc" 90 cunis korr. aus cunus P9629; cunis est korr. aus cui se SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote91anc#sdfootnote91anc" 91 interlinear scilicet fuisse SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote92anc#sdfootnote92anc" 92 am Rande cognoscit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote93anc#sdfootnote93anc" 93 maiares I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote94anc#sdfootnote94anc" 94 maioris beneficii] maiori beneficio korr. aus maiori beneficii SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote95anc#sdfootnote95anc" 95 am Rande Debitorem VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote96anc#sdfootnote96anc" 96 convenerit V630; convenerint P9629; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote97anc#sdfootnote97anc" 97 maiestatis I83; maiestati korr. aus maiestatis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote98anc#sdfootnote98anc" 98 indiguit I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote99anc#sdfootnote99anc" 99 id est] Idem V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote100anc#sdfootnote100anc" 100 internae V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote101anc#sdfootnote101anc" 101 interlinear scilicet humane SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote102anc#sdfootnote102anc" 102 am Rande Inhabitaret VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote103anc#sdfootnote103anc" 103 am Rande Obprobrium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote104anc#sdfootnote104anc" 104 horror P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote105anc#sdfootnote105anc" 105 vicissim] vicissim fuerit korr. aus vicissim SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote106anc#sdfootnote106anc" 106 revocati SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote107anc#sdfootnote107anc" 107 Ne O93; Nec korr. aus Ne V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote108anc#sdfootnote108anc" 108 Nec sic] Nam is korr. aus Nec sic P9629; Nescit N442; Nam his SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote109anc#sdfootnote109anc" 109 am Rande Aperte VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote110anc#sdfootnote110anc" 110 res fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote111anc#sdfootnote111anc" 111 res est] respexit P9629; I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote112anc#sdfootnote112anc" 112 spiritum] spiritum vel SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote113anc#sdfootnote113anc" 113 deum vel carnem] deum non credere vel carnem korr. aus deum vel carnem non credere V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote114anc#sdfootnote114anc" 114 carnem nostri] carnem nostri non credere korr. aus carnem non credere nostri V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote115anc#sdfootnote115anc" 115 denegare korr. aus denegaret SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote116anc#sdfootnote116anc" 116 Omnes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote117anc#sdfootnote117anc" 117 enim SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote118anc#sdfootnote118anc" 118 me coram hominibus confitebor fehlt N442
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote119anc#sdfootnote119anc" 119 celis. Qui autem negaverit me coram ominibus, negabo et ego eum coram patre meo, qui est in celis korr. aus celis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote120anc#sdfootnote120anc" 120 me fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote121anc#sdfootnote121anc" 121 Hęc korr. aus Nec SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote122anc#sdfootnote122anc" 122 Iesus Christus korr aus christus iesus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote123anc#sdfootnote123anc" 123 in se] deus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote124anc#sdfootnote124anc" 124 se] se deum I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote125anc#sdfootnote125anc" 125 constitutus korr. aus constitutis V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote126anc#sdfootnote126anc" 126 hominem korr. aus homines P9629; hominem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote127anc#sdfootnote127anc" 127 utroque, interlinear vel a SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote128anc#sdfootnote128anc" 128 interlinear est SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote129anc#sdfootnote129anc" 129 naturi O93; N442; naturis korr. aus naturi P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote130anc#sdfootnote130anc" 130 naturae] naturae vero I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote131anc#sdfootnote131anc" 131 tamen ut] tamen ne korr. aus tamen SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote132anc#sdfootnote132anc" 132 ut fehlt I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote133anc#sdfootnote133anc" 133 am Rande cessaret VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote134anc#sdfootnote134anc" 134 desineret korr. aus sineret V630; P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote135anc#sdfootnote135anc" 135 bono I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote136anc#sdfootnote136anc" 136 Hae VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote137anc#sdfootnote137anc" 137 vera korr. aus vestra SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote138anc#sdfootnote138anc" 138 scit VD38; sit korr. aus scit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote139anc#sdfootnote139anc" 139 scit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote140anc#sdfootnote140anc" 140 semepipso P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote141anc#sdfootnote141anc" 141 profuturus korr. aus profuturis V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote142anc#sdfootnote142anc" 142 tenuit korr. aus tonuit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote143anc#sdfootnote143anc" 143 admoneret] admonet et VD38; admoneret korr. aus amoneret SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote144anc#sdfootnote144anc" 144 et gerens] et deinde gerens deus korr. aus et gerens deinde deus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote145anc#sdfootnote145anc" 145 gerens homo korr. aus gerens 630; gerens] gerens deinde deus I83; VD38 (gerens korr. aus geres)
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote146anc#sdfootnote146anc" 146 universa, quae dei sunt, loquens et gerens fehlt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote147anc#sdfootnote147anc" 147 am Rande agens VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote148anc#sdfootnote148anc" 148 gerens korr. aus geres VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote149anc#sdfootnote149anc" 149 gerens deinde] deinde gerens korr. aus gerens deinde SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote150anc#sdfootnote150anc" 150 ut fehlt I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote151anc#sdfootnote151anc" 151 sermonem I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote152anc#sdfootnote152anc" 152 hominis] hominis est korr. aus hominis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote153anc#sdfootnote153anc" 153 et dei korr. aus et et dei SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote154anc#sdfootnote154anc" 154 Si SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote155anc#sdfootnote155anc" 155 Hic V630; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote156anc#sdfootnote156anc" 156 am Rande Decipiendi VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote157anc#sdfootnote157anc" 157 heretici VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote158anc#sdfootnote158anc" 158 et I83; ut korr. aus et SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote159anc#sdfootnote159anc" 159 divinae naturae] naturae divinę VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote160anc#sdfootnote160anc" 160 naturae] naturae divinae O93; P9629; N442
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote161anc#sdfootnote161anc" 161 atque idem] idemque korr. aus idem SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote162anc#sdfootnote162anc" 162 am Rande Deus et homo VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote163anc#sdfootnote163anc" 163 loquens korr. aus loques VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote164anc#sdfootnote164anc" 164 eum] eum de divinitate V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote165anc#sdfootnote165anc" 165 locutus I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote166anc#sdfootnote166anc" 166 contendant korr. aus contendat SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote167anc#sdfootnote167anc" 167 ne I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote168anc#sdfootnote168anc" 168 qui korr. aus quia SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote169anc#sdfootnote169anc" 169 emanat korr. aus manet SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote170anc#sdfootnote170anc" 170 am Rande Diabolus fecit eam sanctam epistolam vitio scriptoris depravari SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote171anc#sdfootnote171anc" 171 homo] homo est korr. aus homo SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote172anc#sdfootnote172anc" 172 deus, et neque, cum homo sit, tum primum deus, neque tum, cum et homo et deus korr. aus deus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote173anc#sdfootnote173anc" 173 am Rande tunc VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote174anc#sdfootnote174anc" 174 neque tum] neque korr. aus neque tum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote175anc#sdfootnote175anc" 175 tum fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote176anc#sdfootnote176anc" 176 cum fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote177anc#sdfootnote177anc" 177 homo] homo sit V630; homo] homo sit korr. aus homo SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote178anc#sdfootnote178anc" 178 et fehlt I83; VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote179anc#sdfootnote179anc" 179 post korr. aus prae SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote180anc#sdfootnote180anc" 180 dicatur V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote181anc#sdfootnote181anc" 181 sacramentum korr. aus sacramentum dicatur V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote182anc#sdfootnote182anc" 182 esse fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote183anc#sdfootnote183anc" 183 totius, interlinear scilicet divini et humani
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote184anc#sdfootnote184anc" 184 am Rande vel totius generis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote185anc#sdfootnote185anc" 185 am Rande Servares VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote186anc#sdfootnote186anc" 186 dei korr. aus deo P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote187anc#sdfootnote187anc" 187 discerne SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote188anc#sdfootnote188anc" 188 discernere sermonem, et cum deum atque hominem in tempore confiteris, dei atque hominis fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote189anc#sdfootnote189anc" 189 deus I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote190anc#sdfootnote190anc" 190 homines O93
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote191anc#sdfootnote191anc" 191 diudica] diiudica illud VD38; dividet korr. aus dividat SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote192anc#sdfootnote192anc" 192 totis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote193anc#sdfootnote193anc" 193 totis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote194anc#sdfootnote194anc" 194 am Rande si aliquid VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote195anc#sdfootnote195anc" 195 quod SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote196anc#sdfootnote196anc" 196 illud fehlt VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote197anc#sdfootnote197anc" 197 demonstrantionem P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote198anc#sdfootnote198anc" 198 esse V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote199anc#sdfootnote199anc" 199 am Rande Coniuncto consotiato VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote200anc#sdfootnote200anc" 200 coapto I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote201anc#sdfootnote201anc" 201 deus korr. aus deum P9629; deus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote202anc#sdfootnote202anc" 202 toti VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote203anc#sdfootnote203anc" 203 am Rande misceas VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote204anc#sdfootnote204anc" 204 am Rande divine ordiantionis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote205anc#sdfootnote205anc" 205 am Rande Misterium VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote206anc#sdfootnote206anc" 206 naturarum] natura rerum I83; naturarum korr. aus natura rerum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote207anc#sdfootnote207anc" 207 fuisse korr. aus fuisset SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote208anc#sdfootnote208anc" 208 nato V630; natura korr. aus atu P9629; dato VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote209anc#sdfootnote209anc" 209 natum alium] naturalium I83; naturę alium korr. aus naturalium SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote210anc#sdfootnote210anc" 210 terno VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote211anc#sdfootnote211anc" 211 gens O93; gerens korr. aus gens P9629; N442; generes VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote212anc#sdfootnote212anc" 212 locuti VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote213anc#sdfootnote213anc" 213 am Rande praetermittens dimittens CD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote214anc#sdfootnote214anc" 214 obmittens P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote215anc#sdfootnote215anc" 215 suę esse korr. aus suę P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote216anc#sdfootnote216anc" 216 Nam V630; SG670; natam P9629; I83; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote217anc#sdfootnote217anc" 217 am Rande quamvis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote218anc#sdfootnote218anc" 218 et] et in SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote219anc#sdfootnote219anc" 219 am Rande causam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote220anc#sdfootnote220anc" 220 rem peregerit] semper egerit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote221anc#sdfootnote221anc" 221 ipsas V630; ipse VD38; ipsa fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote222anc#sdfootnote222anc" 222 am Rande virtute divinitatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote223anc#sdfootnote223anc" 223 virtutes P9629; I83; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote224anc#sdfootnote224anc" 224 am Rande Resuscitatio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote225anc#sdfootnote225anc" 225 excitatio korr. aus exitatio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote226anc#sdfootnote226anc" 226 ut fehlt N442
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote227anc#sdfootnote227anc" 227 sit fehlt SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote228anc#sdfootnote228anc" 228 christus VD38; seipsum korr. aus christum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote229anc#sdfootnote229anc" 229 idem] id est P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote230anc#sdfootnote230anc" 230 Christus] christus est P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote231anc#sdfootnote231anc" 231 carne VD38; SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote232anc#sdfootnote232anc" 232 exspolians] expoliata induit VD38; expoliat korr. aus expolians SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote233anc#sdfootnote233anc" 233 intellege korr. aus intellegere P9629; intelligere I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote234anc#sdfootnote234anc" 234 in fehlt P9629; N442; I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote235anc#sdfootnote235anc" 235 agnoscet I83; agnosce korr. aus agnoscit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote236anc#sdfootnote236anc" 236 sint] si in I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote237anc#sdfootnote237anc" 237 am Rande Mors et resurrectio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote238anc#sdfootnote238anc" 238 Iesu I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote239anc#sdfootnote239anc" 239 am Rande Breviter VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote240anc#sdfootnote240anc" 240 pacis O93; P9629; N442; I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote241anc#sdfootnote241anc" 241 ut fehlt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote242anc#sdfootnote242anc" 242 am Rande Recordaremur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote243anc#sdfootnote243anc" 243 meminerimus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote244anc#sdfootnote244anc" 244 manens korr. aus manes P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote245anc#sdfootnote245anc" 245 ipsam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote246anc#sdfootnote246anc" 246 divinitatem korr. aus divinitatem suscepit V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote247anc#sdfootnote247anc" 247 am Rande Nullo modo nullatenus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote248anc#sdfootnote248anc" 248 am Rande perdidit VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote249anc#sdfootnote249anc" 249 deum V630; P9629; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote250anc#sdfootnote250anc" 250 et ne korr. aus et P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote251anc#sdfootnote251anc" 251 am Rande Reus es rennuas spatium queras prolonges VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote252anc#sdfootnote252anc" 252 am Rande cupidus VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote253anc#sdfootnote253anc" 253 am Rande Adversitatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote254anc#sdfootnote254anc" 254 vintiles P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote255anc#sdfootnote255anc" 255 omni VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote256anc#sdfootnote256anc" 256 duplicia O93; P9629; N442
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote257anc#sdfootnote257anc" 257 sensus korr. aus sesus N442
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote258anc#sdfootnote258anc" 258 tui korr. aus sui SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote259anc#sdfootnote259anc" 259 persequatur SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote260anc#sdfootnote260anc" 260 audiendum korr. aus audiendium SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote261anc#sdfootnote261anc" 261 fer responsum] ferre non possum O93; P9629 (am Rande RQ.); N442; ferre non possis I83; ferre possis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote262anc#sdfootnote262anc" 262 responsum korr. aus respsum V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote263anc#sdfootnote263anc" 263 verum fehlt V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote264anc#sdfootnote264anc" 264 interlinear mota pradicato res incautos SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote265anc#sdfootnote265anc" 265 am Rande Decipiaris VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote266anc#sdfootnote266anc" 266 caperiaris P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote267anc#sdfootnote267anc" 267 in fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote268anc#sdfootnote268anc" 268 am Rande Indocto VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote269anc#sdfootnote269anc" 269 indisciplinato korr. aus indiciplinato SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote270anc#sdfootnote270anc" 270 sensati korr. aus insensati V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote271anc#sdfootnote271anc" 271 imprudens N442
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote272anc#sdfootnote272anc" 272 am Rande Destructio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote273anc#sdfootnote273anc" 273 illis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote274anc#sdfootnote274anc" 274 paenitentiam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote275anc#sdfootnote275anc" 275 am Rande Repraehensio Diffamatio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote276anc#sdfootnote276anc" 276 am Rande Habentem duplicem linguam VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote277anc#sdfootnote277anc" 277 bilinguae P9629; I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote278anc#sdfootnote278anc" 278 Susurratori korr. aus Susurrari VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote279anc#sdfootnote279anc" 279 odicum P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote280anc#sdfootnote280anc" 280 am Rande parvum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote281anc#sdfootnote281anc" 281 similiter korr. aus simiter SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote282anc#sdfootnote282anc" 282 Inproperium korr. aus Inproperio P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote283anc#sdfootnote283anc" 283 malis I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote284anc#sdfootnote284anc" 284 invidus] invidus est korr. aus invidus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote285anc#sdfootnote285anc" 285 bilinguis korr. aus biliguis I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote286anc#sdfootnote286anc" 286 taurus korr. aus tauris V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote287anc#sdfootnote287anc" 287 am Rande frangatur corrumpatur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote288anc#sdfootnote288anc" 288 stultiam P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote289anc#sdfootnote289anc" 289 comedet et fructus tuos perdet] comedat et fructus tuos perdat korr. aus comedet et fructus tuos perdet SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote290anc#sdfootnote290anc" 290 perdat N442; perdat korr. aus perdet SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote291anc#sdfootnote291anc" 291 relinqueris korr. aus lelinqueris P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote292anc#sdfootnote292anc" 292 lignum korr. aus lingnum P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote293anc#sdfootnote293anc" 293 am Rande Mala VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote294anc#sdfootnote294anc" 294 disperdit] disperdet P9629; disperdit eum korr. aus disperdit SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote295anc#sdfootnote295anc" 295 sorte I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote296anc#sdfootnote296anc" 296 exhortationibus korr. aus exortatiobus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote297anc#sdfootnote297anc" 297 am Rande Docetote VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote298anc#sdfootnote298anc" 298 monete SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote299anc#sdfootnote299anc" 299 am Rande prohibete VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote300anc#sdfootnote300anc" 300 prevendum I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote301anc#sdfootnote301anc" 301 am Rande disciplina VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote302anc#sdfootnote302anc" 302 interlinear scilicet bona facta vel dicta SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote303anc#sdfootnote303anc" 303 am Rande Dimittenda relinquenda VD38; interlinear id est omittenda SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote304anc#sdfootnote304anc" 304 sine I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote305anc#sdfootnote305anc" 305 am Rande Maneat VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote306anc#sdfootnote306anc" 306 am Rande Perfectio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote307anc#sdfootnote307anc" 307 integritas korr. aus ingretas P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote308anc#sdfootnote308anc" 308 valeant korr. aus oleant P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote309anc#sdfootnote309anc" 309 am Rande Magno studio VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote310anc#sdfootnote310anc" 310 magnopere korr. aus magopere VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote311anc#sdfootnote311anc" 311 praecipi, interlinear id est doceri SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote312anc#sdfootnote312anc" 312 am Rande Veritatis demonstratione et citatione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote313anc#sdfootnote313anc" 313 am Rande veluti sicut VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote314anc#sdfootnote314anc" 314 interlinear id est sicut SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote315anc#sdfootnote315anc" 315 am Rande Deminutione VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote316anc#sdfootnote316anc" 316 detrimenta V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote317anc#sdfootnote317anc" 317 am Rande Aliquando VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote318anc#sdfootnote318anc" 318 am Rande Relaxanda tribuenda VD38; interlinear id est concedenda fieri SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote319anc#sdfootnote319anc" 319 credentur O93; P9629; I83; creduntur] creduntur quo SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote320anc#sdfootnote320anc" 320 am Rande festinate VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote321anc#sdfootnote321anc" 321 am Rande diligentiae VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote322anc#sdfootnote322anc" 322 respextus P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote323anc#sdfootnote323anc" 323 excusat V630; excusat korr. aus excusant SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote324anc#sdfootnote324anc" 324 am Rande Detruncanda comprimenda VD38; interlinear id est omittenda SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote325anc#sdfootnote325anc" 325 mutilanda korr. aus multilanda I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote326anc#sdfootnote326anc" 326 interlinear certe VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote327anc#sdfootnote327anc" 327 am Rande De speciebus quas non licet offerre super altare et quas licet V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote328anc#sdfootnote328anc" 328 protulimus SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote329anc#sdfootnote329anc" 329 haec P9629; I83; hę korr. aus hęc SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote330anc#sdfootnote330anc" 330 quae V630; P9629; VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote331anc#sdfootnote331anc" 331 am Rande Mentio canonum apostolorum N442
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote332anc#sdfootnote332anc" 332 am Rande deportentur VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote333anc#sdfootnote333anc" 333 et a korr. aus et I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote334anc#sdfootnote334anc" 334 sacerdotibus korr. aus sacerditibus N442
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote335anc#sdfootnote335anc" 335 am Rande postea VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote336anc#sdfootnote336anc" 336 demum korr. aus demum demum SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote337anc#sdfootnote337anc" 337 am Rande De favis et uvis I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote338anc#sdfootnote338anc" 338 ad SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote339anc#sdfootnote339anc" 339 omnipotentem korr. aus omnipotentis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote340anc#sdfootnote340anc" 340 deum VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote341anc#sdfootnote341anc" 341 sui korr. aus suis SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote342anc#sdfootnote342anc" 342 vestram fehlt I83
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote343anc#sdfootnote343anc" 343 am Rande creditis commendatis VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote344anc#sdfootnote344anc" 344 am Rande Diligenter studiose VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote345anc#sdfootnote345anc" 345 am Rande utilitatibus lucris VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote346anc#sdfootnote346anc" 346 continentes SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote347anc#sdfootnote347anc" 347 am Rande Homorifice VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote348anc#sdfootnote348anc" 348 am Rande Implesse VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote349anc#sdfootnote349anc" 349 domino SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote350anc#sdfootnote350anc" 350 vobis korr. aus vobis vobis V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote351anc#sdfootnote351anc" 351 commissis P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote352anc#sdfootnote352anc" 352 sibique] et sibi korr. aus sibi SG670
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote353anc#sdfootnote353anc" 353 II V630
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote354anc#sdfootnote354anc" 354 Idus fehlt P9629
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote355anc#sdfootnote355anc" 355 aureliano korr. aus auleano VD38
-HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \l "sdfootnote356anc#sdfootnote356anc" 356 vv. cc.] v. c. SG670
+1 Überschrift] EPISTOLA EUTICHIANI SG670
+2 Carissimi P9629; CLARISSIMIS I83
+3 iohanni korr. aus iohannes V630
+4 am Rande lege caute SG670
+5 am Rande Rectitudo VD38
+6 am Rande Rogationis VD38
+7 am Rande Letanter VD38
+8 gratantur VD38
+9 am Rande fovere asensum praebere VD38
+10 am Rande perfectior VD38
+11 efficacior korr. aus efficior V630
+12 efficacior fiat illos korr. aus efficacior SG670
+13 fiat] fiat ad V630; P9629
+14 am Rande Recte VD38
+15 am Rande De incarnatione salvatoris V630
+16 salvatoris korr. aus salutaris SG670
+17 am Rande Docere VD38
+18 informari O93; N442
+19 mirabile V630
+20 humana I83; una] humana et SG670
+21 ore] ore est korr. aus ore SG670
+22 Christus fehlt VD38
+23 am Rande probationes VD38
+24 sustinent VD38
+25 perversitatis korr. aus perversitas P9629
+26 quaestionis I83
+27 am Rande Molęstię VD38
+28 scit VD38
+29 Ego I83; ergo korr. aus ego SG670
+30 nostra est korr. aus nostrę SG670
+31 generis korr. aus generi V630
+32 est fehlt V630
+33 hic VD38
+34 am Rande Serviente VD38
+35 am Rande Conformavit VD38
+36 consevit V630; P9629; SG670
+37 am Rande primordia VD38
+38 carni I83
+39 am Rande Disposuit ordinavit VD38
+40 instruxit SG670; instituit korr. aus intituit P9629
+41 interlinear vel eius SG670
+42 am Rande coniunctionis VD38
+43 mixtionis VD38; admixtionis korr. aus amixtionis SG670
+44 sotietate VD38
+45 universis VD38
+46 am Rande sicut VD38
+47 ipse] in ipso V630
+48 per id quod] qui SG670
+49 esse voluit] ostendit P9629; SG670
+50 voluit fehlt I83
+51 condidere ut korr. aus conderentur P9629; condirentur VD38; condiderat SG670
+52 rursus VD38
+53 rursum in] rursum korr. aus rursum in P9629
+54 in fehlt SG670
+55 eius est korr. aus eius SG670
+56 am Rande Divinitatis sacramentum VD38
+57 am Rande Reduceretur Repraesentaretur VD38
+58 reformaret P9629; SG670
+59 Dum SG670
+60 invisibilis korr. aus visibilis SG670
+61 am Rande Confusio VD38
+62 am Rande Inicii VD38
+63 am Rande Respuit VD38
+64 am Rande planctum VD38
+65 natuturae VD38
+66 am Rande obprobria VD38
+67 am Rande Transivit sustinuit VD38
+68 am Rande Ad extremum VD38
+69 am Rande Caritati VD38
+70 affectu V630
+71 am Rande Retribueretur VD38
+72 rependeretur N442; VD38; respondeatur korr. aus responderetur SG670
+73 a korr. aus ad P9629
+74 a deo ergo] ergo a deo V630; ergo a deo korr. aus ergo ad deo P9629
+75 unigeniti VD38
+76 am Rande Immixtus Immissus VD38
+77 qui] Quia qui korr. aus Quia SG670
+78 omnia VD38
+79 am Rande producitur VD38
+80 atque angeli fehlt SG670
+81 angeli fehlt I83
+82 terram V630
+83 am Rande Corrumpuntur Reguntur
+84 vagitu SG670
+85 auditus I83
+86 et] est korr. aus est non SG670
+87 est non] est korr. aus est non SG670
+88 visu korr. aus visus SG670
+89 am Rande temperandus VD38
+90 cunis korr. aus cunus P9629; cunis est korr. aus cui se SG670
+91 interlinear scilicet fuisse SG670
+92 am Rande cognoscit VD38
+93 maiares I83
+94 maioris beneficii] maiori beneficio korr. aus maiori beneficii SG670
+95 am Rande Debitorem VD38
+96 convenerit V630; convenerint P9629; VD38
+97 maiestatis I83; maiestati korr. aus maiestatis SG670
+98 indiguit I83; SG670
+99 id est] Idem V630; P9629
+100 internae V630
+101 interlinear scilicet humane SG670
+102 am Rande Inhabitaret VD38
+103 am Rande Obprobrium VD38
+104 horror P9629
+105 vicissim] vicissim fuerit korr. aus vicissim SG670
+106 revocati SG670
+107 Ne O93; Nec korr. aus Ne V630
+108 Nec sic] Nam is korr. aus Nec sic P9629; Nescit N442; Nam his SG670
+109 am Rande Aperte VD38
+110 res fehlt SG670
+111 res est] respexit P9629; I83; VD38
+112 spiritum] spiritum vel SG670
+113 deum vel carnem] deum non credere vel carnem korr. aus deum vel carnem non credere V630
+114 carnem nostri] carnem nostri non credere korr. aus carnem non credere nostri V630
+115 denegare korr. aus denegaret SG670
+116 Omnes VD38
+117 enim SG670
+118 me coram hominibus confitebor fehlt N442
+119 celis. Qui autem negaverit me coram ominibus, negabo et ego eum coram patre meo, qui est in celis korr. aus celis P9629
+120 me fehlt I83
+121 Hęc korr. aus Nec SG670
+122 Iesus Christus korr aus christus iesus VD38
+123 in se] deus SG670
+124 se] se deum I83
+125 constitutus korr. aus constitutis V630
+126 hominem korr. aus homines P9629; hominem SG670
+127 utroque, interlinear vel a SG670
+128 interlinear est SG670
+129 naturi O93; N442; naturis korr. aus naturi P9629
+130 naturae] naturae vero I83; SG670
+131 tamen ut] tamen ne korr. aus tamen SG670
+132 ut fehlt I83; VD38
+133 am Rande cessaret VD38
+134 desineret korr. aus sineret V630; P9629
+135 bono I83
+136 Hae VD38
+137 vera korr. aus vestra SG670
+138 scit VD38; sit korr. aus scit SG670
+139 scit VD38
+140 semepipso P9629
+141 profuturus korr. aus profuturis V630
+142 tenuit korr. aus tonuit SG670
+143 admoneret] admonet et VD38; admoneret korr. aus amoneret SG670
+144 et gerens] et deinde gerens deus korr. aus et gerens deinde deus SG670
+145 gerens homo korr. aus gerens 630; gerens] gerens deinde deus I83; VD38 (gerens korr. aus geres)
+146 universa, quae dei sunt, loquens et gerens fehlt P9629
+147 am Rande agens VD38
+148 gerens korr. aus geres VD38
+149 gerens deinde] deinde gerens korr. aus gerens deinde SG670
+150 ut fehlt I83; VD38; SG670
+151 sermonem I83
+152 hominis] hominis est korr. aus hominis SG670
+153 et dei korr. aus et et dei SG670
+154 Si SG670
+155 Hic V630; VD38
+156 am Rande Decipiendi VD38
+157 heretici VD38
+158 et I83; ut korr. aus et SG670
+159 divinae naturae] naturae divinę VD38
+160 naturae] naturae divinae O93; P9629; N442
+161 atque idem] idemque korr. aus idem SG670
+162 am Rande Deus et homo VD38
+163 loquens korr. aus loques VD38
+164 eum] eum de divinitate V630
+165 locutus I83
+166 contendant korr. aus contendat SG670
+167 ne I83
+168 qui korr. aus quia SG670
+169 emanat korr. aus manet SG670
+170 am Rande Diabolus fecit eam sanctam epistolam vitio scriptoris depravari SG670
+171 homo] homo est korr. aus homo SG670
+172 deus, et neque, cum homo sit, tum primum deus, neque tum, cum et homo et deus korr. aus deus P9629
+173 am Rande tunc VD38
+174 neque tum] neque korr. aus neque tum SG670
+175 tum fehlt VD38
+176 cum fehlt V630
+177 homo] homo sit V630; homo] homo sit korr. aus homo SG670
+178 et fehlt I83; VD38; SG670
+179 post korr. aus prae SG670
+180 dicatur V630
+181 sacramentum korr. aus sacramentum dicatur V630
+182 esse fehlt V630
+183 totius, interlinear scilicet divini et humani
+184 am Rande vel totius generis P9629
+185 am Rande Servares VD38
+186 dei korr. aus deo P9629
+187 discerne SG670
+188 discernere sermonem, et cum deum atque hominem in tempore confiteris, dei atque hominis fehlt VD38
+189 deus I83
+190 homines O93
+191 diudica] diiudica illud VD38; dividet korr. aus dividat SG670
+192 totis VD38
+193 totis VD38
+194 am Rande si aliquid VD38
+195 quod SG670
+196 illud fehlt VD38
+197 demonstrantionem P9629
+198 esse V630
+199 am Rande Coniuncto consotiato VD38
+200 coapto I83
+201 deus korr. aus deum P9629; deus SG670
+202 toti VD38
+203 am Rande misceas VD38
+204 am Rande divine ordiantionis VD38
+205 am Rande Misterium VD38
+206 naturarum] natura rerum I83; naturarum korr. aus natura rerum SG670
+207 fuisse korr. aus fuisset SG670
+208 nato V630; natura korr. aus atu P9629; dato VD38
+209 natum alium] naturalium I83; naturę alium korr. aus naturalium SG670
+210 terno VD38
+211 gens O93; gerens korr. aus gens P9629; N442; generes VD38
+212 locuti VD38
+213 am Rande praetermittens dimittens CD38
+214 obmittens P9629
+215 suę esse korr. aus suę P9629
+216 Nam V630; SG670; natam P9629; I83; VD38
+217 am Rande quamvis VD38
+218 et] et in SG670
+219 am Rande causam VD38
+220 rem peregerit] semper egerit SG670
+221 ipsas V630; ipse VD38; ipsa fehlt SG670
+222 am Rande virtute divinitatis VD38
+223 virtutes P9629; I83; SG670
+224 am Rande Resuscitatio VD38
+225 excitatio korr. aus exitatio VD38
+226 ut fehlt N442
+227 sit fehlt SG670
+228 christus VD38; seipsum korr. aus christum SG670
+229 idem] id est P9629
+230 Christus] christus est P9629
+231 carne VD38; SG670
+232 exspolians] expoliata induit VD38; expoliat korr. aus expolians SG670
+233 intellege korr. aus intellegere P9629; intelligere I83
+234 in fehlt P9629; N442; I83
+235 agnoscet I83; agnosce korr. aus agnoscit SG670
+236 sint] si in I83
+237 am Rande Mors et resurrectio VD38
+238 Iesu I83
+239 am Rande Breviter VD38
+240 pacis O93; P9629; N442; I83
+241 ut fehlt P9629
+242 am Rande Recordaremur VD38
+243 meminerimus SG670
+244 manens korr. aus manes P9629
+245 ipsam VD38
+246 divinitatem korr. aus divinitatem suscepit V630
+247 am Rande Nullo modo nullatenus VD38
+248 am Rande perdidit VD38
+249 deum V630; P9629; VD38
+250 et ne korr. aus et P9629
+251 am Rande Reus es rennuas spatium queras prolonges VD38
+252 am Rande cupidus VD38
+253 am Rande Adversitatis VD38
+254 vintiles P9629
+255 omni VD38
+256 duplicia O93; P9629; N442
+257 sensus korr. aus sesus N442
+258 tui korr. aus sui SG670
+259 persequatur SG670
+260 audiendum korr. aus audiendium SG670
+261 fer responsum] ferre non possum O93; P9629 (am Rande RQ.); N442; ferre non possis I83; ferre possis SG670
+262 responsum korr. aus respsum V630
+263 verum fehlt V630
+264 interlinear mota pradicato res incautos SG670
+265 am Rande Decipiaris VD38
+266 caperiaris P9629
+267 in fehlt I83
+268 am Rande Indocto VD38
+269 indisciplinato korr. aus indiciplinato SG670
+270 sensati korr. aus insensati V630
+271 imprudens N442
+272 am Rande Destructio VD38
+273 illis VD38
+274 paenitentiam VD38
+275 am Rande Repraehensio Diffamatio VD38
+276 am Rande Habentem duplicem linguam VD38
+277 bilinguae P9629; I83
+278 Susurratori korr. aus Susurrari VD38
+279 odicum P9629
+280 am Rande parvum VD38
+281 similiter korr. aus simiter SG670
+282 Inproperium korr. aus Inproperio P9629
+283 malis I83
+284 invidus] invidus est korr. aus invidus SG670
+285 bilinguis korr. aus biliguis I83
+286 taurus korr. aus tauris V630
+287 am Rande frangatur corrumpatur VD38
+288 stultiam P9629
+289 comedet et fructus tuos perdet] comedat et fructus tuos perdat korr. aus comedet et fructus tuos perdet SG670
+290 perdat N442; perdat korr. aus perdet SG670
+291 relinqueris korr. aus lelinqueris P9629
+292 lignum korr. aus lingnum P9629
+293 am Rande Mala VD38
+294 disperdit] disperdet P9629; disperdit eum korr. aus disperdit SG670
+295 sorte I83
+296 exhortationibus korr. aus exortatiobus SG670
+297 am Rande Docetote VD38
+298 monete SG670
+299 am Rande prohibete VD38
+300 prevendum I83
+301 am Rande disciplina VD38
+302 interlinear scilicet bona facta vel dicta SG670
+303 am Rande Dimittenda relinquenda VD38; interlinear id est omittenda SG670
+304 sine I83
+305 am Rande Maneat VD38
+306 am Rande Perfectio VD38
+307 integritas korr. aus ingretas P9629
+308 valeant korr. aus oleant P9629
+309 am Rande Magno studio VD38
+310 magnopere korr. aus magopere VD38
+311 praecipi, interlinear id est doceri SG670
+312 am Rande Veritatis demonstratione et citatione VD38
+313 am Rande veluti sicut VD38
+314 interlinear id est sicut SG670
+315 am Rande Deminutione VD38
+316 detrimenta V630
+317 am Rande Aliquando VD38
+318 am Rande Relaxanda tribuenda VD38; interlinear id est concedenda fieri SG670
+319 credentur O93; P9629; I83; creduntur] creduntur quo SG670
+320 am Rande festinate VD38
+321 am Rande diligentiae VD38
+322 respextus P9629
+323 excusat V630; excusat korr. aus excusant SG670
+324 am Rande Detruncanda comprimenda VD38; interlinear id est omittenda SG670
+325 mutilanda korr. aus multilanda I83
+326 interlinear certe VD38
+327 am Rande De speciebus quas non licet offerre super altare et quas licet V630
+328 protulimus SG670
+329 haec P9629; I83; hę korr. aus hęc SG670
+330 quae V630; P9629; VD38
+331 am Rande Mentio canonum apostolorum N442
+332 am Rande deportentur VD38
+333 et a korr. aus et I83
+334 sacerdotibus korr. aus sacerditibus N442
+335 am Rande postea VD38
+336 demum korr. aus demum demum SG670
+337 am Rande De favis et uvis I83
+338 ad SG670
+339 omnipotentem korr. aus omnipotentis P9629
+340 deum VD38
+341 sui korr. aus suis SG670
+342 vestram fehlt I83
+343 am Rande creditis commendatis VD38
+344 am Rande Diligenter studiose VD38
+345 am Rande utilitatibus lucris VD38
+346 continentes SG670
+347 am Rande Homorifice VD38
+348 am Rande Implesse VD38
+349 domino SG670
+350 vobis korr. aus vobis vobis V630
+351 commissis P9629
+352 sibique] et sibi korr. aus sibi SG670
+353 II V630
+354 Idus fehlt P9629
+355 aureliano korr. aus auleano VD38
+356 vv. cc.] v. c. SG670
 
 
 
@@ -400,4 +400,3 @@ HYPERLINK "http://www.pseudoisidor.de/html/056_euticianus_hortatur_nos_ae.htm" \
 
 
 
-PAGE  1

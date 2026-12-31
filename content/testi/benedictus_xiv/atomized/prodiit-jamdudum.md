@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Prodiit Jamdudum"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/prodiit-jamdudum" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Prodiit Jamdudum" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Prodiit jamdudum
@@ -32,4 +32,3 @@ In data 1 gennaio 1748 spedimmo una Lettera Enciclica a tutti gli Arcivescovi e 
 14.	Ecco quanto abbiamo risposto a chi è ricorso a Noi per sapere come doveva regolarsi quest’anno nell’ultimo giorno di Carnevale, nel quale cade la vigilia di San Mattia. Ora con questa Nostra Lettera notifichiamo il tutto agli Arcivescovi ed ai Vescovi del Nostro Stato temporale, affinché se qualcuno di loro temesse che nella sua Città o nella sua Diocesi nell’ultimo giorno di Carnevale si violasse il precetto del digiuno, possa avvalersi del rimedio indicato, nel modo e nella forma sopra espressi, dandogli su ciò ampia licenza. Per altro se non ha in proposito alcun timore, lasci che le cose si svolgano nel loro corso naturale.
 Mentre Ci raccomandiamo, Venerabile Fratello, alle tue preghiere, diamo a te e al gregge affidato alle tue cure l’Apostolica Benedizione.
 Dato a Roma, presso Santa Maria Maggiore, il 30 gennaio 1751, undicesimo anno del Nostro Pontificato.
-PAGE  3

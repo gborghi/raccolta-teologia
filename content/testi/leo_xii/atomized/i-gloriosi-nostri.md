@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "I Gloriosi Nostri"
 author: "Leo XII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_xii/atomized/i-gloriosi-nostri" data-author="Leo XII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="I Gloriosi Nostri" data-chapter="" data-kind="intro"></span>
 
 
 + Leone XII
@@ -118,4 +118,3 @@ Dato dal Nostro palazzo apostolico Vaticano il 14 novembre 1826, anno quarto del
 
 
 
-PAGE  7

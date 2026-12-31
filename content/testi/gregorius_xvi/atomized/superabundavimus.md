@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Superabundavimus"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/superabundavimus" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Superabundavimus" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI Superabundavimus
@@ -33,4 +33,3 @@ Dato a Roma, presso San Pietro, sotto l’anello del Pescatore, il 28 dicembre 1
 
 
 
-PAGE  1

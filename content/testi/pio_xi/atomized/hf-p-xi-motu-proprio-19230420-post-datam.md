@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Post datam, Motu Proprio, De ordinariorum facultatibus quinquennalibus, d. 20 m. Aprilis a. 1923, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/hf-p-xi-motu-proprio-19230420-post-datam"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/hf-p-xi-motu-proprio-19230420-post-datam" data-author="Pio XI" data-workhref="works/pio_xi/hf-p-xi-motu-proprio-19230420-post-datam"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Post datam, Motu Proprio, De ordinariorum facultatibus quinquennalibus, d. 20 m. Aprilis a. 1923, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 PIUS PP. XI

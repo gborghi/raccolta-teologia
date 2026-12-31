@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Selecta e Concilio Basolensi Genuina [AD 0991]"
 author: "Silvester II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/silvester_ii/atomized/selecta-e-concilio-basolensi-genuina" data-author="Silvester II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Selecta e Concilio Basolensi Genuina [AD 0991]" data-chapter="" data-kind="intro"></span>
 
 
 0999-1003- Silvester II - Selecta e Concilio Basolensi Genuina
@@ -41,4 +41,3 @@ Ego Gerbertus gratia Dei praeveniente mox futurus archiepiscopus Remorum, ante o
 
 
 
-PAGE  2

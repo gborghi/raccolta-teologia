@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Toletanum X — Documenta Omnia"
 author: "Concilium Toletanum X"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_toletanum_x/atomized/documenta-omnia" data-author="Concilium Toletanum X"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Toletanum X — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0656-0656- Concilium Toletanum X - Documenta Omnia
@@ -722,4 +722,3 @@ EXPLICIUNT CAPITULA E97
 
 
 
-PAGE  16

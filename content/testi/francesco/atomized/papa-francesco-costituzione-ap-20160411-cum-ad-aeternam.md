@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum ad aeternam: In India nova dioecesis constituitur Rayagadensis appellanda (11 Aprilis 2016)"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/papa-francesco-costituzione-ap-20160411-cum-ad-aeternam"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/papa-francesco-costituzione-ap-20160411-cum-ad-aeternam" data-author="Francesco" data-workhref="works/francesco/papa-francesco-costituzione-ap-20160411-cum-ad-aeternam"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum ad aeternam: In India nova dioecesis constituitur Rayagadensis appellanda (11 Aprilis 2016)" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, costituzione apostolica, 2016-04-11.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Ingravescentibus malis, Litterae Encyclicae de Sacro B. M. V. Mariae Rosario, d. 29 m. Septembris a. 1929, Pius PP. XI"
 author: "Pio XI"
 unitType: work
 parentWork: "works/pio_xi/ingravescentibus-malis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xi/atomized/ingravescentibus-malis" data-author="Pio XI" data-workhref="works/pio_xi/ingravescentibus-malis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Ingravescentibus malis, Litterae Encyclicae de Sacro B. M. V. Mariae Rosario, d. 29 m. Septembris a. 1929, Pius PP. XI" data-chapter="" data-kind="intro"></span>
 
 
 Pio XI, enciclica, 1937-09-29.

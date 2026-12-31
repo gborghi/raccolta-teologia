@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Suprema Catholicae"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/in-suprema-catholicae" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Suprema Catholicae" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV In suprema Catholicae
@@ -30,4 +30,3 @@ E neppure possono essere inclusi nell’indulto coloro che siano stati scomunica
 7.	Nonostante le Costituzioni e le disposizioni Apostoliche, secondo le quali la facoltà di assolvere, in certi determinati casi, è espressamente riservata al Romano Pontefice pro tempore, cosicché nessuno può arrogarsi la concessione di indulgenze o simili, a meno che di esse non si faccia espressa menzione o particolare deroga; nonostante la Nostra regola di non concedere indulgenze ad instar; nonostante il giuramento e la confermazione Apostolica di qualsiasi Ordine o Congregazione Religiosa o Istituto Regolare; nonostante qualsiasi altra concessione, Statuti, Consuetudini, Privilegi, Indulti e Lettere Apostoliche fossero stati in qualunque modo concessi, approvati e rinnovati ai medesimi Ordini, Congregazioni, Istituti e alle loro persone, Noi intendiamo derogare a tutte e singole queste concessioni, anche se di queste e del loro contenuto fosse stata fatta specifica menzione espressa ed individua – e non solo per le clausole generali qui apportate –, e fosse pure stata usata qualche altra forma speciale, oppure dovesse essere stata usata un’altra espressione (pur ritenendo che il loro contenuto e la loro forma siano espressi nella presente Lettera), questa volta, in modo speciale, espressamente e nominativamente intendiamo sopprimerle, derogando ad esse, respinta ogni eccezione contraria.
 8.	Affinché, poi, la presente Lettera possa giungere più facilmente a conoscenza di tutti – qualora non potesse essere recapitata nei singoli luoghi – Noi vogliamo che abbia la stessa autorità e autenticità in ogni località, anche se viene esibita in esemplare o a stampa, purché sia sottoscritta dalla mano di un pubblico notaio e munita del sigillo di una persona costituita in dignità Ecclesiastica.
 Dato a Roma, presso Santa Maria Maggiore, sotto l’anello del Pescatore, il 20 novembre 1744, anno quinto del Nostro Pontificato.
-PAGE  2

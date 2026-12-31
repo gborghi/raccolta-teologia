@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Longinqua oceani (6 Ianuarii 1895)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/longinqua"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/longinqua" data-author="Leone XIII" data-workhref="works/leone_xiii/longinqua"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Longinqua oceani (6 Ianuarii 1895)" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA SSMI D. N. LEONIS PP. XIII

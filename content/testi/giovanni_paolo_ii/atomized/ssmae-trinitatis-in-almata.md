@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "SS.mae Trinitatis in Almata, die decimo septimo mensis Maii, anno MMIiI - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/ssmae-trinitatis-in-almata"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/ssmae-trinitatis-in-almata" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/ssmae-trinitatis-in-almata"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="SS.mae Trinitatis in Almata, die decimo septimo mensis Maii, anno MMIiI - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2003-05-17.

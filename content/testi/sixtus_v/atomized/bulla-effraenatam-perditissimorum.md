@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bulla 'Effraenatam Perditissimorum'"
 author: "Sixtus V"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/sixtus_v/atomized/bulla-effraenatam-perditissimorum" data-author="Sixtus V"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bulla 'Effraenatam Perditissimorum'" data-chapter="" data-kind="intro"></span>
 
 
 Contra abortum
@@ -48,4 +48,3 @@ Datum Romae in Monte Quirinali, Anno Incarnationis Dominicae millesimo quingente
 
 
 
-PAGE  3

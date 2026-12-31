@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Regula ad Monachos"
 author: "Basilius Magnus"
 unitType: work
 parentWork: "works/basilius_magnus/regula-ad-monachos"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/basilius_magnus/atomized/regula-ad-monachos" data-author="Basilius Magnus" data-workhref="works/basilius_magnus/regula-ad-monachos"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Regula ad Monachos" data-chapter="" data-kind="intro"></span>
 
 
 Basilius Caesareae - Regula ad Monachos
@@ -94,4 +94,3 @@ Justinianus quoque imp. epistola ad Menam P. CP. contra Origenem, locum affert s
 
 
 
-PAGE  2

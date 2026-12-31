@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Non Ambigimus"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/non-ambigimus" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Non Ambigimus" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Non ambigimus
@@ -28,4 +28,3 @@ Pertanto, come siamo convinti che si debba procedere con somma cautela nel conce
 Mentre aspettiamo un sollievo e una consolazione alla Nostra pesante afflizione dalla Vostra pastorale sollecitudine e carità, che non Ci farete mancare, con tutto il cuore impartiamo a Voi, Venerabili Fratelli, l’Apostolica Benedizione ricca di abbondanti favori celesti, da estendere ai Vostri popoli.
 Vogliamo inoltre che le copie della presente, anche stampate, sottoscritte da un pubblico notaio e munite del sigillo di una personalità ecclesiastica, mantengano la stessa autorità dell’originale e sia loro riconosciuta ovunque siano rese pubbliche.
 Dato a Roma, presso Santa Maria Maggiore, sotto l’anello del Pescatore, il 30 maggio 1741, nel primo anno del Nostro Pontificato.
-PAGE  2

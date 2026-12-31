@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Expositio Fidei [Schaff]"
 author: "Athanasius Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/athanasius_sanctus/atomized/expositio-fidei" data-author="Athanasius Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Expositio Fidei [Schaff]" data-chapter="" data-kind="intro"></span>
 
 
 0295-0373- Athanasius, Sanctus. Su Documenta Catholica Omnia questa opera c'è in EN, non nella lingua originale.

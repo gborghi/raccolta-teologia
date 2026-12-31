@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Gravissimis"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/in-gravissimis" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Gravissimis" data-chapter="" data-kind="intro"></span>
 
 
 + Pio VI In gravissimis
@@ -61,4 +61,3 @@ Infine, vengono concesse sotto la precisa condizione che gli Arcivescovi, i Vesc
 
 
 
-PAGE  3

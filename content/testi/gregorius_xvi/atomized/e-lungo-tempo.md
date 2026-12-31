@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "E' Lungo Tempo"
 author: "Gregorius XVI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_xvi/atomized/e-lungo-tempo" data-author="Gregorius XVI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="E' Lungo Tempo" data-chapter="" data-kind="intro"></span>
 
 
 + Gregorio XVI È lungo tempo
@@ -33,4 +33,3 @@ Dato a Roma, dal palazzo Apostolico del Quirinale, questo dì 29 agosto 1841, an
 
 
 
-PAGE  1

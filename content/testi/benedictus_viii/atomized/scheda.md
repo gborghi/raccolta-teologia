@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Benedictus VIII"
 author: "Benedictus VIII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_viii/atomized/scheda" data-author="Benedictus VIII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Benedictus VIII" data-chapter="" data-kind="intro"></span>
 
 
 Benedictus VIII. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

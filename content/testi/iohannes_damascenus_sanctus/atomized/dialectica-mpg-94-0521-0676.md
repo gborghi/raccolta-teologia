@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Dialectica (MPG 94 0521 0676)"
 author: "Iohannes Damascenus Sanctus"
 unitType: work
 parentWork: "works/iohannes_damascenus_sanctus/dialectica-mpg-94-0521-0676"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_damascenus_sanctus/atomized/dialectica-mpg-94-0521-0676" data-author="Iohannes Damascenus Sanctus" data-workhref="works/iohannes_damascenus_sanctus/dialectica-mpg-94-0521-0676"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Dialectica (MPG 94 0521 0676)" data-chapter="" data-kind="intro"></span>
 
 
 0675-0749- Iohannes Damascenus, Sanctus, Dialectica (MPG 94 0521 0676). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

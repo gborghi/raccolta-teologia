@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum Populi"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/cum-populi" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum Populi" data-chapter="" data-kind="intro"></span>
 
 
 + Pio VI Cum populi
@@ -29,4 +29,3 @@ Dato a Roma, presso San Pietro, sotto l’anello del Pescatore, il 13 aprile 179
 
 
 
-PAGE  1

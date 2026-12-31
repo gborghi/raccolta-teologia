@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Inter Coetera"
 author: "Alessandrus VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/alessandrus_vi/atomized/inter-coetera" data-author="Alessandrus VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Inter Coetera" data-chapter="" data-kind="intro"></span>
 
 
 Alessandrus VI, Inter Coetera. Sul sito questa opera è segnata in ES.

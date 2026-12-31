@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Litterae Apostolicae Motu Propio Datae Dies Statuitur SS. Concilii Oecumenici Vaticani II inchoandi - Consilium"
 author: "Giovanni XXIII"
 unitType: work
 parentWork: "works/giovanni_xxiii/hf-j-xxiii-motu-proprio-19620202-concilium"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_xxiii/atomized/hf-j-xxiii-motu-proprio-19620202-concilium" data-author="Giovanni XXIII" data-workhref="works/giovanni_xxiii/hf-j-xxiii-motu-proprio-19620202-concilium"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Litterae Apostolicae Motu Propio Datae Dies Statuitur SS. Concilii Oecumenici Vaticani II inchoandi - Consilium" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni XXIII, motu proprio, 1962-02-02.

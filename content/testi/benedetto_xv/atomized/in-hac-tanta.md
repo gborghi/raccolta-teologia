@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In hac tanta, Litterae Encyclicae, d. 14 m. Maii a. 1919, Benedicti PP. XV"
 author: "Benedetto XV"
 unitType: work
 parentWork: "works/benedetto_xv/in-hac-tanta"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xv/atomized/in-hac-tanta" data-author="Benedetto XV" data-workhref="works/benedetto_xv/in-hac-tanta"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In hac tanta, Litterae Encyclicae, d. 14 m. Maii a. 1919, Benedicti PP. XV" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA ENCYCLICA

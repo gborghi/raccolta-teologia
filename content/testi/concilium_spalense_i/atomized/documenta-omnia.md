@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Spalense I — Documenta Omnia"
 author: "Concilium Spalense I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_spalense_i/atomized/documenta-omnia" data-author="Concilium Spalense I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Spalense I — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0587-0587- Concilium Spalense I - Documenta Omnia
@@ -170,4 +170,3 @@ EXPLICIUNT CAPITULA E97
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Italia nomen finesque mutantur dioecesis Soranae-Aquinatensis-Pontiscurvi necnon Abbatiae territorialis Montis Cassini (die XXIII mensis Octobris, 2014)"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/papa-francesco-costituzione-ap-20141023-abbatia-montis-cassini"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/papa-francesco-costituzione-ap-20141023-abbatia-montis-cassini" data-author="Francesco" data-workhref="works/francesco/papa-francesco-costituzione-ap-20141023-abbatia-montis-cassini"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Italia nomen finesque mutantur dioecesis Soranae-Aquinatensis-Pontiscurvi necnon Abbatiae territorialis Montis Cassini (die XXIII mensis Octobris, 2014)" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, costituzione apostolica, 2014-10-23.

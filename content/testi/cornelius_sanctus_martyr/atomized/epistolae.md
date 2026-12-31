@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistolae"
 author: "Cornelius Sanctus Martyr"
 unitType: work
 parentWork: "works/cyprianus_carthaginensis_sanctus/epistolae"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/cornelius_sanctus_martyr/atomized/epistolae" data-author="Cornelius Sanctus Martyr" data-workhref="works/cyprianus_carthaginensis_sanctus/epistolae"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistolae" data-chapter="" data-kind="intro"></span>
 
 
 0251-0253- SS Cornelius I – Epistolae - EN
@@ -36,4 +36,3 @@ Synopsis — Cornelius gives Cyprian an account of the faction of Novatian.
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Etsi Multa"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/etsi-multa" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Etsi Multa" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Etsi multa
@@ -49,4 +49,3 @@ Dato a Roma, presso San Pietro, il 21 novembre 1873, anno ventottesimo del Nostr
 
 
 
-PAGE  6

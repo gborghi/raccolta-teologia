@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Vita Sancti Augustini Episcopi Auctore Possidio"
 author: "Augustinus Sanctus"
 unitType: work
 parentWork: "works/augustinus_sanctus/vita-sancti-augustini-episcopi-auctore-possidio"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/augustinus_sanctus/atomized/vita-sancti-augustini-episcopi-auctore-possidio" data-author="Augustinus Sanctus" data-workhref="works/augustinus_sanctus/vita-sancti-augustini-episcopi-auctore-possidio"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Vita Sancti Augustini Episcopi Auctore Possidio" data-chapter="" data-kind="intro"></span>
 
 
 VITA SANCTI AURELII AUGUSTINI, HIPPONIENSIS EPISCOPI,
@@ -328,4 +328,3 @@ Quod legis ecce loquor: vox tua nempe mea est.
 31. 10. Erat enim non solum eruditus scriba in regno coelorum, de thesauro suo proferens nova et vetera, et unus negotiatorum, qui inventam pretiosam margaritam, quae habebat venditis, comparavit (Mt 13, 52, 45, 46): verum etiam ex iis ad quos scriptum est: Sic loquimini, et sic facite (Iac 2, 12); et de quibus Salvator dicit: Qui fecerit et docuerit sic homines, hic magnus vocabitur in regno coelorum (Mt 5, 19).
 31. 11. Peto autem impendio vestram caritatem, qui haec scripta legitis, ut mecum omnipotenti Deo gratias agatis, Dominumque benedicatis, qui tribuit mihi intellectum, ut haec in notitiam et praesentium et absentium praesentis temporis et futuri hominum, et vellem deferre, et valuissem; et mecum ac pro me oretis, ut illius quondam viri, cum quo ferme annis quadraginta Dei dono absque amara ulla dissensione familiariter ac dulciter vixi, et in hoc saeculo aemulator et imitator existam, et in futuro omnipotentis Dei promissis cum eodem perfruar. Amen.
 
-PAGE  24

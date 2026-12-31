@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "02 Schema de Doctrina Catholica"
 author: "Concilium Vaticanum I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_vaticanum_i/atomized/02-schema-de-doctrina-catholica" data-author="Concilium Vaticanum I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="02 Schema de Doctrina Catholica" data-chapter="" data-kind="intro"></span>
 
 
 1869-1870- Concilium Vaticanum I - 02 Schema De Doctrina Catholica
@@ -474,4 +474,3 @@ Si quis autem huic nostrae definitioni contradicere quod deus avertat praesumpse
 
 
 
-PAGE  1

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Documenta [Aletra Lectio]"
 author: "Concilium Aurilianense I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_aurilianense_i/atomized/documenta" data-author="Concilium Aurilianense I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Documenta [Aletra Lectio]" data-chapter="" data-kind="intro"></span>
 
 
 0511-0511- Concilium Aurelianense - Documenta
@@ -186,4 +186,3 @@ Auentius episcopus de Carnotas suscripsi.
 
 
 
-PAGE  1

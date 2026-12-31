@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Obuasiensis, die tertio mensis Martii, anno Domini millesimo nongentesimo nonagesimo quinto - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/obuasiensis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/obuasiensis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/obuasiensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Obuasiensis, die tertio mensis Martii, anno Domini millesimo nongentesimo nonagesimo quinto - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1995-03-03.

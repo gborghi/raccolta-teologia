@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Agapetus II"
 author: "Agapetus II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/agapetus_ii/atomized/scheda" data-author="Agapetus II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Agapetus II" data-chapter="" data-kind="intro"></span>
 
 
 Agapetus II. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

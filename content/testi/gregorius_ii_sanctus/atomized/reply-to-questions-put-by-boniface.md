@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Reply To Questions Put By Boniface"
 author: "Gregorius II Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/gregorius_ii_sanctus/atomized/reply-to-questions-put-by-boniface" data-author="Gregorius II Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Reply To Questions Put By Boniface" data-chapter="" data-kind="intro"></span>
 
 
 0726-11-22- SS Gregorius II - Reply to Questions Put by Boniface
@@ -43,4 +43,3 @@ Pope Gregory II Replies to Questions Put by Boniface (22 November 726)
 
 
 
-PAGE  1

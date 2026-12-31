@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quibus. Quantisque"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/quibus-quantisque" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quibus. Quantisque" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Quibus, quantisque
@@ -65,4 +65,3 @@ E non cessiamo mai di chiedere supplichevoli, da Quello stesso che forma la pace
 
 
 
-PAGE  8

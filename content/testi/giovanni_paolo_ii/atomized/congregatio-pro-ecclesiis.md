@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sancti Thomae Apostoli Chicagiensis Syrorum-Malabarensium, Constitutio Apostolica, In Foederatis Civitatibus Americae Septemtrionalis nova Eparchia conditur nomine Sancti Thomae Apostoli Chicagiensis Syrorum-Malabarensium, d. 16 m. Februarii a. 2001, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/congregatio-pro-ecclesiis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/congregatio-pro-ecclesiis" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/congregatio-pro-ecclesiis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sancti Thomae Apostoli Chicagiensis Syrorum-Malabarensium, Constitutio Apostolica, In Foederatis Civitatibus Americae Septemtrionalis nova Eparchia conditur nomine Sancti Thomae Apostoli Chicagiensis Syrorum-Malabarensium, d. 16 m. Februarii a. 2001, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 2001-02-16.

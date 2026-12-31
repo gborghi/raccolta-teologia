@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Solet Annuere"
 author: "Honorius III"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/honorius_iii/atomized/solet-annuere" data-author="Honorius III"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Solet Annuere" data-chapter="" data-kind="intro"></span>
 
 
 Solet annuere
@@ -74,4 +74,3 @@ Inoltre, impongo per obbedienza ai ministri che chiedano al signor Papa uno dei 
 Pertanto a nessuno, in alcun modo, sia lecito di invalidare questo scritto della nostra conferma o di opporsi ad esso con audacia e temerarietà. Se poi qualcuno presumerà di tentarlo, sappia che incorrerà nello sdegno di Dio onnipotente e dei suoi beati apostoli Pietro e Paolo. 
 
 Dal Laterano, il 29 novembre 1223, anno ottavo del nostro pontificato.
-PAGE  4

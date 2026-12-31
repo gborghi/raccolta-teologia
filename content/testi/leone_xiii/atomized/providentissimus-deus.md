@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Providentissimus Deus (18 Novembris 1893)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/providentissimus-deus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/providentissimus-deus" data-author="Leone XIII" data-workhref="works/leone_xiii/providentissimus-deus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Providentissimus Deus (18 Novembris 1893)" data-chapter="" data-kind="intro"></span>
 
 
 SANCTISSIMI DOMINI NOSTRI LEONIS DIVINA PROVIDENTIA PAPAE XIII

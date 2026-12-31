@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Fratres omnes de fraternitate et sociali amicitia (die III mensis Octobris anno MMXX)"
 author: "Francesco"
 unitType: work
 parentWork: "works/francesco/papa-francesco-20201003-enciclica-fratelli-tutti"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/francesco/atomized/papa-francesco-20201003-enciclica-fratelli-tutti" data-author="Francesco" data-workhref="works/francesco/papa-francesco-20201003-enciclica-fratelli-tutti"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Fratres omnes de fraternitate et sociali amicitia (die III mensis Octobris anno MMXX)" data-chapter="" data-kind="intro"></span>
 
 
 Francesco, enciclica, 2020-10-03.

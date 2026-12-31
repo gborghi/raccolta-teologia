@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Elapso Proxime Anno"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/elapso-proxime-anno" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Elapso Proxime Anno" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Elapso proxime anno
@@ -23,4 +23,3 @@ In essa, inerendo alle Costituzioni dei Nostri Predecessori Gregorio XIV, Benede
 4.	Trattandosi poi di altri delitti eccettuati, ma che non sono d’Eresia, ancorché appartengano alla giurisdizione del Sacro Tribunale o per essere stati commessi da qualcuno ad esso sottoposto, o per altro capo d’imputazione, dichiariamo che i rei dei casi non eccettuati debbano godere dell’immunità, e che per i rei dei casi eccettuati, quando non sono rei di Eresia, dovendosi estrarli dalla Chiesa, si osservi puntualmente quanto stabilito nella Nostra Costituzione e nelle altre precedenti: si comunichino al Vescovo gl’indizi sufficienti alla tortura, non ostando qui la legge del Segreto; non si compia l’estrazione se non con l’autorizzazione del Vescovo e con l’intervento di persona Ecclesiastica da designarsi dallo stesso, e nel rispetto di tutto quanto è prescritto nelle predette Costituzioni.
 5.	Quanto si è detto finora deve essere praticato anche nei confronti di coloro che fuggono dalle carceri, o dalle galere, o dal luogo della loro relegazione e che si rifugiano in qualche Chiesa o luogo immune, in quanto, se sono rei o condannati per il delitto d’Eresia, l’estrazione dovrà essere effettuata dall’Inquisitore dandosene notizia, prima o poi, al Vescovo. Se si tratta di rei o condannati per altro delitto eccettuato, e non per quello d’Eresia, o per altro delitto non eccettuato: quanto ai primi si faccia l’estrazione con l’autorizzazione del Vescovo e con l’intervento di persona Ecclesiastica da designarsi dallo stesso; quanto ai secondi, si lascino nell’Asilo a cui sono ricorsi, ancorché siano scappati dalle galere con le catene, purché non siano ricercati dai Ministri di dette galere o da altri Ministri di giustizia, quando il Vescovo non abbia dalla Sede Apostolica l’indulto di poter estrarre dalle Chiese i fuggiti dalle galere. In questo caso si può ricorrere a lui per riavere nelle mani il fuggitivo e si può anche ricorrere alla Sede Apostolica quando il Vescovo non abbia il predetto indulto, in quanto la Santa Sede non rifiuta in casi particolari di dare ai Vescovi, quando il delitto lo richieda, l’autorità di estrarre dalle Chiese i fuggitivi dalle carceri e dalle galere, benché rei di delitto non eccettuato. Ciò è quanto dovevamo significare agl’Inquisitori, e frattanto impartiamo a ciascuno di loro l’Apostolica Benedizione.
 Dato a Roma, presso Santa Maria Maggiore, il 20 febbraio 1751, undicesimo anno del Nostro Pontificato.
-PAGE  1

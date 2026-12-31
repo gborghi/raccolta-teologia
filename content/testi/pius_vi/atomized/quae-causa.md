@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quae Causa"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/quae-causa" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quae Causa" data-chapter="" data-kind="intro"></span>
 
 
 + Pio VI Quae causa
@@ -51,4 +51,3 @@ Dato a Roma, presso San Pietro, sotto l’anello del Pescatore, il 24 novembre 1
 
 
 
-PAGE  3

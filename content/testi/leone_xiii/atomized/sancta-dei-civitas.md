@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sancta Dei Civitas (die 3 Decembris 1880)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/sancta-dei-civitas"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/sancta-dei-civitas" data-author="Leone XIII" data-workhref="works/leone_xiii/sancta-dei-civitas"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sancta Dei Civitas (die 3 Decembris 1880)" data-chapter="" data-kind="intro"></span>
 
 
 SANCTISSIMI DOMINI NOSTRI

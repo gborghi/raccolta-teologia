@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Lugdunense I — Documenta"
 author: "Concilium Lugdunense I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_lugdunense_i/atomized/documenta" data-author="Concilium Lugdunense I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Lugdunense I — Documenta" data-chapter="" data-kind="intro"></span>
 
 
 1245-1245- Concilium Lugdunense I - Documenta
@@ -383,4 +383,3 @@ Porro ecclesiarum praelati qui in exhibenda iustitia crucesignatis et eorum fami
 
 
 
-PAGE  1

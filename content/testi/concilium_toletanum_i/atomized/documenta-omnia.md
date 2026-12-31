@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Toletanum I — Documenta Omnia"
 author: "Concilium Toletanum I"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_toletanum_i/atomized/documenta-omnia" data-author="Concilium Toletanum I"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Toletanum I — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0400-0400- Concilium Toletanum I - Documenta Omnia
@@ -557,4 +557,3 @@ O93, f. 69ra; V630, f. 131va; W411. f. 102r; V1341, f. 63va; E97, f. 304vb
 
 
 
-PAGE  1

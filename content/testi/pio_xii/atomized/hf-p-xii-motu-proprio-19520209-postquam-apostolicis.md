@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Postquam Apostolicis, Motu Proprio, De religiosis, de bonis Ecclesiae temporalibus et de Verborum significatione pro Ecclesiis Orientalibus (9 m. Febvruarii a. 1952)"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/hf-p-xii-motu-proprio-19520209-postquam-apostolicis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/hf-p-xii-motu-proprio-19520209-postquam-apostolicis" data-author="Pio XII" data-workhref="works/pio_xii/hf-p-xii-motu-proprio-19520209-postquam-apostolicis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Postquam Apostolicis, Motu Proprio, De religiosis, de bonis Ecclesiae temporalibus et de Verborum significatione pro Ecclesiis Orientalibus (9 m. Febvruarii a. 1952)" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, motu proprio, 1952-02-09.

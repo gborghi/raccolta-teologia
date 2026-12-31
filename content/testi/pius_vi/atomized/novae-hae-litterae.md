@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Novae Hae Litterae"
 author: "Pius VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_vi/atomized/novae-hae-litterae" data-author="Pius VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Novae Hae Litterae" data-chapter="" data-kind="intro"></span>
 
 
 + Pio VI Novae hae litterae
@@ -58,4 +58,3 @@ Dato a Roma, presso San Pietro, il 19 marzo 1792, anno diciottesimo del Nostro P
 
 
 
-PAGE  5

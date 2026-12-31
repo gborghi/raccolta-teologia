@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Dives in Misericordia, Litterae Encyclicae de Divina Misericordia, Ioannes Paulus PP.II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/dives-in-misericordia"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/dives-in-misericordia" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/dives-in-misericordia"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Dives in Misericordia, Litterae Encyclicae de Divina Misericordia, Ioannes Paulus PP.II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, enciclica, 1980-11-30.

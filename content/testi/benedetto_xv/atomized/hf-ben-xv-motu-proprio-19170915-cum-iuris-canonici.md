@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Cum iuris canonici, Motu proprio, Commissio instituitur ad codicis canones authentice interpretando, d. 15 m. Septembris a. 1917, Benedictus PP. XV"
 author: "Benedetto XV"
 unitType: work
 parentWork: "works/benedetto_xv/hf-ben-xv-motu-proprio-19170915-cum-iuris-canonici"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedetto_xv/atomized/hf-ben-xv-motu-proprio-19170915-cum-iuris-canonici" data-author="Benedetto XV" data-workhref="works/benedetto_xv/hf-ben-xv-motu-proprio-19170915-cum-iuris-canonici"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Cum iuris canonici, Motu proprio, Commissio instituitur ad codicis canones authentice interpretando, d. 15 m. Septembris a. 1917, Benedictus PP. XV" data-chapter="" data-kind="intro"></span>
 
 
 BENEDICTUS PP. XV

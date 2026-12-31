@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Sacerdotio Libri VI (MPG 048 0623 0652)"
 author: "Iohannes Chrysostomus Sanctus"
 unitType: work
 parentWork: "works/iohannes_chrysostomus_sanctus/de-sacerdotio-libri-vi-mpg-048-0623-0652"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/iohannes_chrysostomus_sanctus/atomized/de-sacerdotio-libri-vi-mpg-048-0623-0652" data-author="Iohannes Chrysostomus Sanctus" data-workhref="works/iohannes_chrysostomus_sanctus/de-sacerdotio-libri-vi-mpg-048-0623-0652"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Sacerdotio Libri VI (MPG 048 0623 0652)" data-chapter="" data-kind="intro"></span>
 
 
 0345-0407- Iohannes Chrysostomus, Sanctus, De Sacerdotio Libri VI (MPG 048 0623 0652). Lingua sul sito: GM. Il file è una scansione, senza strato di testo.

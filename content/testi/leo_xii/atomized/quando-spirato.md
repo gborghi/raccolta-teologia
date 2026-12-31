@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Quando Spirato"
 author: "Leo XII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/leo_xii/atomized/quando-spirato" data-author="Leo XII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Quando Spirato" data-chapter="" data-kind="intro"></span>
 
 
 + Leone XII
@@ -68,4 +68,3 @@ Dato dal Nostro palazzo apostolico Vaticano, questo dì 6 gennaio 1829.
 
 
 
-PAGE  1

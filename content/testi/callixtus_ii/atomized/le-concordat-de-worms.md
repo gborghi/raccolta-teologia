@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Le Concordat de Worms"
 author: "Callixtus II"
 unitType: work
 tags:
@@ -10,11 +10,11 @@ tags:
 <div class="atom-reader" data-work="testi/callixtus_ii/atomized/le-concordat-de-worms" data-author="Callixtus II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Le Concordat de Worms" data-chapter="" data-kind="intro"></span>
 
 
 1122-09-23- SS Callistus II - Le Concordat De Worms 
-HYPERLINK "http://www.vatican.va/library_archives/vat_secret_archives/collections/img/worms.jpg"  INCLUDEPICTURE "http://www.vatican.va/library_archives/vat_secret_archives/collections/img/wormsb.jpg" \* MERGEFORMATINET  CONCORDATO passato a Worms  entre le Pape Callixte II et l'empereur Henri V  s.l.d. [Worms, 23 septembre 1122] Parch., 464x442 mm Le document est déterioré par des altérations chromatiques dues à des attaques biologiques. A.A., Arm. I-XVIII, 62 
+CONCORDATO passato a Worms  entre le Pape Callixte II et l'empereur Henri V  s.l.d. [Worms, 23 septembre 1122] Parch., 464x442 mm Le document est déterioré par des altérations chromatiques dues à des attaques biologiques. A.A., Arm. I-XVIII, 62 
 In nomine sanctae et individuae Trinitatis. Ego Heinricus, Dei gratia Romanorum imperator augustus, pro amore Dei et Sanctae Romanae Ecclesiae et domini papae Calixti et pro remedio animae meae dimitto Deo et sanctis Dei apostolis Petro et Paulo Sanctaeque Catholicae Ecclesiae omnem investituram per anulum et baculum et concedo in omnibus ecclesiis, quae in regno vel imperio meo sunt, canonicam fieri electionem ac liberam consecrationem. Possessiones et regalia beati Petri, quae a principio huius discordiae usque ad hodiernam diem, sive tempore patris mei sive etiam meo, ablata sunt, quae habeo, eidem Sanctae Romanae Ecclesiae restituo; quae autem non habeo, ut restituantur fideliter iuvabo. Possessiones etiam aliarum omnium ecclesiarum et principum et aliorum tam clericorum quam laicorum, quae in werra ista amissae sunt, consilio principum vel iusticia quae habeo reddam; quae non habeo, ut reddantur fideliter iuvabo. Et do veram pacem domino papae Calixto Sanctaeque Romanae Ecclesiae et omnibus, qui in parte ipsius sunt vel fuerunt; et in quibus Sancta Romana Ecclesia auxilium postulaverit, fideliter iuvabo et, de quibus mihi fecerit querimoniam, debitam sibi faciam iusticiam. Haec omnia acta sunt consensu et consilio principum, quorum nomina subscripta sunt: Adalbertus archiepiscopus Mogontinus, F. Coloniensis archiepiscopus, H. Ratisbonensis episcopus, O. Bauenbergensis episcopus, B. Spirensis episcopus, H. Augustensis, G. Traiectensis, Ö. Constanciensis, E. abbas Wldensis, Heinricus dux, Fridericus dux, S. dux, Pertolfus dux, marchio Teipoldus, marchio Engelbertus, Godefridus palatinus, Otto palatinus comes, Beringarius comes.
  (SR) EGO FRIDERICUS COLONIENSIS ARCHIEPISCOPUS ET ARCHICANCELLARIUS RECOGNOVI  
  TRADUCTION:  Au nom de la sainte et indivise Trinité. Moi, Henri, par la grâce de Dieu auguste empereur des Romains, avec la force de l'amour que je nourris envers Dieu, la Sainte Eglise Romaine et le Pape Callixte et pour le Salut de mon âma concédée à Dieu, à ses saints apôtres Pierre et Paul et à la Sainte Eglise Catholique toutes les investitures au moyen de l'anneau et du bâton; je concède en outre que dans toutes les églises, qui se trouvent sous mon empire ou sous mon règne, puissent avoir lieu des élections canoniques et des consécrations libres.
@@ -34,4 +34,3 @@ MOI FRÉDÉRIC ARCHEVÊQUE DE COLOGNE ET ARCHICHANCELIER RECONNU   Con lo 
 
 
 
-PAGE  4

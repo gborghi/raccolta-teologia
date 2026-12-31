@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Redemptoris nostri cruciatus, die XV m. Aprilis, anno MCMXXXXIX - Pius PP. XII, Epistula Encyclica"
 author: "Pio XII"
 unitType: work
 parentWork: "works/pio_xii/redemptoris-nostri-cruciatus"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_xii/atomized/redemptoris-nostri-cruciatus" data-author="Pio XII" data-workhref="works/pio_xii/redemptoris-nostri-cruciatus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Redemptoris nostri cruciatus, die XV m. Aprilis, anno MCMXXXXIX - Pius PP. XII, Epistula Encyclica" data-chapter="" data-kind="intro"></span>
 
 
 Pio XII, enciclica, 1949-04-15.

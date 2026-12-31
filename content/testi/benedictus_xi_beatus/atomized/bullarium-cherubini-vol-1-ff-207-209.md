@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Bullarium (Cherubini vol 1 ff 207-209)"
 author: "Benedictus XI Beatus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xi_beatus/atomized/bullarium-cherubini-vol-1-ff-207-209" data-author="Benedictus XI Beatus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Bullarium (Cherubini vol 1 ff 207-209)" data-chapter="" data-kind="intro"></span>
 
 
 Benedictus XI Beatus, Bullarium (Cherubini vol 1 ff 207-209). Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

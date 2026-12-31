@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Princeps Pastorum, Litterae Encyclicae de catholicis missionibus, d. 28 novembris 1959"
 author: "Giovanni XXIII"
 unitType: work
 parentWork: "works/giovanni_xxiii/princeps"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_xxiii/atomized/princeps" data-author="Giovanni XXIII" data-workhref="works/giovanni_xxiii/princeps"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Princeps Pastorum, Litterae Encyclicae de catholicis missionibus, d. 28 novembris 1959" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni XXIII, enciclica, 1959-11-28.

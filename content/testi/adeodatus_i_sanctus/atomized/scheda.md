@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Adeodatus I Sanctus"
 author: "Adeodatus I Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/adeodatus_i_sanctus/atomized/scheda" data-author="Adeodatus I Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Adeodatus I Sanctus" data-chapter="" data-kind="intro"></span>
 
 
 Adeodatus I Sanctus. Su Documenta Catholica Omnia non c'è un documento con testo leggibile.

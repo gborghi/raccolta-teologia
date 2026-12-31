@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Epistola Encyclica Aeterni Patris (die 4 Augusti ann. 1879)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/aeterni-patris"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/aeterni-patris" data-author="Leone XIII" data-workhref="works/leone_xiii/aeterni-patris"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Epistola Encyclica Aeterni Patris (die 4 Augusti ann. 1879)" data-chapter="" data-kind="intro"></span>
 
 
 SANCTISSIMI DOMINI NOSTRI

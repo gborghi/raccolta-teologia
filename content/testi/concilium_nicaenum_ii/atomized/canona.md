@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Canona"
 author: "Concilium Nicaenum II"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_nicaenum_ii/atomized/canona" data-author="Concilium Nicaenum II"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Canona" data-chapter="" data-kind="intro"></span>
 
 
 Concilium Nicaenum II, Canona. Sul sito questa opera è segnata in FR.

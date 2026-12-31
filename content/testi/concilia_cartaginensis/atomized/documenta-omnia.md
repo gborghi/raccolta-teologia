@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilia Cartaginensis — Documenta Omnia"
 author: "Concilia Cartaginensis"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilia_cartaginensis/atomized/documenta-omnia" data-author="Concilia Cartaginensis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilia Cartaginensis — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 Concilia Carthaginensia - Acta

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Officii Nostri"
 author: "Benedictus XIV"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/benedictus_xiv/atomized/officii-nostri" data-author="Benedictus XIV"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Officii Nostri" data-chapter="" data-kind="intro"></span>
 
 
 + Benedetto XIV Officii nostri

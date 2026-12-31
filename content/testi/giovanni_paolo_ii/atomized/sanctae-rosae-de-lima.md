@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Sanctae Rosae de Lima, die septimo et vicesimo mensis Aprilis, anno Domini millesimo nongentesimo nonagesimo sexto - Constitutio Apostolica, Ioannes Paulus PP. II"
 author: "Giovanni Paolo II"
 unitType: work
 parentWork: "works/giovanni_paolo_ii/sanctae-rosae-de-lima"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_paolo_ii/atomized/sanctae-rosae-de-lima" data-author="Giovanni Paolo II" data-workhref="works/giovanni_paolo_ii/sanctae-rosae-de-lima"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Sanctae Rosae de Lima, die septimo et vicesimo mensis Aprilis, anno Domini millesimo nongentesimo nonagesimo sexto - Constitutio Apostolica, Ioannes Paulus PP. II" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni Paolo II, costituzione apostolica, 1996-04-27.

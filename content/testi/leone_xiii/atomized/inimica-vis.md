@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Inimica vis (8 Decembris 1892)"
 author: "Leone XIII"
 unitType: work
 parentWork: "works/leone_xiii/inimica-vis"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/leone_xiii/atomized/inimica-vis" data-author="Leone XIII" data-workhref="works/leone_xiii/inimica-vis"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Inimica vis (8 Decembris 1892)" data-chapter="" data-kind="intro"></span>
 
 
 EPISTOLA SANCTISSIMI D. N. LEONIS XIII

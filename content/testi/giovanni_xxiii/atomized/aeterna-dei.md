@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Aeterna Dei Sapientia, Litterae Encyclicae de S. Leone I Magno ab eius obitu anno MD exeunte, d. 11 novembris 1961, Ioannes PP. XXIII"
 author: "Giovanni XXIII"
 unitType: work
 parentWork: "works/giovanni_xxiii/aeterna-dei"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/giovanni_xxiii/atomized/aeterna-dei" data-author="Giovanni XXIII" data-workhref="works/giovanni_xxiii/aeterna-dei"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Aeterna Dei Sapientia, Litterae Encyclicae de S. Leone I Magno ab eius obitu anno MD exeunte, d. 11 novembris 1961, Ioannes PP. XXIII" data-chapter="" data-kind="intro"></span>
 
 
 Giovanni XXIII, enciclica, 1961-11-11.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "De Gratia Et Libero Arbitrio Ad Valentinum [Schaff]"
 author: "Augustinus Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/augustinus_sanctus/atomized/de-gratia-et-libero-arbitrio-ad-valentinum" data-author="Augustinus Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="De Gratia Et Libero Arbitrio Ad Valentinum [Schaff]" data-chapter="" data-kind="intro"></span>
 
 
 0354-0430- Augustinus, Sanctus. Su Documenta Catholica Omnia questa opera c'è in EN, non nella lingua originale.

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Acta ex quibus excerptus est Syllabus"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/acta-ex-quibus-excerptus-est-syllabus" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Acta ex quibus excerptus est Syllabus" data-chapter="" data-kind="intro"></span>
 
 
 Pius IX Sanctus, Acta ex quibus excerptus est Syllabus. Lingua sul sito: LT. Il file è una scansione, senza strato di testo.

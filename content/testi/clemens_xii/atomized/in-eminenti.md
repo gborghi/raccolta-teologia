@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "In Eminenti"
 author: "Clemens XII"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/clemens_xii/atomized/in-eminenti" data-author="Clemens XII"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="In Eminenti" data-chapter="" data-kind="intro"></span>
 
 
 SS Clemens XII
@@ -36,4 +36,3 @@ In Eminenti
 
 
 
-PAGE  2

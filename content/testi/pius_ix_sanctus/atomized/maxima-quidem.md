@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Maxima Quidem"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/maxima-quidem" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Maxima Quidem" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Maxima quidem
@@ -40,4 +40,3 @@ Prima poi di dar fine al Nostro dire, non possiamo esimerci dall’attestare nuo
 
 
 
-PAGE  3

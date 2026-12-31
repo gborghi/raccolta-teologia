@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Tarraconicense — Documenta Omnia"
 author: "Concilium Tarraconicense"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_tarraconicense/atomized/documenta-omnia" data-author="Concilium Tarraconicense"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Tarraconicense — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0500-0500- Concilium Tarraconicense - Documenta Omnia
@@ -247,4 +247,3 @@ Demnach dürfen Sie ihn frei weiter verbreiten und bearbeiten, vorausgesetzt Sie
 
 
 
-PAGE  5

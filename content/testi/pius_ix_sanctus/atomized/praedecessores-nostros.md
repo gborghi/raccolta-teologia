@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Praedecessores Nostros"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/praedecessores-nostros" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Praedecessores Nostros" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Praedecessores Nostros
@@ -37,4 +37,3 @@ Dato a Roma, presso Santa Maria Maggiore, il 25 marzo 1847, anno primo del Nostr
 
 
 
-PAGE  2

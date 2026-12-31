@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Concilium Cartaginense VI — Documenta Omnia"
 author: "Concilium Cartaginense VI"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/concilium_cartaginense_vi/atomized/documenta-omnia" data-author="Concilium Cartaginense VI"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Concilium Cartaginense VI — Documenta Omnia" data-chapter="" data-kind="intro"></span>
 
 
 0421-0421- Concilium Cartaginense VI - Documenta Omnia
@@ -1153,4 +1153,3 @@ EXPLICIUNT CAPITULA
 
 
 
-PAGE  26

@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Saepe Venerabiles Fratres"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/saepe-venerabiles-fratres" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Saepe Venerabiles Fratres" data-chapter="" data-kind="intro"></span>
 
 
 1871-08-05- SS Pius IX - Saepe Venerabiles Fratres
@@ -51,4 +51,3 @@ Given at Rome in St. Peter's on the 5th day of August the feast of St. Mary on t
 
 
 
-PAGE  1

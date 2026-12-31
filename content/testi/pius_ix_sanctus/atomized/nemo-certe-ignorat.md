@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Nemo Certe Ignorat"
 author: "Pius IX Sanctus"
 unitType: work
 tags:
@@ -10,7 +10,7 @@ tags:
 <div class="atom-reader" data-work="testi/pius_ix_sanctus/atomized/nemo-certe-ignorat" data-author="Pius IX Sanctus"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Nemo Certe Ignorat" data-chapter="" data-kind="intro"></span>
 
 
 + Pio IX Nemo certe ignorat
@@ -38,4 +38,3 @@ Dato a Roma, presso San Pietro, il 25 marzo 1852, anno sesto del Nostro Pontific
 
 
 
-PAGE  3

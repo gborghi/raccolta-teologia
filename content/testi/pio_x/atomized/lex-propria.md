@@ -1,5 +1,5 @@
 ---
-title: "001"
+title: "Lex propria sacrae Romanae Rotae et Signaturae Apostolicae (die 29 Iunii anno 1908)"
 author: "Pio X"
 unitType: work
 parentWork: "works/pio_x/lex-propria"
@@ -11,7 +11,7 @@ tags:
 <div class="atom-reader" data-work="testi/pio_x/atomized/lex-propria" data-author="Pio X" data-workhref="works/pio_x/lex-propria"></div>
 
 
-<span class="atom-split" data-atom="001" data-title="001" data-chapter="" data-kind="intro"></span>
+<span class="atom-split" data-atom="001" data-title="Lex propria sacrae Romanae Rotae et Signaturae Apostolicae (die 29 Iunii anno 1908)" data-chapter="" data-kind="intro"></span>
 
 
 LEX PROPRIA*
