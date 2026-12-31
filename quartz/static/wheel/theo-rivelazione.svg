@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Rivelazione">
+  <circle cx="60" cy="60" r="56" fill="#fffcf4" stroke="#b0832e" stroke-width="2.5"/>
+  <circle cx="60" cy="60" r="49" fill="none" stroke="#d8c9ad" stroke-width="1"/>
+  <g stroke="#7b2329" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="60" y1="26" x2="60" y2="48" stroke="#8d6923"/>
+      <line x1="44" y1="30" x2="52" y2="48" stroke="#8d6923"/>
+      <line x1="76" y1="30" x2="68" y2="48" stroke="#8d6923"/>
+      <path d="M60 58 C50 54 40 54 32 58 V84 C40 80 50 80 60 84 C70 80 80 80 88 84 V58 C80 54 70 54 60 58 Z" fill="#f5eee0"/>
+    </g>
+</svg>

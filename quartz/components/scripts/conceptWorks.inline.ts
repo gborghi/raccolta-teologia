@@ -12,7 +12,7 @@ import {
   makeModeToggle,
   makePageSizeSelect,
 } from "./qtable"
-import { fieldsMatchQuery } from "./searchDepth"
+import { fieldsMatchQuery, cleanAuthorName } from "./searchDepth"
 import { makeSemanticToggle, rowScore } from "./semantic"
 
 const KW_FILE = "works_kw.json"
@@ -167,7 +167,7 @@ function buildTable(el: HTMLElement, rows: Work[], prefix: string) {
         .map(
           (r) =>
             `<tr><td><a href="${prefix}${esc(r.readHref || r.href)}">${highlight(r.title, q)}</a>${r.parentWork ? `<span class="lt-cluster"> — ${esc(r.parentWork)}</span>` : ""}</td>` +
-            `<td>${esc(r.author)}</td>` +
+            `<td>${esc(cleanAuthorName(r.author))}</td>` +
             `<td class="cw-summary">${highlight(r.summary || "", q)}</td></tr>`,
         )
         .join("") +

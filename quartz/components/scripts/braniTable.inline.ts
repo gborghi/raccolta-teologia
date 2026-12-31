@@ -12,7 +12,7 @@ import {
   makePageSizeSelect,
   renderPager,
 } from "./qtable"
-import { fieldsMatchQuery } from "./searchDepth"
+import { fieldsMatchQuery, cleanAuthorName } from "./searchDepth"
 import { makeSemanticToggle, rowScore } from "./semantic"
 
 const KW_FILE = "excerpts_kw.json"
@@ -155,7 +155,7 @@ function buildTable(el: HTMLElement, rows: Excerpt[], prefix: string) {
             `<td class="lt-cluster">${
               r.workHref ? `<a href="${prefix}${esc(r.workHref)}">${esc(r.work)}</a>` : esc(r.work)
             }</td>` +
-            `<td>${esc(human(r.author))}</td>` +
+            `<td>${esc(cleanAuthorName(human(r.author)))}</td>` +
             `<td class="lt-type">${esc(r.unitType)}</td></tr>`,
         )
         .join("") +

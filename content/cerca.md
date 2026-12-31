@@ -1,7 +1,7 @@
 ---
-title: Search
+title: Cerca
 ---
 
-Filter the 1,879 works by author, cluster and any concept axis. Select chips across facets and use the **ALL / ANY** toggle to require every selected tag (intersection) or at least one (union).
+Filtra le 1879 opere per autore, sezione e temi dottrinali. Seleziona uno o più filtri e usa l'interruttore **ALL / ANY** per richiedere tutti i tag selezionati (intersezione) oppure almeno uno (unione).
 
 <div id="cerca"></div>

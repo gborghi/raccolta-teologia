@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Cristo">
+  <circle cx="60" cy="60" r="56" fill="#fffcf4" stroke="#b0832e" stroke-width="2.5"/>
+  <circle cx="60" cy="60" r="49" fill="none" stroke="#d8c9ad" stroke-width="1"/>
+  <g stroke="#7b2329" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="60" y1="26" x2="60" y2="92"/>
+      <path d="M60 28 h10 a12 12 0 0 1 0 24 H60"/>
+      <line x1="38" y1="46" x2="82" y2="78" stroke="#8d6923"/><line x1="82" y1="46" x2="38" y2="78" stroke="#8d6923"/>
+    </g>
+</svg>

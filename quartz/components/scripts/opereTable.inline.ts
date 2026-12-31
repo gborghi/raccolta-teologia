@@ -15,7 +15,7 @@ import {
   cefr,
   cefrRank,
 } from "./qtable"
-import { fieldsMatchQuery } from "./searchDepth"
+import { fieldsMatchQuery, cleanAuthorName } from "./searchDepth"
 import { makeSemanticToggle, rowScore } from "./semantic"
 
 const KW_FILE = "works_kw.json"
@@ -72,8 +72,8 @@ function buildTable(el: HTMLElement, rows: Work[], prefix: string) {
   const setPlaceholder = () => {
     search.placeholder =
       mode === "content"
-        ? `Search full content of the ${rows.length} works…`
-        : `Filter ${rows.length.toLocaleString("en")} works by title, author or cluster…`
+        ? `Cerca nel testo completo delle ${rows.length.toLocaleString("it-IT")} opere…`
+        : `Filtra ${rows.length.toLocaleString("it-IT")} opere per titolo, autore o sezione…`
   }
   setPlaceholder()
 
@@ -105,15 +105,23 @@ function buildTable(el: HTMLElement, rows: Work[], prefix: string) {
   const pager = document.createElement("div")
   pager.className = "lt-pager"
 
-  const cols: [keyof Work, string, boolean][] = [
-    ["title", "Title", false],
-    ["author", "Author", false],
-    ["cluster", "Cluster", false],
-    ["nconnections", "Links", true],
-    ["flesch", "Flesch", true],
-    ["fkgrade", "Grade", true],
-    ["cefr", "Level", true],
-  ]
+  const hasReadability = rows.some((r) => r.flesch !== undefined && r.flesch !== null)
+  const cols: [keyof Work, string, boolean][] = hasReadability
+    ? [
+        ["title", "Titolo", false],
+        ["author", "Autore", false],
+        ["cluster", "Sezione", false],
+        ["nconnections", "Collegamenti", true],
+        ["flesch", "Flesch", true],
+        ["fkgrade", "Grado", true],
+        ["cefr", "Livello", true],
+      ]
+    : [
+        ["title", "Titolo", false],
+        ["author", "Autore", false],
+        ["cluster", "Sezione", false],
+        ["nconnections", "Collegamenti", true],
+      ]
   const NUMERIC = new Set(["nconnections", "flesch", "fkgrade"])
 
   function cmp(a: Work, b: Work): number {
@@ -188,12 +196,13 @@ function buildTable(el: HTMLElement, rows: Work[], prefix: string) {
         .map(
           (r) =>
             `<tr><td><a href="${prefix}${esc(r.readHref || r.href)}">${esc(r.title)}</a>${r.parentWork ? `<span class="lt-cluster"> — ${esc(r.parentWork)}</span>` : ""}</td>` +
-            `<td>${esc(r.author)}</td>` +
+            `<td>${esc(cleanAuthorName(r.author))}</td>` +
             `<td class="lt-cluster">${esc(r.cluster)}</td>` +
             `<td class="lt-num">${esc(r.nconnections)}</td>` +
-            `<td class="lt-num">${r.flesch ?? "—"}</td>` +
-            `<td class="lt-num">${r.fkgrade ?? "—"}</td>` +
-            `<td class="lt-num">${cefr(r.flesch) || "—"}</td></tr>`,
+            (hasReadability
+              ? `<td class="lt-num">${r.flesch ?? "—"}</td><td class="lt-num">${r.fkgrade ?? "—"}</td><td class="lt-num">${cefr(r.flesch) || "—"}</td>`
+              : "") +
+            `</tr>`,
         )
         .join("") +
       "</tbody>"
@@ -210,7 +219,7 @@ function buildTable(el: HTMLElement, rows: Work[], prefix: string) {
       })
     })
 
-    meta.innerHTML = `<span><strong>${all.length.toLocaleString("en")}</strong> works</span>`
+    meta.innerHTML = `<span><strong>${all.length.toLocaleString("it-IT")}</strong> opere</span>`
     meta.appendChild(
       makePageSizeSelect(PAGE_SIZES, pageSize, (n) => {
         pageSize = n

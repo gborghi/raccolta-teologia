@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Maria">
+  <circle cx="60" cy="60" r="56" fill="#fffcf4" stroke="#b0832e" stroke-width="2.5"/>
+  <circle cx="60" cy="60" r="49" fill="none" stroke="#d8c9ad" stroke-width="1"/>
+  <g stroke="#7b2329" stroke-width="2.6" fill="none" stroke-linejoin="round">
+      <polygon points="60,28 67,48 88,48 71,60 77,80 60,68 43,80 49,60 32,48 53,48" fill="#f5eee0" stroke="#8d6923"/>
+      <circle cx="60" cy="58" r="6" fill="#7b2329"/>
+    </g>
+</svg>

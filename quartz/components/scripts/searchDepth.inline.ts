@@ -277,8 +277,8 @@ function ensureUI(): void {
   const btn = document.createElement("button")
   btn.className = "sd-button"
   btn.type = "button"
-  btn.setAttribute("aria-label", "Search")
-  btn.innerHTML = `<span class="sd-button-icon" aria-hidden="true">🔍</span><span class="sd-button-label">Search</span>`
+  btn.setAttribute("aria-label", "Cerca")
+  btn.innerHTML = `<span class="sd-button-icon" aria-hidden="true">🔍</span><span class="sd-button-label">Cerca</span>`
   btn.dataset.persist = "" // survive SPA micromorph (mirrors sidebarToggle)
   const slot = document.querySelector(".flex-component") ?? document.body
   slot.appendChild(btn)
@@ -288,7 +288,7 @@ function ensureUI(): void {
   modal.dataset.persist = ""
   modal.innerHTML = `
     <div class="sd-inner" role="dialog" aria-modal="true" aria-label="Search">
-      <input class="sd-input" type="text" placeholder="Search…  &quot;phrase&quot;  &amp;  |  ( )" aria-label="Search" autocomplete="off" />
+      <input class="sd-input" type="text" placeholder="Cerca…  &quot;frase esatta&quot;  &amp;  |  ( )" aria-label="Cerca" autocomplete="off" />
       <div class="sd-slider-wrap"></div>
       <div class="sd-bool" role="group" aria-label="Match all or any words">
         <button type="button" class="sd-bool-btn active" data-op="or">OR</button>
@@ -387,14 +387,14 @@ function ensureUI(): void {
         const line = h.kind === 2 ? `<span class="sd-hit-line">${esc(h.speaker)}: “${esc(h.snippet)}${h.snippet.length >= 140 ? "…" : ""}”</span>` : ""
         return `<li role="option"><a class="sd-hit" href="${esc(semHref(h.id))}"><span class="sd-hit-title">${esc(
           h.title || h.id,
-        )}</span>${author ? `<span class="sd-hit-author">by ${esc(author)}</span>` : ""}${line}</a></li>`
+        )}</span>${author ? `<span class="sd-hit-author">di ${esc(author)}</span>` : ""}${line}</a></li>`
       })
       .join("")}</ul>`
     paginationContainer.innerHTML = `
       <div class="sd-pagination">
-        <span class="sd-pagination-count">Showing ${Math.min(start + 1, uniq.length)}-${Math.min(start + RESULTS_PER_PAGE, uniq.length)} of ${uniq.length} (semantic)</span>
+        <span class="sd-pagination-count">Mostrati ${Math.min(start + 1, uniq.length)}–${Math.min(start + RESULTS_PER_PAGE, uniq.length)} di ${uniq.length} (semantica)</span>
         <div>
-          <button class="sd-pag-prev" ${currentPage === 0 ? "disabled" : ""}>Prev</button>
+          <button class="sd-pag-prev" ${currentPage === 0 ? "disabled" : ""}>Precedente</button>
           <button class="sd-pag-next" ${currentPage >= totalPages - 1 ? "disabled" : ""}>Next</button>
         </div>
       </div>`
@@ -416,7 +416,7 @@ function ensureUI(): void {
         const author = authorForDoc(d)
         return `<li role="option"><a class="sd-hit" href="${esc(hitHref(d))}"><span class="sd-hit-title">${esc(
           d.title || d.slug,
-        )}</span>${author ? `<span class="sd-hit-author">by ${esc(author)}</span>` : ""}</a></li>`
+        )}</span>${author ? `<span class="sd-hit-author">di ${esc(author)}</span>` : ""}</a></li>`
       })
       .join("")}</ul>`
 
@@ -425,10 +425,10 @@ function ensureUI(): void {
     const nextDisabled = currentPage >= totalPages - 1
     paginationContainer.innerHTML = `
       <div class="sd-pagination">
-        <span class="sd-pagination-count">Showing ${Math.min(start + 1, currentHits.length)}-${Math.min(start + RESULTS_PER_PAGE, currentHits.length)} of ${currentHits.length}</span>
+        <span class="sd-pagination-count">Mostrati ${Math.min(start + 1, currentHits.length)}–${Math.min(start + RESULTS_PER_PAGE, currentHits.length)} di ${currentHits.length}</span>
         <div>
-          <button class="sd-pag-prev" ${prevDisabled ? "disabled" : ""}>Prev</button>
-          <button class="sd-pag-next" ${nextDisabled ? "disabled" : ""}>Next</button>
+          <button class="sd-pag-prev" ${prevDisabled ? "disabled" : ""}>Precedente</button>
+          <button class="sd-pag-next" ${nextDisabled ? "disabled" : ""}>Successivo</button>
         </div>
       </div>`
   }

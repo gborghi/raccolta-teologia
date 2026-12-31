@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Incarnazione">
+  <circle cx="60" cy="60" r="56" fill="#fffcf4" stroke="#b0832e" stroke-width="2.5"/>
+  <circle cx="60" cy="60" r="49" fill="none" stroke="#d8c9ad" stroke-width="1"/>
+  <g stroke="#7b2329" stroke-width="3" fill="none" stroke-linecap="round">
+      <line x1="60" y1="26" x2="60" y2="94"/><line x1="36" y1="48" x2="84" y2="48"/>
+      <circle cx="60" cy="48" r="16" stroke="#8d6923" stroke-width="2"/>
+    </g>
+</svg>

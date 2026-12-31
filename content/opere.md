@@ -1,7 +1,7 @@
 ---
-title: Works
+title: Opere
 ---
 
-All **1,879** works, sortable by any column, paginated, with a quick text filter. Click a heading to sort; type to filter by title, author or cluster. **Level** estimates how hard the English is to read, on the European (CEFR) scale — verse and drama leave it blank, because their line breaks make sentence-length measures meaningless.
+Tutte le **1879** opere del corpus, ordinabili per colonna, impaginate e filtrabili per titolo, autore o sezione. Clicca sull'intestazione di una colonna per ordinare; usa il selettore per cercare anche nel testo completo.
 
 <div id="opere-table"></div>

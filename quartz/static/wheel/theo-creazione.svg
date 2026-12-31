@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Creazione">
+  <circle cx="60" cy="60" r="56" fill="#fffcf4" stroke="#b0832e" stroke-width="2.5"/>
+  <circle cx="60" cy="60" r="49" fill="none" stroke="#d8c9ad" stroke-width="1"/>
+  <g stroke="#7b2329" stroke-width="2.5" fill="none">
+      <circle cx="60" cy="60" r="28"/>
+      <ellipse cx="60" cy="60" rx="28" ry="11" stroke="#8d6923"/>
+      <ellipse cx="60" cy="60" rx="11" ry="28" stroke="#8d6923"/>
+    </g>
+</svg>

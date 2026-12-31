@@ -6,7 +6,7 @@
 //   ANYTAG: pure OR — a work matches if it carries any selected tag (OR within, OR across).
 
 import { esc, slugPrefix, loadKw, kwCached, makeModeToggle } from "./qtable"
-import { fieldsMatchQuery } from "./searchDepth"
+import { fieldsMatchQuery, cleanAuthorName } from "./searchDepth"
 import { makeSemanticToggle, rowScore } from "./semantic"
 
 const KW_FILE = "works_kw.json"
@@ -409,14 +409,14 @@ async function init() {
 
     count.innerHTML =
       pages > 1
-        ? `<strong>${total}</strong> works &mdash; ${start + 1}&ndash;${start + pageRows.length} (page ${page}/${pages})`
+        ? `<strong>${total}</strong> opere &mdash; ${start + 1}&ndash;${start + pageRows.length} (page ${page}/${pages})`
         : `<strong>${total}</strong> works`
 
     const cols: [keyof Work, string, boolean][] = [
-      ["title", "Title", false],
-      ["author", "Author", false],
-      ["cluster", "Cluster", false],
-      ["nconnections", "Links", true],
+      ["title", "Titolo", false],
+      ["author", "Autore", false],
+      ["cluster", "Sezione", false],
+      ["nconnections", "Collegamenti", true],
     ]
     const head =
       "<thead><tr>" +
@@ -433,7 +433,7 @@ async function init() {
         .map(
           (r) =>
             `<tr><td><a href="${prefix}${esc(r.readHref || r.href)}">${esc(r.title)}</a>${r.parentWork ? `<span class="lt-cluster"> — ${esc(r.parentWork)}</span>` : ""}</td>` +
-            `<td>${esc(r.author)}</td><td class="lt-cluster">${esc(r.cluster)}</td><td class="lt-num">${esc(r.nconnections)}</td></tr>`,
+            `<td>${esc(cleanAuthorName(r.author))}</td><td class="lt-cluster">${esc(r.cluster)}</td><td class="lt-num">${esc(r.nconnections)}</td></tr>`,
         )
         .join("") +
       "</tbody>"

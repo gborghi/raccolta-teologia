@@ -69,6 +69,14 @@ export const PageList: QuartzComponent = ({ cfg, fileData, allFiles, limit, sort
       {list.map((page) => {
         const title = page.frontmatter?.title
         const tags = page.frontmatter?.tags ?? []
+        const rawAuthor =
+          (page.frontmatter as any)?.author ||
+          tags.find((t) => t.startsWith("author/"))?.slice("author/".length) ||
+          ""
+        const author = String(rawAuthor)
+          .replace(/^\d{4}-\d{4}-\s*/, "")
+          .replace(/_/g, " ")
+          .trim()
 
         return (
           <li class="section-li">
@@ -81,6 +89,7 @@ export const PageList: QuartzComponent = ({ cfg, fileData, allFiles, limit, sort
                   <a href={resolveRelative(fileData.slug!, page.slug!)} class="internal">
                     {title}
                   </a>
+                  {author && <span class="pl-author">{author}</span>}
                 </h3>
               </div>
               <ul class="tags">

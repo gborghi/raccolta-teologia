@@ -32,7 +32,10 @@ import feedbackFormScript from "../../components/scripts/feedbackForm.inline"
 import axisTagsScript from "../../components/scripts/axisTags.inline"
 // @ts-ignore
 import themeGuardScript from "../../components/scripts/themeGuard.inline"
+// @ts-ignore
+import scriptoriumScript from "../../components/scripts/scriptorium.inline"
 import styles from "../../styles/custom.scss"
+import scriptoriumStyles from "../../styles/scriptorium.scss"
 import popoverStyle from "../../components/styles/popover.scss"
 import { BuildCtx } from "../../util/ctx"
 import { QuartzComponent } from "../../components/types"
@@ -125,6 +128,8 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
   // first "nav" dispatch. Their CSS lives in custom.scss.
   // Before any "nav" handler: stop hash navigation from persisting a dark theme.
   componentResources.beforeDOMLoaded.push(themeGuardScript)
+  // Scriptorium reading aids + compact Graph View (scriptorium.inline.ts).
+  componentResources.afterDOMLoaded.push(scriptoriumScript)
 
   componentResources.afterDOMLoaded.push(
     opereTableScript,
@@ -395,6 +400,7 @@ export const ComponentResources: QuartzEmitterPlugin = () => {
         googleFontsStyleSheet,
         ...componentResources.css,
         styles,
+        scriptoriumStyles,
       )
 
       const [prescript, postscript] = await Promise.all([

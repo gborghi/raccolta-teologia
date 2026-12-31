@@ -1,7 +1,7 @@
 ---
-title: Brani / Excerpts
+title: Brani
 ---
 
-Every chapter, story, scene, section and paragraph-level excerpt across the prose works, plays and long poems — **0** atomized units in all, each a page of its own with a link back to its work and prev/next navigation. Sort by any column, page through, or filter by text.
+Ogni capitolo, sezione o unità di lettura atomizzata del corpus — **0** brani in tutto, ciascuno collegato alla propria opera e navigabile con l'indice. Ordina per colonna, sfoglia le pagine o filtra per testo e autore.
 
 <div id="brani-table"></div>

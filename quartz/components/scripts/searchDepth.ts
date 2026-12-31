@@ -56,24 +56,33 @@ export function clampStop(stop: number, isMobile: boolean): number {
 // don't, so fall back to the author segment of `testi/<author>/…` slugs. Both use the
 // underscored vault form ("conan_doyle"), which is prettified for display.
 const AUTHOR_FIXUP: Record<string, string> = { conan_doyle: "Conan Doyle" }
+const ROMAN_RE = /^(?:i|ii|iii|iv|v|vi|vii|viii|ix|x|xi|xii|xiii|xiv|xv|xvi|xvii|xviii|xix|xx|xxi|xxii|xxiii)$/i
+
+export function cleanAuthorName(raw: string): string {
+  const s = String(raw || "").replace(/^\d{4}-\d{4}-\s*/, "").trim()
+  if (!s) return ""
+  if (AUTHOR_FIXUP[s]) return AUTHOR_FIXUP[s]
+  if (s.includes(" ") && !s.includes("_")) return s
+  return s
+    .split(/[_-]+/)
+    .filter(Boolean)
+    .map((w) => (ROMAN_RE.test(w) ? w.toUpperCase() : w.charAt(0).toUpperCase() + w.slice(1)))
+    .join(" ")
+}
+
 export function authorForDoc(d: Doc): string {
   const fromTag = (d.tags || []).find((t) => t.startsWith("author/"))
   const raw = fromTag ? fromTag.slice("author/".length) : authorFromSlug(d.slug)
   if (!raw) return ""
-  if (AUTHOR_FIXUP[raw]) return AUTHOR_FIXUP[raw]
-  return raw
-    .split("_")
-    .filter(Boolean)
-    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
-    .join(" ")
+  return cleanAuthorName(raw)
 }
 
 function authorFromSlug(slug: string): string {
   const seg = String(slug || "")
     .split("#")[0]
     .split("/")
-  if (seg[0] !== "testi" || !seg[1]) return ""
-  return seg[1]
+  if ((seg[0] === "testi" || seg[0] === "works" || seg[0] === "persone") && seg[1]) return seg[1]
+  return ""
 }
 
 export const STOP_LABELS = ["Fast", "Standard", "Deep", "Max"] as const

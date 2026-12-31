@@ -48,9 +48,7 @@ function buildTile(s: Spoke, prefix: string, imgPrefix: string): HTMLAnchorEleme
   a.href = prefix + s.href
   a.setAttribute("aria-label", s.label)
   wireCerca(a, s)
-  a.innerHTML = `<span class="rw-tile"><img src="${imgPrefix}static/wheel/${esc(
-    s.img,
-  )}.webp" alt="${esc(s.label)} emblem" loading="lazy" width="320" height="320"></span>`
+  a.innerHTML = `<span class="rw-tile"><img src="${imgPrefix}static/wheel/${esc(s.img.endsWith(".svg") ? s.img : s.img + ".webp")}" alt="${esc(s.label)} emblem" loading="lazy" width="320" height="320"></span>`
   return a
 }
 
@@ -73,9 +71,7 @@ function buildCombined(s: Spoke, prefix: string, imgPrefix: string): HTMLAnchorE
   a.href = prefix + s.href
   wireCerca(a, s)
   a.innerHTML =
-    `<span class="rw-tile"><img src="${imgPrefix}static/wheel/${esc(
-      s.img,
-    )}.webp" alt="${esc(s.label)} emblem" loading="lazy" width="320" height="320"></span>` +
+    `<span class="rw-tile"><img src="${imgPrefix}static/wheel/${esc(s.img.endsWith(".svg") ? s.img : s.img + ".webp")}" alt="${esc(s.label)} emblem" loading="lazy" width="320" height="320"></span>` +
     `<span class="rw-label">${esc(s.label)}` +
     (s.sub ? `<span class="rw-sub">${esc(s.sub)}</span>` : "") +
     `</span>`

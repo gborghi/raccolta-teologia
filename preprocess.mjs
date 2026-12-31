@@ -2225,11 +2225,14 @@ async function main() {
     ["padri", "Padri della Chiesa", ["apostolici", "deserto", "greci", "latini", "esicasti"]],
     ["concili", "Concili", ["concili", "sinodi"]],
   ]
+  const shelfBlockById = {}
   const shelfBlocks = shelfTypes
     .map(([id, label, ids]) => {
       const inner = ids.map((k) => shelfById[k]).filter(Boolean).join("")
       if (!inner) return ""
-      return `<section class="tipo-block" id="tipo-${id}"><h2>${label}</h2><div class="cat-board">${inner}</div></section>`
+      const html = `<section class="tipo-block" id="tipo-${id}"><h2><span>${label}</span><a class="tipo-all" href="tipi/${id}">Pagina dedicata →</a></h2><div class="cat-board">${inner}</div></section>`
+      shelfBlockById[id] = `<div class="cat-board">${inner}</div>`
+      return html
     })
     .join("")
   const conceptTypes = [
@@ -2256,26 +2259,69 @@ async function main() {
       ["anima", "Anima"], ["sapienza", "Sapienza"], ["miracolo", "Miracolo"],
     ]],
   ]
+  const conceptBlockById = {}
   const conceptBlocks = conceptTypes
     .map(([id, label, links]) => {
       const row = links.map(([slug, name]) => `<a href="concepts/${slug}">${name}</a>`).join("")
-      return `<section class="tipo-block" id="tipo-${id}"><h2>${label}</h2><div class="dogma-row">${row}</div></section>`
+      conceptBlockById[id] = `<div class="dogma-row">${row}</div>`
+      return `<section class="tipo-block" id="tipo-${id}"><h2><span>${label}</span><a class="tipo-all" href="tipi/${id}">Pagina dedicata →</a></h2><div class="dogma-row">${row}</div></section>`
     })
     .join("")
+
+  // Theology radial wheels (SVG emblems, no photos) -> quartz/static/wheel.json
+  const theoWheelData = {
+    sezioni: [
+      { label: "Persone (Papi)", sub: "Magistero", img: "theo-persone.svg", href: "tipi/persone" },
+      { label: "Padri della Chiesa", sub: "Patristica", img: "theo-padri.svg", href: "tipi/padri" },
+      { label: "Concili", sub: "Concili e sinodi", img: "theo-concili.svg", href: "tipi/concili" },
+      { label: "Dogmatica", sub: "21 temi", img: "theo-dogmatica.svg", href: "tipi/dogmatica" },
+      { label: "Morale", sub: "11 temi", img: "theo-morale.svg", href: "tipi/morale" },
+      { label: "Sacra Scrittura", sub: "Bibbia", img: "theo-scrittura.svg", href: "tipi/scrittura" },
+      { label: "Spiritualità", sub: "5 temi", img: "theo-spiritualita.svg", href: "tipi/spiritualita" },
+    ],
+    dogmi: [
+      { label: "Trinità", sub: "Dogmatica", img: "theo-trinita.svg", href: "concepts/trinita" },
+      { label: "Incarnazione", sub: "Dogmatica", img: "theo-incarnazione.svg", href: "concepts/incarnazione" },
+      { label: "Cristo", sub: "Dogmatica", img: "theo-cristo.svg", href: "concepts/cristo" },
+      { label: "Grazia", sub: "Dogmatica", img: "theo-grazia.svg", href: "concepts/grazia" },
+      { label: "Eucaristia", sub: "Sacramenti", img: "theo-eucaristia.svg", href: "concepts/eucaristia" },
+      { label: "Chiesa", sub: "Ecclesiologia", img: "theo-chiesa.svg", href: "concepts/chiesa" },
+      { label: "Maria", sub: "Mariologia", img: "theo-maria.svg", href: "concepts/maria" },
+      { label: "Sacramenti", sub: "Liturgia", img: "theo-sacramenti.svg", href: "concepts/sacramenti" },
+      { label: "Fede e ragione", sub: "Apologetica", img: "theo-fede-ragione.svg", href: "concepts/fede-ragione" },
+      { label: "Creazione", sub: "Dogmatica", img: "theo-creazione.svg", href: "concepts/creazione" },
+      { label: "Rivelazione", sub: "Magistero", img: "theo-rivelazione.svg", href: "concepts/rivelazione" },
+      { label: "Carità", sub: "Morale", img: "theo-carita.svg", href: "concepts/carita" },
+    ],
+  }
+  await fs.writeFile(
+    path.join(ROOT, "quartz", "static", "wheel.json"),
+    JSON.stringify(theoWheelData),
+  )
+
   const tipiDir = path.join(CONTENT, "tipi")
   await fs.mkdir(tipiDir, { recursive: true })
   const typePages = [
     ["persone", "Persone", "I papi, dal regno di Pietro a quello di Leone XIII, e i successori già in catalogo."],
     ["padri", "Padri della Chiesa", "Apostolici, del deserto, greci, latini, esicasti."],
+    ["concili", "Concili", "Concili ecumenici e sinodi regionali."],
     ["dogmatica", "Teologia sistematica o dogmatica", "I dogmi e i temi della fede."],
     ["morale", "Teologia morale", "Virtù, legge, matrimonio, peccato."],
     ["scrittura", "Sacra Scrittura", "I testi in cui la Scrittura è il tema."],
     ["spiritualita", "Spiritualità", "Vita monastica, liturgia, anima, sapienza."],
-    ["concili", "Concili", "Concili ecumenici e sinodi regionali."],
   ]
   for (const [id, title, lead] of typePages) {
-    writeFileSync(path.join(tipiDir, id + ".md"), `---\ntitle: "${title}"\ntipo: ${id}\n---\n\n${lead}\n`)
+    const bodyBlock = (shelfBlockById[id] || conceptBlockById[id] || "")
+      .replace(/href="persone\//g, 'href="../persone/')
+      .replace(/href="concepts\//g, 'href="../concepts/')
+    writeFileSync(
+      path.join(tipiDir, id + ".md"),
+      `---\ntitle: "${title}"\ntipo: ${id}\n---\n\n${lead}\n\n${bodyBlock}\n\nTorna a tutti gli [aggregatori](../naviga) oppure esplora [tutte le opere](../opere).\n`,
+    )
   }
+
+  const jumpBar = `<nav class="hp-jump" aria-label="Indice delle sezioni"><a href="#tipo-persone">Persone (Papi)</a><a href="#tipo-padri">Padri della Chiesa</a><a href="#tipo-concili">Concili</a><a href="#tipo-dogmatica">Dogmatica</a><a href="#tipo-morale">Morale</a><a href="#tipo-scrittura">Sacra Scrittura</a><a href="#tipo-spiritualita">Spiritualità</a></nav>`
+  const numIt = (n) => n.toLocaleString("it-IT")
 
   const home = `---
 title: Teologia cattolica
@@ -2288,33 +2334,48 @@ socialDescription: Scritture, Padri, magistero. Il testo originale, legato per i
   <div class="hp-rule-thin"></div>
   <div class="hp-nameplate">
     <span class="hp-wordmark"><span class="hp-wm-title">Teologia cattolica</span><span class="hp-wm-bar"></span><span class="hp-wm-sub">un grafo di testi</span></span>
-    <span class="hp-mast-stats">${num(works.length)} works · ${authors.length} authors · ${num(excerpts.length)} excerpts</span>
+    <span class="hp-mast-stats">${numIt(works.length)} opere · ${numIt(byFolder.size)} autori · ${numIt(conceptNotes)} aggregatori</span>
   </div>
   <div class="hp-rule-double"><span></span><span></span></div>
-  <nav class="hp-nav" aria-label="Sections">
-    <a href="opere">Opere</a><a href="cerca">Cerca</a><a href="naviga">Aggregatori</a>
+  <nav class="hp-nav" aria-label="Sezioni">
+    <a href="opere">Opere</a><a href="brani">Brani</a><a href="cerca">Cerca</a><a href="naviga">Aggregatori</a>
   </nav>
   <div class="hp-rule-thin"></div>
 </div>
 
 <div class="hp-hero">
   <div class="hp-hero-text">
-    <p class="hp-kicker">Testo originale, legato per idee</p>
-    <h1 class="hp-headline">Papi da una parte.<br><em>Padri dall'altra.</em></h1>
-    <p class="hp-lead">Ogni nome apre le sue opere. I dogmi stanno a parte, come aggregatori, non come una ruota di ritratti.</p>
-    <p class="hp-actions"><a class="btn btn-primary" href="cerca">Cerca</a><a class="btn" href="opere">Tutte le opere</a></p>
+    <p class="hp-kicker">Magistero, Padri e Concili</p>
+    <h1 class="hp-headline">Il testo originale,<br><em>legato per idee.</em></h1>
+    <p class="hp-lead">Ogni opera si apre come un unico volume navigabile con indice dei capitoli, ricerca a livelli e collegamenti tra dogmi, autori e concili.</p>
+    <p class="hp-actions"><a class="btn btn-primary" href="cerca">Cerca nel corpus</a><a class="btn" href="opere">Tutte le opere</a><a class="btn" href="naviga">Aggregatori</a></p>
   </div>
   <aside class="hp-plate">
     <div class="hp-stats">
-      <div class="hp-stat"><span class="hp-stat-k">Opere</span><span class="hp-stat-v">${num(works.length)}</span></div>
-      <div class="hp-stat"><span class="hp-stat-k">Persone</span><span class="hp-stat-v">${byFolder.size}</span></div>
-      <div class="hp-stat"><span class="hp-stat-k">Aggregatori</span><span class="hp-stat-v">${num(conceptNotes)}</span></div>
+      <div class="hp-stat"><span class="hp-stat-k">Opere</span><span class="hp-stat-v">${numIt(works.length)}</span></div>
+      <div class="hp-stat"><span class="hp-stat-k">Autori</span><span class="hp-stat-v">${numIt(byFolder.size)}</span></div>
+      <div class="hp-stat"><span class="hp-stat-k">Aggregatori</span><span class="hp-stat-v">${numIt(conceptNotes)}</span></div>
     </div>
     <p class="hp-plate-note">In pagina sta la lingua originale. Le traduzioni arrivano dopo.</p>
   </aside>
 </div>
 
-<div class="hp-sec"><h2>Aggregatori, per tipo</h2></div>
+<div class="hp-sec"><h2>Esplora per ruote tematiche</h2></div>
+<div class="hp-wheels-grid">
+  <div class="hp-wheel-card">
+    <h3>Le sette sezioni</h3>
+    <p class="hp-wheel-sub">Papi, Padri, Concili e aree teologiche</p>
+    <div class="radial-wheel" data-wheel="sezioni"></div>
+  </div>
+  <div class="hp-wheel-card">
+    <h3>Nuclei dottrinali</h3>
+    <p class="hp-wheel-sub">I dogmi e i temi principali del corpus</p>
+    <div class="radial-wheel" data-wheel="dogmi"></div>
+  </div>
+</div>
+
+<div class="hp-sec"><h2>Indice degli aggregatori</h2></div>
+${jumpBar}
 ${shelfBlocks}
 ${conceptBlocks}
 `
@@ -2322,10 +2383,10 @@ ${conceptBlocks}
 
   // ---------- Opere (main sortable/paginated works table) ----------
   const opere = `---
-title: Works
+title: Opere
 ---
 
-All **${works.length.toLocaleString("en")}** works, sortable by any column, paginated, with a quick text filter. Click a heading to sort; type to filter by title, author or cluster. **Level** estimates how hard the English is to read, on the European (CEFR) scale — verse and drama leave it blank, because their line breaks make sentence-length measures meaningless.
+Tutte le **${numIt(works.length)}** opere del corpus, ordinabili per colonna, impaginate e filtrabili per titolo, autore o sezione. Clicca sull'intestazione di una colonna per ordinare; usa il selettore per cercare anche nel testo completo.
 
 <div id="opere-table"></div>
 `
@@ -2333,35 +2394,49 @@ All **${works.length.toLocaleString("en")}** works, sortable by any column, pagi
 
   // ---------- Cerca (faceted multi-select search) ----------
   const cerca = `---
-title: Search
+title: Cerca
 ---
 
-Filter the ${works.length.toLocaleString("en")} works by author, cluster and any concept axis. Select chips across facets and use the **ALL / ANY** toggle to require every selected tag (intersection) or at least one (union).
+Filtra le ${numIt(works.length)} opere per autore, sezione e temi dottrinali. Seleziona uno o più filtri e usa l'interruttore **ALL / ANY** per richiedere tutti i tag selezionati (intersezione) oppure almeno uno (unione).
 
 <div id="cerca"></div>
 `
   await fs.writeFile(path.join(CONTENT, "cerca.md"), cerca)
 
-  // ---------- Naviga (concept-spaces wheel) ----------
+  // ---------- Naviga (concept-spaces wheel + aggregators) ----------
   const naviga = `---
 title: Aggregatori
 ---
 
-I temi stanno per tipo. I papi stanno sotto Persone. I Padri della Chiesa hanno un tipo proprio.
+I temi sono organizzati per tipo. I papi stanno sotto Persone; i Padri della Chiesa e i Concili hanno sezioni dedicate.
 
-${conceptBlocks}
+<div class="hp-wheels-grid">
+  <div class="hp-wheel-card">
+    <h3>Le sette sezioni</h3>
+    <p class="hp-wheel-sub">Papi, Padri, Concili e aree teologiche</p>
+    <div class="radial-wheel" data-wheel="sezioni"></div>
+  </div>
+  <div class="hp-wheel-card">
+    <h3>Nuclei dottrinali</h3>
+    <p class="hp-wheel-sub">I dogmi e i temi principali del corpus</p>
+    <div class="radial-wheel" data-wheel="dogmi"></div>
+  </div>
+</div>
+
+${jumpBar}
 ${shelfBlocks}
+${conceptBlocks}
 
-Oppure [tutte le opere](opere) e la [ricerca](cerca).
+Oppure vai a [tutte le opere](opere) e alla [ricerca avanzata](cerca).
 `
   await fs.writeFile(path.join(CONTENT, "naviga.md"), naviga)
 
   // ---------- Brani / Excerpts (atomized-unit index) ----------
   const brani = `---
-title: Brani / Excerpts
+title: Brani
 ---
 
-Every chapter, story, scene, section and paragraph-level excerpt across the prose works, plays and long poems — **${excerpts.length.toLocaleString("en")}** atomized units in all, each a page of its own with a link back to its work and prev/next navigation. Sort by any column, page through, or filter by text.
+Ogni capitolo, sezione o unità di lettura atomizzata del corpus — **${numIt(excerpts.length)}** brani in tutto, ciascuno collegato alla propria opera e navigabile con l'indice. Ordina per colonna, sfoglia le pagine o filtra per testo e autore.
 
 <div id="brani-table"></div>
 `

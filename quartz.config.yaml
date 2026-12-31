@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: goatcounter
     websiteId: gborghi83
-  locale: en-US
+  locale: it-IT
   baseUrl: teologia-cattolica.pages.dev
   ignorePatterns:
     - private
@@ -38,13 +38,13 @@ configuration:
         weights: [400, 500, 600]
     colors:
       lightMode:
-        light: "#FAF5EA"
-        lightgray: "#DDD2B8"
-        gray: "#756850"
-        darkgray: "#2B2117"
-        dark: "#2B2117"
+        light: "#f5eee0"
+        lightgray: "#d8c9ad"
+        gray: "#6e5c48"
+        darkgray: "#35281d"
+        dark: "#241a12"
         secondary: "#7b2329"
-        tertiary: "#5A6B3B"
+        tertiary: "#8d6923"
         highlight: rgba(123, 35, 41, 0.1)
         textHighlight: "#E9DDBE"
       darkMode:
